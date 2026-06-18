@@ -1,0 +1,163 @@
+{
+    "metadata": {
+        "source_file": "party.plist",
+        "source_path": "C:\\Users\\kylep\\Documents\\godot-spirit-stone-remake\\ref\\assets\\medium\\party.plist",
+        "texture_name": "party.png",
+        "format": 2,
+        "pixel_format": null,
+        "size": "{1024,1024}",
+        "sprite_count": 5
+    },
+    "sprites": [
+        {
+            "sprite_name": "battlebox.png",
+            "source_texture": "party.png",
+            "texture_name": "party.png",
+            "x": 2,
+            "y": 605,
+            "w": 589,
+            "h": 151,
+            "rect": {
+                "x": 2,
+                "y": 605,
+                "w": 589,
+                "h": 151
+            },
+            "offset": {
+                "x": -1,
+                "y": 0
+            },
+            "original_size": {
+                "w": 595,
+                "h": 155
+            },
+            "source_color_rect": {
+                "x": 2,
+                "y": 2,
+                "w": 589,
+                "h": 151
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "listbox_popup.png",
+            "source_texture": "party.png",
+            "texture_name": "party.png",
+            "x": 594,
+            "y": 2,
+            "w": 413,
+            "h": 170,
+            "rect": {
+                "x": 594,
+                "y": 2,
+                "w": 413,
+                "h": 170
+            },
+            "offset": {
+                "x": -1,
+                "y": 0
+            },
+            "original_size": {
+                "w": 415,
+                "h": 172
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 1,
+                "w": 413,
+                "h": 170
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "party_card_list_box.png",
+            "source_texture": "party.png",
+            "texture_name": "party.png",
+            "x": 2,
+            "y": 2,
+            "w": 590,
+            "h": 236,
+            "rect": {
+                "x": 2,
+                "y": 2,
+                "w": 590,
+                "h": 236
+            },
+            "offset": {
+                "x": -1,
+                "y": -1
+            },
+            "original_size": {
+                "w": 594,
+                "h": 240
+            },
+            "source_color_rect": {
+                "x": 1,
+                "y": 3,
+                "w": 590,
+                "h": 236
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "party_info_box.png",
+            "source_texture": "party.png",
+            "texture_name": "party.png",
+            "x": 2,
+            "y": 240,
+            "w": 589,
+            "h": 363,
+            "rect": {
+                "x": 2,
+                "y": 240,
+                "w": 589,
+                "h": 363
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 591,
+                "h": 363
+            },
+            "source_color_rect": {
+                "x": 1,
+                "y": 0,
+                "w": 589,
+                "h": 363
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "party_setting_box.png",
+            "source_texture": "party.png",
+            "texture_name": "party.png",
+            "x": 594,
+            "y": 174,
+            "w": 589,
+            "h": 381,
+            "rect": {
+                "x": 594,
+                "y": 174,
+                "w": 589,
+                "h": 381
+            },
+            "offset": {
+                "x": 0,
+                "y": 1
+            },
+            "original_size": {
+                "w": 591,
+                "h": 383
+            },
+            "source_color_rect": {
+                "x": 1,
+                "y": 0,
+                "w": 589,
+                "h": 381
+            },
+            "rotated": true
+        }
+    ]
+}

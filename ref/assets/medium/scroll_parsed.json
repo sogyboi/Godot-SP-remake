@@ -1,0 +1,193 @@
+{
+    "metadata": {
+        "source_file": "scroll.plist",
+        "source_path": "C:\\Users\\kylep\\Documents\\godot-spirit-stone-remake\\ref\\assets\\medium\\scroll.plist",
+        "texture_name": "scroll.png",
+        "format": 2,
+        "pixel_format": null,
+        "size": "{32,32}",
+        "sprite_count": 6
+    },
+    "sprites": [
+        {
+            "sprite_name": "scroll_bg_bottom.png",
+            "source_texture": "scroll.png",
+            "texture_name": "scroll.png",
+            "x": 20,
+            "y": 2,
+            "w": 16,
+            "h": 10,
+            "rect": {
+                "x": 20,
+                "y": 2,
+                "w": 16,
+                "h": 10
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 16,
+                "h": 10
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 16,
+                "h": 10
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "scroll_bg_middle.png",
+            "source_texture": "scroll.png",
+            "texture_name": "scroll.png",
+            "x": 2,
+            "y": 14,
+            "w": 16,
+            "h": 1,
+            "rect": {
+                "x": 2,
+                "y": 14,
+                "w": 16,
+                "h": 1
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 16,
+                "h": 1
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 16,
+                "h": 1
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "scroll_bg_top.png",
+            "source_texture": "scroll.png",
+            "texture_name": "scroll.png",
+            "x": 2,
+            "y": 2,
+            "w": 16,
+            "h": 10,
+            "rect": {
+                "x": 2,
+                "y": 2,
+                "w": 16,
+                "h": 10
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 16,
+                "h": 10
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 16,
+                "h": 10
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "scroll_bottom.png",
+            "source_texture": "scroll.png",
+            "texture_name": "scroll.png",
+            "x": 15,
+            "y": 20,
+            "w": 12,
+            "h": 8,
+            "rect": {
+                "x": 15,
+                "y": 20,
+                "w": 12,
+                "h": 8
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 12,
+                "h": 8
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 12,
+                "h": 8
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "scroll_middle.png",
+            "source_texture": "scroll.png",
+            "texture_name": "scroll.png",
+            "x": 12,
+            "y": 17,
+            "w": 12,
+            "h": 1,
+            "rect": {
+                "x": 12,
+                "y": 17,
+                "w": 12,
+                "h": 1
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 12,
+                "h": 1
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 12,
+                "h": 1
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "scroll_top.png",
+            "source_texture": "scroll.png",
+            "texture_name": "scroll.png",
+            "x": 2,
+            "y": 17,
+            "w": 12,
+            "h": 8,
+            "rect": {
+                "x": 2,
+                "y": 17,
+                "w": 12,
+                "h": 8
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 12,
+                "h": 8
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 12,
+                "h": 8
+            },
+            "rotated": true
+        }
+    ]
+}

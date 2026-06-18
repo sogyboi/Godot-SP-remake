@@ -1,0 +1,554 @@
+{
+  "tabs": {
+    "card": {
+      "title": "SUMMON",
+      "tab_label": "CARD GEM",
+      "new_sticker": true,
+      "banner": {
+        "pack_title": "GEM CARD PACKS",
+        "subtitle": "PREMIUM CARD PULLS",
+        "body": "Gem card packs focus on stronger combat cards.\nUse these when you want better card odds, not equipment.",
+        "art_frame_set": "oneday",
+        "art_frame_name": "goldpack_card.png",
+        "sale_label": "SHOP:S_RANDOMBOX_TIME",
+        "sale_end_date": "2026-12-31T23:59:59",
+        "top_sale_text": "CARD PICK"
+      },
+      "offers": [
+        {
+          "id": "card_gem_pack_1",
+          "state_key": "gem_card_banner",
+          "title": "1 PACK",
+          "note": "Premium card pull",
+          "price": 30,
+          "price_old": 40,
+          "currency": "gems",
+          "free_daily": true,
+          "buy_text": "SUMMON",
+          "draw_count": 1,
+          "card_drop_policy_id": "summon_paid_gem_premium",
+          "card_pool": "premium",
+          "free_daily_pool_weights": {
+            "standard": 95.0,
+            "utility": 5.0
+          },
+          "pool_weights": {
+            "premium": 98.0,
+            "utility": 2.0
+          },
+          "featured_catalog_ids": [400, 410, 412],
+          "featured_rate": 0.12,
+          "free_daily_featured_rate": 0.0,
+          "free_daily_rarity_weights": {
+            "HN": 50.0,
+            "R": 45.0,
+            "SR": 4.5,
+            "UR": 0.5
+          },
+          "free_daily_utility_rarity_weights": {
+            "R": 88.0,
+            "SR": 12.0,
+            "UR": 0.0
+          },
+          "utility_rarity_weights": {
+            "R": 88.0,
+            "SR": 12.0,
+            "UR": 0.0
+          },
+          "rarity_weights": {
+            "R": 78.0,
+            "SR": 19.0,
+            "UR": 3.0
+          },
+          "guaranteed_ur_plus_every": 120,
+          "guaranteed_featured_ssr_plus_every": 240,
+          "reward_text": "Premium combat cards"
+        },
+        {
+          "id": "card_gem_pack_5",
+          "state_key": "gem_card_banner",
+          "title": "5 PACK",
+          "note": "Multi card pull",
+          "price": 150,
+          "price_old": 180,
+          "currency": "gems",
+          "buy_text": "SUMMON",
+          "draw_count": 5,
+          "card_drop_policy_id": "summon_paid_gem_premium",
+          "card_pool": "premium",
+          "pool_weights": {
+            "premium": 98.0,
+            "utility": 2.0
+          },
+          "utility_rarity_weights": {
+            "R": 88.0,
+            "SR": 12.0,
+            "UR": 0.0
+          },
+          "featured_catalog_ids": [400, 410, 412],
+          "featured_rate": 0.12,
+          "rarity_weights": {
+            "R": 78.0,
+            "SR": 19.0,
+            "UR": 3.0
+          },
+          "guaranteed_min_rarity": "R",
+          "guaranteed_ur_plus_every": 120,
+          "guaranteed_featured_ssr_plus_every": 240,
+          "reward_text": "Guaranteed R+"
+        },
+        {
+          "id": "card_gem_pack_10",
+          "state_key": "gem_card_banner",
+          "title": "10 PACK",
+          "note": "Guaranteed SR+",
+          "price": 300,
+          "price_old": 360,
+          "currency": "gems",
+          "buy_text": "SUMMON",
+          "draw_count": 10,
+          "card_drop_policy_id": "summon_paid_gem_premium",
+          "card_pool": "premium",
+          "pool_weights": {
+            "premium": 98.0,
+            "utility": 2.0
+          },
+          "utility_rarity_weights": {
+            "R": 88.0,
+            "SR": 12.0,
+            "UR": 0.0
+          },
+          "featured_catalog_ids": [400, 410, 412],
+          "featured_rate": 0.12,
+          "rarity_weights": {
+            "R": 78.0,
+            "SR": 19.0,
+            "UR": 3.0
+          },
+          "guaranteed_min_rarity": "SR",
+          "guaranteed_ur_plus_every": 120,
+          "guaranteed_featured_ssr_plus_every": 240,
+          "reward_text": "10 Pack: SR+ guarantee"
+        },
+        {
+          "id": "christmas_anxo_pack_1",
+          "event_id": "christmas_cards_december",
+          "state_key": "christmas_anxo_banner",
+          "title": "XMAS 1",
+          "note": "Christmas ANXO rate-up",
+          "price": 30,
+          "price_old": 40,
+          "currency": "gems",
+          "free_daily": true,
+          "buy_text": "SUMMON",
+          "draw_count": 1,
+          "active_window": {
+            "mode": "local_month_day",
+            "start_month": 12,
+            "start_day": 1,
+            "end_month": 12,
+            "end_day": 31,
+            "label": "DECEMBER"
+          },
+          "hide_when_inactive": true,
+          "sale_label": "DECEMBER",
+          "card_drop_policy_id": "summon_paid_gem_premium",
+          "card_pool": "premium",
+          "free_daily_pool_weights": {
+            "standard": 95.0,
+            "utility": 5.0
+          },
+          "pool_weights": {
+            "premium": 98.0,
+            "utility": 2.0
+          },
+          "featured_catalog_ids": [703],
+          "featured_exact_override": true,
+          "featured_rate": 0.12,
+          "free_daily_featured_rate": 0.0,
+          "obtainable_catalog_ids": [703],
+          "evolution_preview_catalog_ids": [704],
+          "source_display": {
+            "source_catalog_id": 703,
+            "preview_catalog_id": 704,
+            "source_label": "Christmas ANXO",
+            "preview_label": "Christmas ANXO+",
+            "relationship": "evolution"
+          },
+          "free_daily_rarity_weights": {
+            "HN": 50.0,
+            "R": 45.0,
+            "SR": 4.5,
+            "UR": 0.5
+          },
+          "free_daily_utility_rarity_weights": {
+            "R": 88.0,
+            "SR": 12.0,
+            "UR": 0.0
+          },
+          "utility_rarity_weights": {
+            "R": 88.0,
+            "SR": 12.0,
+            "UR": 0.0
+          },
+          "rarity_weights": {
+            "R": 78.0,
+            "SR": 19.0,
+            "UR": 3.0
+          },
+          "guaranteed_ur_plus_every": 120,
+          "guaranteed_featured_ssr_plus_every": 240,
+          "reward_text": "Christmas ANXO chance"
+        },
+        {
+          "id": "christmas_anxo_pack_5",
+          "event_id": "christmas_cards_december",
+          "state_key": "christmas_anxo_banner",
+          "title": "XMAS 5",
+          "note": "Christmas ANXO bundle",
+          "price": 150,
+          "price_old": 180,
+          "currency": "gems",
+          "buy_text": "SUMMON",
+          "draw_count": 5,
+          "active_window": {
+            "mode": "local_month_day",
+            "start_month": 12,
+            "start_day": 1,
+            "end_month": 12,
+            "end_day": 31,
+            "label": "DECEMBER"
+          },
+          "hide_when_inactive": true,
+          "sale_label": "DECEMBER",
+          "card_drop_policy_id": "summon_paid_gem_premium",
+          "card_pool": "premium",
+          "pool_weights": {
+            "premium": 98.0,
+            "utility": 2.0
+          },
+          "utility_rarity_weights": {
+            "R": 88.0,
+            "SR": 12.0,
+            "UR": 0.0
+          },
+          "featured_catalog_ids": [703],
+          "featured_exact_override": true,
+          "featured_rate": 0.12,
+          "obtainable_catalog_ids": [703],
+          "evolution_preview_catalog_ids": [704],
+          "source_display": {
+            "source_catalog_id": 703,
+            "preview_catalog_id": 704,
+            "source_label": "Christmas ANXO",
+            "preview_label": "Christmas ANXO+",
+            "relationship": "evolution"
+          },
+          "rarity_weights": {
+            "R": 78.0,
+            "SR": 19.0,
+            "UR": 3.0
+          },
+          "guaranteed_min_rarity": "R",
+          "guaranteed_ur_plus_every": 120,
+          "guaranteed_featured_ssr_plus_every": 240,
+          "reward_text": "Christmas ANXO rate-up / Guaranteed R+"
+        },
+        {
+          "id": "christmas_anxo_pack_10",
+          "event_id": "christmas_cards_december",
+          "state_key": "christmas_anxo_banner",
+          "title": "XMAS 10",
+          "note": "Christmas SR+ bundle",
+          "price": 300,
+          "price_old": 360,
+          "currency": "gems",
+          "buy_text": "SUMMON",
+          "draw_count": 10,
+          "active_window": {
+            "mode": "local_month_day",
+            "start_month": 12,
+            "start_day": 1,
+            "end_month": 12,
+            "end_day": 31,
+            "label": "DECEMBER"
+          },
+          "hide_when_inactive": true,
+          "sale_label": "DECEMBER",
+          "card_drop_policy_id": "summon_paid_gem_premium",
+          "card_pool": "premium",
+          "pool_weights": {
+            "premium": 98.0,
+            "utility": 2.0
+          },
+          "utility_rarity_weights": {
+            "R": 88.0,
+            "SR": 12.0,
+            "UR": 0.0
+          },
+          "featured_catalog_ids": [703],
+          "featured_exact_override": true,
+          "featured_rate": 0.12,
+          "obtainable_catalog_ids": [703],
+          "evolution_preview_catalog_ids": [704],
+          "source_display": {
+            "source_catalog_id": 703,
+            "preview_catalog_id": 704,
+            "source_label": "Christmas ANXO",
+            "preview_label": "Christmas ANXO+",
+            "relationship": "evolution"
+          },
+          "rarity_weights": {
+            "R": 78.0,
+            "SR": 19.0,
+            "UR": 3.0
+          },
+          "guaranteed_min_rarity": "SR",
+          "guaranteed_ur_plus_every": 120,
+          "guaranteed_featured_ssr_plus_every": 240,
+          "reward_text": "10 Pack: Christmas ANXO rate-up / SR+ guarantee"
+        },
+        {
+          "id": "christmas_anxo_copy_pack",
+          "event_id": "christmas_cards_december",
+          "state_key": "christmas_anxo_copy_banner",
+          "title": "ANXO COPY",
+          "note": "Guaranteed Christmas ANXO",
+          "price": 300,
+          "price_old": 360,
+          "currency": "gems",
+          "buy_text": "SUMMON",
+          "draw_count": 1,
+          "purchase_count_per_account": 1,
+          "active_window": {
+            "mode": "local_month_day",
+            "start_month": 12,
+            "start_day": 1,
+            "end_month": 12,
+            "end_day": 31,
+            "label": "DECEMBER"
+          },
+          "hide_when_inactive": true,
+          "sale_label": "DECEMBER",
+          "exact_reward_offer": true,
+          "card_drop_policy_id": "summon_paid_gem_premium",
+          "card_pool": "premium",
+          "guaranteed_pool": "premium",
+          "pool_weights": {
+            "premium": 100.0,
+            "utility": 0.0
+          },
+          "featured_catalog_ids": [703],
+          "featured_exact_override": true,
+          "featured_rate": 1.0,
+          "obtainable_catalog_ids": [703],
+          "evolution_preview_catalog_ids": [704],
+          "source_display": {
+            "source_catalog_id": 703,
+            "preview_catalog_id": 704,
+            "source_label": "Christmas ANXO",
+            "preview_label": "Christmas ANXO+",
+            "relationship": "evolution"
+          },
+          "rarity_weights": {
+            "UR": 100.0
+          },
+          "guaranteed_min_rarity": "UR",
+          "guaranteed_ur_plus_every": 1,
+          "guaranteed_featured_ur_plus_every": 1,
+          "reward_entries": [
+            {
+              "kind": "card_exact",
+              "catalog_id": 703,
+              "count": 1
+            }
+          ],
+          "reward_text": "Guaranteed Christmas ANXO copy"
+        }
+      ]
+    },
+    "item": {
+      "title": "SUMMON",
+      "tab_label": "EQUIP GEM",
+      "new_sticker": true,
+      "banner": {
+        "pack_title": "GEM EQUIPMENT PACKS",
+        "subtitle": "EQUIPMENT PULLS",
+        "body": "Equipment packs spend gems and grant owned gear.\nUse these when your cards need stronger weapons and armor.",
+        "art_frame_set": "shop2",
+        "art_frame_name": "shop2_specialpack_gold.png",
+        "sale_label": "SHOP:S_RANDOMBOX_TIME",
+        "sale_end_date": "2026-12-31T23:59:59",
+        "top_sale_text": "GEAR PICK"
+      },
+      "offers": [
+        {
+          "id": "equip_gem_pack_1",
+          "state_key": "equip_gem_banner",
+          "title": "1 EQUIP",
+          "note": "Equipment pull",
+          "price": 20,
+          "currency": "gems",
+          "buy_text": "SUMMON",
+          "reward_entries": [
+            {
+              "kind": "equipment_random",
+              "count": 1,
+              "min_grade": 1,
+              "max_grade": 2
+            }
+          ],
+          "reward_text": "Random equipment"
+        },
+        {
+          "id": "equip_gem_pack_5",
+          "state_key": "equip_gem_banner",
+          "title": "5 EQUIP",
+          "note": "Gear bundle",
+          "price": 90,
+          "price_old": 100,
+          "currency": "gems",
+          "buy_text": "SUMMON",
+          "reward_entries": [
+            {
+              "kind": "equipment_random",
+              "count": 5,
+              "min_grade": 2,
+              "max_grade": 3
+            }
+          ],
+          "reward_text": "Five random equipment pulls"
+        },
+        {
+          "id": "equip_gem_pack_10",
+          "state_key": "equip_gem_banner",
+          "title": "10 EQUIP",
+          "note": "Best gear bundle",
+          "price": 170,
+          "price_old": 200,
+          "currency": "gems",
+          "buy_text": "SUMMON",
+          "reward_entries": [
+            {
+              "kind": "equipment_random",
+              "count": 10,
+              "min_grade": 2,
+              "max_grade": 4
+            }
+          ],
+          "reward_text": "Ten equipment pulls / UR possible"
+        }
+      ]
+    },
+    "gold": {
+      "title": "SUMMON",
+      "tab_label": "GOLD",
+      "new_sticker": false,
+      "banner": {
+        "pack_title": "GOLD CARD PACKS",
+        "subtitle": "NORMAL CARD PACKS",
+        "body": "Gold packs focus on early roster building: many Normal fighters, steady HN upgrades, occasional R/SR cards, and useful support cards mixed in.",
+        "art_frame_set": "oneday",
+        "art_frame_name": "goldpack_card.png",
+        "sale_label": "SHOP:S_RANDOMBOX_TIME",
+        "sale_end_date": "2026-12-31T23:59:59",
+        "top_sale_text": "GOLD PICK"
+      },
+      "offers": [
+        {
+          "id": "gold_normal_1",
+          "state_key": "gold_normal_banner",
+          "category": "normal",
+          "title": "NORMAL 1",
+          "note": "Early roster pull",
+          "price": 10000,
+          "currency": "gold",
+          "buy_text": "SUMMON",
+          "draw_count": 1,
+          "card_drop_policy_id": "summon_gold_base_farm",
+          "card_pool": "standard",
+          "pool_weights": {
+            "standard": 80.0,
+            "utility": 20.0
+          },
+          "utility_rarity_weights": {
+            "R": 95.0,
+            "SR": 5.0,
+            "UR": 0.0
+          },
+          "rarity_weights": {
+            "N": 55.0,
+            "HN": 32.5,
+            "R": 10.625,
+            "SR": 1.875,
+            "UR": 0.0
+          },
+          "guaranteed_ur_plus_every": 0,
+          "reward_text": "Normal fighters / utility chance"
+        },
+        {
+          "id": "gold_normal_5",
+          "state_key": "gold_normal_banner",
+          "category": "normal",
+          "title": "NORMAL 5",
+          "note": "Roster bundle",
+          "price": 48000,
+          "currency": "gold",
+          "buy_text": "SUMMON",
+          "draw_count": 5,
+          "card_drop_policy_id": "summon_gold_base_farm",
+          "card_pool": "standard",
+          "pool_weights": {
+            "standard": 80.0,
+            "utility": 20.0
+          },
+          "utility_rarity_weights": {
+            "R": 95.0,
+            "SR": 5.0,
+            "UR": 0.0
+          },
+          "rarity_weights": {
+            "N": 55.0,
+            "HN": 32.5,
+            "R": 10.625,
+            "SR": 1.875,
+            "UR": 0.0
+          },
+          "guaranteed_ur_plus_every": 0,
+          "reward_text": "N/HN core with support cards"
+        },
+        {
+          "id": "gold_normal_10",
+          "state_key": "gold_normal_banner",
+          "category": "normal",
+          "title": "NORMAL 10",
+          "note": "Big roster bundle",
+          "price": 90000,
+          "currency": "gold",
+          "buy_text": "SUMMON",
+          "draw_count": 10,
+          "card_drop_policy_id": "summon_gold_base_farm",
+          "card_pool": "standard",
+          "pool_weights": {
+            "standard": 80.0,
+            "utility": 20.0
+          },
+          "utility_rarity_weights": {
+            "R": 95.0,
+            "SR": 5.0,
+            "UR": 0.0
+          },
+          "rarity_weights": {
+            "N": 55.0,
+            "HN": 32.5,
+            "R": 10.625,
+            "SR": 1.875,
+            "UR": 0.0
+          },
+          "guaranteed_ur_plus_every": 0,
+          "reward_text": "10 Pack: roster depth"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "events": [
+    {
+      "id": "gold_discount",
+      "title": "Gold Pack Discount",
+      "banner_path": "res://ref/events/og_event_banners/og_event_banner_001_gold_discount.png",
+      "live_enabled": false,
+      "disabled_reason": "Recovered sale art contains an expired May 22 timer, so it is hidden until a neutral Shop banner replacement exists.",
+      "route": "shop",
+      "summary": "OG Gold Pack sale art is available as a Shop shortcut. Visit the Shop for the currently implemented local offers.",
+      "how_to_get": "The original discount timer is reference art; open the Shop to browse usable card, gem, and gold offers."
+    },
+    {
+      "id": "reward_event",
+      "title": "Reward Event",
+      "banner_path": "res://ref/events/og_event_banners/og_event_banner_002_reward_event.png",
+      "live_enabled": false,
+      "disabled_reason": "Boss reward event tables and tracking are not rebuilt yet.",
+      "route": "info",
+      "summary": "Defeat today's boss and collect special rewards. The full reward table will be rebuilt as more OG event data is recovered."
+    },
+    {
+      "id": "wild_saturn",
+      "title": "Wild Saturn UR",
+      "banner_path": "res://ref/events/og_event_banners/og_event_banner_003_wild_saturn.png",
+      "live_enabled": true,
+      "route": "cards",
+      "card_ids": [476, 477],
+      "summary": "Exclusive May card banner for Wild Saturn.",
+      "how_to_get": "Wild Saturn appears as an event-card preview here while the OG event reward source is being rebuilt."
+    },
+    {
+      "id": "neptune_dream",
+      "title": "Neptune In Dream SR",
+      "banner_path": "res://ref/events/og_event_banners/og_event_banner_004_neptune_dream.png",
+      "live_enabled": true,
+      "route": "cards",
+      "card_ids": [478, 479],
+      "summary": "Exclusive May card banner for Neptune in Dream.",
+      "how_to_get": "Neptune in Dream appears as an event-card preview here while the OG event reward source is being rebuilt."
+    },
+    {
+      "id": "hell_boss",
+      "title": "Hell Boss",
+      "banner_path": "res://ref/events/og_event_banners/og_event_banner_005_hell_boss.png",
+      "live_enabled": true,
+      "route": "hellgate",
+      "summary": "New Hellgate boss mode banner. Opens the Hellgate menu.",
+      "how_to_get": "Open Hellgate to challenge gates and claim rebuilt Hellgate rewards."
+    },
+    {
+      "id": "sr_evolve",
+      "title": "Evolve To SR",
+      "banner_path": "res://ref/events/og_event_banners/og_event_banner_006_sr_evolve.png",
+      "live_enabled": true,
+      "route": "evolve",
+      "summary": "R+ evolution banner. Opens the Evolve menu.",
+      "how_to_get": "Open Evolve to preview and perform available card evolutions."
+    },
+    {
+      "id": "facebook_page",
+      "title": "Facebook Page",
+      "banner_path": "res://ref/events/og_event_banners/og_event_banner_007_facebook_page.png",
+      "live_enabled": false,
+      "disabled_reason": "External Facebook like/reward flow is not available in this build.",
+      "route": "info",
+      "summary": "Visit the Spirit Stones Facebook page and like it to earn a random box in the OG event flow."
+    },
+    {
+      "id": "invite_event",
+      "title": "Invitation Event",
+      "banner_path": "res://ref/events/og_event_banners/og_event_banner_008_invite_event.png",
+      "live_enabled": false,
+      "disabled_reason": "Friend-invite backend rewards are not rebuilt yet.",
+      "route": "info",
+      "summary": "Invite friends to earn wine rewards. Friend-invite backend behavior is not rebuilt yet."
+    },
+    {
+      "id": "event_mission_1",
+      "title": "Event Mission 1",
+      "banner_path": "res://ref/events/og_event_banners/og_event_banner_009_event_mission_1.png",
+      "live_enabled": false,
+      "disabled_reason": "Lucky-key event mission tracking and rewards are not rebuilt yet.",
+      "route": "info",
+      "summary": "Explore the world and collect lucky keys. Mission tracking will be restored in a later pass."
+    },
+    {
+      "id": "daily_enchant",
+      "title": "Daily Mission Enchant",
+      "banner_path": "res://ref/events/og_event_banners/og_event_banner_010_daily_enchant.png",
+      "live_enabled": true,
+      "route": "enchant",
+      "summary": "Daily enchant mission banner. Opens the Enchant menu.",
+      "how_to_get": "Open Enchant to use material cards and improve your party."
+    },
+    {
+      "id": "hellgate_loot",
+      "title": "Hellgate Loot",
+      "banner_path": "res://ref/events/og_event_banners/og_event_banner_011_hellgate_loot.png",
+      "live_enabled": true,
+      "route": "hellgate",
+      "summary": "Hellgate reward-route banner. Opens the rebuilt Hellgate menu instead of promising unrecovered OG loot tables.",
+      "how_to_get": "Open Hellgate to spend Hell Wine and chase the currently implemented Hellgate rewards."
+    },
+    {
+      "id": "friend_code",
+      "title": "Friend Code",
+      "banner_path": "res://ref/events/og_event_banners/og_event_banner_012_friend_code.png",
+      "live_enabled": false,
+      "disabled_reason": "Friend-code rewards are not available as a live event banner yet.",
+      "route": "info",
+      "summary": "Add friends with friend codes for gifts. Friend-code rewards are shown as OG reference content for now."
+    },
+    {
+      "id": "daily_event",
+      "title": "Daily Event",
+      "banner_path": "res://ref/events/og_event_banners/og_event_banner_013_daily_event.png",
+      "live_enabled": true,
+      "route": "attendance",
+      "summary": "Daily login event banner. Opens the OG-style 10-day attendance calendar.",
+      "how_to_get": "Open the Daily calendar to inspect and claim available login rewards."
+    }
+  ]
+}

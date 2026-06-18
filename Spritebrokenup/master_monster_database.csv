@@ -1,0 +1,394 @@
+ID,Name,Category,Level,Size,ATK (Damage),HP (Health),Turns (Speed),Weakness,Ability,Intro Quote,Defeat Quote
+1,Goblin,Standard Monster,1,1,800,560,2,0,Average ATK,"YAHHH, You don't belong here!",
+2,Goblin Warrior,Standard Monster,1,1,1000,900,2,0,Higher ATK,,
+3,Goblin Archer,Standard Monster,1,1,1000,350,1,0,Frequent attack,,
+4,Goblin Magician,Standard Monster,1,1,900,630,1,0,Heals the allies,,
+5,Harpie,Standard Monster,1,1,1400,600,2,0,Powerful strike,,
+6,Wolfman,Standard Monster,1,3,1800,6500,4,1,High ATK and HP,"This forest is mine. Leave at once, intruders!",You're quite different... But this isn't the end!
+7,Wolfman+,Standard Monster,2,3,1900,7800,4,1,High ATK and HP,I'll give you 3 seconds before I tear you into pieces.,I still haven't revealed my true power.
+8,Wolfman++,Standard Monster,3,3,2100,9200,4,1,High ATK and HP,You're still here? No mercy for you then...,"You win, warrior. (Wolfman vaporized in black smoke.)"
+9,Black Bat,Standard Monster,1,1,1200,450,1,0,Frequent attack,,
+10,Red Bat,Standard Monster,1,1,1400,520,1,0,More frequent and powerful attack,,
+11,Half Human,Standard Monster,1,3,1700,13600,2,2,High ATK and HP,"I may be a half-human, but I really really hate you humans.",I can't believe I just lost!!
+12,Half Human+,Standard Monster,2,3,1800,14700,2,2,High ATK and HP,"Think you can beat me, a half-beast and half-human?",No... There are still warriors like you...?
+13,Half Human++,Standard Monster,3,3,2000,16900,2,2,High ATK and HP,Fully a beast! That's what I want to be.,No regret. I've tasted the true power of darkness... (Half Human became the ashes.)
+14,Brown Wolf,Standard Monster,1,1,1200,840,2,0,Average ATK,,
+15,Black Wolf,Standard Monster,1,1,1400,1024,2,0,Higher ATK,,
+16,Succubus,Standard Monster,1,1,3400,1080,2,0,Powerful strike,,
+17,Red Spider,Standard Monster,1,1,1300,500,1,0,Frequent attack,,
+18,Blue Spider,Standard Monster,1,1,1500,550,1,0,More frequent and powerful attack,,
+19,Infantry,Standard Monster,1,1,1400,1200,2,0,Average ATK,,
+20,Spearman,Standard Monster,1,1,1200,1600,3,0,High HP,,
+21,Archer,Standard Monster,1,1,1800,620,1,0,Frequent attack,,
+22,Magician,Standard Monster,1,1,1000,700,1,0,Heals the allies,,
+23,Ghost,Standard Monster,1,1,1000,580,1,0,Frequent attack,,
+24,Rebel Knight,Standard Monster,1,2,1800,2800,3,0,Heals the allies,,
+25,Rebel General,Standard Monster,1,2,3000,3400,3,0,High HP,,
+26,Hobgoblin,Standard Monster,1,3,3500,10500,4,3,High ATK and HP,"You still don't get it, do you? Your kingdom is doomed.",I'm embarrassed! We shall meet again!
+27,Hobgoblin+,Standard Monster,2,3,4000,11800,4,3,High ATK and HP,How pathetic. You're sacrificing your life for a kingdom that has no chance of winning?,Your empire is MINE!! (Hobgoblin ran away.)
+28,Hobgoblin++,Standard Monster,3,3,4500,12800,4,3,High ATK and HP,How about being my subordinate? I can definitely see you working under me.,NO!! NO!! It can't end like this!! (Hobgoblin burnt to ashes.)
+29,Incubus,Standard Monster,1,1,3200,2000,2,0,Powerful strike,,
+30,Ogre,Standard Monster,1,3,2600,15600,2,4,High ATK and HP,The great power of evil made me stronger. Don't you want to get stronger?,Make no mistakes! I'll be back!!
+31,Ogre+,Standard Monster,2,3,2700,18200,2,4,High ATK and HP,The evil forces are great and taste so sweet. Maybe it's about time for you to try it!,I see no fear in your eyes... We'll meet again!
+32,Ogre++,Standard Monster,3,3,2800,19500,2,4,High ATK and HP,Have you ever felt that surge of excitement even as you felt the fear of being in battle?,Hahaha... This is the terror on the battlefield... (Ogre melted away.)
+33,Skeleton,Standard Monster,1,1,1500,1400,2,0,Average ATK,,
+34,Skeleton General,Standard Monster,1,2,2600,2800,3,0,Very high HP,,
+35,Mummy,Standard Monster,1,1,1400,540,1,0,Frequent attack,,
+36,Mummy King,Standard Monster,1,2,2600,3500,3,0,High HP,,
+37,Necromancer,Standard Monster,1,1,2000,900,1,0,Heals the allies,,
+38,Dullahan,Standard Monster,1,3,5000,14000,3,3,High ATK and HP,There's always a reason behind my fury. You want to know why?,It's too early to celebrate... The night is coming...
+39,Dullahan+,Standard Monster,2,3,5200,15000,3,3,High ATK and HP,You may take my head. But you'll never take my spirit away.,"Next time, your head is MINE! (Dullahan ran away.)"
+40,Dullahan++,Standard Monster,3,3,5500,16500,3,3,High ATK and HP,This continent must be destroyed.,Father!! Show... Mercy... (Dullahan collapsed.)
+41,Ghoul,Standard Monster,1,1,1800,690,1,0,More frequent and powerful attack,,
+42,Banshee,Standard Monster,1,1,1600,1500,2,0,Average ATK,,
+43,Vampire,Standard Monster,1,1,1800,1800,2,0,Higher ATK,,
+44,Lich King,Standard Monster,1,3,2000,10400,1,2,High ATK and HP,Surrender to my whisper. I'll grant you eternal happiness.,You missed your chance. (Lich King disappeared.)
+45,Lich King+,Standard Monster,2,3,2100,11700,1,2,High ATK and HP,Curious about the afterlife? Your time will come soon.,Your spirit is strong. I'll be back with more evil forces.
+46,Lich King++,Standard Monster,3,3,2300,13000,1,2,High ATK and HP,I will enslave your soul...,My soul belongs to Kras. (Lich King's soul screamed and vanished.)
+47,Lilith,Standard Monster,1,1,1800,1150,2,0,Average ATK,,
+48,Chimera,Standard Monster,1,2,2160,2500,3,0,High HP,,
+49,Tauren,Standard Monster,1,2,2600,3000,3,0,High HP,,
+50,Crow,Standard Monster,1,1,1300,470,1,0,Frequent attack,,
+51,Cyclops,Standard Monster,1,3,5200,15600,4,1,High ATK and HP,I see you with one eye. I see that you are all full of greed.,I won't say I lost because of my eyes.
+52,Cyclops+,Standard Monster,2,3,5560,16900,4,1,High ATK and HP,You look scrumptious! Especially you. Yeah! YOU!,"You in front! Yes, YOU! I'll remember you!"
+53,Cyclops++,Standard Monster,3,3,5800,19000,4,1,High ATK and HP,Hey! You over there. You want to fight me?,This world... So big... (Cyclops turned into a rock.)
+54,Cerberus,Standard Monster,1,2,2200,1390,3,0,Average ATK,,
+55,Wyvern,Standard Monster,1,2,2600,3000,3,0,High HP,,
+56,Gryphon,Standard Monster,1,2,3900,3520,4,0,Very high HP,,
+57,Hydra,Standard Monster,1,2,3920,1300,2,0,Powerful strike,,
+58,Giant,Standard Monster,1,3,2800,21000,2,4,High ATK and HP,You will perish before you find the stones.,I still have stones in my hands!
+59,Giant+,Standard Monster,2,3,3200,23000,2,4,High ATK and HP,Looking for the stones? Then you will not leave here alive.,"You're smart... Next time, I'll show you my full power!"
+60,Giant++,Standard Monster,3,3,3900,26000,2,4,High ATK and HP,Do you not even know what that stone means?,I want to rest... (Giant turned into sand.)
+61,Scorpion,Standard Monster,1,1,2000,590,1,0,More frequent and powerful attack,,
+62,Rock Golem,Standard Monster,1,2,1950,2800,3,0,Very high HP,,
+63,Caveman,Standard Monster,1,1,1000,680,2,0,Average ATK,,
+64,White Wolf,Standard Monster,1,1,1600,1120,2,0,Higher ATK,,
+65,Ice Luke,Standard Monster,1,2,2000,1400,2,0,Higher ATK,,
+66,Eskimo Zombie,Standard Monster,1,1,1500,525,1,0,Frequent attack,,
+67,Grim Reaper,Standard Monster,1,1,2200,600,1,0,Heals the allies,,
+68,Ice Golem,Standard Monster,1,3,5500,23000,3,2,High ATK and HP,My frozen body is melting from rage!,You're quite passionate! (Ice Golem ran away.)
+69,Ice Golem+,Standard Monster,2,3,5700,24000,3,2,High ATK and HP,You can't stop Kras with your hopeless efforts here.,I'll be colder and unforgiving next time!
+70,Ice Golem++,Standard Monster,3,3,6000,25000,3,2,High ATK and HP,Your dead bodies will be buried under ice and will not rot for thousands of years.,I belong to this iceberg. (Ice Golem was crushed into pieces.)
+71,Etty,Standard Monster,1,2,4100,3500,3,0,Very high HP,,
+72,Brown Bear,Standard Monster,1,2,3120,3200,2,0,High HP,,
+73,Polar Bear,Standard Monster,1,2,4400,1610,2,0,Very powerful strike,,
+74,Sea Lion,Standard Monster,1,2,2000,1460,3,0,Average ATK,,
+75,Ice Dragon,Standard Monster,1,3,2800,16000,1,4,High ATK and HP,What can you do with all those stones? You imbeciles!,You should know by now. I'm coming back.
+76,Ice Dragon+,Standard Monster,2,3,3000,17000,1,4,High ATK and HP,"Once you gain the power from the stones, will you still continue to be loyal to the kingdom?",I admit. You're the most powerful human I've ever fought against.
+77,Ice Dragon++,Standard Monster,3,3,3200,18000,1,4,High ATK and HP,"Even if you defeat me, do you think you have a chance to defeat the monsters from Hellgate?",Kras! Where is the world that you've promised! (Ice Dragon froze to death.)
+78,Fire Spirit,Standard Monster,1,2,3800,1100,1,0,Powerful strike,,
+79,Medusa,Standard Monster,1,1,1800,1260,2,0,Average ATK,,
+80,Gargoyle,Standard Monster,1,2,2200,1540,3,0,Higher ATK,,
+81,Hellhound,Standard Monster,1,2,1600,1120,2,0,Average ATK,,
+82,Super Hydra,Standard Monster,1,3,4700,21000,4,1,High ATK and HP,I'll throw your dead body into the magma.,Stronger opponent! Makes me excited... We shall meet again.
+83,Super Hydra+,Standard Monster,2,3,5000,22000,4,1,High ATK and HP,You can't get away from my rock hard teeth.,My steel teeth... NO!!
+84,Super Hydra++,Standard Monster,3,3,5300,23000,4,1,High ATK and HP,I have 5 heads. You have no chance of defeating me.,Throw my dead body to magma. (Super Hydra closed its eyes.)
+85,Manticore,Standard Monster,1,3,3500,21500,2,3,High ATK and HP,A prey comes to me... What a nice surprise.,I shall be more serious with you!
+86,Manticore+,Standard Monster,2,3,3800,22100,2,3,High ATK and HP,My poison dart will stop you right there.,My poison dart!! NO!! Prepare for the last bout!
+87,Manticore++,Standard Monster,3,3,4000,23500,2,3,High ATK and HP,There's no turning back. I'm not backing down.,Only if I had my wings... (Manticore fell off the cliff.)
+88,Gremlin,Standard Monster,1,1,2000,1200,2,0,Average ATK,,
+89,Red Wyvern,Standard Monster,1,2,3200,3600,3,0,High HP,,
+90,Burning Ent,Standard Monster,1,2,3900,3600,3,0,High HP,,
+91,Dark Succubus,Standard Monster,1,2,4500,2900,2,0,Powerful strike,,
+92,Lamia,Standard Monster,1,1,1600,570,1,0,Heals the allies,,
+93,Lizardman,Standard Monster,1,1,2200,1540,2,0,Higher ATK,,
+94,Snake,Standard Monster,1,1,1900,590,1,0,Frequent attack,,
+95,Raptor,Standard Monster,1,2,3300,4500,3,0,Very high HP,,
+96,Ogre King,Standard Monster,1,3,5300,27000,3,1,High ATK and HP,Ohhhh!!!,Ahhhh!!!
+97,Ogre King+,Standard Monster,2,3,5450,30000,3,1,High ATK and HP,Ohhhhhhhh!!!,Ahhhhhhhh!!!
+98,Ogre King++,Standard Monster,3,3,5600,33000,3,1,High ATK and HP,Ohhhhhhhhhhh!!!,Ahhhhhhhhhhh!! (Ogre King's body split in half.)
+99,Tyrannosaurus,Standard Monster,1,3,2600,18400,1,2,High ATK and HP,Krrrr!!!,Nooo!
+100,Tyrannosaurus+,Standard Monster,2,3,2800,19800,1,2,High ATK and HP,Krrrrrrrr!!!,Noooooooo!!
+101,Tyrannosaurus++,Standard Monster,3,3,3000,21500,1,2,High ATK and HP,Krrrrrrrrrrrrr!!!,Noooooooooooo!! (Tyrannosaurus died with a painful groan.)
+102,Lizard General,Standard Monster,1,2,3800,4100,3,0,Very high HP,,
+103,Anaconda,Standard Monster,1,2,4700,2800,2,0,Powerful strike,,
+104,Desert Infantry,Standard Monster,1,1,2500,1750,3,0,Average ATK,,
+105,Desert Gunner,Standard Monster,1,1,2000,1400,2,0,Higher ATK,,
+106,Red Scorpion,Standard Monster,1,1,1900,700,1,0,More frequent and powerful attack,,
+107,Siren,Standard Monster,1,1,1200,630,1,0,Heals the allies,,
+108,Sandman,Standard Monster,1,2,3800,3450,3,0,High HP,,
+109,Succubus Queen,Standard Monster,1,3,5100,21200,4,4,High ATK and HP,Welcome to my nightmare.,You came uninvited. Hahaha. (Succubus Queen ran away.)
+110,Succubus Queen+,Standard Monster,2,3,5300,22900,4,4,High ATK and HP,My only purpose is to destroy.,That's a shame. Let's call it a day! (She ran again.)
+111,Succubus Queen++,Standard Monster,3,3,5500,24380,4,4,High ATK and HP,You can't get away from this nightmare.,You're my worst nightmare! (Succubus Queen went to sleep.)
+112,Centaurus,Standard Monster,1,3,2300,30000,2,3,High ATK and HP,"Hmm... If you win, I'll let you ride me!",Get on if you want.
+113,Centaurus+,Standard Monster,2,3,2500,32000,2,3,High ATK and HP,Have you ever been hit by a horse?,I can't believe it! This isn't real!!
+114,Centaurus++,Standard Monster,3,3,2600,33000,2,3,High ATK and HP,This spear will pierce through your body!,Why are you...? (A naked man was laying down on the ground.)
+115,King Scorpion,Standard Monster,1,2,3700,4300,3,0,High HP,,
+116,Fox,Standard Monster,1,1,1500,620,1,0,Frequent attack,,
+117,Pirates,Standard Monster,1,1,2300,1610,2,0,Average ATK,,
+118,Merman,Standard Monster,1,1,2000,700,1,0,Higher ATK,,
+119,Mellow,Standard Monster,1,1,1500,4400,4,0,High HP,,
+120,Scylla,Standard Monster,1,1,3500,2450,3,0,Higher ATK,,
+121,Mermaid,Standard Monster,1,1,2000,840,2,0,Heals the allies,,
+122,Sea Dragon,Standard Monster,1,3,5500,22000,3,2,High ATK and HP,All lives began from the water.,So fast in the water! You'll pay for this!!
+123,Sea Dragon+,Standard Monster,2,3,5800,23000,3,2,High ATK and HP,Life is precious.,"You were lucky. Next time, I give you hell!"
+124,Sea Dragon++,Standard Monster,3,3,6000,24000,3,2,High ATK and HP,This ocean will be your grave!,Dying in the water isn't so bad... (Sea Dragon turned into bubbles.)
+125,Kraken,Standard Monster,1,3,2600,18500,1,3,High ATK and HP,I'll break your back with the storm!!,Fewer legs? Not a problem!!
+126,Kraken+,Standard Monster,2,3,2800,19800,1,3,High ATK and HP,How many legs do you think I have?,I'll show you the power of ink next time!
+127,Kraken++,Standard Monster,3,3,3000,21500,1,3,High ATK and HP,You can't even breathe. How pathetic.,It can't end like this... No!! (Kraken spitted ink and collapsed.)
+128,Monster Crab,Standard Monster,1,2,3400,4000,3,0,Very high HP,,
+129,Mellow King,Standard Monster,1,2,4800,1750,2,0,Very high HP,,
+130,Dark Elf Warrior,Standard Monster,1,1,3000,2100,3,0,Average ATK,,
+131,Dark Elf Archer,Standard Monster,1,1,2300,800,1,0,More frequent and powerful attack,,
+132,Dark Elf Magician,Standard Monster,1,1,2400,1260,2,0,Heals the allies,,
+133,Nymph,Standard Monster,1,1,1600,560,1,0,Frequent attack,,
+134,Forest Elemental,Standard Monster,1,2,2300,3800,3,0,High HP,,
+135,Elf Hero,Standard Monster,1,3,5600,24000,4,1,High ATK and HP,Did you know this planet has already been destroyed once before?,You're not like those ordinary humans... But I see your limits!
+136,Elf Hero+,Standard Monster,2,3,6000,25000,4,1,High ATK and HP,I'll destroy this planet again and everything will go back to its rightful place.,"Don't get in my way, you fool!"
+137,Elf Hero++,Standard Monster,3,3,6400,26000,4,1,High ATK and HP,The alliance with the humans was broken a long time ago. I challenge you to fight.,The heavy price of the evil... (Elf Hero turned into light and disappeared.)
+138,Titan,Standard Monster,1,3,3500,28000,2,4,High ATK and HP,Elf magic has brought me from the ancient times.,Finally!! Someone I can fight to the fullest!
+139,Titan+,Standard Monster,2,3,3800,30000,2,4,High ATK and HP,My burning heart is getting hotter...,More power!! I need more power!!
+140,Titan++,Standard Monster,3,3,4200,31000,2,4,High ATK and HP,My fist can burn anything. You can't get away with this!,HOT!!! Get me outta here!!! (Titan turned into magma.)
+141,Black Leopard,Standard Monster,1,2,5600,1800,2,0,Very powerful strike,,
+142,Dark Elf Sorcerer,Standard Monster,1,1,2300,850,1,0,Heals the allies,,
+143,Dark Elf Merchant,Standard Monster,1,2,4200,4500,3,0,Very high HP,,
+144,Water Elemental,Standard Monster,1,2,3800,3800,3,0,High HP,,
+145,Owl,Standard Monster,1,1,1800,600,1,0,Frequent attack,,
+146,Elf Magician Hero,Standard Monster,1,2,3600,3300,3,0,Very high HP,,
+147,Wild Bear,Standard Monster,1,2,2500,3800,2,0,High HP,,
+148,Trient,Standard Monster,1,2,3800,4200,3,0,Very high HP,,
+149,Leopard,Standard Monster,1,2,4000,1500,2,0,Powerful strike,,
+150,Phoenix,Standard Monster,1,3,5350,27000,3,1,High ATK and HP,Burning!! My body is burning!!,You're not afraid this fire?
+151,Phoenix+,Standard Monster,2,3,5500,28000,3,1,High ATK and HP,No one can stop my rage!!,Why do you get in my way?!
+152,Phoenix++,Standard Monster,3,3,5800,29000,3,1,High ATK and HP,This planet is about to be destroyed. Surrender!,This planet will be no more!! Nooo!!! (Phoenix turned into ashes.)
+153,Lycanscope,Standard Monster,1,3,2700,21700,1,2,High ATK and HP,My claws will pierce through your heart.,You've got some skills.
+154,Lycanscope+,Standard Monster,2,3,3100,23000,1,2,High ATK and HP,I'll make it quick.,You can't defeat Kras...!
+155,Lycanscope++,Standard Monster,3,3,3400,24300,1,2,High ATK and HP,You don't know when to give up. This is the end.,Sir Kras. I give up. (Lycanscope turned into a small wolf.)
+156,Giant Aligator,Standard Monster,1,2,4000,4800,3,0,Very high HP,,
+157,Wind Elemental,Standard Monster,1,2,3200,4400,3,0,High HP,,
+158,Orc Warrior,Standard Monster,1,1,3000,4300,3,0,Very high HP,,
+159,Orc Shaman,Standard Monster,1,1,3000,1600,2,0,Heals the allies,,
+160,Troll,Standard Monster,1,1,5500,1400,2,0,Very powerful strike,,
+161,Tauren Soldier,Standard Monster,1,1,3100,3900,3,0,High HP,,
+162,Two-Headed Ogre,Standard Monster,1,3,6000,24000,4,3,High ATK and HP,Pathetic. How dare you challenge me! Pathetic. How dare you challenge me!,You!! All because of YOU!!
+163,Two-Headed Ogre+,Standard Monster,2,3,6200,25500,4,3,High ATK and HP,You can't hide from me! You can't hide from me!,YOU! I'll remember this!!
+164,Two-Headed Ogre++,Standard Monster,3,3,6500,26500,4,3,High ATK and HP,You're dead!!! You're dead!!!,No!!!!! NOOOO!!!!! (Two-Headed Ogre's body split in half.)
+165,Orc Lord,Standard Monster,1,3,3200,32000,2,4,High ATK and HP,I'll squash you with my big foot.,The power of Spirit Stone...
+166,Orc Lord+,Standard Monster,2,3,3500,36000,2,4,High ATK and HP,What? Speak up! I can't even hear your pathetic cries.,Can't lose to humans!! No!!
+167,Orc Lord++,Standard Monster,3,3,4000,38000,2,4,High ATK and HP,A new world will be created.,I lived for something that I wouldn't see... (Orc Lord was buried.)
+168,Baby Dragon,Standard Monster,1,1,5200,1800,2,0,Powerful strike,,
+169,Devil's Knight,Standard Monster,1,2,5800,5200,3,0,Very high HP,,
+170,Light Golem,Standard Monster,1,2,6200,5000,3,0,Very high HP,,
+171,Drake,Standard Monster,1,2,6800,4800,4,0,Very high HP,,
+172,Death Knight,Standard Monster,1,3,6000,24000,3,2,High ATK and HP,"You have a new power. All right, let's see. For KRAS!!",I feel no pain! I'm just angry!!
+173,Death Knight+,Standard Monster,2,3,6500,25500,3,2,High ATK and HP,You're more powerful than ever... But our powers come from the ancient spirits.,My soul began to feel pain...
+174,Death Knight++,Standard Monster,3,3,7000,27000,3,2,High ATK and HP,"Impressive! You've come all the way here, but this is where you die.",You'll be meeting Kras soon... You're a step closer to your DEATH! (Death Knight is dead.)
+175,Kras,Standard Monster,1,3,3200,30000,1,1,High ATK and HP,My purpose? My purpose is to kill and destroy.,"YOU! Next time, I'll crush your soul!"
+176,Kras+,Standard Monster,2,3,3400,34000,1,1,High ATK and HP,This planet enrages me. I must destroy this planet to find peace.,Impossible!! I must... destroy humans! This planet!!
+177,Kras++,Standard Monster,3,3,3600,38000,1,1,High ATK and HP,The evil forces never die. They only change forms.,Was I... manipulated? No... (Kras' body exploded and its soul was separated.)
+178,Mimic,Standard Monster,1,1,2000,700,2,0,Average ATK,,
+179,Desert Thief,Standard Monster,1,1,1800,1260,3,0,Average ATK,,
+180,Devil Infantry,Standard Monster,1,1,1800,1260,3,0,Average ATK,,
+181,Blue Scorpion,Standard Monster,1,1,2000,700,1,0,More frequent and powerful attack,,
+182,Goblin,Standard Monster,1,1,800,1200,3,0,Average ATK,,
+183,Wolfman+++,Standard Monster,4,3,3150,11960,3,1,High ATK and HP,,
+184,Half Human+++,Standard Monster,4,3,3000,21970,2,2,High ATK and HP,,
+185,Hobgoblin+++,Standard Monster,4,3,6750,16640,3,3,High ATK and HP,,
+186,Ogre+++,Standard Monster,4,3,4200,25350,2,4,High ATK and HP,,
+187,Dullahan+++,Standard Monster,4,3,8250,21450,3,3,High ATK and HP,,
+188,Lich King+++,Standard Monster,4,3,3450,16900,1,2,High ATK and HP,,
+189,Cyclops+++,Standard Monster,4,3,8700,24700,3,1,High ATK and HP,,
+190,Giant+++,Standard Monster,4,3,5850,33800,2,4,High ATK and HP,,
+191,Ice Golem+++,Standard Monster,4,3,9000,32500,3,2,High ATK and HP,,
+192,Ice Dragon+++,Standard Monster,4,3,4800,23400,1,4,High ATK and HP,,
+193,Super Hydra+++,Standard Monster,4,3,7950,29900,3,1,High ATK and HP,,
+194,Manticore+++,Standard Monster,4,3,6000,30550,3,3,High ATK and HP,,
+195,Ogre King+++,Standard Monster,4,3,8400,42900,3,1,High ATK and HP,,
+196,Tyrannosaurus+,Standard Monster,4,3,4500,27950,1,2,High ATK and HP,,
+197,Succubus Queen+++,Standard Monster,4,3,8250,31694,2,4,High ATK and HP,,
+198,Centaurus+++,Standard Monster,4,3,3900,42900,1,3,High ATK and HP,,
+199,Sea Dragon+++,Standard Monster,4,3,9000,31200,2,2,High ATK and HP,,
+200,Kraken+++,Standard Monster,4,3,4500,27950,1,3,High ATK and HP,,
+201,Elf Hero+++,Standard Monster,4,3,9600,33800,3,1,High ATK and HP,,
+202,Titan+++,Standard Monster,4,3,7300,50300,2,4,High ATK and HP,,
+203,Phoenix+++,Standard Monster,4,3,8700,37700,3,1,High ATK and HP,,
+204,Lycanscope+++,Standard Monster,4,3,5100,31590,1,2,High ATK and HP,,
+205,Two-Headed Ogre+++,Standard Monster,4,3,9750,38450,3,3,High ATK and HP,,
+206,Orc Lord+++,Standard Monster,4,3,7000,59400,2,4,High ATK and HP,,
+207,Death Knight+++,Standard Monster,4,3,10500,35100,3,2,High ATK and HP,,
+208,Kras+++,Standard Monster,4,3,5400,49400,1,1,High ATK and HP,,
+209,Ocamel,Standard Monster,1,3,5800,55000,1,1,High ATK and HP,How reckless..!,All right. You have some powers.. But your nightmare is just about to begin! (Ocamel flew away.)
+210,Ocamel+,Standard Monster,2,3,6800,65000,1,1,High ATK and HP,Prepare for my grand power!,You may have won this one. But don't forget! I never disappear!
+211,Skeleton Deck Boy,Standard Monster,1,1,4700,3600,3,0,Average ATK,,
+212,Skeleton Bomber,Standard Monster,1,1,4200,3300,2,0,Higher ATK,,
+213,Skeleton Cook,Standard Monster,1,1,5800,5300,3,0,High HP,,
+214,Mockingbird,Standard Monster,1,1,2600,1200,1,0,Frequent attack,,
+215,Monkey,Standard Monster,1,1,3000,1450,1,0,More frequent and powerful attack,,
+216,Jack the Pirate,Standard Monster,1,3,7600,29400,3,2,High ATK and HP,Surrender everything you have and you'll live.,"As a man, I won't make any excuses about my injured ankle."
+217,Jack the Pirate+,Standard Monster,2,3,8100,31400,3,2,High ATK and HP,Lay down your weapons and equipment and leave this place. That is the only way you will survive.,"As a man, I also won't make any excuses about my injured shoulder."
+218,Jack the Pirate++,Standard Monster,3,3,8600,33400,3,2,High ATK and HP,This is your last chance. Board the ship and go home.,You're very strong. Would you like to work for me?
+219,Skeleton Sailor,Standard Monster,1,2,6100,5800,3,0,Very high HP,,
+220,Elaine,Standard Monster,1,3,4020,47000,1,1,High ATK and HP,Are you the ones who attacked my husband Jack? I'll make you regret it.,I underestimated you. I'll use all that I've got next time!
+221,Elaine+,Standard Monster,2,3,4480,51000,1,1,High ATK and HP,I'll put an end to these amateurs myself.,"If I ever see you again, I'm going to put you in a barrel and throw you into the ocean!"
+222,Elaine++,Standard Monster,3,3,5050,54000,1,1,High ATK and HP,I'll show you that I didn't become captain only with my beauty.,Who are you guys? I guess there are a lot of heroes in Brikeaz...
+223,Ghost Rider,Standard Monster,1,2,5800,3800,2,0,Very powerful strike,,
+224,Punisher,Standard Monster,1,2,7000,6000,2,0,Very high HP,,
+225,Balrog,Standard Monster,1,3,7920,28800,3,3,High ATK and HP,You must pay here.,"Damn, I need a new whip..."
+226,Balrog+,Standard Monster,2,3,8320,29800,3,3,High ATK and HP,You owe me last time.,How did I... to someone like you...
+227,Balrog++,Standard Monster,3,3,8720,30800,3,3,High ATK and HP,I'll tear you into 12 pieces with this whip!,I can't believe it... my whip broke...
+228,Scarecrow,Standard Monster,1,2,3150,1550,1,0,More frequent and powerful attack,,
+229,Kronos,Standard Monster,1,3,6000,44000,2,2,High ATK and HP,Get out of my land.,"Look at them, escaping like a bunch of rats..."
+230,Kronos+,Standard Monster,2,3,6500,46000,2,2,High ATK and HP,I'll show you the wrath of the earth.,(Shakes angrily) You insignificant fools!!!!!!
+231,Kronos++,Standard Monster,3,3,7000,48000,2,2,High ATK and HP,Let me show you the true meaning of terror.,You'll be buried here one day.
+232,Moth,Standard Monster,1,1,5500,3500,2,0,Average ATK,,
+233,Mantis,Standard Monster,1,1,3300,1700,1,0,Frequent attack,,
+234,Wisp,Standard Monster,1,1,3400,2000,1,0,Heals the allies,,
+235,Rafflesia,Standard Monster,1,3,4000,41000,1,4,High ATK and HP,You can't get out alive.,Defeating me is not everything.
+236,Rafflesia+,Standard Monster,2,3,4200,43000,1,4,High ATK and HP,I'll tie you up.,I'm not letting you go.
+237,Rafflesia++,Standard Monster,3,3,4400,45000,1,4,High ATK and HP,Witness my true power.,My presence will last forever even when I die.
+238,Killer Bee,Standard Monster,1,1,6400,2700,2,0,Powerful strike,,
+239,Deer Bug,Standard Monster,1,2,7200,7000,3,0,Very high HP,,
+240,Queen Bee Miel,Standard Monster,1,3,7200,37400,3,1,High ATK and HP,I'll sting you real bad!,I underestimated you.
+241,Queen Bee Miel+,Standard Monster,2,3,7550,38400,3,1,High ATK and HP,You shouldn't have touched the hive.,I must prepare for the end.
+242,Queen Bee Miel++,Standard Monster,3,3,8050,39400,3,1,High ATK and HP,Our troops are deadly.,It's raining..
+243,Aztec Spearman,Standard Monster,1,1,6252,5140,3,0,Average ATK,,
+244,Aztec Archer,Standard Monster,1,1,4000,3000,2,0,Higher ATK,,
+245,Aztec Sorcerer,Standard Monster,1,1,3500,2500,1,0,Heals the allies,,
+246,Mayahuel,Standard Monster,1,3,6800,47500,2,4,High ATK and HP,"Go away, intruder.",My weakness haunts my children.
+247,Mayahuel+,Standard Monster,2,3,7100,48500,2,4,High ATK and HP,Bow down. I'm not taking you in.,Who is your God?
+248,Mayahuel++,Standard Monster,3,3,7400,49500,2,4,High ATK and HP,I'll burn myself to stop you!,Promise me that you won't harm my people...
+249,Aztec Moai,Standard Monster,1,2,7000,7600,3,0,Very high HP,,
+250,Quetzalcoatl,Standard Monster,1,3,8400,45500,3,3,High ATK and HP,Let's see what you've got.,Huh?
+251,Quetzalcoatl+,Standard Monster,2,3,8800,47500,3,3,High ATK and HP,You're pissing me off. Enjoy your nightmare!,I lost to a human?!
+252,Quetzalcoatl++,Standard Monster,3,3,9200,49500,3,3,High ATK and HP,Let me show you the true power of me.,How infuriating. This day will be remembered as the worst day of my life.
+253,Droid Worker,Standard Monster,1,1,3800,5500,3,0,Average ATK,,
+254,Droid Soldier,Standard Monster,1,1,4400,3300,2,0,Higher ATK,,
+255,Droid Giant Warrior,Standard Monster,1,2,7350,7600,3,0,High HP,,
+256,Droid Engineer,Standard Monster,1,1,3850,2500,1,0,Heals the allies,,
+257,Android Sara,Standard Monster,1,3,7900,48000,2,1,High ATK and HP,"Assumed I would be green, didn't you?",Were my upgrades incomplete?
+258,Android Sara+,Standard Monster,2,3,8100,49000,2,1,High ATK and HP,I've enhanced my body. Don't assume you will beat me!,I've actually lost in THIS body?
+259,Android Sara++,Standard Monster,3,3,8300,50000,2,1,High ATK and HP,"The chances of you beating me is 3,720 to 1!",This was not what I expected...
+260,Metalcore A,Standard Monster,1,2,4000,2200,1,0,Frequent attack,,
+261,Metalcore B,Standard Monster,1,2,6700,3000,2,0,Powerful strike,,
+262,Metalcore C,Standard Monster,1,2,6950,3000,2,0,Very powerful strike,,
+263,Gigasteam,Standard Monster,1,3,8400,53000,3,2,High ATK and HP,Objective confirmed. Target set.,Seems I was the overly confident one. I won't let you win so easily next time.
+264,Gigasteam+,Standard Monster,2,3,8600,55000,3,2,High ATK and HP,Reset complete. Target set.,We've reached a point where it's either my neck or yours.
+265,Gigasteam++,Standard Monster,3,3,8800,57000,3,2,High ATK and HP,Restoration complete. Target set.,"In the end, I was a fool. But I made my decision carefully, and so I have no regrets."
+266,Snail,Standard Monster,1,1,4500,6100,3,0,Average ATK,,
+267,Toad,Standard Monster,1,1,4650,3700,2,0,Higher ATK,,
+268,Falcon,Standard Monster,1,1,6850,3150,2,0,Powerful strike,,
+269,Apostate Monk,Standard Monster,1,2,7500,8000,3,0,High HP,,
+270,Vermilion Bird,Standard Monster,1,2,7500,3150,2,0,Very powerful strike,,
+271,Shaman Aoyi,Standard Monster,1,3,4350,45000,1,3,High ATK and HP,Your thoughts are wandering in my presence? Clearly you're underestimating me.,Seems I was the overly confident one. I won't let you win so easily next time.
+272,Shaman Aoyi+,Standard Monster,2,3,4550,47000,1,3,High ATK and HP,I see you're still here. Don't let your guard down.,We've reached a point where it's either my neck or yours.
+273,Shaman Aoyi++,Standard Monster,3,3,4750,49000,1,3,High ATK and HP,Don't underestimate a shaman. I will give everything I've got to fight you.,"In the end, I was a fool. But I made my decision carefully, and so I have no regrets."
+274,Ninja,Standard Monster,1,1,4000,2200,1,0,Frequent attack,,
+275,Samurai A,Standard Monster,1,1,5500,4000,2,0,Higher ATK,,
+276,Samurai B,Standard Monster,1,1,7500,8500,3,0,Very high HP,,
+277,Shironeko,Standard Monster,1,3,7500,50500,2,4,High ATK and HP,"Finally, a strong opponent. My sword quivers in anticipation.","As long as I am alive, I hope we battle again someday."
+278,Shironeko+,Standard Monster,2,3,7750,51500,2,4,High ATK and HP,So we meet again. I assume you haven't forgotten my name?,I will do my best the next time we meet. You better be ready.
+279,Shironeko++,Standard Monster,3,3,7900,52500,2,4,High ATK and HP,Shall we cross blades for the final time? Are you ready?,I have a dying request. Please don't forget my final moment.
+280,Dark Priest/Priestess A,Standard Monster,1,1,4400,2500,1,0,Frequent attack,,
+281,Dark Priest/Priestess B,Standard Monster,1,1,4200,3000,1,0,Heals the allies,,
+282,Paladin A,Standard Monster,1,1,7000,3300,2,0,Powerful strike,,
+283,Paladin B,Standard Monster,1,1,7000,8600,3,0,Very powerful strike,,
+284,Seraphim,Standard Monster,1,2,9000,48000,2,3,High ATK and HP,"I heard you were my opponent... but clearly, there must be some mistake.",You are much stronger than you look.
+285,Seraphim+,Standard Monster,2,2,9200,49000,2,3,High ATK and HP,"You humans are weak. However, if you show no fear, you will find yourself stronger than before.","Since you are human, you will eventually die. Why aren't you afraid?"
+286,Seraphim++,Standard Monster,3,2,9400,50000,2,3,High ATK and HP,I have used all of my strength to prepare for this moment. Bring it on!,I must stay like this for the time being. Good bye.
+287,Fallen Angel,Standard Monster,1,2,4550,3000,1,0,Heals the allies,,
+288,Lucifer,Standard Monster,1,2,20000,55000,8,4,High ATK and HP,I have come to kill you.,Just you wait. I'll be back!
+289,Lucifer+,Standard Monster,2,2,20100,57000,8,4,High ATK and HP,This is the end. Feel the fury of my sword!,I can't believe I didn't realize how powerful you were...
+290,Lucifer++,Standard Monster,3,2,20200,59000,8,4,High ATK and HP,Your day of judgment has arrived.,How infuriating. I can't believe I lost...
+291,Girtablilu,Standard Monster,1,2,7450,3450,2,0,Very powerful strike,,
+292,Valkyrie,Standard Monster,1,2,4500,47000,2,2,High ATK and HP,I hear the end of guerilla wars are a hundred times more difficult than the beginning... is the end close?,Where have you guys been hiding all this time?
+293,Valkyrie+,Standard Monster,2,2,4900,48000,2,2,High ATK and HP,I don't think you're from around here... Answer me.,I can't believe it. I need to draw up a new battle strategy.
+294,Valkyrie++,Standard Monster,3,2,5300,49000,2,2,High ATK and HP,You are a thorn in my side. I must get rid of you.,I surrender. Raise the white flag.
+295,Terracotta Warrior A,Standard Monster,1,2,5850,4400,3,0,Average ATK,,
+296,Terracotta Warrior B,Standard Monster,1,2,7900,8850,3,0,High HP,,
+297,Terracotta Warrior Rebel,Standard Monster,1,2,8000,53000,3,1,High ATK and HP,I'll give you the honor of dying by my hand.,The fight will not end until I disappear.
+298,Terracotta Warrior Rebel+,Standard Monster,2,2,8300,55000,3,1,High ATK and HP,Your existence enrages me.,Don't die until we meet again.
+299,Terracotta Warrior Rebel++,Standard Monster,3,2,8600,57000,3,1,High ATK and HP,"When I win, I will give a grand funeral.","Since I have used all of my strength, my mission is complete."
+300,Fallen Angel B,Standard Monster,1,2,4500,8000,4,0,Heals the allies,,
+301,Dark Priest/Priestess C,Standard Monster,1,1,500,8500,1,0,High HP,,
+302,Geirolul,Standard Monster,1,2,5500,8500,3,0,Heals the allies,,
+303,Slime,Standard Monster,1,1,5900,4800,3,0,Average ATK,,
+304,Abandoned Doll,Standard Monster,1,1,4650,2850,1,0,Frequent attack,,
+305,Water Reaper,Standard Monster,1,1,5950,4550,2,0,Higher ATK,,
+306,Butcher Zane,Standard Monster,1,3,8500,55000,3,2,High ATK and HP,Merdin will give me yummy food. Nobody can leave.,Don't go. Merdin won't give yummy food.
+307,Butcher Zane+,Standard Monster,2,3,8900,57000,3,2,High ATK and HP,Merdin is not coming. I will catch you. He will come.,"I'm sorry, Merdin. Help me."
+308,Butcher Zane++,Standard Monster,3,3,9300,59000,3,2,High ATK and HP,You will die. Merdin happy. He will come see me.,I lost. Merdin will be angry. I am alone...
+309,Basilisk,Standard Monster,1,2,6850,9300,3,0,Very high HP,,
+310,Red-horned Jared,Standard Monster,1,3,7950,52050,2,1,High ATK and HP,Kill...human...,Strong...human...
+311,Red-horned Jared+,Standard Monster,2,3,8100,53050,2,1,High ATK and HP,Who...are...you...,...not...human?
+312,Red-horned Jared++,Standard Monster,3,3,8250,54050,2,1,High ATK and HP,Stop...human...,Let...me...go...
+313,Ghost Armor A,Standard Monster,1,1,6050,4700,2,0,Higher ATK,,
+314,Ghost Armor B,Standard Monster,1,1,6950,9800,3,0,High HP,,
+315,Ghost Armor C,Standard Monster,1,2,8000,3900,2,0,Powerful strike,,
+316,Torturer,Standard Monster,1,1,4800,3200,1,0,Frequent attack,,
+317,Artemis,Standard Monster,1,2,12200,48500,5,2,High ATK and HP,Fool! You dare challenge me?,I won't let you get away with this!
+318,Artemis+,Standard Monster,2,2,12400,49500,5,2,High ATK and HP,Looks like I'm going to have to take care of you myself.,"Ack! Release the troops! Attack! Squad 1, stay behind and protect me."
+319,Artemis++,Standard Monster,3,2,12600,50500,5,2,High ATK and HP,You've ruined everything.,All my life's work... destroyed in one day.
+320,Royal Archer,Standard Monster,1,1,5200,3200,1,0,More frequent and powerful attack,,
+321,Royal Mage,Standard Monster,1,1,4500,6500,1,0,Heals the allies,,
+322,Merdin,Standard Monster,1,2,9250,50000,2,3,High ATK and HP,"So you've finally arrived, you insignificant humans.",I shouldn't have summoned you...
+323,Merdin+,Standard Monster,2,2,9450,51000,2,3,High ATK and HP,You should receive Miraboreas's blessing and stand with me.,"You fools, you'll all be slaughtered in the end."
+324,Merdin++,Standard Monster,3,2,9650,52000,2,3,High ATK and HP,"I'll crush not only you, but Dulaz too!",(Merdin faints.)
+325,Ghost Armor D,Standard Monster,1,1,7500,18500,5,0,Very high HP,,
+326,Fallen Angel C,Standard Monster,1,1,5000,15500,1,0,Heals the allies,,
+327,Exigua,Standard Monster,1,1,5200,3200,1,0,Frequent attack,,
+328,Tick Larva,Standard Monster,1,1,6100,8000,2,0,High HP,,
+329,Tick,Standard Monster,1,2,6900,9500,3,0,Very high HP,,
+330,Parasite Larva,Standard Monster,1,1,7500,3000,2,0,Powerful strike,,
+331,Parasite,Standard Monster,1,2,9000,3500,2,0,Very powerful strike,,
+332,Furtur,Standard Monster,1,2,4000,42000,1,1,High ATK and HP,"All my life, I've lived as a parasite. Now I finally have the chance to return all of the favors I've received.","If I cannot make it out alive, then I will die."
+333,Furtur+,Standard Monster,2,2,4150,44000,1,1,High ATK and HP,You're going to regret letting me run away.,"(At the end of the battle, Furtur disappeared.)"
+334,Furtur++,Standard Monster,3,2,4300,46000,1,1,High ATK and HP,I'm going to do all that I can to repay my host.,Does this mean I will have to find a new host?
+335,Acidic Slime,Standard Monster,1,2,7000,10500,3,0,Very high HP,,
+336,Asmodeus,Standard Monster,1,2,7550,53000,2,2,High ATK and HP,How adorable. I'm going to torment all of you until you begin to bore me.,You certainly did not disappoint. That was fun.
+337,Asmodeus+,Standard Monster,2,2,7700,54000,2,2,High ATK and HP,I think you should just give up and follow me at this point.,"I'm starting to get angry. If I ever see you guys again, I'm going to end you all."
+338,Asmodeus++,Standard Monster,3,2,7850,55000,2,2,High ATK and HP,I'll show you how to die slowly amidst all of this pleasure.,I've been out of the game for too long…
+339,Bald Eagle,Standard Monster,1,2,9200,4100,2,0,Very powerful strike,,
+340,Evil Gargoyle,Standard Monster,1,2,9500,12000,4,0,Very high HP,,
+341,Guivre A,Standard Monster,1,1,5500,7000,2,0,Heals the allies,,
+342,Guivre B,Standard Monster,1,1,9200,4500,2,0,Powerful strike,,
+343,Bellerophon,Standard Monster,1,3,9100,54000,2,3,High ATK and HP,I'll show you a speed that can't be dodged.,"Ah, darn. You are pretty quick as well."
+344,Bellerophon+,Standard Monster,2,3,9400,56500,2,3,High ATK and HP,The real battle begins now.,I should rest before starting again.
+345,Bellerophon++,Standard Monster,3,3,9700,59000,2,3,High ATK and HP,You should have given up at this point. Why do you keep on fighting?,I think I picked a bad master.
+346,Flying Baby Dragon,Standard Monster,1,1,5750,4200,1,0,More frequent and powerful attack,,
+347,Boreas,Standard Monster,1,3,12000,65000,3,1,High ATK and HP,You dare to challenge me?,"Why have you come all the way here to fight? If you need money, I'll pay you."
+348,Boreas+,Standard Monster,2,3,13000,67000,3,1,High ATK and HP,I'll squash you all like little bugs. It is time for you to die.,You have wounded my pride. I cannot let you live any longer.
+349,Boreas++,Standard Monster,3,3,14000,70000,3,1,High ATK and HP,"Even if I lose everything, I will recover my stolen honor.",I've been defeated… Nooo!!!
+350,Jack the Pirate+++,Standard Monster,4,3,9400,38400,3,2,High ATK and HP,This is your last chance. Board the ship and go home.,You're very strong. Would you like to work for me?
+351,Elaine+++,Standard Monster,4,3,5450,62000,1,1,High ATK and HP,I'll show you that I didn't become captain only with my beauty.,Who are you guys? I guess there are a lot of heroes in Brikeaz...
+352,Balrog+++,Standard Monster,4,3,9120,34800,3,3,High ATK and HP,I'll tear you into 12 pieces with this whip!,I can't believe it... my whip broke...
+353,Kronos+++,Standard Monster,4,3,7500,55000,2,2,High ATK and HP,Let me show you the true meaning of terror.,You'll be buried here one day.
+354,Rafflesia+++,Standard Monster,4,3,4600,51000,1,4,High ATK and HP,Witness my true power.,My presence will last forever even when I die.
+355,Queen Bee Miel+++,Standard Monster,4,3,8400,44400,3,1,High ATK and HP,Our troops are deadly.,It's raining..
+356,Mayahuel+++,Standard Monster,4,3,7400,54000,2,4,High ATK and HP,I'll burn myself to stop you!,Promise me that you won't harm my people...
+357,Quetzalcoatl+++,Standard Monster,4,3,9600,56500,3,3,High ATK and HP,Let me show you the true power of me.,How infuriating. This day will be remembered as the worst day of my life.
+358,Android Sara+++,Standard Monster,4,3,8500,56000,2,1,High ATK and HP,"The chances of you beating me is 3,720 to 1!",This was not what I expected...
+359,Gigasteam+++,Standard Monster,4,3,9000,65000,3,2,High ATK and HP,Restoration complete. Target set.,"In the end, I was a fool. But I made my decision carefully, and so I have no regrets."
+360,Shaman Aoyi+++,Standard Monster,4,3,4950,56000,1,3,High ATK and HP,Don't underestimate a shaman. I will give everything I've got to fight you.,"In the end, I was a fool. But I made my decision carefully, and so I have no regrets."
+361,Shironeko+++,Standard Monster,4,3,8200,59500,2,4,High ATK and HP,Shall we cross blades for the final time? Are you ready?,I have a dying request. Please don't forget my final moment.
+362,Seraphim+++,Standard Monster,4,2,9400,55000,2,3,High ATK and HP,I have used all of my strength to prepare for this moment. Bring it on!,I must stay like this for the time being. Good bye.
+363,Lucifer+++,Standard Monster,4,2,20350,67000,8,4,High ATK and HP,Your day of judgment has arrived.,How infuriating. I can't believe I lost...
+364,Valkyrie+++,Standard Monster,4,2,5500,57000,2,2,High ATK and HP,You are a thorn in my side. I must get rid of you.,I surrender. Raise the white flag.
+365,Terracotta Warrior Rebel+++,Standard Monster,4,2,8850,64050,3,1,High ATK and HP,"When I win, I will give a grand funeral.","Since I have used all of my strength, my mission is complete."
+366,Butcher Zane++,Standard Monster,4,3,9550,70000,3,2,High ATK and HP,,
+367,Red-horned Jared+++,Standard Monster,4,3,8400,61500,2,1,High ATK and HP,,
+368,Artemis+++,Standard Monster,4,2,12800,65550,5,2,High ATK and HP,,
+369,Merdin+++,Standard Monster,4,2,6850,58000,2,3,High ATK and HP,,
+370,Furtur+++,Standard Monster,4,2,5200,58500,1,1,High ATK and HP,I'm going to do all that I can to repay my host.,Does this mean I will have to find a new host?
+371,Asmodeus+++,Standard Monster,4,2,8000,63050,2,2,High ATK and HP,I'll show you how to die slowly amidst all of this pleasure.,I've been out of the game for too long…
+372,Bellerophon+++,Standard Monster,4,3,10000,67500,2,3,High ATK and HP,You should have given up at this point. Why do you keep on fighting?,I think I picked a bad master.
+373,Boreas+++,Standard Monster,4,3,15000,80000,3,1,High ATK and HP,"Even if I lose everything, I will recover my stolen honor.",I've been defeated… Nooo!!!
+374,Queen Marilla,Standard Monster,1,1,9050,53000,1,3,High ATK and HP,,
+375,Queen Marilla+,Standard Monster,2,1,9250,55000,1,3,High ATK and HP,,
+376,Queen Marilla++,Standard Monster,3,1,9450,57000,1,3,High ATK and HP,,
+377,Kalitan,Standard Monster,1,2,22500,55500,7,2,High ATK and HP,,
+378,Kalitan+,Standard Monster,2,2,23000,57500,7,2,High ATK and HP,,
+379,Kalitan++,Standard Monster,3,2,23500,60500,7,2,High ATK and HP,,
+380,Lizardman Nychus,Standard Monster,1,2,7400,55000,2,1,High ATK and HP,,
+381,Lizardman Nychus+,Standard Monster,2,2,7700,57000,2,1,High ATK and HP,,
+382,Lizardman Nychus++,Standard Monster,3,2,8000,59000,2,1,High ATK and HP,,
+383,Mikael,Standard Monster,1,2,12000,63000,3,2,High ATK and HP,,
+384,Mikael+,Standard Monster,2,2,14000,65000,3,2,High ATK and HP,,
+385,Mikael++,Standard Monster,3,2,16000,67000,3,2,High ATK and HP,,
+10001,Ocamel,Devil Boss,1,3,5600,48000,1,1,High ATK and HP,How reckless..!,All right. You have some powers.. But your nightmare is just about to begin! (Ocamel flew away.)
+10002,Ocamel+,Devil Boss,2,3,6600,58000,1,1,High ATK and HP,Prepare for my grand power!,You may have won this one. But don't forget! I never disappear!
+10003,Chanix,Devil Boss,1,3,5600,55000,1,1,High ATK and HP,I'm not the same as Ocamel.,This is not my true power.
+10004,Chanix+,Devil Boss,2,3,6600,65000,1,1,High ATK and HP,My power is stronger than you can ever imagine!,I lost.. I bet I was more difficult to face than Ocamel.
+10005,Manasa,Devil Boss,1,3,5600,63000,1,1,High ATK and HP,What perfect timing! My babies are eager to feed.,I never let go of my prey!
+10006,Manasa+,Devil Boss,2,3,6600,73000,1,1,High ATK and HP,This time I will make sure they get to feed on your blood.,You're the first prey that has ever gotten away...
+10007,Arachne,Devil Boss,1,3,6300,65000,1,3,High ATK and HP,What is a human doing so deep in the forest?,Just you wait! I'll be back for you!
+10008,Arachne+,Devil Boss,2,3,7300,75000,1,3,High ATK and HP,Do you want to become part of my collection?,You aren't fit for my collection. Go back.

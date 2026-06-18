@@ -1,0 +1,98 @@
+[gd_resource type="Resource" script_class="MissionLevelData" format=3 uid="uid://bxgpo6ef1saq6"]
+
+[ext_resource type="Script" uid="uid://hoarasj2ychj" path="res://scripts/resources/mission_round_data.gd" id="1_67eip"]
+[ext_resource type="Script" uid="uid://buylmb0rqt6d4" path="res://scripts/resources/mission_stage_data.gd" id="1_stage"]
+[ext_resource type="Script" uid="uid://boubk3dnu30u8" path="res://scripts/resources/mission_reward_preview_data.gd" id="2_reward"]
+[ext_resource type="Script" uid="uid://dd4v6dmj1jwsu" path="res://scripts/resources/mission_level_data.gd" id="3_level"]
+[ext_resource type="Texture2D" uid="uid://b1pofaj5dchnn" path="res://ref/sprites/qb_t_006.png" id="4_boss_portrait"]
+[ext_resource type="Texture2D" uid="uid://dnfely64w326e" path="res://ref/sprites/monster_001.png" id="5_monster_001"]
+[ext_resource type="Texture2D" uid="uid://c1kwjckyudiet" path="res://ref/sprites/monster_014.png" id="6_monster_014"]
+[ext_resource type="Texture2D" uid="uid://cd4vhip7y4vp4" path="res://ref/sprites/monster_009.png" id="7_monster_009"]
+[ext_resource type="Texture2D" uid="uid://lnuhkc012aps" path="res://ref/sprites/monster_002.png" id="8_monster_002"]
+[ext_resource type="Texture2D" uid="uid://cqf8peyjwmsq3" path="res://ref/sprites/monster_003.png" id="9_monster_003"]
+[ext_resource type="Texture2D" uid="uid://cwjnnnjrydgov" path="res://ref/sprites/monster_004.png" id="10_monster_004"]
+[ext_resource type="Texture2D" uid="uid://tq3ljvf2b5j7" path="res://ref/sprites/monster_015.png" id="11_monster_015"]
+[ext_resource type="Texture2D" uid="uid://dmnkxlj5lf313" path="res://ref/sprites/monster_017.png" id="12_monster_017"]
+[ext_resource type="Texture2D" uid="uid://bdikhdb1cu4d7" path="res://ref/sprites/monster_006.png" id="13_monster_006"]
+
+[sub_resource type="Resource" id="RewardPreviewData_gold"]
+script = ExtResource("2_reward")
+reward_kind = 3
+reward_label = "Gold"
+quantity = 150
+description = "Recovered quest clear flow confirms gold is part of the reward callback payload."
+
+[sub_resource type="Resource" id="RewardPreviewData_card"]
+script = ExtResource("2_reward")
+reward_kind = 1
+reward_label = "Card Drop"
+description = "Quest reward preview supports exact or category-style card rewards."
+
+[sub_resource type="Resource" id="RewardPreviewData_item"]
+script = ExtResource("2_reward")
+reward_kind = 2
+reward_label = "Item Drop"
+description = "Quest reward preview supports exact or category-style item rewards."
+
+[sub_resource type="Resource" id="MissionStageData_stage_1"]
+script = ExtResource("1_stage")
+stage_id = "L1_LOC1_D1_S1"
+stamina_cost_override = 5
+enemy_1_id = 1
+enemy_1_texture = ExtResource("5_monster_001")
+enemy_2_id = 14
+enemy_2_texture = ExtResource("6_monster_014")
+enemy_3_id = 9
+enemy_3_texture = ExtResource("7_monster_009")
+encounter_note = "Best-fit first-pass reconstruction from the early Normal Forest monster pool."
+
+[sub_resource type="Resource" id="MissionStageData_stage_2"]
+script = ExtResource("1_stage")
+stage_number = 2
+stage_id = "L1_LOC1_D1_S2"
+stamina_cost_override = 5
+enemy_1_id = 2
+enemy_1_texture = ExtResource("8_monster_002")
+enemy_2_id = 3
+enemy_2_texture = ExtResource("9_monster_003")
+enemy_3_id = 14
+enemy_3_texture = ExtResource("6_monster_014")
+encounter_note = "Uses low-level goblin and wolf enemies from the recovered monster table."
+
+[sub_resource type="Resource" id="MissionStageData_stage_3"]
+script = ExtResource("1_stage")
+stage_number = 3
+stage_id = "L1_LOC1_D1_S3"
+stamina_cost_override = 6
+enemy_1_id = 4
+enemy_1_texture = ExtResource("10_monster_004")
+enemy_2_id = 15
+enemy_2_texture = ExtResource("11_monster_015")
+enemy_3_id = 17
+enemy_3_texture = ExtResource("12_monster_017")
+encounter_note = "Escalates into stronger forest enemies before the boss stage."
+
+[sub_resource type="Resource" id="MissionStageData_stage_4"]
+script = ExtResource("1_stage")
+stage_number = 4
+stage_id = "L1_LOC1_D1_S4"
+is_boss_stage = true
+clear_check_count = 2
+stamina_cost_override = 6
+enemy_1_id = 6
+enemy_1_texture = ExtResource("13_monster_006")
+boss_preview_portrait = ExtResource("4_boss_portrait")
+encounter_note = "Wolfman is used as the best-fit boss reconstruction for the first Windy Forest dungeon."
+
+[resource]
+script = ExtResource("3_level")
+mission_id = "land1_location1_dungeon1"
+mission_name = "Windy Forest"
+mission_description = "Brikeaz Continent / 1. Normal Forest"
+boss_class_name = "Warrior"
+boss_class_key = "warrior"
+summary_boss_portrait = ExtResource("4_boss_portrait")
+stage_entries = Array[Resource]([SubResource("MissionStageData_stage_1"), SubResource("MissionStageData_stage_2"), SubResource("MissionStageData_stage_3"), SubResource("MissionStageData_stage_4")])
+preview_rewards = Array[Resource]([SubResource("RewardPreviewData_gold"), SubResource("RewardPreviewData_card"), SubResource("RewardPreviewData_item")])
+allowed_special_tiles = Array[int]([1, 2, 3, 4, 0])
+metadata/_custom_type_script = "uid://dd4v6dmj1jwsu"

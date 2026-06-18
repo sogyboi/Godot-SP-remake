@@ -1,0 +1,130 @@
+[gd_scene format=3 uid="uid://cck58nxx6h3kp"]
+
+[ext_resource type="Texture2D" uid="uid://26ug0qxggpss" path="res://ref/assets/medium/card.png" id="1_c5bfo"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_ruf4s"]
+load_path = "res://.godot/imported/card.png-0773ab48be042c80ae06c112caf36541.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6ct5x"]
+resource_name = "Card AtlasTexture"
+atlas = SubResource("CompressedTexture2D_ruf4s")
+region = Rect2(319, 746, 31, 32)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_f482b"]
+atlas = ExtResource("1_c5bfo")
+region = Rect2(319, 746, 31, 32)
+
+[node name="CardSlotDecor" type="Control" unique_id=735715085]
+custom_minimum_size = Vector2(126, 202)
+layout_mode = 3
+anchors_preset = 0
+offset_right = 126.0
+offset_bottom = 202.0
+mouse_filter = 2
+
+[node name="Frame" type="TextureRect" parent="." unique_id=607359157]
+custom_minimum_size = Vector2(126, 164)
+layout_mode = 0
+offset_left = -4.0
+offset_top = -4.0
+offset_right = 131.0
+offset_bottom = 171.7143
+metadata/frame_set = "card"
+metadata/frame_name = "card_frame_troop_face.png"
+
+[node name="GradeBadge" type="TextureRect" parent="." unique_id=838620879]
+custom_minimum_size = Vector2(60, 20)
+layout_mode = 0
+offset_left = 6.0
+offset_top = 8.0
+offset_right = 66.0
+offset_bottom = 28.0
+scale = Vector2(0.44000012, 1)
+metadata/frame_set = "card"
+metadata/frame_name = "grade_n_mini.png"
+
+[node name="EvolveBadge" type="TextureRect" parent="." unique_id=984605537]
+visible = false
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 0
+offset_left = 88.0
+offset_top = 8.0
+offset_right = 120.0
+offset_bottom = 40.0
+metadata/frame_set = "mainpage"
+metadata/frame_name = "card_icon_evolve.png"
+
+[node name="StarRow" type="Control" parent="." unique_id=2073998304]
+custom_minimum_size = Vector2(92, 16)
+anchors_preset = 0
+offset_left = 17.0
+offset_top = 138.0
+offset_right = 109.0
+offset_bottom = 154.0
+mouse_filter = 2
+
+[node name="actual star" type="Sprite2D" parent="StarRow" unique_id=922611915]
+visible = false
+position = Vector2(426, 113)
+scale = Vector2(0.6, 0.6)
+texture = SubResource("AtlasTexture_6ct5x")
+
+[node name="Star1" type="TextureRect" parent="StarRow" unique_id=1973348947]
+visible = false
+custom_minimum_size = Vector2(16, 16)
+layout_mode = 0
+offset_right = 16.0
+offset_bottom = 16.0
+texture = SubResource("AtlasTexture_f482b")
+metadata/frame_set = "effect"
+metadata/frame_name = "enhance_star.png"
+
+[node name="Star6" type="TextureRect" parent="StarRow" unique_id=1588690029]
+visible = false
+custom_minimum_size = Vector2(16, 16)
+layout_mode = 0
+offset_right = 16.0
+offset_bottom = 16.0
+metadata/frame_set = "effect"
+metadata/frame_name = "enhance_star.png"
+
+[node name="Star2" type="TextureRect" parent="StarRow" unique_id=947588043]
+visible = false
+custom_minimum_size = Vector2(16, 16)
+layout_mode = 0
+offset_left = 18.0
+offset_right = 34.0
+offset_bottom = 16.0
+metadata/frame_set = "effect"
+metadata/frame_name = "enhance_star.png"
+
+[node name="Star3" type="TextureRect" parent="StarRow" unique_id=1262483288]
+visible = false
+custom_minimum_size = Vector2(16, 16)
+layout_mode = 0
+offset_left = 36.0
+offset_right = 52.0
+offset_bottom = 16.0
+metadata/frame_set = "effect"
+metadata/frame_name = "enhance_star.png"
+
+[node name="Star4" type="TextureRect" parent="StarRow" unique_id=1524740925]
+visible = false
+custom_minimum_size = Vector2(16, 16)
+layout_mode = 0
+offset_left = 54.0
+offset_right = 70.0
+offset_bottom = 16.0
+metadata/frame_set = "effect"
+metadata/frame_name = "enhance_star.png"
+
+[node name="Star5" type="TextureRect" parent="StarRow" unique_id=533217894]
+visible = false
+custom_minimum_size = Vector2(16, 16)
+layout_mode = 0
+offset_left = 72.0
+offset_right = 88.0
+offset_bottom = 16.0
+metadata/frame_set = "effect"
+metadata/frame_name = "enhance_star.png"

@@ -1,0 +1,34 @@
+{
+  "source": "res://ref/assets/medium/attendance_gph100.png",
+  "source_size": [1024, 1024],
+  "purpose": "Cropped OG attendance/calendar-event art from the recovered gph100 sheet for 1:1 reconstruction reference.",
+  "frames": [
+    {"file": "attendance_calendar_full.png", "rect": [0, 0, 640, 500], "note": "Full calendar board region: ornate title slot plus 10-day grid."},
+    {"file": "attendance_calendar_title_bar.png", "rect": [0, 0, 640, 108], "note": "Ornate header/title frame used by the screenshot-style event popup."},
+    {"file": "attendance_calendar_reward_grid.png", "rect": [0, 108, 640, 392], "note": "10-day reward grid without the header."},
+    {"file": "attendance_calendar_light_column.png", "rect": [644, 0, 88, 438], "note": "Vertical white/gold card reveal effect strip."},
+    {"file": "attendance_calendar_red_ring.png", "rect": [641, 442, 116, 116], "note": "Red claimed-day ring overlay."},
+    {"file": "attendance_calendar_gray_bag.png", "rect": [760, 440, 112, 88], "note": "Gray coin bag/box state from the original atlas rect."},
+    {"file": "attendance_calendar_gold_bag_full.png", "rect": [846, 478, 178, 102], "note": "Gold coin bag reward art including surrounding coins/check bleed from the packed sheet."},
+    {"file": "attendance_calendar_gold_bag_open_plist_rect.png", "rect": [872, 474, 150, 66], "note": "IDA-referenced open box frame area: attendance_icon_box0_open.png."},
+    {"file": "attendance_calendar_wine_pair.png", "rect": [760, 526, 244, 130], "note": "Original pair frame containing gray and color wine states."},
+    {"file": "attendance_calendar_gray_wine.png", "rect": [760, 526, 110, 130], "note": "Gray wine reward state crop."},
+    {"file": "attendance_calendar_color_wine.png", "rect": [874, 526, 130, 130], "note": "Color wine reward state crop."},
+    {"file": "attendance_calendar_red_check.png", "rect": [1000, 477, 23, 25], "note": "Small red check mark from the packed sheet."},
+    {"file": "attendance_calendar_card_stack.png", "rect": [641, 0, 246, 438], "note": "Packed card-stack/reveal artwork from gph100."},
+    {"file": "attendance_calendar_portrait_gray_1.png", "rect": [888, 8, 112, 104], "note": "Packed grayscale portrait 1."},
+    {"file": "attendance_calendar_portrait_color_1.png", "rect": [888, 126, 112, 104], "note": "Packed color portrait 1."},
+    {"file": "attendance_calendar_portrait_gray_2.png", "rect": [888, 246, 112, 108], "note": "Packed grayscale portrait 2."},
+    {"file": "attendance_calendar_portrait_color_2.png", "rect": [888, 365, 112, 106], "note": "Packed color portrait 2."}
+  ],
+  "screenshot_card_match": {
+    "catalog_id": 350,
+    "name": "Seraz",
+    "name_csv": "R - 5s Seraz",
+    "type": "Mage",
+    "element_code": 3,
+    "card_art": "res://ref/sprites/card_350.jpg",
+    "sprite": "res://ref/sprites/unit_350.png",
+    "note": "The large/final card in the provided screenshot matches card_350.jpg. IDA does not hardcode this monthly card; it is server/content selected."
+  }
+}

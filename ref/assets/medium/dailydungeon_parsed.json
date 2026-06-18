@@ -1,0 +1,283 @@
+{
+    "metadata": {
+        "source_file": "dailydungeon.plist",
+        "source_path": "C:\\Users\\kylep\\Documents\\godot-spirit-stone-remake\\ref\\assets\\medium\\dailydungeon.plist",
+        "texture_name": "dailydungeon.png",
+        "format": 2,
+        "pixel_format": null,
+        "size": "{1024,1024}",
+        "sprite_count": 9
+    },
+    "sprites": [
+        {
+            "sprite_name": "daily_box.png",
+            "source_texture": "dailydungeon.png",
+            "texture_name": "dailydungeon.png",
+            "x": 2,
+            "y": 128,
+            "w": 588,
+            "h": 59,
+            "rect": {
+                "x": 2,
+                "y": 128,
+                "w": 588,
+                "h": 59
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 588,
+                "h": 59
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 588,
+                "h": 59
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "daily_chaos_box.png",
+            "source_texture": "dailydungeon.png",
+            "texture_name": "dailydungeon.png",
+            "x": 2,
+            "y": 399,
+            "w": 583,
+            "h": 103,
+            "rect": {
+                "x": 2,
+                "y": 399,
+                "w": 583,
+                "h": 103
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 583,
+                "h": 103
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 583,
+                "h": 103
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "daily_easy_box.png",
+            "source_texture": "dailydungeon.png",
+            "texture_name": "dailydungeon.png",
+            "x": 2,
+            "y": 294,
+            "w": 583,
+            "h": 103,
+            "rect": {
+                "x": 2,
+                "y": 294,
+                "w": 583,
+                "h": 103
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 583,
+                "h": 103
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 583,
+                "h": 103
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "daily_expert_box.png",
+            "source_texture": "dailydungeon.png",
+            "texture_name": "dailydungeon.png",
+            "x": 2,
+            "y": 189,
+            "w": 583,
+            "h": 103,
+            "rect": {
+                "x": 2,
+                "y": 189,
+                "w": 583,
+                "h": 103
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 583,
+                "h": 103
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 583,
+                "h": 103
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "daily_key.png",
+            "source_texture": "dailydungeon.png",
+            "texture_name": "dailydungeon.png",
+            "x": 698,
+            "y": 2,
+            "w": 63,
+            "h": 63,
+            "rect": {
+                "x": 698,
+                "y": 2,
+                "w": 63,
+                "h": 63
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 63,
+                "h": 63
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 63,
+                "h": 63
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "daily_normal_box.png",
+            "source_texture": "dailydungeon.png",
+            "texture_name": "dailydungeon.png",
+            "x": 593,
+            "y": 2,
+            "w": 583,
+            "h": 103,
+            "rect": {
+                "x": 593,
+                "y": 2,
+                "w": 583,
+                "h": 103
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 583,
+                "h": 103
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 583,
+                "h": 103
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "daily_rewardbox.png",
+            "source_texture": "dailydungeon.png",
+            "texture_name": "dailydungeon.png",
+            "x": 2,
+            "y": 504,
+            "w": 581,
+            "h": 42,
+            "rect": {
+                "x": 2,
+                "y": 504,
+                "w": 581,
+                "h": 42
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 589,
+                "h": 50
+            },
+            "source_color_rect": {
+                "x": 4,
+                "y": 4,
+                "w": 581,
+                "h": 42
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "daily_rewardbox_over.png",
+            "source_texture": "dailydungeon.png",
+            "texture_name": "dailydungeon.png",
+            "x": 2,
+            "y": 76,
+            "w": 589,
+            "h": 50,
+            "rect": {
+                "x": 2,
+                "y": 76,
+                "w": 589,
+                "h": 50
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 589,
+                "h": 50
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 589,
+                "h": 50
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "daily_topbox.png",
+            "source_texture": "dailydungeon.png",
+            "texture_name": "dailydungeon.png",
+            "x": 2,
+            "y": 2,
+            "w": 589,
+            "h": 72,
+            "rect": {
+                "x": 2,
+                "y": 2,
+                "w": 589,
+                "h": 72
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 589,
+                "h": 72
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 589,
+                "h": 72
+            },
+            "rotated": false
+        }
+    ]
+}

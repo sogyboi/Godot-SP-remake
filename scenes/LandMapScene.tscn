@@ -1,0 +1,867 @@
+[gd_scene format=3 uid="uid://dbx70a1tm454d"]
+
+[ext_resource type="Script" uid="uid://bp5k6nanxjswe" path="res://scripts/land_map_scene.gd" id="1_script"]
+[ext_resource type="FontFile" uid="uid://bbhpir0edbixp" path="res://ref/assets/russia.ttf" id="2_font"]
+[ext_resource type="AudioStream" uid="uid://dge7usu7xeiau" path="res://audio/ui_bgm.mp3" id="3_bgm"]
+[ext_resource type="AudioStream" uid="uid://do4vhh7jf56kt" path="res://ref/sfx/ok_btn.mp3" id="4_ok"]
+[ext_resource type="AudioStream" uid="uid://b32du573p62jf" path="res://ref/sfx/back_btn.mp3" id="5_back"]
+[ext_resource type="AudioStream" uid="uid://bnu0302541iq4" path="res://ref/sfx/go_btn.mp3" id="6_go"]
+[ext_resource type="AudioStream" uid="uid://ct3jfiq61yn7k" path="res://ref/sfx/ss_btn_02.mp3" id="7_land"]
+
+[node name="LandMapScene" type="Node2D" unique_id=1297503934]
+script = ExtResource("1_script")
+
+[node name="Screen" type="Control" parent="." unique_id=1790084618]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 640
+offset_bottom = 1136
+scale = Vector2(1, 1)
+
+[node name="Backdrop" type="ColorRect" parent="Screen" unique_id=76140172]
+layout_mode = 0
+offset_right = 640
+offset_bottom = 1136
+color = Color(0.0784314, 0.105882, 0.14902, 1)
+
+[node name="HeaderShadow" type="TextureRect" parent="Screen" unique_id=1056715160]
+modulate = Color(0, 0, 0, 0.55)
+layout_mode = 0
+offset_left = 48
+offset_top = 6
+offset_right = 104
+offset_bottom = 100
+stretch_mode = 6
+
+[node name="HeaderBar" type="TextureRect" parent="Screen" unique_id=1544981516]
+layout_mode = 0
+offset_left = 44
+offset_top = 20
+offset_right = 600
+offset_bottom = 80
+stretch_mode = 6
+
+[node name="HeaderTitle" type="Label" parent="Screen" unique_id=21427480]
+layout_mode = 0
+offset_left = 88
+offset_top = 18
+offset_right = 264
+offset_bottom = 68
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 30
+text = "LOCATION"
+vertical_alignment = 1
+
+[node name="HeaderLandName" type="Label" parent="Screen" unique_id=1872310453]
+layout_mode = 0
+offset_left = 244
+offset_top = 18
+offset_right = 500
+offset_bottom = 68
+theme_override_colors/font_color = Color(0.980392, 0.960784, 0.898039, 1)
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 22
+text = "Brikeaz Continent"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BackButton" type="TextureButton" parent="Screen" unique_id=1376763538]
+layout_mode = 0
+offset_left = 520
+offset_top = 18
+offset_right = 576.328826
+offset_bottom = 71.311211
+scale = Vector2(1, 1)
+
+[node name="Splitter" type="TextureRect" parent="Screen" unique_id=1043020030]
+visible = false
+modulate = Color(1, 1, 1, 0.8)
+layout_mode = 0
+offset_left = 20
+offset_top = 84
+offset_right = 620
+offset_bottom = 176
+stretch_mode = 6
+
+[node name="CurrentLocationBox" type="TextureRect" parent="Screen" unique_id=1562577690]
+layout_mode = 0
+offset_left = 20
+offset_top = 104
+offset_right = 620
+offset_bottom = 300
+stretch_mode = 6
+
+[node name="LandNameLabel" type="Label" parent="Screen/CurrentLocationBox" unique_id=974294906]
+layout_mode = 0
+offset_left = 172
+offset_top = 16
+offset_right = 560
+offset_bottom = 48
+theme_override_colors/font_color = Color(0.862745, 0.835294, 0.729412, 1)
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 16
+text = "Brikeaz Continent"
+horizontal_alignment = 1
+
+[node name="LocationNameLabel" type="Label" parent="Screen/CurrentLocationBox" unique_id=1018952740]
+layout_mode = 0
+offset_left = 172
+offset_top = 46
+offset_right = 552
+offset_bottom = 92
+theme_override_colors/font_color = Color(0.980392, 0.960784, 0.898039, 1)
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 26
+text = "1. Normal Forest"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="SummaryLabel" type="Label" parent="Screen/CurrentLocationBox" unique_id=62467364]
+layout_mode = 0
+offset_left = 172
+offset_top = 100
+offset_right = 552
+offset_bottom = 176
+theme_override_colors/font_color = Color(0.917647, 0.898039, 0.839216, 1)
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 14
+text = "Location summary."
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="PortraitPanel" type="ColorRect" parent="Screen/CurrentLocationBox"]
+layout_mode = 0
+offset_left = 32
+offset_top = 40
+offset_right = 152
+offset_bottom = 172
+color = Color(0.0627451, 0.0470588, 0.027451, 0.55)
+mouse_filter = 2
+
+[node name="PortraitTitleLabel" type="Label" parent="Screen/CurrentLocationBox"]
+layout_mode = 0
+offset_left = 36
+offset_top = 56
+offset_right = 148
+offset_bottom = 96
+theme_override_colors/font_color = Color(0.980392, 0.913725, 0.611765, 1)
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 18
+text = "AREA 01"
+horizontal_alignment = 1
+vertical_alignment = 1
+mouse_filter = 2
+
+[node name="PortraitStageCountLabel" type="Label" parent="Screen/CurrentLocationBox"]
+layout_mode = 0
+offset_left = 36
+offset_top = 106
+offset_right = 148
+offset_bottom = 150
+theme_override_colors/font_color = Color(0.917647, 0.898039, 0.839216, 1)
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 14
+text = "6 ROUTES"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+mouse_filter = 2
+
+[node name="LocationPager" type="Control" parent="Screen" unique_id=980168597]
+anchors_preset = 0
+offset_left = 28
+offset_top = 304
+offset_right = 612
+offset_bottom = 362
+
+[node name="PrevLocationButton" type="TextureButton" parent="Screen/LocationPager" unique_id=1754074137]
+layout_mode = 0
+offset_top = -4
+offset_right = 32.56
+offset_bottom = 10.96
+scale = Vector2(1, 1)
+
+[node name="Label" type="Label" parent="Screen/LocationPager/PrevLocationButton" unique_id=1035374137]
+layout_mode = 0
+offset_left = 30.8
+offset_top = 7.92
+offset_right = 108.24
+offset_bottom = 21.12
+theme_override_colors/font_color = Color(0.960784, 0.937255, 0.866667, 1)
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 8
+text = "PREV"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="NextLocationButton" type="TextureButton" parent="Screen/LocationPager" unique_id=1493276776]
+layout_mode = 0
+offset_left = 436
+offset_top = -4
+offset_right = 468.56
+offset_bottom = 10.96
+scale = Vector2(1, 1)
+
+[node name="Label" type="Label" parent="Screen/LocationPager/NextLocationButton" unique_id=398714279]
+layout_mode = 0
+offset_left = 30.8
+offset_top = 7.92
+offset_right = 108.24
+offset_bottom = 21.12
+theme_override_colors/font_color = Color(0.960784, 0.937255, 0.866667, 1)
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 8
+text = "NEXT"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="PageLabel" type="Label" parent="Screen/LocationPager" unique_id=52945356]
+layout_mode = 0
+offset_left = 170
+offset_top = 8
+offset_right = 414
+offset_bottom = 48
+theme_override_colors/font_color = Color(0.92549, 0.901961, 0.827451, 1)
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 16
+text = "6 DUNGEONS"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="DungeonList" type="Control" parent="Screen" unique_id=716217473]
+anchors_preset = 0
+offset_left = 22
+offset_top = 368
+offset_right = 618
+offset_bottom = 820
+
+[node name="Row1" type="TextureButton" parent="Screen/DungeonList" unique_id=25143959]
+layout_mode = 0
+offset_right = 596
+offset_bottom = 68
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="SelectedGlow" type="ColorRect" parent="Screen/DungeonList/Row1"]
+visible = false
+layout_mode = 0
+offset_left = 4
+offset_top = 4
+offset_right = 592
+offset_bottom = 64
+color = Color(1, 0.721569, 0.188235, 0.18)
+mouse_filter = 2
+
+[node name="DungeonNameLabel" type="Label" parent="Screen/DungeonList/Row1" unique_id=908047929]
+layout_mode = 0
+offset_left = 24
+offset_top = 14
+offset_right = 296
+offset_bottom = 54
+theme_override_colors/font_color = Color(0.980392, 0.960784, 0.898039, 1)
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 20
+text = "1. Windy Forest"
+vertical_alignment = 1
+
+[node name="MetaLabel" type="Label" parent="Screen/DungeonList/Row1" unique_id=297280119]
+layout_mode = 0
+offset_left = 300
+offset_top = 38
+offset_right = 404
+offset_bottom = 62
+theme_override_colors/font_color = Color(0.980392, 0.913725, 0.611765, 1)
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 12
+text = "6 STAGES"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="EnergyLabel" type="Label" parent="Screen/DungeonList/Row1"]
+layout_mode = 0
+offset_left = 300
+offset_top = 10
+offset_right = 404
+offset_bottom = 36
+theme_override_colors/font_color = Color(0.560784, 0.866667, 1, 1)
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 14
+text = "EN 1-3"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ProgressLabel" type="Label" parent="Screen/DungeonList/Row1"]
+layout_mode = 0
+offset_left = 412
+offset_top = 10
+offset_right = 572
+offset_bottom = 36
+theme_override_colors/font_color = Color(0.917647, 0.898039, 0.839216, 1)
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 12
+text = "0/6 CLEAR"
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="ActionLabel" type="Label" parent="Screen/DungeonList/Row1"]
+layout_mode = 0
+offset_left = 412
+offset_top = 38
+offset_right = 572
+offset_bottom = 62
+theme_override_colors/font_color = Color(0.980392, 0.913725, 0.611765, 1)
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 12
+text = "NEXT 1-1"
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="ClearBadge" type="TextureRect" parent="Screen/DungeonList/Row1" unique_id=1204801362]
+layout_mode = 0
+offset_left = 476
+offset_top = 8
+offset_right = 576
+offset_bottom = 36
+stretch_mode = 6
+
+[node name="LockIcon" type="TextureRect" parent="Screen/DungeonList/Row1" unique_id=110786397]
+layout_mode = 0
+offset_left = 532
+offset_top = 4
+offset_right = 572
+offset_bottom = 56
+stretch_mode = 6
+
+[node name="Row2" type="TextureButton" parent="Screen/DungeonList" unique_id=1972281679]
+layout_mode = 0
+offset_top = 76
+offset_right = 596
+offset_bottom = 144
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="SelectedGlow" type="ColorRect" parent="Screen/DungeonList/Row2"]
+visible = false
+layout_mode = 0
+offset_left = 4
+offset_top = 4
+offset_right = 592
+offset_bottom = 64
+color = Color(1, 0.721569, 0.188235, 0.18)
+mouse_filter = 2
+
+[node name="DungeonNameLabel" type="Label" parent="Screen/DungeonList/Row2" unique_id=1804430397]
+layout_mode = 0
+offset_left = 24
+offset_top = 14
+offset_right = 296
+offset_bottom = 54
+theme_override_colors/font_color = Color(0.980392, 0.960784, 0.898039, 1)
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 20
+text = "2. Echoing Cave"
+vertical_alignment = 1
+
+[node name="MetaLabel" type="Label" parent="Screen/DungeonList/Row2" unique_id=772808210]
+layout_mode = 0
+offset_left = 300
+offset_top = 38
+offset_right = 404
+offset_bottom = 62
+theme_override_colors/font_color = Color(0.980392, 0.913725, 0.611765, 1)
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 12
+text = "6 STAGES"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="EnergyLabel" type="Label" parent="Screen/DungeonList/Row2"]
+layout_mode = 0
+offset_left = 300
+offset_top = 10
+offset_right = 404
+offset_bottom = 36
+theme_override_colors/font_color = Color(0.560784, 0.866667, 1, 1)
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 14
+text = "EN 1-3"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ProgressLabel" type="Label" parent="Screen/DungeonList/Row2"]
+layout_mode = 0
+offset_left = 412
+offset_top = 10
+offset_right = 572
+offset_bottom = 36
+theme_override_colors/font_color = Color(0.917647, 0.898039, 0.839216, 1)
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 12
+text = "0/6 CLEAR"
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="ActionLabel" type="Label" parent="Screen/DungeonList/Row2"]
+layout_mode = 0
+offset_left = 412
+offset_top = 38
+offset_right = 572
+offset_bottom = 62
+theme_override_colors/font_color = Color(0.980392, 0.913725, 0.611765, 1)
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 12
+text = "NEXT 2-1"
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="ClearBadge" type="TextureRect" parent="Screen/DungeonList/Row2" unique_id=1189524923]
+layout_mode = 0
+offset_left = 476
+offset_top = 8
+offset_right = 576
+offset_bottom = 36
+stretch_mode = 6
+
+[node name="LockIcon" type="TextureRect" parent="Screen/DungeonList/Row2" unique_id=1060715992]
+layout_mode = 0
+offset_left = 532
+offset_top = 4
+offset_right = 572
+offset_bottom = 56
+stretch_mode = 6
+
+[node name="Row3" type="TextureButton" parent="Screen/DungeonList" unique_id=467237880]
+layout_mode = 0
+offset_top = 152
+offset_right = 596
+offset_bottom = 220
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="SelectedGlow" type="ColorRect" parent="Screen/DungeonList/Row3"]
+visible = false
+layout_mode = 0
+offset_left = 4
+offset_top = 4
+offset_right = 592
+offset_bottom = 64
+color = Color(1, 0.721569, 0.188235, 0.18)
+mouse_filter = 2
+
+[node name="DungeonNameLabel" type="Label" parent="Screen/DungeonList/Row3" unique_id=1910343646]
+layout_mode = 0
+offset_left = 24
+offset_top = 14
+offset_right = 296
+offset_bottom = 54
+theme_override_colors/font_color = Color(0.980392, 0.960784, 0.898039, 1)
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 20
+text = "3. Windy Plain"
+vertical_alignment = 1
+
+[node name="MetaLabel" type="Label" parent="Screen/DungeonList/Row3" unique_id=2085500901]
+layout_mode = 0
+offset_left = 300
+offset_top = 38
+offset_right = 404
+offset_bottom = 62
+theme_override_colors/font_color = Color(0.980392, 0.913725, 0.611765, 1)
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 12
+text = "6 STAGES"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="EnergyLabel" type="Label" parent="Screen/DungeonList/Row3"]
+layout_mode = 0
+offset_left = 300
+offset_top = 10
+offset_right = 404
+offset_bottom = 36
+theme_override_colors/font_color = Color(0.560784, 0.866667, 1, 1)
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 14
+text = "EN 1-3"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ProgressLabel" type="Label" parent="Screen/DungeonList/Row3"]
+layout_mode = 0
+offset_left = 412
+offset_top = 10
+offset_right = 572
+offset_bottom = 36
+theme_override_colors/font_color = Color(0.917647, 0.898039, 0.839216, 1)
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 12
+text = "0/6 CLEAR"
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="ActionLabel" type="Label" parent="Screen/DungeonList/Row3"]
+layout_mode = 0
+offset_left = 412
+offset_top = 38
+offset_right = 572
+offset_bottom = 62
+theme_override_colors/font_color = Color(0.980392, 0.913725, 0.611765, 1)
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 12
+text = "NEXT 3-1"
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="ClearBadge" type="TextureRect" parent="Screen/DungeonList/Row3" unique_id=1682990401]
+layout_mode = 0
+offset_left = 476
+offset_top = 8
+offset_right = 576
+offset_bottom = 36
+stretch_mode = 6
+
+[node name="LockIcon" type="TextureRect" parent="Screen/DungeonList/Row3" unique_id=1320802570]
+layout_mode = 0
+offset_left = 532
+offset_top = 4
+offset_right = 572
+offset_bottom = 56
+stretch_mode = 6
+
+[node name="Row4" type="TextureButton" parent="Screen/DungeonList" unique_id=1316056210]
+layout_mode = 0
+offset_top = 228
+offset_right = 596
+offset_bottom = 296
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="SelectedGlow" type="ColorRect" parent="Screen/DungeonList/Row4"]
+visible = false
+layout_mode = 0
+offset_left = 4
+offset_top = 4
+offset_right = 592
+offset_bottom = 64
+color = Color(1, 0.721569, 0.188235, 0.18)
+mouse_filter = 2
+
+[node name="DungeonNameLabel" type="Label" parent="Screen/DungeonList/Row4" unique_id=1661916973]
+layout_mode = 0
+offset_left = 24
+offset_top = 14
+offset_right = 296
+offset_bottom = 54
+theme_override_colors/font_color = Color(0.980392, 0.960784, 0.898039, 1)
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 20
+text = "4. Forest of Silence"
+vertical_alignment = 1
+
+[node name="MetaLabel" type="Label" parent="Screen/DungeonList/Row4" unique_id=1973584718]
+layout_mode = 0
+offset_left = 300
+offset_top = 38
+offset_right = 404
+offset_bottom = 62
+theme_override_colors/font_color = Color(0.980392, 0.913725, 0.611765, 1)
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 12
+text = "6 STAGES"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="EnergyLabel" type="Label" parent="Screen/DungeonList/Row4"]
+layout_mode = 0
+offset_left = 300
+offset_top = 10
+offset_right = 404
+offset_bottom = 36
+theme_override_colors/font_color = Color(0.560784, 0.866667, 1, 1)
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 14
+text = "EN 1-3"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ProgressLabel" type="Label" parent="Screen/DungeonList/Row4"]
+layout_mode = 0
+offset_left = 412
+offset_top = 10
+offset_right = 572
+offset_bottom = 36
+theme_override_colors/font_color = Color(0.917647, 0.898039, 0.839216, 1)
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 12
+text = "0/6 CLEAR"
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="ActionLabel" type="Label" parent="Screen/DungeonList/Row4"]
+layout_mode = 0
+offset_left = 412
+offset_top = 38
+offset_right = 572
+offset_bottom = 62
+theme_override_colors/font_color = Color(0.980392, 0.913725, 0.611765, 1)
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 12
+text = "NEXT 4-1"
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="ClearBadge" type="TextureRect" parent="Screen/DungeonList/Row4" unique_id=714016358]
+layout_mode = 0
+offset_left = 476
+offset_top = 8
+offset_right = 576
+offset_bottom = 36
+stretch_mode = 6
+
+[node name="LockIcon" type="TextureRect" parent="Screen/DungeonList/Row4" unique_id=68162933]
+layout_mode = 0
+offset_left = 532
+offset_top = 4
+offset_right = 572
+offset_bottom = 56
+stretch_mode = 6
+
+[node name="Row5" type="TextureButton" parent="Screen/DungeonList" unique_id=1192832311]
+layout_mode = 0
+offset_top = 304
+offset_right = 596
+offset_bottom = 372
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="SelectedGlow" type="ColorRect" parent="Screen/DungeonList/Row5"]
+visible = false
+layout_mode = 0
+offset_left = 4
+offset_top = 4
+offset_right = 592
+offset_bottom = 64
+color = Color(1, 0.721569, 0.188235, 0.18)
+mouse_filter = 2
+
+[node name="DungeonNameLabel" type="Label" parent="Screen/DungeonList/Row5" unique_id=354289921]
+layout_mode = 0
+offset_left = 24
+offset_top = 14
+offset_right = 296
+offset_bottom = 54
+theme_override_colors/font_color = Color(0.980392, 0.960784, 0.898039, 1)
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 20
+text = "5. Deep in Echoing Cave"
+vertical_alignment = 1
+
+[node name="MetaLabel" type="Label" parent="Screen/DungeonList/Row5" unique_id=1324147455]
+layout_mode = 0
+offset_left = 300
+offset_top = 38
+offset_right = 404
+offset_bottom = 62
+theme_override_colors/font_color = Color(0.980392, 0.913725, 0.611765, 1)
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 12
+text = "6 STAGES"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="EnergyLabel" type="Label" parent="Screen/DungeonList/Row5"]
+layout_mode = 0
+offset_left = 300
+offset_top = 10
+offset_right = 404
+offset_bottom = 36
+theme_override_colors/font_color = Color(0.560784, 0.866667, 1, 1)
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 14
+text = "EN 1-3"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ProgressLabel" type="Label" parent="Screen/DungeonList/Row5"]
+layout_mode = 0
+offset_left = 412
+offset_top = 10
+offset_right = 572
+offset_bottom = 36
+theme_override_colors/font_color = Color(0.917647, 0.898039, 0.839216, 1)
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 12
+text = "0/6 CLEAR"
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="ActionLabel" type="Label" parent="Screen/DungeonList/Row5"]
+layout_mode = 0
+offset_left = 412
+offset_top = 38
+offset_right = 572
+offset_bottom = 62
+theme_override_colors/font_color = Color(0.980392, 0.913725, 0.611765, 1)
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 12
+text = "NEXT 5-1"
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="ClearBadge" type="TextureRect" parent="Screen/DungeonList/Row5" unique_id=1842394020]
+layout_mode = 0
+offset_left = 476
+offset_top = 8
+offset_right = 576
+offset_bottom = 36
+stretch_mode = 6
+
+[node name="LockIcon" type="TextureRect" parent="Screen/DungeonList/Row5" unique_id=1174705842]
+layout_mode = 0
+offset_left = 532
+offset_top = 4
+offset_right = 572
+offset_bottom = 56
+stretch_mode = 6
+
+[node name="Row6" type="TextureButton" parent="Screen/DungeonList" unique_id=1137590370]
+layout_mode = 0
+offset_top = 380
+offset_right = 596
+offset_bottom = 448
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="SelectedGlow" type="ColorRect" parent="Screen/DungeonList/Row6"]
+visible = false
+layout_mode = 0
+offset_left = 4
+offset_top = 4
+offset_right = 592
+offset_bottom = 64
+color = Color(1, 0.721569, 0.188235, 0.18)
+mouse_filter = 2
+
+[node name="DungeonNameLabel" type="Label" parent="Screen/DungeonList/Row6" unique_id=869961243]
+layout_mode = 0
+offset_left = 24
+offset_top = 14
+offset_right = 296
+offset_bottom = 54
+theme_override_colors/font_color = Color(0.980392, 0.960784, 0.898039, 1)
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 20
+text = "6. End of Echoing Cave"
+vertical_alignment = 1
+
+[node name="MetaLabel" type="Label" parent="Screen/DungeonList/Row6" unique_id=1388569665]
+layout_mode = 0
+offset_left = 300
+offset_top = 38
+offset_right = 404
+offset_bottom = 62
+theme_override_colors/font_color = Color(0.980392, 0.913725, 0.611765, 1)
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 12
+text = "6 STAGES"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="EnergyLabel" type="Label" parent="Screen/DungeonList/Row6"]
+layout_mode = 0
+offset_left = 300
+offset_top = 10
+offset_right = 404
+offset_bottom = 36
+theme_override_colors/font_color = Color(0.560784, 0.866667, 1, 1)
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 14
+text = "EN 1-3"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ProgressLabel" type="Label" parent="Screen/DungeonList/Row6"]
+layout_mode = 0
+offset_left = 412
+offset_top = 10
+offset_right = 572
+offset_bottom = 36
+theme_override_colors/font_color = Color(0.917647, 0.898039, 0.839216, 1)
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 12
+text = "0/6 CLEAR"
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="ActionLabel" type="Label" parent="Screen/DungeonList/Row6"]
+layout_mode = 0
+offset_left = 412
+offset_top = 38
+offset_right = 572
+offset_bottom = 62
+theme_override_colors/font_color = Color(0.980392, 0.913725, 0.611765, 1)
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 12
+text = "NEXT 6-1"
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="ClearBadge" type="TextureRect" parent="Screen/DungeonList/Row6" unique_id=1858672801]
+layout_mode = 0
+offset_left = 476
+offset_top = 8
+offset_right = 576
+offset_bottom = 36
+stretch_mode = 6
+
+[node name="LockIcon" type="TextureRect" parent="Screen/DungeonList/Row6" unique_id=1995247054]
+layout_mode = 0
+offset_left = 532
+offset_top = 4
+offset_right = 572
+offset_bottom = 56
+stretch_mode = 6
+
+[node name="FooterPanel" type="ColorRect" parent="Screen"]
+layout_mode = 0
+offset_left = 20
+offset_top = 828
+offset_right = 620
+offset_bottom = 908
+color = Color(0.105882, 0.0705882, 0.0470588, 0.78)
+mouse_filter = 2
+
+[node name="FooterStatusLabel" type="Label" parent="Screen" unique_id=395705720]
+layout_mode = 0
+offset_left = 36
+offset_top = 836
+offset_right = 604
+offset_bottom = 900
+theme_override_colors/font_color = Color(0.980392, 0.913725, 0.611765, 1)
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 16
+text = "Select a dungeon."
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="sound effects" type="Node" parent="." unique_id=409143938]
+
+[node name="MenuBgm" type="AudioStreamPlayer" parent="sound effects" unique_id=2078350534]
+stream = ExtResource("3_bgm")
+volume_db = -6.0
+
+[node name="UiSelect" type="AudioStreamPlayer" parent="sound effects" unique_id=2084944295]
+stream = ExtResource("4_ok")
+volume_db = -4.0
+
+[node name="UiBack" type="AudioStreamPlayer" parent="sound effects" unique_id=1016326755]
+stream = ExtResource("5_back")
+volume_db = -4.0
+
+[node name="GoConfirm" type="AudioStreamPlayer" parent="sound effects" unique_id=1008095170]
+stream = ExtResource("6_go")
+volume_db = -4.0
+
+[node name="LandEnter" type="AudioStreamPlayer" parent="sound effects" unique_id=5293638]
+stream = ExtResource("7_land")
+volume_db = -4.0

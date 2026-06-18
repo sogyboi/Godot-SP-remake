@@ -1,0 +1,239 @@
+{
+  "source_sheet": "source_file:163edb3d-3fc3-449e-8f52-e597af1fdf67.png",
+  "source_size": {
+    "w": 1254,
+    "h": 1254
+  },
+  "columns": [
+    {
+      "id": "left",
+      "x": 7,
+      "w": 611
+    },
+    {
+      "id": "right",
+      "x": 632,
+      "w": 616
+    }
+  ],
+  "rows": [
+    7,
+    187,
+    366,
+    554,
+    732,
+    908,
+    1082
+  ],
+  "banner_height": 165,
+  "banners": [
+    {
+      "index": 1,
+      "id": "gold_discount",
+      "title": "10 Gold Packs, 50 Gems Cheaper",
+      "source": "source_file:163edb3d-3fc3-449e-8f52-e597af1fdf67.png",
+      "column": "left",
+      "crop_rect": {
+        "x": 7,
+        "y": 7,
+        "w": 611,
+        "h": 165
+      },
+      "filename": "og_event_banner_001_gold_discount.png",
+      "godot_path": "res://ref/events/og_event_banners/og_event_banner_001_gold_discount.png",
+      "notes": "English upscaled sheet crop; manifest order matches OG Events list."
+    },
+    {
+      "index": 2,
+      "id": "reward_event",
+      "title": "Reward Event",
+      "source": "source_file:163edb3d-3fc3-449e-8f52-e597af1fdf67.png",
+      "column": "right",
+      "crop_rect": {
+        "x": 632,
+        "y": 7,
+        "w": 616,
+        "h": 165
+      },
+      "filename": "og_event_banner_002_reward_event.png",
+      "godot_path": "res://ref/events/og_event_banners/og_event_banner_002_reward_event.png",
+      "notes": "English upscaled sheet crop; manifest order matches OG Events list."
+    },
+    {
+      "index": 3,
+      "id": "wild_saturn",
+      "title": "Wild Saturn UR",
+      "source": "source_file:163edb3d-3fc3-449e-8f52-e597af1fdf67.png",
+      "column": "left",
+      "crop_rect": {
+        "x": 7,
+        "y": 187,
+        "w": 611,
+        "h": 165
+      },
+      "filename": "og_event_banner_003_wild_saturn.png",
+      "godot_path": "res://ref/events/og_event_banners/og_event_banner_003_wild_saturn.png",
+      "notes": "English upscaled sheet crop; manifest order matches OG Events list."
+    },
+    {
+      "index": 4,
+      "id": "neptune_dream",
+      "title": "Neptune In Dream SR",
+      "source": "source_file:163edb3d-3fc3-449e-8f52-e597af1fdf67.png",
+      "column": "right",
+      "crop_rect": {
+        "x": 632,
+        "y": 187,
+        "w": 616,
+        "h": 165
+      },
+      "filename": "og_event_banner_004_neptune_dream.png",
+      "godot_path": "res://ref/events/og_event_banners/og_event_banner_004_neptune_dream.png",
+      "notes": "English upscaled sheet crop; manifest order matches OG Events list."
+    },
+    {
+      "index": 5,
+      "id": "hell_boss",
+      "title": "Hell Boss",
+      "source": "source_file:163edb3d-3fc3-449e-8f52-e597af1fdf67.png",
+      "column": "left",
+      "crop_rect": {
+        "x": 7,
+        "y": 366,
+        "w": 611,
+        "h": 165
+      },
+      "filename": "og_event_banner_005_hell_boss.png",
+      "godot_path": "res://ref/events/og_event_banners/og_event_banner_005_hell_boss.png",
+      "notes": "English upscaled sheet crop; manifest order matches OG Events list."
+    },
+    {
+      "index": 6,
+      "id": "sr_evolve",
+      "title": "Evolve To SR",
+      "source": "source_file:163edb3d-3fc3-449e-8f52-e597af1fdf67.png",
+      "column": "right",
+      "crop_rect": {
+        "x": 632,
+        "y": 366,
+        "w": 616,
+        "h": 165
+      },
+      "filename": "og_event_banner_006_sr_evolve.png",
+      "godot_path": "res://ref/events/og_event_banners/og_event_banner_006_sr_evolve.png",
+      "notes": "English upscaled sheet crop; manifest order matches OG Events list."
+    },
+    {
+      "index": 7,
+      "id": "facebook_page",
+      "title": "Facebook Page",
+      "source": "source_file:163edb3d-3fc3-449e-8f52-e597af1fdf67.png",
+      "column": "left",
+      "crop_rect": {
+        "x": 7,
+        "y": 554,
+        "w": 611,
+        "h": 165
+      },
+      "filename": "og_event_banner_007_facebook_page.png",
+      "godot_path": "res://ref/events/og_event_banners/og_event_banner_007_facebook_page.png",
+      "notes": "English upscaled sheet crop; manifest order matches OG Events list."
+    },
+    {
+      "index": 8,
+      "id": "invite_event",
+      "title": "Invitation Event",
+      "source": "source_file:163edb3d-3fc3-449e-8f52-e597af1fdf67.png",
+      "column": "right",
+      "crop_rect": {
+        "x": 632,
+        "y": 554,
+        "w": 616,
+        "h": 165
+      },
+      "filename": "og_event_banner_008_invite_event.png",
+      "godot_path": "res://ref/events/og_event_banners/og_event_banner_008_invite_event.png",
+      "notes": "English upscaled sheet crop; manifest order matches OG Events list."
+    },
+    {
+      "index": 9,
+      "id": "event_mission_1",
+      "title": "Event Mission 1",
+      "source": "source_file:163edb3d-3fc3-449e-8f52-e597af1fdf67.png",
+      "column": "left",
+      "crop_rect": {
+        "x": 7,
+        "y": 732,
+        "w": 611,
+        "h": 165
+      },
+      "filename": "og_event_banner_009_event_mission_1.png",
+      "godot_path": "res://ref/events/og_event_banners/og_event_banner_009_event_mission_1.png",
+      "notes": "English upscaled sheet crop; manifest order matches OG Events list."
+    },
+    {
+      "index": 10,
+      "id": "daily_enchant",
+      "title": "Daily Mission Enchant",
+      "source": "source_file:163edb3d-3fc3-449e-8f52-e597af1fdf67.png",
+      "column": "right",
+      "crop_rect": {
+        "x": 632,
+        "y": 732,
+        "w": 616,
+        "h": 165
+      },
+      "filename": "og_event_banner_010_daily_enchant.png",
+      "godot_path": "res://ref/events/og_event_banners/og_event_banner_010_daily_enchant.png",
+      "notes": "English upscaled sheet crop; manifest order matches OG Events list."
+    },
+    {
+      "index": 11,
+      "id": "hellgate_loot",
+      "title": "Hellgate Loot",
+      "source": "source_file:163edb3d-3fc3-449e-8f52-e597af1fdf67.png",
+      "column": "left",
+      "crop_rect": {
+        "x": 7,
+        "y": 908,
+        "w": 611,
+        "h": 165
+      },
+      "filename": "og_event_banner_011_hellgate_loot.png",
+      "godot_path": "res://ref/events/og_event_banners/og_event_banner_011_hellgate_loot.png",
+      "notes": "English upscaled sheet crop; manifest order matches OG Events list."
+    },
+    {
+      "index": 12,
+      "id": "friend_code",
+      "title": "Friend Code",
+      "source": "source_file:163edb3d-3fc3-449e-8f52-e597af1fdf67.png",
+      "column": "right",
+      "crop_rect": {
+        "x": 632,
+        "y": 908,
+        "w": 616,
+        "h": 165
+      },
+      "filename": "og_event_banner_012_friend_code.png",
+      "godot_path": "res://ref/events/og_event_banners/og_event_banner_012_friend_code.png",
+      "notes": "English upscaled sheet crop; manifest order matches OG Events list."
+    },
+    {
+      "index": 13,
+      "id": "daily_event",
+      "title": "Daily Event",
+      "source": "source_file:163edb3d-3fc3-449e-8f52-e597af1fdf67.png",
+      "column": "left",
+      "crop_rect": {
+        "x": 7,
+        "y": 1082,
+        "w": 611,
+        "h": 165
+      },
+      "filename": "og_event_banner_013_daily_event.png",
+      "godot_path": "res://ref/events/og_event_banners/og_event_banner_013_daily_event.png",
+      "notes": "English upscaled sheet crop; manifest order matches OG Events list."
+    }
+  ]
+}

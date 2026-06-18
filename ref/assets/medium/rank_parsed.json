@@ -1,0 +1,163 @@
+{
+    "metadata": {
+        "source_file": "rank.plist",
+        "source_path": "C:\\Users\\kylep\\Documents\\godot-spirit-stone-remake\\ref\\assets\\medium\\rank.plist",
+        "texture_name": "rank.png",
+        "format": 2,
+        "pixel_format": null,
+        "size": "{1024,1024}",
+        "sprite_count": 5
+    },
+    "sprites": [
+        {
+            "sprite_name": "rank_bg_0.png",
+            "source_texture": "rank.png",
+            "texture_name": "rank.png",
+            "x": 843,
+            "y": 2,
+            "w": 590,
+            "h": 174,
+            "rect": {
+                "x": 843,
+                "y": 2,
+                "w": 590,
+                "h": 174
+            },
+            "offset": {
+                "x": -1,
+                "y": 0
+            },
+            "original_size": {
+                "w": 592,
+                "h": 176
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 1,
+                "w": 590,
+                "h": 174
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "rank_img_0.png",
+            "source_texture": "rank.png",
+            "texture_name": "rank.png",
+            "x": 2,
+            "y": 802,
+            "w": 590,
+            "h": 94,
+            "rect": {
+                "x": 2,
+                "y": 802,
+                "w": 590,
+                "h": 94
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 590,
+                "h": 96
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 1,
+                "w": 590,
+                "h": 94
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "shop_sell_box_card.png",
+            "source_texture": "rank.png",
+            "texture_name": "rank.png",
+            "x": 592,
+            "y": 2,
+            "w": 589,
+            "h": 249,
+            "rect": {
+                "x": 592,
+                "y": 2,
+                "w": 589,
+                "h": 249
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 589,
+                "h": 249
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 589,
+                "h": 249
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "shop_sell_box_item.png",
+            "source_texture": "rank.png",
+            "texture_name": "rank.png",
+            "x": 2,
+            "y": 593,
+            "w": 589,
+            "h": 207,
+            "rect": {
+                "x": 2,
+                "y": 593,
+                "w": 589,
+                "h": 207
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 589,
+                "h": 207
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 589,
+                "h": 207
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "summon_special_box.png",
+            "source_texture": "rank.png",
+            "texture_name": "rank.png",
+            "x": 2,
+            "y": 2,
+            "w": 588,
+            "h": 544,
+            "rect": {
+                "x": 2,
+                "y": 2,
+                "w": 588,
+                "h": 544
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 588,
+                "h": 544
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 588,
+                "h": 544
+            },
+            "rotated": false
+        }
+    ]
+}

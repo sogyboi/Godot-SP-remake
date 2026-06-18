@@ -1,0 +1,2083 @@
+{
+    "metadata": {
+        "source_file": "puzzle.plist",
+        "source_path": "C:\\Users\\kylep\\Documents\\godot-spirit-stone-remake\\ref\\assets\\medium\\puzzle.plist",
+        "texture_name": "puzzle.png",
+        "format": 2,
+        "pixel_format": null,
+        "size": "{1024,2048}",
+        "sprite_count": 69
+    },
+    "sprites": [
+        {
+            "sprite_name": "ani_spin_coin_0.png",
+            "source_texture": "puzzle.png",
+            "texture_name": "puzzle.png",
+            "x": 872,
+            "y": 806,
+            "w": 84,
+            "h": 85,
+            "rect": {
+                "x": 872,
+                "y": 806,
+                "w": 84,
+                "h": 85
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 84,
+                "h": 95
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 5,
+                "w": 84,
+                "h": 85
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "ani_spin_coin_1.png",
+            "source_texture": "puzzle.png",
+            "texture_name": "puzzle.png",
+            "x": 2,
+            "y": 1140,
+            "w": 80,
+            "h": 91,
+            "rect": {
+                "x": 2,
+                "y": 1140,
+                "w": 80,
+                "h": 91
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 84,
+                "h": 95
+            },
+            "source_color_rect": {
+                "x": 2,
+                "y": 2,
+                "w": 80,
+                "h": 91
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "ani_spin_coin_2.png",
+            "source_texture": "puzzle.png",
+            "texture_name": "puzzle.png",
+            "x": 952,
+            "y": 1187,
+            "w": 60,
+            "h": 95,
+            "rect": {
+                "x": 952,
+                "y": 1187,
+                "w": 60,
+                "h": 95
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 84,
+                "h": 95
+            },
+            "source_color_rect": {
+                "x": 12,
+                "y": 0,
+                "w": 60,
+                "h": 95
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "ani_spin_coin_3.png",
+            "source_texture": "puzzle.png",
+            "texture_name": "puzzle.png",
+            "x": 962,
+            "y": 218,
+            "w": 26,
+            "h": 93,
+            "rect": {
+                "x": 962,
+                "y": 218,
+                "w": 26,
+                "h": 93
+            },
+            "offset": {
+                "x": 0,
+                "y": 1
+            },
+            "original_size": {
+                "w": 84,
+                "h": 95
+            },
+            "source_color_rect": {
+                "x": 29,
+                "y": 0,
+                "w": 26,
+                "h": 93
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "ani_spin_coin_4.png",
+            "source_texture": "puzzle.png",
+            "texture_name": "puzzle.png",
+            "x": 952,
+            "y": 1090,
+            "w": 60,
+            "h": 95,
+            "rect": {
+                "x": 952,
+                "y": 1090,
+                "w": 60,
+                "h": 95
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 84,
+                "h": 95
+            },
+            "source_color_rect": {
+                "x": 12,
+                "y": 0,
+                "w": 60,
+                "h": 95
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "ani_spin_coin_5.png",
+            "source_texture": "puzzle.png",
+            "texture_name": "puzzle.png",
+            "x": 127,
+            "y": 1268,
+            "w": 80,
+            "h": 91,
+            "rect": {
+                "x": 127,
+                "y": 1268,
+                "w": 80,
+                "h": 91
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 84,
+                "h": 95
+            },
+            "source_color_rect": {
+                "x": 2,
+                "y": 2,
+                "w": 80,
+                "h": 91
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "block_holywater_effect_0.png",
+            "source_texture": "puzzle.png",
+            "texture_name": "puzzle.png",
+            "x": 360,
+            "y": 1273,
+            "w": 79,
+            "h": 80,
+            "rect": {
+                "x": 360,
+                "y": 1273,
+                "w": 79,
+                "h": 80
+            },
+            "offset": {
+                "x": 0,
+                "y": 1
+            },
+            "original_size": {
+                "w": 235,
+                "h": 236
+            },
+            "source_color_rect": {
+                "x": 78,
+                "y": 77,
+                "w": 79,
+                "h": 80
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "block_holywater_effect_1.png",
+            "source_texture": "puzzle.png",
+            "texture_name": "puzzle.png",
+            "x": 227,
+            "y": 1140,
+            "w": 131,
+            "h": 128,
+            "rect": {
+                "x": 227,
+                "y": 1140,
+                "w": 131,
+                "h": 128
+            },
+            "offset": {
+                "x": -2,
+                "y": 0
+            },
+            "original_size": {
+                "w": 235,
+                "h": 236
+            },
+            "source_color_rect": {
+                "x": 50,
+                "y": 54,
+                "w": 131,
+                "h": 128
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "block_holywater_effect_2.png",
+            "source_texture": "puzzle.png",
+            "texture_name": "puzzle.png",
+            "x": 136,
+            "y": 1764,
+            "w": 179,
+            "h": 180,
+            "rect": {
+                "x": 136,
+                "y": 1764,
+                "w": 179,
+                "h": 180
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 235,
+                "h": 236
+            },
+            "source_color_rect": {
+                "x": 28,
+                "y": 28,
+                "w": 179,
+                "h": 180
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "block_holywater_effect_3.png",
+            "source_texture": "puzzle.png",
+            "texture_name": "puzzle.png",
+            "x": 644,
+            "y": 390,
+            "w": 235,
+            "h": 236,
+            "rect": {
+                "x": 644,
+                "y": 390,
+                "w": 235,
+                "h": 236
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 235,
+                "h": 236
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 235,
+                "h": 236
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "block_holywater_effect_4.png",
+            "source_texture": "puzzle.png",
+            "texture_name": "puzzle.png",
+            "x": 390,
+            "y": 1140,
+            "w": 131,
+            "h": 104,
+            "rect": {
+                "x": 390,
+                "y": 1140,
+                "w": 131,
+                "h": 104
+            },
+            "offset": {
+                "x": -3,
+                "y": 1
+            },
+            "original_size": {
+                "w": 235,
+                "h": 236
+            },
+            "source_color_rect": {
+                "x": 49,
+                "y": 65,
+                "w": 131,
+                "h": 104
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "block_holywater_effect_5.png",
+            "source_texture": "puzzle.png",
+            "texture_name": "puzzle.png",
+            "x": 227,
+            "y": 1270,
+            "w": 131,
+            "h": 108,
+            "rect": {
+                "x": 227,
+                "y": 1270,
+                "w": 131,
+                "h": 108
+            },
+            "offset": {
+                "x": -3,
+                "y": 3
+            },
+            "original_size": {
+                "w": 235,
+                "h": 236
+            },
+            "source_color_rect": {
+                "x": 49,
+                "y": 61,
+                "w": 131,
+                "h": 108
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "block_holywater_effect_6.png",
+            "source_texture": "puzzle.png",
+            "texture_name": "puzzle.png",
+            "x": 2,
+            "y": 1380,
+            "w": 131,
+            "h": 90,
+            "rect": {
+                "x": 2,
+                "y": 1380,
+                "w": 131,
+                "h": 90
+            },
+            "offset": {
+                "x": -3,
+                "y": -6
+            },
+            "original_size": {
+                "w": 235,
+                "h": 236
+            },
+            "source_color_rect": {
+                "x": 49,
+                "y": 79,
+                "w": 131,
+                "h": 90
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "board_bg.png",
+            "source_texture": "puzzle.png",
+            "texture_name": "puzzle.png",
+            "x": 2,
+            "y": 2,
+            "w": 640,
+            "h": 547,
+            "rect": {
+                "x": 2,
+                "y": 2,
+                "w": 640,
+                "h": 547
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 640,
+                "h": 547
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 640,
+                "h": 547
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "board_top_box.png",
+            "source_texture": "puzzle.png",
+            "texture_name": "puzzle.png",
+            "x": 2,
+            "y": 1036,
+            "w": 640,
+            "h": 102,
+            "rect": {
+                "x": 2,
+                "y": 1036,
+                "w": 640,
+                "h": 102
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 640,
+                "h": 102
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 640,
+                "h": 102
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "cp_big1.png",
+            "source_texture": "puzzle.png",
+            "texture_name": "puzzle.png",
+            "x": 882,
+            "y": 390,
+            "w": 202,
+            "h": 10,
+            "rect": {
+                "x": 882,
+                "y": 390,
+                "w": 202,
+                "h": 10
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 202,
+                "h": 10
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 202,
+                "h": 10
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "cp_big1_glow.png",
+            "source_texture": "puzzle.png",
+            "texture_name": "puzzle.png",
+            "x": 644,
+            "y": 346,
+            "w": 250,
+            "h": 42,
+            "rect": {
+                "x": 644,
+                "y": 346,
+                "w": 250,
+                "h": 42
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 250,
+                "h": 42
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 250,
+                "h": 42
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "cp_text.png",
+            "source_texture": "puzzle.png",
+            "texture_name": "puzzle.png",
+            "x": 932,
+            "y": 522,
+            "w": 68,
+            "h": 23,
+            "rect": {
+                "x": 932,
+                "y": 522,
+                "w": 68,
+                "h": 23
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 68,
+                "h": 23
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 68,
+                "h": 23
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "fever_crash1.png",
+            "source_texture": "puzzle.png",
+            "texture_name": "puzzle.png",
+            "x": 94,
+            "y": 1378,
+            "w": 120,
+            "h": 124,
+            "rect": {
+                "x": 94,
+                "y": 1378,
+                "w": 120,
+                "h": 124
+            },
+            "offset": {
+                "x": -4,
+                "y": 0
+            },
+            "original_size": {
+                "w": 160,
+                "h": 160
+            },
+            "source_color_rect": {
+                "x": 16,
+                "y": 18,
+                "w": 120,
+                "h": 124
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "fever_crash2.png",
+            "source_texture": "puzzle.png",
+            "texture_name": "puzzle.png",
+            "x": 882,
+            "y": 594,
+            "w": 76,
+            "h": 122,
+            "rect": {
+                "x": 882,
+                "y": 594,
+                "w": 76,
+                "h": 122
+            },
+            "offset": {
+                "x": 22,
+                "y": -4
+            },
+            "original_size": {
+                "w": 160,
+                "h": 160
+            },
+            "source_color_rect": {
+                "x": 64,
+                "y": 23,
+                "w": 76,
+                "h": 122
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "fever_crash3.png",
+            "source_texture": "puzzle.png",
+            "texture_name": "puzzle.png",
+            "x": 201,
+            "y": 1946,
+            "w": 96,
+            "h": 134,
+            "rect": {
+                "x": 201,
+                "y": 1946,
+                "w": 96,
+                "h": 134
+            },
+            "offset": {
+                "x": 22,
+                "y": -1
+            },
+            "original_size": {
+                "w": 160,
+                "h": 160
+            },
+            "source_color_rect": {
+                "x": 54,
+                "y": 14,
+                "w": 96,
+                "h": 134
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "fever_crash4.png",
+            "source_texture": "puzzle.png",
+            "texture_name": "puzzle.png",
+            "x": 499,
+            "y": 1140,
+            "w": 106,
+            "h": 136,
+            "rect": {
+                "x": 499,
+                "y": 1140,
+                "w": 106,
+                "h": 136
+            },
+            "offset": {
+                "x": 18,
+                "y": 0
+            },
+            "original_size": {
+                "w": 160,
+                "h": 160
+            },
+            "source_color_rect": {
+                "x": 45,
+                "y": 12,
+                "w": 106,
+                "h": 136
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "fever_dust1.png",
+            "source_texture": "puzzle.png",
+            "texture_name": "puzzle.png",
+            "x": 992,
+            "y": 54,
+            "w": 32,
+            "h": 28,
+            "rect": {
+                "x": 992,
+                "y": 54,
+                "w": 32,
+                "h": 28
+            },
+            "offset": {
+                "x": 2,
+                "y": 2
+            },
+            "original_size": {
+                "w": 80,
+                "h": 80
+            },
+            "source_color_rect": {
+                "x": 26,
+                "y": 24,
+                "w": 32,
+                "h": 28
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "fever_dust2.png",
+            "source_texture": "puzzle.png",
+            "texture_name": "puzzle.png",
+            "x": 2,
+            "y": 1534,
+            "w": 50,
+            "h": 40,
+            "rect": {
+                "x": 2,
+                "y": 1534,
+                "w": 50,
+                "h": 40
+            },
+            "offset": {
+                "x": 2,
+                "y": 3
+            },
+            "original_size": {
+                "w": 80,
+                "h": 80
+            },
+            "source_color_rect": {
+                "x": 17,
+                "y": 17,
+                "w": 50,
+                "h": 40
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "fever_dust3.png",
+            "source_texture": "puzzle.png",
+            "texture_name": "puzzle.png",
+            "x": 952,
+            "y": 1012,
+            "w": 76,
+            "h": 70,
+            "rect": {
+                "x": 952,
+                "y": 1012,
+                "w": 76,
+                "h": 70
+            },
+            "offset": {
+                "x": 0,
+                "y": 5
+            },
+            "original_size": {
+                "w": 80,
+                "h": 80
+            },
+            "source_color_rect": {
+                "x": 2,
+                "y": 0,
+                "w": 76,
+                "h": 70
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "fever_dust4.png",
+            "source_texture": "puzzle.png",
+            "texture_name": "puzzle.png",
+            "x": 2,
+            "y": 1970,
+            "w": 80,
+            "h": 76,
+            "rect": {
+                "x": 2,
+                "y": 1970,
+                "w": 80,
+                "h": 76
+            },
+            "offset": {
+                "x": 0,
+                "y": 1
+            },
+            "original_size": {
+                "w": 80,
+                "h": 80
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 1,
+                "w": 80,
+                "h": 76
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "flag01.png",
+            "source_texture": "puzzle.png",
+            "texture_name": "puzzle.png",
+            "x": 256,
+            "y": 1576,
+            "w": 176,
+            "h": 132,
+            "rect": {
+                "x": 256,
+                "y": 1576,
+                "w": 176,
+                "h": 132
+            },
+            "offset": {
+                "x": 12,
+                "y": 34
+            },
+            "original_size": {
+                "w": 200,
+                "h": 200
+            },
+            "source_color_rect": {
+                "x": 24,
+                "y": 0,
+                "w": 176,
+                "h": 132
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "flag02.png",
+            "source_texture": "puzzle.png",
+            "texture_name": "puzzle.png",
+            "x": 644,
+            "y": 1011,
+            "w": 198,
+            "h": 130,
+            "rect": {
+                "x": 644,
+                "y": 1011,
+                "w": 198,
+                "h": 130
+            },
+            "offset": {
+                "x": -1,
+                "y": 34
+            },
+            "original_size": {
+                "w": 200,
+                "h": 200
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 1,
+                "w": 198,
+                "h": 130
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "flag03.png",
+            "source_texture": "puzzle.png",
+            "texture_name": "puzzle.png",
+            "x": 2,
+            "y": 1776,
+            "w": 192,
+            "h": 132,
+            "rect": {
+                "x": 2,
+                "y": 1776,
+                "w": 192,
+                "h": 132
+            },
+            "offset": {
+                "x": 3,
+                "y": 34
+            },
+            "original_size": {
+                "w": 200,
+                "h": 200
+            },
+            "source_color_rect": {
+                "x": 7,
+                "y": 0,
+                "w": 192,
+                "h": 132
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "flag04.png",
+            "source_texture": "puzzle.png",
+            "texture_name": "puzzle.png",
+            "x": 337,
+            "y": 1926,
+            "w": 160,
+            "h": 120,
+            "rect": {
+                "x": 337,
+                "y": 1926,
+                "w": 160,
+                "h": 120
+            },
+            "offset": {
+                "x": 20,
+                "y": 29
+            },
+            "original_size": {
+                "w": 200,
+                "h": 200
+            },
+            "source_color_rect": {
+                "x": 40,
+                "y": 11,
+                "w": 160,
+                "h": 120
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "flag05.png",
+            "source_texture": "puzzle.png",
+            "texture_name": "puzzle.png",
+            "x": 130,
+            "y": 1576,
+            "w": 186,
+            "h": 124,
+            "rect": {
+                "x": 130,
+                "y": 1576,
+                "w": 186,
+                "h": 124
+            },
+            "offset": {
+                "x": 7,
+                "y": 32
+            },
+            "original_size": {
+                "w": 200,
+                "h": 200
+            },
+            "source_color_rect": {
+                "x": 14,
+                "y": 6,
+                "w": 186,
+                "h": 124
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "flag06.png",
+            "source_texture": "puzzle.png",
+            "texture_name": "puzzle.png",
+            "x": 2,
+            "y": 1576,
+            "w": 198,
+            "h": 126,
+            "rect": {
+                "x": 2,
+                "y": 1576,
+                "w": 198,
+                "h": 126
+            },
+            "offset": {
+                "x": -1,
+                "y": 33
+            },
+            "original_size": {
+                "w": 200,
+                "h": 200
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 4,
+                "w": 198,
+                "h": 126
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "friend_pop_1.png",
+            "source_texture": "puzzle.png",
+            "texture_name": "puzzle.png",
+            "x": 2,
+            "y": 551,
+            "w": 640,
+            "h": 483,
+            "rect": {
+                "x": 2,
+                "y": 551,
+                "w": 640,
+                "h": 483
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 640,
+                "h": 483
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 640,
+                "h": 483
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "friend_pop_2.png",
+            "source_texture": "puzzle.png",
+            "texture_name": "puzzle.png",
+            "x": 868,
+            "y": 892,
+            "w": 640,
+            "h": 82,
+            "rect": {
+                "x": 868,
+                "y": 892,
+                "w": 640,
+                "h": 82
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 640,
+                "h": 82
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 640,
+                "h": 82
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "fx_arrow.png",
+            "source_texture": "puzzle.png",
+            "texture_name": "puzzle.png",
+            "x": 54,
+            "y": 1534,
+            "w": 35,
+            "h": 123,
+            "rect": {
+                "x": 54,
+                "y": 1534,
+                "w": 35,
+                "h": 123
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 35,
+                "h": 123
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 35,
+                "h": 123
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "fx_bomb.png",
+            "source_texture": "puzzle.png",
+            "texture_name": "puzzle.png",
+            "x": 644,
+            "y": 627,
+            "w": 222,
+            "h": 226,
+            "rect": {
+                "x": 644,
+                "y": 627,
+                "w": 222,
+                "h": 226
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 230,
+                "h": 230
+            },
+            "source_color_rect": {
+                "x": 4,
+                "y": 2,
+                "w": 222,
+                "h": 226
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "fx_bomb_power.png",
+            "source_texture": "puzzle.png",
+            "texture_name": "puzzle.png",
+            "x": 962,
+            "y": 313,
+            "w": 60,
+            "h": 547,
+            "rect": {
+                "x": 962,
+                "y": 313,
+                "w": 60,
+                "h": 547
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 60,
+                "h": 547
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 60,
+                "h": 547
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "fx_heal.png",
+            "source_texture": "puzzle.png",
+            "texture_name": "puzzle.png",
+            "x": 128,
+            "y": 1970,
+            "w": 71,
+            "h": 71,
+            "rect": {
+                "x": 128,
+                "y": 1970,
+                "w": 71,
+                "h": 71
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 71,
+                "h": 71
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 71,
+                "h": 71
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "fx_sword.png",
+            "source_texture": "puzzle.png",
+            "texture_name": "puzzle.png",
+            "x": 992,
+            "y": 197,
+            "w": 101,
+            "h": 27,
+            "rect": {
+                "x": 992,
+                "y": 197,
+                "w": 101,
+                "h": 27
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 101,
+                "h": 27
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 101,
+                "h": 27
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "fx_sword_end.png",
+            "source_texture": "puzzle.png",
+            "texture_name": "puzzle.png",
+            "x": 992,
+            "y": 88,
+            "w": 107,
+            "h": 27,
+            "rect": {
+                "x": 992,
+                "y": 88,
+                "w": 107,
+                "h": 27
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 107,
+                "h": 27
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 107,
+                "h": 27
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "hellboss_rank_block.png",
+            "source_texture": "puzzle.png",
+            "texture_name": "puzzle.png",
+            "x": 644,
+            "y": 282,
+            "w": 316,
+            "h": 62,
+            "rect": {
+                "x": 644,
+                "y": 282,
+                "w": 316,
+                "h": 62
+            },
+            "offset": {
+                "x": 2,
+                "y": 0
+            },
+            "original_size": {
+                "w": 320,
+                "h": 62
+            },
+            "source_color_rect": {
+                "x": 4,
+                "y": 0,
+                "w": 316,
+                "h": 62
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "hellboss_rank_damage.png",
+            "source_texture": "puzzle.png",
+            "texture_name": "puzzle.png",
+            "x": 644,
+            "y": 218,
+            "w": 316,
+            "h": 62,
+            "rect": {
+                "x": 644,
+                "y": 218,
+                "w": 316,
+                "h": 62
+            },
+            "offset": {
+                "x": 2,
+                "y": 0
+            },
+            "original_size": {
+                "w": 320,
+                "h": 62
+            },
+            "source_color_rect": {
+                "x": 4,
+                "y": 0,
+                "w": 316,
+                "h": 62
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "icon_ticket_in_puzzle.png",
+            "source_texture": "puzzle.png",
+            "texture_name": "puzzle.png",
+            "x": 872,
+            "y": 718,
+            "w": 87,
+            "h": 86,
+            "rect": {
+                "x": 872,
+                "y": 718,
+                "w": 87,
+                "h": 86
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 87,
+                "h": 86
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 87,
+                "h": 86
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "puzzle_line_0.png",
+            "source_texture": "puzzle.png",
+            "texture_name": "puzzle.png",
+            "x": 894,
+            "y": 522,
+            "w": 36,
+            "h": 68,
+            "rect": {
+                "x": 894,
+                "y": 522,
+                "w": 36,
+                "h": 68
+            },
+            "offset": {
+                "x": 0,
+                "y": 17
+            },
+            "original_size": {
+                "w": 120,
+                "h": 120
+            },
+            "source_color_rect": {
+                "x": 42,
+                "y": 9,
+                "w": 36,
+                "h": 68
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "puzzle_line_1.png",
+            "source_texture": "puzzle.png",
+            "texture_name": "puzzle.png",
+            "x": 896,
+            "y": 346,
+            "w": 60,
+            "h": 64,
+            "rect": {
+                "x": 896,
+                "y": 346,
+                "w": 60,
+                "h": 64
+            },
+            "offset": {
+                "x": 19,
+                "y": 19
+            },
+            "original_size": {
+                "w": 120,
+                "h": 120
+            },
+            "source_color_rect": {
+                "x": 49,
+                "y": 9,
+                "w": 60,
+                "h": 64
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "puzzle_line_2.png",
+            "source_texture": "puzzle.png",
+            "texture_name": "puzzle.png",
+            "x": 894,
+            "y": 434,
+            "w": 62,
+            "h": 86,
+            "rect": {
+                "x": 894,
+                "y": 434,
+                "w": 62,
+                "h": 86
+            },
+            "offset": {
+                "x": 20,
+                "y": 8
+            },
+            "original_size": {
+                "w": 120,
+                "h": 120
+            },
+            "source_color_rect": {
+                "x": 49,
+                "y": 9,
+                "w": 62,
+                "h": 86
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "puzzle_line_3.png",
+            "source_texture": "puzzle.png",
+            "texture_name": "puzzle.png",
+            "x": 844,
+            "y": 1055,
+            "w": 20,
+            "h": 102,
+            "rect": {
+                "x": 844,
+                "y": 1055,
+                "w": 20,
+                "h": 102
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 120,
+                "h": 120
+            },
+            "source_color_rect": {
+                "x": 50,
+                "y": 9,
+                "w": 20,
+                "h": 102
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "sleep00.png",
+            "source_texture": "puzzle.png",
+            "texture_name": "puzzle.png",
+            "x": 959,
+            "y": 862,
+            "w": 62,
+            "h": 24,
+            "rect": {
+                "x": 959,
+                "y": 862,
+                "w": 62,
+                "h": 24
+            },
+            "offset": {
+                "x": -1,
+                "y": 35
+            },
+            "original_size": {
+                "w": 80,
+                "h": 140
+            },
+            "source_color_rect": {
+                "x": 8,
+                "y": 23,
+                "w": 62,
+                "h": 24
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "sleep01.png",
+            "source_texture": "puzzle.png",
+            "texture_name": "puzzle.png",
+            "x": 894,
+            "y": 408,
+            "w": 66,
+            "h": 24,
+            "rect": {
+                "x": 894,
+                "y": 408,
+                "w": 66,
+                "h": 24
+            },
+            "offset": {
+                "x": -1,
+                "y": 37
+            },
+            "original_size": {
+                "w": 80,
+                "h": 140
+            },
+            "source_color_rect": {
+                "x": 6,
+                "y": 21,
+                "w": 66,
+                "h": 24
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "sleep02.png",
+            "source_texture": "puzzle.png",
+            "texture_name": "puzzle.png",
+            "x": 844,
+            "y": 1011,
+            "w": 42,
+            "h": 22,
+            "rect": {
+                "x": 844,
+                "y": 1011,
+                "w": 42,
+                "h": 22
+            },
+            "offset": {
+                "x": -15,
+                "y": 43
+            },
+            "original_size": {
+                "w": 80,
+                "h": 140
+            },
+            "source_color_rect": {
+                "x": 4,
+                "y": 16,
+                "w": 42,
+                "h": 22
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "sleep03.png",
+            "source_texture": "puzzle.png",
+            "texture_name": "puzzle.png",
+            "x": 952,
+            "y": 1532,
+            "w": 50,
+            "h": 42,
+            "rect": {
+                "x": 952,
+                "y": 1532,
+                "w": 50,
+                "h": 42
+            },
+            "offset": {
+                "x": -11,
+                "y": 37
+            },
+            "original_size": {
+                "w": 80,
+                "h": 140
+            },
+            "source_color_rect": {
+                "x": 4,
+                "y": 12,
+                "w": 50,
+                "h": 42
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "sleep04.png",
+            "source_texture": "puzzle.png",
+            "texture_name": "puzzle.png",
+            "x": 952,
+            "y": 1434,
+            "w": 52,
+            "h": 46,
+            "rect": {
+                "x": 952,
+                "y": 1434,
+                "w": 52,
+                "h": 46
+            },
+            "offset": {
+                "x": -8,
+                "y": 40
+            },
+            "original_size": {
+                "w": 80,
+                "h": 140
+            },
+            "source_color_rect": {
+                "x": 6,
+                "y": 7,
+                "w": 52,
+                "h": 46
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "sleep05.png",
+            "source_texture": "puzzle.png",
+            "texture_name": "puzzle.png",
+            "x": 179,
+            "y": 1534,
+            "w": 26,
+            "h": 46,
+            "rect": {
+                "x": 179,
+                "y": 1534,
+                "w": 26,
+                "h": 46
+            },
+            "offset": {
+                "x": 5,
+                "y": 42
+            },
+            "original_size": {
+                "w": 80,
+                "h": 140
+            },
+            "source_color_rect": {
+                "x": 32,
+                "y": 5,
+                "w": 26,
+                "h": 46
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "sleep06.png",
+            "source_texture": "puzzle.png",
+            "texture_name": "puzzle.png",
+            "x": 952,
+            "y": 1482,
+            "w": 48,
+            "h": 50,
+            "rect": {
+                "x": 952,
+                "y": 1482,
+                "w": 48,
+                "h": 50
+            },
+            "offset": {
+                "x": -2,
+                "y": 45
+            },
+            "original_size": {
+                "w": 80,
+                "h": 140
+            },
+            "source_color_rect": {
+                "x": 14,
+                "y": 0,
+                "w": 48,
+                "h": 50
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "sleep07.png",
+            "source_texture": "puzzle.png",
+            "texture_name": "puzzle.png",
+            "x": 952,
+            "y": 1410,
+            "w": 54,
+            "h": 22,
+            "rect": {
+                "x": 952,
+                "y": 1410,
+                "w": 54,
+                "h": 22
+            },
+            "offset": {
+                "x": -1,
+                "y": 33
+            },
+            "original_size": {
+                "w": 80,
+                "h": 140
+            },
+            "source_color_rect": {
+                "x": 12,
+                "y": 26,
+                "w": 54,
+                "h": 22
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "timerbomb.png",
+            "source_texture": "puzzle.png",
+            "texture_name": "puzzle.png",
+            "x": 84,
+            "y": 1970,
+            "w": 74,
+            "h": 42,
+            "rect": {
+                "x": 84,
+                "y": 1970,
+                "w": 74,
+                "h": 42
+            },
+            "offset": {
+                "x": 1,
+                "y": 2
+            },
+            "original_size": {
+                "w": 360,
+                "h": 300
+            },
+            "source_color_rect": {
+                "x": 144,
+                "y": 127,
+                "w": 74,
+                "h": 42
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "timerbomb00.png",
+            "source_texture": "puzzle.png",
+            "texture_name": "puzzle.png",
+            "x": 959,
+            "y": 888,
+            "w": 122,
+            "h": 60,
+            "rect": {
+                "x": 959,
+                "y": 888,
+                "w": 122,
+                "h": 60
+            },
+            "offset": {
+                "x": 3,
+                "y": -1
+            },
+            "original_size": {
+                "w": 360,
+                "h": 300
+            },
+            "source_color_rect": {
+                "x": 122,
+                "y": 121,
+                "w": 122,
+                "h": 60
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "timerbomb01.png",
+            "source_texture": "puzzle.png",
+            "texture_name": "puzzle.png",
+            "x": 952,
+            "y": 1284,
+            "w": 124,
+            "h": 58,
+            "rect": {
+                "x": 952,
+                "y": 1284,
+                "w": 124,
+                "h": 58
+            },
+            "offset": {
+                "x": 2,
+                "y": -1
+            },
+            "original_size": {
+                "w": 360,
+                "h": 300
+            },
+            "source_color_rect": {
+                "x": 120,
+                "y": 122,
+                "w": 124,
+                "h": 58
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "timerbomb02.png",
+            "source_texture": "puzzle.png",
+            "texture_name": "puzzle.png",
+            "x": 992,
+            "y": 28,
+            "w": 24,
+            "h": 30,
+            "rect": {
+                "x": 992,
+                "y": 28,
+                "w": 24,
+                "h": 30
+            },
+            "offset": {
+                "x": -3,
+                "y": 4
+            },
+            "original_size": {
+                "w": 360,
+                "h": 300
+            },
+            "source_color_rect": {
+                "x": 165,
+                "y": 131,
+                "w": 24,
+                "h": 30
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "timerbomb03.png",
+            "source_texture": "puzzle.png",
+            "texture_name": "puzzle.png",
+            "x": 992,
+            "y": 2,
+            "w": 24,
+            "h": 30,
+            "rect": {
+                "x": 992,
+                "y": 2,
+                "w": 24,
+                "h": 30
+            },
+            "offset": {
+                "x": -3,
+                "y": 4
+            },
+            "original_size": {
+                "w": 360,
+                "h": 300
+            },
+            "source_color_rect": {
+                "x": 165,
+                "y": 131,
+                "w": 24,
+                "h": 30
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "timerbomb_blow00.png",
+            "source_texture": "puzzle.png",
+            "texture_name": "puzzle.png",
+            "x": 94,
+            "y": 1140,
+            "w": 128,
+            "h": 126,
+            "rect": {
+                "x": 94,
+                "y": 1140,
+                "w": 128,
+                "h": 126
+            },
+            "offset": {
+                "x": -4,
+                "y": 21
+            },
+            "original_size": {
+                "w": 360,
+                "h": 300
+            },
+            "source_color_rect": {
+                "x": 112,
+                "y": 66,
+                "w": 128,
+                "h": 126
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "timerbomb_blow01.png",
+            "source_texture": "puzzle.png",
+            "texture_name": "puzzle.png",
+            "x": 317,
+            "y": 1754,
+            "w": 170,
+            "h": 142,
+            "rect": {
+                "x": 317,
+                "y": 1754,
+                "w": 170,
+                "h": 142
+            },
+            "offset": {
+                "x": 0,
+                "y": 26
+            },
+            "original_size": {
+                "w": 360,
+                "h": 300
+            },
+            "source_color_rect": {
+                "x": 95,
+                "y": 53,
+                "w": 170,
+                "h": 142
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "timerbomb_blow02.png",
+            "source_texture": "puzzle.png",
+            "texture_name": "puzzle.png",
+            "x": 644,
+            "y": 851,
+            "w": 222,
+            "h": 158,
+            "rect": {
+                "x": 644,
+                "y": 851,
+                "w": 222,
+                "h": 158
+            },
+            "offset": {
+                "x": 0,
+                "y": 24
+            },
+            "original_size": {
+                "w": 360,
+                "h": 300
+            },
+            "source_color_rect": {
+                "x": 69,
+                "y": 47,
+                "w": 222,
+                "h": 158
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "timerbomb_blow03.png",
+            "source_texture": "puzzle.png",
+            "texture_name": "puzzle.png",
+            "x": 644,
+            "y": 2,
+            "w": 346,
+            "h": 214,
+            "rect": {
+                "x": 644,
+                "y": 2,
+                "w": 346,
+                "h": 214
+            },
+            "offset": {
+                "x": 0,
+                "y": 43
+            },
+            "original_size": {
+                "w": 360,
+                "h": 300
+            },
+            "source_color_rect": {
+                "x": 7,
+                "y": 0,
+                "w": 346,
+                "h": 214
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "treasurebox.png",
+            "source_texture": "puzzle.png",
+            "texture_name": "puzzle.png",
+            "x": 2,
+            "y": 1268,
+            "w": 123,
+            "h": 108,
+            "rect": {
+                "x": 2,
+                "y": 1268,
+                "w": 123,
+                "h": 108
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 123,
+                "h": 108
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 123,
+                "h": 108
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "treasurebox_gold.png",
+            "source_texture": "puzzle.png",
+            "texture_name": "puzzle.png",
+            "x": 390,
+            "y": 1576,
+            "w": 121,
+            "h": 104,
+            "rect": {
+                "x": 390,
+                "y": 1576,
+                "w": 121,
+                "h": 104
+            },
+            "offset": {
+                "x": 0,
+                "y": 2
+            },
+            "original_size": {
+                "w": 123,
+                "h": 108
+            },
+            "source_color_rect": {
+                "x": 1,
+                "y": 0,
+                "w": 121,
+                "h": 104
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "treasurebox_platinum.png",
+            "source_texture": "puzzle.png",
+            "texture_name": "puzzle.png",
+            "x": 326,
+            "y": 1380,
+            "w": 121,
+            "h": 102,
+            "rect": {
+                "x": 326,
+                "y": 1380,
+                "w": 121,
+                "h": 102
+            },
+            "offset": {
+                "x": 0,
+                "y": 2
+            },
+            "original_size": {
+                "w": 123,
+                "h": 108
+            },
+            "source_color_rect": {
+                "x": 1,
+                "y": 1,
+                "w": 121,
+                "h": 102
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "treasurebox_silver.png",
+            "source_texture": "puzzle.png",
+            "texture_name": "puzzle.png",
+            "x": 220,
+            "y": 1380,
+            "w": 121,
+            "h": 104,
+            "rect": {
+                "x": 220,
+                "y": 1380,
+                "w": 121,
+                "h": 104
+            },
+            "offset": {
+                "x": 0,
+                "y": 2
+            },
+            "original_size": {
+                "w": 123,
+                "h": 108
+            },
+            "source_color_rect": {
+                "x": 1,
+                "y": 0,
+                "w": 121,
+                "h": 104
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "wake.png",
+            "source_texture": "puzzle.png",
+            "texture_name": "puzzle.png",
+            "x": 1006,
+            "y": 1434,
+            "w": 16,
+            "h": 46,
+            "rect": {
+                "x": 1006,
+                "y": 1434,
+                "w": 16,
+                "h": 46
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 16,
+                "h": 48
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 1,
+                "w": 16,
+                "h": 46
+            },
+            "rotated": false
+        }
+    ]
+}

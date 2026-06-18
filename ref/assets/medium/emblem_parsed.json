@@ -1,0 +1,1243 @@
+{
+    "metadata": {
+        "source_file": "emblem.plist",
+        "source_path": "C:\\Users\\kylep\\Documents\\godot-spirit-stone-remake\\ref\\assets\\medium\\emblem.plist",
+        "texture_name": "emblem.png",
+        "format": 2,
+        "pixel_format": null,
+        "size": "{1024,1024}",
+        "sprite_count": 41
+    },
+    "sprites": [
+        {
+            "sprite_name": "coin_card.png",
+            "source_texture": "emblem.png",
+            "texture_name": "emblem.png",
+            "x": 593,
+            "y": 98,
+            "w": 92,
+            "h": 122,
+            "rect": {
+                "x": 593,
+                "y": 98,
+                "w": 92,
+                "h": 122
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 94,
+                "h": 124
+            },
+            "source_color_rect": {
+                "x": 1,
+                "y": 1,
+                "w": 92,
+                "h": 122
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "emblem_deco_0.png",
+            "source_texture": "emblem.png",
+            "texture_name": "emblem.png",
+            "x": 469,
+            "y": 385,
+            "w": 92,
+            "h": 89,
+            "rect": {
+                "x": 469,
+                "y": 385,
+                "w": 92,
+                "h": 89
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 92,
+                "h": 89
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 92,
+                "h": 89
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "emblem_deco_1.png",
+            "source_texture": "emblem.png",
+            "texture_name": "emblem.png",
+            "x": 375,
+            "y": 385,
+            "w": 92,
+            "h": 89,
+            "rect": {
+                "x": 375,
+                "y": 385,
+                "w": 92,
+                "h": 89
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 92,
+                "h": 89
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 92,
+                "h": 89
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "emblem_deco_2.png",
+            "source_texture": "emblem.png",
+            "texture_name": "emblem.png",
+            "x": 281,
+            "y": 385,
+            "w": 92,
+            "h": 89,
+            "rect": {
+                "x": 281,
+                "y": 385,
+                "w": 92,
+                "h": 89
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 92,
+                "h": 89
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 92,
+                "h": 89
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "emblem_deco_3.png",
+            "source_texture": "emblem.png",
+            "texture_name": "emblem.png",
+            "x": 187,
+            "y": 385,
+            "w": 92,
+            "h": 89,
+            "rect": {
+                "x": 187,
+                "y": 385,
+                "w": 92,
+                "h": 89
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 92,
+                "h": 89
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 92,
+                "h": 89
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "emblem_deco_4.png",
+            "source_texture": "emblem.png",
+            "texture_name": "emblem.png",
+            "x": 93,
+            "y": 385,
+            "w": 92,
+            "h": 89,
+            "rect": {
+                "x": 93,
+                "y": 385,
+                "w": 92,
+                "h": 89
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 92,
+                "h": 89
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 92,
+                "h": 89
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "emblem_deco_5.png",
+            "source_texture": "emblem.png",
+            "texture_name": "emblem.png",
+            "x": 469,
+            "y": 294,
+            "w": 92,
+            "h": 89,
+            "rect": {
+                "x": 469,
+                "y": 294,
+                "w": 92,
+                "h": 89
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 92,
+                "h": 89
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 92,
+                "h": 89
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "emblem_deco_none.png",
+            "source_texture": "emblem.png",
+            "texture_name": "emblem.png",
+            "x": 375,
+            "y": 294,
+            "w": 92,
+            "h": 89,
+            "rect": {
+                "x": 375,
+                "y": 294,
+                "w": 92,
+                "h": 89
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 92,
+                "h": 89
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 92,
+                "h": 89
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "emblem_down_select.png",
+            "source_texture": "emblem.png",
+            "texture_name": "emblem.png",
+            "x": 281,
+            "y": 294,
+            "w": 92,
+            "h": 89,
+            "rect": {
+                "x": 281,
+                "y": 294,
+                "w": 92,
+                "h": 89
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 92,
+                "h": 89
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 92,
+                "h": 89
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "emblem_lock_0.png",
+            "source_texture": "emblem.png",
+            "texture_name": "emblem.png",
+            "x": 187,
+            "y": 294,
+            "w": 92,
+            "h": 89,
+            "rect": {
+                "x": 187,
+                "y": 294,
+                "w": 92,
+                "h": 89
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 92,
+                "h": 89
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 92,
+                "h": 89
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "emblem_lock_1.png",
+            "source_texture": "emblem.png",
+            "texture_name": "emblem.png",
+            "x": 93,
+            "y": 294,
+            "w": 92,
+            "h": 89,
+            "rect": {
+                "x": 93,
+                "y": 294,
+                "w": 92,
+                "h": 89
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 92,
+                "h": 89
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 92,
+                "h": 89
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "emblem_lock_2.png",
+            "source_texture": "emblem.png",
+            "texture_name": "emblem.png",
+            "x": 2,
+            "y": 890,
+            "w": 92,
+            "h": 89,
+            "rect": {
+                "x": 2,
+                "y": 890,
+                "w": 92,
+                "h": 89
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 92,
+                "h": 89
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 92,
+                "h": 89
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "emblem_lock_3.png",
+            "source_texture": "emblem.png",
+            "texture_name": "emblem.png",
+            "x": 2,
+            "y": 796,
+            "w": 92,
+            "h": 89,
+            "rect": {
+                "x": 2,
+                "y": 796,
+                "w": 92,
+                "h": 89
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 92,
+                "h": 89
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 92,
+                "h": 89
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "emblem_lock_4.png",
+            "source_texture": "emblem.png",
+            "texture_name": "emblem.png",
+            "x": 2,
+            "y": 702,
+            "w": 92,
+            "h": 89,
+            "rect": {
+                "x": 2,
+                "y": 702,
+                "w": 92,
+                "h": 89
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 92,
+                "h": 89
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 92,
+                "h": 89
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "emblem_lock_5.png",
+            "source_texture": "emblem.png",
+            "texture_name": "emblem.png",
+            "x": 2,
+            "y": 608,
+            "w": 92,
+            "h": 89,
+            "rect": {
+                "x": 2,
+                "y": 608,
+                "w": 92,
+                "h": 89
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 92,
+                "h": 89
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 92,
+                "h": 89
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "emblem_select.png",
+            "source_texture": "emblem.png",
+            "texture_name": "emblem.png",
+            "x": 593,
+            "y": 292,
+            "w": 96,
+            "h": 93,
+            "rect": {
+                "x": 593,
+                "y": 292,
+                "w": 96,
+                "h": 93
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 96,
+                "h": 93
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 96,
+                "h": 93
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "emblem_value_box.png",
+            "source_texture": "emblem.png",
+            "texture_name": "emblem.png",
+            "x": 967,
+            "y": 2,
+            "w": 89,
+            "h": 27,
+            "rect": {
+                "x": 967,
+                "y": 2,
+                "w": 89,
+                "h": 27
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 91,
+                "h": 27
+            },
+            "source_color_rect": {
+                "x": 1,
+                "y": 0,
+                "w": 89,
+                "h": 27
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "equip_card.png",
+            "source_texture": "emblem.png",
+            "texture_name": "emblem.png",
+            "x": 719,
+            "y": 96,
+            "w": 92,
+            "h": 122,
+            "rect": {
+                "x": 719,
+                "y": 96,
+                "w": 92,
+                "h": 122
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 94,
+                "h": 124
+            },
+            "source_color_rect": {
+                "x": 1,
+                "y": 1,
+                "w": 92,
+                "h": 122
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "gen_card.png",
+            "source_texture": "emblem.png",
+            "texture_name": "emblem.png",
+            "x": 593,
+            "y": 2,
+            "w": 94,
+            "h": 124,
+            "rect": {
+                "x": 593,
+                "y": 2,
+                "w": 94,
+                "h": 124
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 94,
+                "h": 124
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 94,
+                "h": 124
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "normal_emblem_0.png",
+            "source_texture": "emblem.png",
+            "texture_name": "emblem.png",
+            "x": 703,
+            "y": 390,
+            "w": 66,
+            "h": 68,
+            "rect": {
+                "x": 703,
+                "y": 390,
+                "w": 66,
+                "h": 68
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 66,
+                "h": 68
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 66,
+                "h": 68
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "normal_emblem_1.png",
+            "source_texture": "emblem.png",
+            "texture_name": "emblem.png",
+            "x": 563,
+            "y": 455,
+            "w": 66,
+            "h": 68,
+            "rect": {
+                "x": 563,
+                "y": 455,
+                "w": 66,
+                "h": 68
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 66,
+                "h": 68
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 66,
+                "h": 68
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "normal_emblem_2.png",
+            "source_texture": "emblem.png",
+            "texture_name": "emblem.png",
+            "x": 633,
+            "y": 390,
+            "w": 66,
+            "h": 68,
+            "rect": {
+                "x": 633,
+                "y": 390,
+                "w": 66,
+                "h": 68
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 66,
+                "h": 68
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 66,
+                "h": 68
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "normal_emblem_3.png",
+            "source_texture": "emblem.png",
+            "texture_name": "emblem.png",
+            "x": 563,
+            "y": 387,
+            "w": 66,
+            "h": 68,
+            "rect": {
+                "x": 563,
+                "y": 387,
+                "w": 66,
+                "h": 68
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 66,
+                "h": 68
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 66,
+                "h": 68
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "normal_emblem_4.png",
+            "source_texture": "emblem.png",
+            "texture_name": "emblem.png",
+            "x": 944,
+            "y": 164,
+            "w": 66,
+            "h": 68,
+            "rect": {
+                "x": 944,
+                "y": 164,
+                "w": 66,
+                "h": 68
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 66,
+                "h": 68
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 66,
+                "h": 68
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "normal_emblem_5.png",
+            "source_texture": "emblem.png",
+            "texture_name": "emblem.png",
+            "x": 944,
+            "y": 96,
+            "w": 66,
+            "h": 68,
+            "rect": {
+                "x": 944,
+                "y": 96,
+                "w": 66,
+                "h": 68
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 66,
+                "h": 68
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 66,
+                "h": 68
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "normal_emblem_box.png",
+            "source_texture": "emblem.png",
+            "texture_name": "emblem.png",
+            "x": 2,
+            "y": 2,
+            "w": 589,
+            "h": 290,
+            "rect": {
+                "x": 2,
+                "y": 2,
+                "w": 589,
+                "h": 290
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 591,
+                "h": 290
+            },
+            "source_color_rect": {
+                "x": 1,
+                "y": 0,
+                "w": 589,
+                "h": 290
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "normal_emblem_deco_0.png",
+            "source_texture": "emblem.png",
+            "texture_name": "emblem.png",
+            "x": 2,
+            "y": 294,
+            "w": 92,
+            "h": 89,
+            "rect": {
+                "x": 2,
+                "y": 294,
+                "w": 92,
+                "h": 89
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 92,
+                "h": 89
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 92,
+                "h": 89
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "normal_emblem_deco_1.png",
+            "source_texture": "emblem.png",
+            "texture_name": "emblem.png",
+            "x": 2,
+            "y": 390,
+            "w": 92,
+            "h": 89,
+            "rect": {
+                "x": 2,
+                "y": 390,
+                "w": 92,
+                "h": 89
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 92,
+                "h": 89
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 92,
+                "h": 89
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "normal_emblem_deco_2.png",
+            "source_texture": "emblem.png",
+            "texture_name": "emblem.png",
+            "x": 2,
+            "y": 514,
+            "w": 92,
+            "h": 89,
+            "rect": {
+                "x": 2,
+                "y": 514,
+                "w": 92,
+                "h": 89
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 92,
+                "h": 89
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 92,
+                "h": 89
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "normal_emblem_deco_3.png",
+            "source_texture": "emblem.png",
+            "texture_name": "emblem.png",
+            "x": 889,
+            "y": 423,
+            "w": 92,
+            "h": 89,
+            "rect": {
+                "x": 889,
+                "y": 423,
+                "w": 92,
+                "h": 89
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 92,
+                "h": 89
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 92,
+                "h": 89
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "normal_emblem_deco_4.png",
+            "source_texture": "emblem.png",
+            "texture_name": "emblem.png",
+            "x": 795,
+            "y": 387,
+            "w": 92,
+            "h": 89,
+            "rect": {
+                "x": 795,
+                "y": 387,
+                "w": 92,
+                "h": 89
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 92,
+                "h": 89
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 92,
+                "h": 89
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "normal_emblem_deco_5.png",
+            "source_texture": "emblem.png",
+            "texture_name": "emblem.png",
+            "x": 889,
+            "y": 332,
+            "w": 92,
+            "h": 89,
+            "rect": {
+                "x": 889,
+                "y": 332,
+                "w": 92,
+                "h": 89
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 92,
+                "h": 89
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 92,
+                "h": 89
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "normal_emblem_deco_none.png",
+            "source_texture": "emblem.png",
+            "texture_name": "emblem.png",
+            "x": 795,
+            "y": 296,
+            "w": 92,
+            "h": 89,
+            "rect": {
+                "x": 795,
+                "y": 296,
+                "w": 92,
+                "h": 89
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 92,
+                "h": 89
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 92,
+                "h": 89
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "platinum_emblem_0.png",
+            "source_texture": "emblem.png",
+            "texture_name": "emblem.png",
+            "x": 694,
+            "y": 290,
+            "w": 98,
+            "h": 99,
+            "rect": {
+                "x": 694,
+                "y": 290,
+                "w": 98,
+                "h": 99
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 98,
+                "h": 99
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 98,
+                "h": 99
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "platinum_emblem_1.png",
+            "source_texture": "emblem.png",
+            "texture_name": "emblem.png",
+            "x": 919,
+            "y": 232,
+            "w": 98,
+            "h": 99,
+            "rect": {
+                "x": 919,
+                "y": 232,
+                "w": 98,
+                "h": 99
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 98,
+                "h": 99
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 98,
+                "h": 99
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "platinum_emblem_2.png",
+            "source_texture": "emblem.png",
+            "texture_name": "emblem.png",
+            "x": 818,
+            "y": 196,
+            "w": 98,
+            "h": 99,
+            "rect": {
+                "x": 818,
+                "y": 196,
+                "w": 98,
+                "h": 99
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 98,
+                "h": 99
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 98,
+                "h": 99
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "platinum_emblem_3.png",
+            "source_texture": "emblem.png",
+            "texture_name": "emblem.png",
+            "x": 593,
+            "y": 192,
+            "w": 98,
+            "h": 99,
+            "rect": {
+                "x": 593,
+                "y": 192,
+                "w": 98,
+                "h": 99
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 98,
+                "h": 99
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 98,
+                "h": 99
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "platinum_emblem_4.png",
+            "source_texture": "emblem.png",
+            "texture_name": "emblem.png",
+            "x": 717,
+            "y": 190,
+            "w": 98,
+            "h": 99,
+            "rect": {
+                "x": 717,
+                "y": 190,
+                "w": 98,
+                "h": 99
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 98,
+                "h": 99
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 98,
+                "h": 99
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "platinum_emblem_5.png",
+            "source_texture": "emblem.png",
+            "texture_name": "emblem.png",
+            "x": 843,
+            "y": 96,
+            "w": 98,
+            "h": 99,
+            "rect": {
+                "x": 843,
+                "y": 96,
+                "w": 98,
+                "h": 99
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 98,
+                "h": 99
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 98,
+                "h": 99
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "protecter_card.png",
+            "source_texture": "emblem.png",
+            "texture_name": "emblem.png",
+            "x": 843,
+            "y": 2,
+            "w": 92,
+            "h": 122,
+            "rect": {
+                "x": 843,
+                "y": 2,
+                "w": 92,
+                "h": 122
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 94,
+                "h": 124
+            },
+            "source_color_rect": {
+                "x": 1,
+                "y": 1,
+                "w": 92,
+                "h": 122
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "wine_card.png",
+            "source_texture": "emblem.png",
+            "texture_name": "emblem.png",
+            "x": 719,
+            "y": 2,
+            "w": 92,
+            "h": 122,
+            "rect": {
+                "x": 719,
+                "y": 2,
+                "w": 92,
+                "h": 122
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 94,
+                "h": 124
+            },
+            "source_color_rect": {
+                "x": 1,
+                "y": 1,
+                "w": 92,
+                "h": 122
+            },
+            "rotated": true
+        }
+    ]
+}

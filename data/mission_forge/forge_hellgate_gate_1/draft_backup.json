@@ -1,0 +1,104 @@
+{
+	"draft": {
+		"mission_id": "forge_hellgate_gate_1",
+		"mission_overrides": {
+			"background_path": "res://ref/sprites/puzzle_bg_14.png",
+			"battle_music_path": "",
+			"boss_music_path": "",
+			"mission_description": "",
+			"mission_name": "",
+			"recommended_party_power": 0
+		},
+		"schema_version": 3,
+		"stage_overrides": {
+			"1": {
+				"background_path": "res://ref/sprites/puzzle_bg_14.png",
+				"beneficial_specials": [],
+				"blocked_cells": [],
+				"board_refill_pool": [],
+				"board_seed": 0,
+				"boss_defeat_quote": "",
+				"boss_intro_quote": "",
+				"boss_stage": false,
+				"boss_title": "",
+				"elite_presentation": false,
+				"enemy_notes": {
+					"1": {
+						"1": ""
+					},
+					"1": {
+						"1": ""
+					}
+				},
+				"gimmicks": [],
+				"opening_board_layout": [],
+				"recommended_power": 0,
+				"refill_injection": {
+
+				},
+				"reward_overrides": {
+
+				},
+				"scripted_orb_spawns": [],
+				"stage_music_override": "",
+				"stage_note": "",
+				"timeline_events": [],
+				"treasure_entry": {
+
+				},
+				"wave_count": 2,
+				"wave_notes": {
+					"1": "",
+					"1": ""
+				},
+				"waves": [
+					[
+						{
+							"ability": "High ATK and HP",
+							"attack_animation_id": 1,
+							"category": "Devil Boss",
+							"damage": 33,
+							"defeat_quote": "Just you wait! I'll be back for you!",
+							"id": 10007,
+							"intro_quote": "What is a human doing so deep in the forest?",
+							"level": 1,
+							"max_health": 943,
+							"monster_id": 10007,
+							"name": "Arachne",
+							"raw_damage": 6300,
+							"raw_health": 65000,
+							"size": 3,
+							"source": {
+								"source_monster_id": 10007
+							},
+							"source_mode": "catalog",
+							"texture_path": "res://ref/sprites/monster_10007.png",
+							"timer": 1,
+							"timer_reset": 1,
+							"turns_speed": 1,
+							"weakness": 3
+						}
+					],
+					[
+						{
+							"damage": 44,
+							"max_health": 540,
+							"name": "Infernal Behemoth",
+							"raw_damage": 44,
+							"raw_health": 540,
+							"texture_path": "res://ref/sprites/hellboss_unit_001.png",
+							"timer": 2,
+							"timer_reset": 2,
+							"visual_scale": 1.36
+						}
+					]
+				]
+			}
+		}
+	},
+	"draft_checksum": "126310831",
+	"mission_id": "forge_hellgate_gate_1",
+	"saved_at_unix": 1777238193,
+	"schema_version": 3,
+	"stage_count": 1
+}

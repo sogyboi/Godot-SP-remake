@@ -1,0 +1,223 @@
+{
+    "metadata": {
+        "source_file": "facebook.plist",
+        "source_path": "C:\\Users\\kylep\\Documents\\godot-spirit-stone-remake\\ref\\assets\\medium\\facebook.plist",
+        "texture_name": "facebook.png",
+        "format": 2,
+        "pixel_format": null,
+        "size": "{512,1024}",
+        "sprite_count": 7
+    },
+    "sprites": [
+        {
+            "sprite_name": "facebook_b_0.png",
+            "source_texture": "facebook.png",
+            "texture_name": "facebook.png",
+            "x": 66,
+            "y": 609,
+            "w": 207,
+            "h": 62,
+            "rect": {
+                "x": 66,
+                "y": 609,
+                "w": 207,
+                "h": 62
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 207,
+                "h": 62
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 207,
+                "h": 62
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "facebook_b_0_down.png",
+            "source_texture": "facebook.png",
+            "texture_name": "facebook.png",
+            "x": 275,
+            "y": 545,
+            "w": 207,
+            "h": 62,
+            "rect": {
+                "x": 275,
+                "y": 545,
+                "w": 207,
+                "h": 62
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 207,
+                "h": 62
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 207,
+                "h": 62
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "facebook_b_0_no.png",
+            "source_texture": "facebook.png",
+            "texture_name": "facebook.png",
+            "x": 66,
+            "y": 545,
+            "w": 207,
+            "h": 62,
+            "rect": {
+                "x": 66,
+                "y": 545,
+                "w": 207,
+                "h": 62
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 207,
+                "h": 62
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 207,
+                "h": 62
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "facebook_b_1.png",
+            "source_texture": "facebook.png",
+            "texture_name": "facebook.png",
+            "x": 2,
+            "y": 754,
+            "w": 207,
+            "h": 62,
+            "rect": {
+                "x": 2,
+                "y": 754,
+                "w": 207,
+                "h": 62
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 207,
+                "h": 62
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 207,
+                "h": 62
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "facebook_b_1_down.png",
+            "source_texture": "facebook.png",
+            "texture_name": "facebook.png",
+            "x": 2,
+            "y": 545,
+            "w": 207,
+            "h": 62,
+            "rect": {
+                "x": 2,
+                "y": 545,
+                "w": 207,
+                "h": 62
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 207,
+                "h": 62
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 207,
+                "h": 62
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "facebook_bg.png",
+            "source_texture": "facebook.png",
+            "texture_name": "facebook.png",
+            "x": 2,
+            "y": 2,
+            "w": 487,
+            "h": 541,
+            "rect": {
+                "x": 2,
+                "y": 2,
+                "w": 487,
+                "h": 541
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 487,
+                "h": 541
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 487,
+                "h": 541
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "facebook_like.png",
+            "source_texture": "facebook.png",
+            "texture_name": "facebook.png",
+            "x": 2,
+            "y": 963,
+            "w": 37,
+            "h": 34,
+            "rect": {
+                "x": 2,
+                "y": 963,
+                "w": 37,
+                "h": 34
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 37,
+                "h": 34
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 37,
+                "h": 34
+            },
+            "rotated": true
+        }
+    ]
+}

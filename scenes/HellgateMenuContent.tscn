@@ -1,0 +1,1677 @@
+[gd_scene format=3 uid="uid://1pqnag71snxe"]
+
+[node name="HellgateMenuContent" type="Control" unique_id=1807294714]
+custom_minimum_size = Vector2(640, 820)
+layout_mode = 3
+anchors_preset = 0
+offset_right = 640.0
+offset_bottom = 820.0
+mouse_filter = 2
+
+[node name="GateSelectBackdrop0" type="TextureRect" parent="." unique_id=1635655188]
+modulate = Color(1, 1, 1, 0.22)
+z_index = -4
+custom_minimum_size = Vector2(128, 162)
+layout_mode = 0
+offset_left = 38.0
+offset_top = 582.0
+offset_right = 166.0
+offset_bottom = 744.0
+mouse_filter = 2
+metadata/frame_set = "common"
+metadata/frame_name = "box_glass1.png"
+
+[node name="GateSelectedFrame0" type="TextureRect" parent="." unique_id=2054861980]
+visible = false
+modulate = Color(1, 0.82, 0.28, 0.32)
+z_index = 4
+custom_minimum_size = Vector2(136, 170)
+layout_mode = 0
+offset_left = 34.0
+offset_top = 576.0
+offset_right = 170.0
+offset_bottom = 746.0
+mouse_filter = 2
+metadata/frame_set = "common"
+metadata/frame_name = "box_glass1.png"
+
+[node name="GateRewardIcon0" type="TextureRect" parent="." unique_id=1876941892]
+z_index = 5
+custom_minimum_size = Vector2(34, 34)
+layout_mode = 0
+offset_left = 50.0
+offset_top = 674.0
+offset_right = 84.0
+offset_bottom = 708.0
+mouse_filter = 2
+metadata/frame_set = "item_icon"
+metadata/frame_name = "rewardicon_gold.png"
+
+[node name="GateCost0" type="Label" parent="." unique_id=320460983]
+z_index = 5
+custom_minimum_size = Vector2(74, 18)
+layout_mode = 0
+offset_left = 84.0
+offset_top = 681.0
+offset_right = 158.0
+offset_bottom = 699.0
+theme_override_colors/font_color = Color(0.92, 0.86, 0.68, 1)
+theme_override_font_sizes/font_size = 12
+text = "EN 1"
+horizontal_alignment = 2
+
+[node name="GateSelectBackdrop1" type="TextureRect" parent="." unique_id=2115811571]
+modulate = Color(1, 1, 1, 0.22)
+z_index = -4
+custom_minimum_size = Vector2(128, 162)
+layout_mode = 0
+offset_left = 181.0
+offset_top = 582.0
+offset_right = 309.0
+offset_bottom = 744.0
+mouse_filter = 2
+metadata/frame_set = "common"
+metadata/frame_name = "box_glass1.png"
+
+[node name="GateSelectedFrame1" type="TextureRect" parent="." unique_id=657725553]
+visible = false
+modulate = Color(1, 0.82, 0.28, 0.32)
+z_index = 4
+custom_minimum_size = Vector2(136, 170)
+layout_mode = 0
+offset_left = 177.0
+offset_top = 576.0
+offset_right = 313.0
+offset_bottom = 746.0
+mouse_filter = 2
+metadata/frame_set = "common"
+metadata/frame_name = "box_glass1.png"
+
+[node name="GateRewardIcon1" type="TextureRect" parent="." unique_id=1389421089]
+z_index = 5
+custom_minimum_size = Vector2(34, 34)
+layout_mode = 0
+offset_left = 193.0
+offset_top = 674.0
+offset_right = 227.0
+offset_bottom = 708.0
+mouse_filter = 2
+metadata/frame_set = "item_icon"
+metadata/frame_name = "rewardicon_battlecoin.png"
+
+[node name="GateCost1" type="Label" parent="." unique_id=1000012835]
+z_index = 5
+custom_minimum_size = Vector2(74, 18)
+layout_mode = 0
+offset_left = 227.0
+offset_top = 681.0
+offset_right = 301.0
+offset_bottom = 699.0
+theme_override_colors/font_color = Color(0.92, 0.86, 0.68, 1)
+theme_override_font_sizes/font_size = 12
+text = "EN 1"
+horizontal_alignment = 2
+
+[node name="GateSelectBackdrop2" type="TextureRect" parent="." unique_id=771637523]
+modulate = Color(1, 1, 1, 0.22)
+z_index = -4
+custom_minimum_size = Vector2(128, 162)
+layout_mode = 0
+offset_left = 324.0
+offset_top = 582.0
+offset_right = 452.0
+offset_bottom = 744.0
+mouse_filter = 2
+metadata/frame_set = "common"
+metadata/frame_name = "box_glass1.png"
+
+[node name="GateSelectedFrame2" type="TextureRect" parent="." unique_id=1935088165]
+visible = false
+modulate = Color(1, 0.82, 0.28, 0.32)
+z_index = 4
+custom_minimum_size = Vector2(136, 170)
+layout_mode = 0
+offset_left = 320.0
+offset_top = 576.0
+offset_right = 456.0
+offset_bottom = 746.0
+mouse_filter = 2
+metadata/frame_set = "common"
+metadata/frame_name = "box_glass1.png"
+
+[node name="GateRewardIcon2" type="TextureRect" parent="." unique_id=1654534559]
+z_index = 5
+custom_minimum_size = Vector2(34, 34)
+layout_mode = 0
+offset_left = 336.0
+offset_top = 674.0
+offset_right = 370.0
+offset_bottom = 708.0
+mouse_filter = 2
+metadata/frame_set = "item_icon"
+metadata/frame_name = "rewardicon_heart.png"
+
+[node name="GateCost2" type="Label" parent="." unique_id=2004998336]
+z_index = 5
+custom_minimum_size = Vector2(74, 18)
+layout_mode = 0
+offset_left = 370.0
+offset_top = 681.0
+offset_right = 444.0
+offset_bottom = 699.0
+theme_override_colors/font_color = Color(0.92, 0.86, 0.68, 1)
+theme_override_font_sizes/font_size = 12
+text = "EN 1"
+horizontal_alignment = 2
+
+[node name="GateSelectBackdrop3" type="TextureRect" parent="." unique_id=465530225]
+modulate = Color(1, 1, 1, 0.22)
+z_index = -4
+custom_minimum_size = Vector2(128, 162)
+layout_mode = 0
+offset_left = 467.0
+offset_top = 582.0
+offset_right = 595.0
+offset_bottom = 744.0
+mouse_filter = 2
+metadata/frame_set = "common"
+metadata/frame_name = "box_glass1.png"
+
+[node name="GateSelectedFrame3" type="TextureRect" parent="." unique_id=440814650]
+visible = false
+modulate = Color(1, 0.82, 0.28, 0.32)
+z_index = 4
+custom_minimum_size = Vector2(136, 170)
+layout_mode = 0
+offset_left = 463.0
+offset_top = 576.0
+offset_right = 599.0
+offset_bottom = 746.0
+mouse_filter = 2
+metadata/frame_set = "common"
+metadata/frame_name = "box_glass1.png"
+
+[node name="GateRewardIcon3" type="TextureRect" parent="." unique_id=1899715644]
+z_index = 5
+custom_minimum_size = Vector2(34, 34)
+layout_mode = 0
+offset_left = 479.0
+offset_top = 674.0
+offset_right = 513.0
+offset_bottom = 708.0
+mouse_filter = 2
+metadata/frame_set = "item_icon"
+metadata/frame_name = "rewardicon_ticket_gold.png"
+
+[node name="GateCost3" type="Label" parent="." unique_id=1282614061]
+z_index = 5
+custom_minimum_size = Vector2(74, 18)
+layout_mode = 0
+offset_left = 513.0
+offset_top = 681.0
+offset_right = 587.0
+offset_bottom = 699.0
+theme_override_colors/font_color = Color(0.92, 0.86, 0.68, 1)
+theme_override_font_sizes/font_size = 12
+text = "EN 1"
+horizontal_alignment = 2
+
+[node name="GateLabel0" type="Label" parent="." unique_id=1508016839]
+custom_minimum_size = Vector2(92, 20)
+layout_mode = 0
+offset_left = 48.0
+offset_top = 724.0
+offset_right = 156.0
+offset_bottom = 744.0
+theme_override_colors/font_color = Color(0.97, 0.96, 0.92, 1)
+theme_override_font_sizes/font_size = 14
+text = "GATE 1"
+horizontal_alignment = 1
+
+[node name="GateState0" type="Label" parent="." unique_id=2079491879]
+custom_minimum_size = Vector2(108, 18)
+layout_mode = 0
+offset_left = 48.0
+offset_top = 746.0
+offset_right = 156.0
+offset_bottom = 764.0
+theme_override_colors/font_color = Color(0.85, 0.92, 1, 1)
+theme_override_font_sizes/font_size = 12
+text = "OPEN"
+horizontal_alignment = 1
+
+[node name="GateLabel1" type="Label" parent="." unique_id=2110096528]
+custom_minimum_size = Vector2(92, 20)
+layout_mode = 0
+offset_left = 191.0
+offset_top = 724.0
+offset_right = 299.0
+offset_bottom = 744.0
+theme_override_colors/font_color = Color(0.97, 0.96, 0.92, 1)
+theme_override_font_sizes/font_size = 14
+text = "GATE 2"
+horizontal_alignment = 1
+
+[node name="GateState1" type="Label" parent="." unique_id=642327753]
+custom_minimum_size = Vector2(108, 18)
+layout_mode = 0
+offset_left = 191.0
+offset_top = 746.0
+offset_right = 299.0
+offset_bottom = 764.0
+theme_override_colors/font_color = Color(0.85, 0.92, 1, 1)
+theme_override_font_sizes/font_size = 12
+text = "OPEN"
+horizontal_alignment = 1
+
+[node name="GateLabel2" type="Label" parent="." unique_id=1048133595]
+custom_minimum_size = Vector2(92, 20)
+layout_mode = 0
+offset_left = 334.0
+offset_top = 724.0
+offset_right = 442.0
+offset_bottom = 744.0
+theme_override_colors/font_color = Color(0.97, 0.96, 0.92, 1)
+theme_override_font_sizes/font_size = 14
+text = "GATE 3"
+horizontal_alignment = 1
+
+[node name="GateState2" type="Label" parent="." unique_id=1275629333]
+custom_minimum_size = Vector2(108, 18)
+layout_mode = 0
+offset_left = 334.0
+offset_top = 746.0
+offset_right = 442.0
+offset_bottom = 764.0
+theme_override_colors/font_color = Color(0.85, 0.92, 1, 1)
+theme_override_font_sizes/font_size = 12
+text = "OPEN"
+horizontal_alignment = 1
+
+[node name="GateLabel3" type="Label" parent="." unique_id=940098334]
+custom_minimum_size = Vector2(92, 20)
+layout_mode = 0
+offset_left = 477.0
+offset_top = 724.0
+offset_right = 585.0
+offset_bottom = 744.0
+theme_override_colors/font_color = Color(0.97, 0.96, 0.92, 1)
+theme_override_font_sizes/font_size = 14
+text = "WORLD"
+horizontal_alignment = 1
+
+[node name="GateState3" type="Label" parent="." unique_id=1818910891]
+custom_minimum_size = Vector2(108, 18)
+layout_mode = 0
+offset_left = 477.0
+offset_top = 746.0
+offset_right = 585.0
+offset_bottom = 764.0
+theme_override_colors/font_color = Color(0.85, 0.92, 1, 1)
+theme_override_font_sizes/font_size = 12
+text = "BOSS"
+horizontal_alignment = 1
+
+[node name="HubDimmer" type="ColorRect" parent="." unique_id=1957468728]
+visible = false
+z_index = 8
+layout_mode = 0
+offset_right = 640.0
+offset_bottom = 820.0
+mouse_filter = 2
+color = Color(0, 0, 0, 0.52)
+
+[node name="OpenPanel" type="Control" parent="." unique_id=160917970]
+visible = false
+z_index = 10
+custom_minimum_size = Vector2(560, 636)
+anchors_preset = 0
+offset_left = 40.0
+offset_top = 92.0
+offset_right = 600.0
+offset_bottom = 728.0
+
+[node name="PanelBg" type="TextureRect" parent="OpenPanel" unique_id=1145164790]
+custom_minimum_size = Vector2(560, 636)
+layout_mode = 0
+offset_right = 560.0
+offset_bottom = 636.0
+metadata/frame_set = "common"
+metadata/frame_name = "box_glass1.png"
+
+[node name="StateTag" type="TextureRect" parent="OpenPanel" unique_id=945791386]
+custom_minimum_size = Vector2(508, 104)
+layout_mode = 0
+offset_left = 26.0
+offset_top = 16.0
+offset_right = 534.0
+offset_bottom = 120.0
+metadata/frame_set = "hellgate"
+metadata/frame_name = "hellgatebox_bottom.png"
+
+[node name="StateTitle" type="Label" parent="OpenPanel" unique_id=1348183841]
+custom_minimum_size = Vector2(330, 28)
+layout_mode = 0
+offset_left = 56.0
+offset_top = 30.0
+offset_right = 506.0
+offset_bottom = 58.0
+theme_override_colors/font_color = Color(0.97, 0.96, 0.92, 1)
+theme_override_font_sizes/font_size = 22
+text = "DISCOVERY / HELLGATE"
+vertical_alignment = 1
+
+[node name="StateDesc" type="Label" parent="OpenPanel" unique_id=1534824392]
+custom_minimum_size = Vector2(440, 44)
+layout_mode = 0
+offset_left = 56.0
+offset_top = 64.0
+offset_right = 496.0
+offset_bottom = 108.0
+theme_override_colors/font_color = Color(0.97, 0.96, 0.92, 1)
+theme_override_font_sizes/font_size = 15
+text = "Hellgate intro card with stage text, boss art, weak point strip, party edit, reward, and ranking routes."
+autowrap_mode = 3
+
+[node name="BossBg" type="TextureRect" parent="OpenPanel" unique_id=298865994]
+custom_minimum_size = Vector2(448, 216)
+layout_mode = 0
+offset_left = 56.0
+offset_top = 128.0
+offset_right = 504.0
+offset_bottom = 344.0
+metadata/frame_set = "hellgate"
+metadata/frame_name = "hell_monster_bg.png"
+
+[node name="BossArt" type="TextureRect" parent="OpenPanel" unique_id=839517131]
+custom_minimum_size = Vector2(260, 196)
+layout_mode = 0
+offset_left = 150.0
+offset_top = 138.0
+offset_right = 410.0
+offset_bottom = 334.0
+metadata/raw_path = "res://ref/sprites/boss_ill_001.png"
+
+[node name="MonsterName" type="Label" parent="OpenPanel" unique_id=1503358413]
+custom_minimum_size = Vector2(420, 30)
+layout_mode = 0
+offset_left = 70.0
+offset_top = 348.0
+offset_right = 490.0
+offset_bottom = 378.0
+theme_override_colors/font_color = Color(0.97, 0.96, 0.92, 1)
+theme_override_font_sizes/font_size = 24
+text = "Infernal Behemoth"
+horizontal_alignment = 1
+
+[node name="WeakPointLabel" type="Label" parent="OpenPanel" unique_id=776304943]
+custom_minimum_size = Vector2(360, 24)
+layout_mode = 0
+offset_left = 100.0
+offset_top = 382.0
+offset_right = 460.0
+offset_bottom = 406.0
+theme_override_colors/font_color = Color(0.92, 0.86, 0.68, 1)
+theme_override_font_sizes/font_size = 16
+text = "Weak Point: Water / Archer"
+horizontal_alignment = 1
+
+[node name="BossHpLabel" type="Label" parent="OpenPanel" unique_id=2075145213]
+custom_minimum_size = Vector2(420, 22)
+layout_mode = 0
+offset_left = 70.0
+offset_top = 406.0
+offset_right = 490.0
+offset_bottom = 428.0
+theme_override_colors/font_color = Color(0.85, 0.92, 1, 1)
+theme_override_font_sizes/font_size = 15
+text = "Boss HP 0 / ATK 0"
+horizontal_alignment = 1
+
+[node name="TimerBox" type="TextureRect" parent="OpenPanel" unique_id=638862907]
+custom_minimum_size = Vector2(160, 48)
+layout_mode = 0
+offset_left = 28.0
+offset_top = 432.0
+offset_right = 188.0
+offset_bottom = 480.0
+metadata/frame_set = "hellgate"
+metadata/frame_name = "hell_time.png"
+
+[node name="TimerValue" type="Label" parent="OpenPanel" unique_id=1672375885]
+custom_minimum_size = Vector2(132, 24)
+layout_mode = 0
+offset_left = 42.0
+offset_top = 444.0
+offset_right = 174.0
+offset_bottom = 468.0
+theme_override_colors/font_color = Color(0.97, 0.96, 0.92, 1)
+theme_override_font_sizes/font_size = 17
+text = "02 : 02 : 20"
+horizontal_alignment = 1
+
+[node name="ForceBox" type="TextureRect" parent="OpenPanel" unique_id=1486331595]
+custom_minimum_size = Vector2(160, 48)
+layout_mode = 0
+offset_left = 200.0
+offset_top = 432.0
+offset_right = 360.0
+offset_bottom = 480.0
+metadata/frame_set = "hellgate"
+metadata/frame_name = "moneybox.png"
+
+[node name="ForceLabel" type="Label" parent="OpenPanel" unique_id=1884293808]
+custom_minimum_size = Vector2(132, 20)
+layout_mode = 0
+offset_left = 214.0
+offset_top = 436.0
+offset_right = 346.0
+offset_bottom = 456.0
+theme_override_colors/font_color = Color(0.85, 0.92, 1, 1)
+theme_override_font_sizes/font_size = 12
+text = "HELL FORCE"
+horizontal_alignment = 1
+
+[node name="ForceValue" type="Label" parent="OpenPanel" unique_id=1591463187]
+custom_minimum_size = Vector2(132, 20)
+layout_mode = 0
+offset_left = 214.0
+offset_top = 456.0
+offset_right = 346.0
+offset_bottom = 476.0
+theme_override_colors/font_color = Color(0.97, 0.96, 0.92, 1)
+theme_override_font_sizes/font_size = 18
+text = "0"
+horizontal_alignment = 1
+
+[node name="RankBox" type="TextureRect" parent="OpenPanel" unique_id=1631542889]
+custom_minimum_size = Vector2(160, 48)
+layout_mode = 0
+offset_left = 372.0
+offset_top = 432.0
+offset_right = 532.0
+offset_bottom = 480.0
+metadata/frame_set = "hellgate"
+metadata/frame_name = "moneybox.png"
+
+[node name="RankSummary" type="Label" parent="OpenPanel" unique_id=2026182046]
+custom_minimum_size = Vector2(160, 48)
+layout_mode = 0
+offset_left = 372.0
+offset_top = 432.0
+offset_right = 532.0
+offset_bottom = 480.0
+theme_override_colors/font_color = Color(0.97, 0.96, 0.92, 1)
+theme_override_font_sizes/font_size = 15
+text = "My Rank #54"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="RewardPreviewRow" type="Control" parent="OpenPanel" unique_id=324404598]
+custom_minimum_size = Vector2(508, 42)
+anchors_preset = 0
+offset_left = 26.0
+offset_top = 486.0
+offset_right = 534.0
+offset_bottom = 528.0
+
+[node name="Bg" type="TextureRect" parent="OpenPanel/RewardPreviewRow" unique_id=355438708]
+modulate = Color(1, 1, 1, 0.62)
+custom_minimum_size = Vector2(508, 42)
+layout_mode = 0
+offset_right = 508.0
+offset_bottom = 42.0
+mouse_filter = 2
+metadata/frame_set = "guild"
+metadata/frame_name = "guild_long_box_2.png"
+
+[node name="RewardLabel" type="Label" parent="OpenPanel/RewardPreviewRow" unique_id=1240301147]
+custom_minimum_size = Vector2(78, 24)
+layout_mode = 0
+offset_left = 14.0
+offset_top = 9.0
+offset_right = 92.0
+offset_bottom = 33.0
+theme_override_colors/font_color = Color(0.92, 0.86, 0.68, 1)
+theme_override_font_sizes/font_size = 14
+text = "REWARDS"
+vertical_alignment = 1
+
+[node name="RewardPreviewIcon0" type="TextureRect" parent="OpenPanel/RewardPreviewRow" unique_id=169158441]
+custom_minimum_size = Vector2(30, 30)
+layout_mode = 0
+offset_left = 102.0
+offset_top = 6.0
+offset_right = 132.0
+offset_bottom = 36.0
+metadata/frame_set = "item_icon"
+metadata/frame_name = "rewardicon_gold.png"
+
+[node name="RewardPreviewText0" type="Label" parent="OpenPanel/RewardPreviewRow" unique_id=252721263]
+custom_minimum_size = Vector2(82, 24)
+layout_mode = 0
+offset_left = 136.0
+offset_top = 9.0
+offset_right = 218.0
+offset_bottom = 33.0
+theme_override_colors/font_color = Color(0.97, 0.96, 0.92, 1)
+theme_override_font_sizes/font_size = 12
+text = "Gold"
+vertical_alignment = 1
+
+[node name="RewardPreviewIcon1" type="TextureRect" parent="OpenPanel/RewardPreviewRow" unique_id=1250415834]
+custom_minimum_size = Vector2(30, 30)
+layout_mode = 0
+offset_left = 230.0
+offset_top = 6.0
+offset_right = 260.0
+offset_bottom = 36.0
+metadata/frame_set = "item_icon"
+metadata/frame_name = "rewardicon_hellwine.png"
+
+[node name="RewardPreviewText1" type="Label" parent="OpenPanel/RewardPreviewRow" unique_id=134235404]
+custom_minimum_size = Vector2(82, 24)
+layout_mode = 0
+offset_left = 264.0
+offset_top = 9.0
+offset_right = 346.0
+offset_bottom = 33.0
+theme_override_colors/font_color = Color(0.97, 0.96, 0.92, 1)
+theme_override_font_sizes/font_size = 12
+text = "Wine"
+vertical_alignment = 1
+
+[node name="RewardPreviewIcon2" type="TextureRect" parent="OpenPanel/RewardPreviewRow" unique_id=699717183]
+custom_minimum_size = Vector2(30, 30)
+layout_mode = 0
+offset_left = 358.0
+offset_top = 6.0
+offset_right = 388.0
+offset_bottom = 36.0
+metadata/frame_set = "item_icon"
+metadata/frame_name = "rewardicon_battlecoin.png"
+
+[node name="RewardPreviewText2" type="Label" parent="OpenPanel/RewardPreviewRow" unique_id=300497631]
+custom_minimum_size = Vector2(94, 24)
+layout_mode = 0
+offset_left = 392.0
+offset_top = 9.0
+offset_right = 486.0
+offset_bottom = 33.0
+theme_override_colors/font_color = Color(0.97, 0.96, 0.92, 1)
+theme_override_font_sizes/font_size = 12
+text = "Coin"
+vertical_alignment = 1
+
+[node name="EntryCostLabel" type="Label" parent="OpenPanel" unique_id=1898555883]
+custom_minimum_size = Vector2(220, 22)
+layout_mode = 0
+offset_left = 250.0
+offset_top = 538.0
+offset_right = 470.0
+offset_bottom = 560.0
+theme_override_colors/font_color = Color(0.92, 0.86, 0.68, 1)
+theme_override_font_sizes/font_size = 14
+text = "ENTRY COST: EN 1"
+horizontal_alignment = 1
+
+[node name="PartyButton" type="TextureButton" parent="OpenPanel" unique_id=2038510968]
+custom_minimum_size = Vector2(124, 42)
+layout_mode = 0
+offset_left = 20.0
+offset_top = 532.0
+offset_right = 144.0
+offset_bottom = 574.0
+metadata/frame_set_normal = "common"
+metadata/frame_normal = "button_blue_small.png"
+metadata/frame_set_pressed = "common"
+metadata/frame_pressed = "button_blue_small_down.png"
+metadata/action = "ui:hellgate_panel:party"
+
+[node name="Text" type="Label" parent="OpenPanel/PartyButton" unique_id=1070230658]
+custom_minimum_size = Vector2(124, 42)
+layout_mode = 0
+offset_right = 124.0
+offset_bottom = 42.0
+theme_override_colors/font_color = Color(0.97, 0.96, 0.92, 1)
+theme_override_font_sizes/font_size = 16
+text = "PARTY"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="RewardButton" type="TextureButton" parent="OpenPanel" unique_id=579317286]
+custom_minimum_size = Vector2(124, 42)
+layout_mode = 0
+offset_left = 148.0
+offset_top = 532.0
+offset_right = 272.0
+offset_bottom = 574.0
+metadata/frame_set_normal = "common"
+metadata/frame_normal = "button_blue_small.png"
+metadata/frame_set_pressed = "common"
+metadata/frame_pressed = "button_blue_small_down.png"
+metadata/action = "ui:hellgate_panel:reward"
+
+[node name="Text" type="Label" parent="OpenPanel/RewardButton" unique_id=520810630]
+custom_minimum_size = Vector2(124, 42)
+layout_mode = 0
+offset_right = 124.0
+offset_bottom = 42.0
+theme_override_colors/font_color = Color(0.97, 0.96, 0.92, 1)
+theme_override_font_sizes/font_size = 16
+text = "REWARD"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="RankingButton" type="TextureButton" parent="OpenPanel" unique_id=1228732538]
+custom_minimum_size = Vector2(124, 42)
+layout_mode = 0
+offset_left = 276.0
+offset_top = 532.0
+offset_right = 400.0
+offset_bottom = 574.0
+metadata/frame_set_normal = "common"
+metadata/frame_normal = "button_blue_small.png"
+metadata/frame_set_pressed = "common"
+metadata/frame_pressed = "button_blue_small_down.png"
+metadata/action = "ui:hellgate_ranking"
+
+[node name="Text" type="Label" parent="OpenPanel/RankingButton" unique_id=1171615051]
+custom_minimum_size = Vector2(124, 42)
+layout_mode = 0
+offset_right = 124.0
+offset_bottom = 42.0
+theme_override_colors/font_color = Color(0.97, 0.96, 0.92, 1)
+theme_override_font_sizes/font_size = 16
+text = "RANKING"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="UseWineButton" type="TextureButton" parent="OpenPanel" unique_id=936501327]
+custom_minimum_size = Vector2(124, 42)
+layout_mode = 0
+offset_left = 404.0
+offset_top = 532.0
+offset_right = 528.0
+offset_bottom = 574.0
+metadata/frame_set_normal = "common"
+metadata/frame_normal = "button_blue_small.png"
+metadata/frame_set_pressed = "common"
+metadata/frame_pressed = "button_blue_small_down.png"
+metadata/action = "ui:hellgate_use_wine"
+
+[node name="Text" type="Label" parent="OpenPanel/UseWineButton" unique_id=1128529835]
+custom_minimum_size = Vector2(124, 42)
+layout_mode = 0
+offset_right = 124.0
+offset_bottom = 42.0
+theme_override_colors/font_color = Color(0.97, 0.96, 0.92, 1)
+theme_override_font_sizes/font_size = 15
+text = "HELL WINE"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BackButton" type="TextureButton" parent="OpenPanel" unique_id=2058465199]
+custom_minimum_size = Vector2(128, 42)
+layout_mode = 0
+offset_left = 88.0
+offset_top = 580.0
+offset_right = 216.0
+offset_bottom = 622.0
+metadata/frame_set_normal = "common"
+metadata/frame_normal = "button_blue_small.png"
+metadata/frame_set_pressed = "common"
+metadata/frame_pressed = "button_blue_small_down.png"
+metadata/action = "ui:hellgate_panel:hub"
+
+[node name="Text" type="Label" parent="OpenPanel/BackButton" unique_id=1599110169]
+custom_minimum_size = Vector2(128, 42)
+layout_mode = 0
+offset_right = 128.0
+offset_bottom = 42.0
+theme_override_colors/font_color = Color(0.97, 0.96, 0.92, 1)
+theme_override_font_sizes/font_size = 16
+text = "BACK"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="EnterButton" type="TextureButton" parent="OpenPanel" unique_id=1483944797]
+custom_minimum_size = Vector2(220, 42)
+layout_mode = 0
+offset_left = 250.0
+offset_top = 580.0
+offset_right = 470.0
+offset_bottom = 622.0
+metadata/frame_set_normal = "common"
+metadata/frame_normal = "button_red.png"
+metadata/frame_set_pressed = "common"
+metadata/frame_pressed = "button_red_down.png"
+metadata/action = "ui:hellgate_enter"
+
+[node name="Text" type="Label" parent="OpenPanel/EnterButton" unique_id=1798542422]
+custom_minimum_size = Vector2(220, 42)
+layout_mode = 0
+offset_right = 220.0
+offset_bottom = 42.0
+theme_override_colors/font_color = Color(0.97, 0.96, 0.92, 1)
+theme_override_font_sizes/font_size = 18
+text = "ENTER HELLGATE"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="PartyPanel" type="Control" parent="." unique_id=1698476049]
+visible = false
+z_index = 10
+custom_minimum_size = Vector2(560, 612)
+anchors_preset = 0
+offset_left = 40.0
+offset_top = 92.0
+offset_right = 600.0
+offset_bottom = 704.0
+
+[node name="PanelBg" type="TextureRect" parent="PartyPanel" unique_id=1750046463]
+custom_minimum_size = Vector2(560, 612)
+layout_mode = 0
+offset_right = 560.0
+offset_bottom = 612.0
+metadata/frame_set = "common"
+metadata/frame_name = "box_glass1.png"
+
+[node name="Title" type="Label" parent="PartyPanel" unique_id=1183413100]
+custom_minimum_size = Vector2(560, 30)
+layout_mode = 0
+offset_top = 24.0
+offset_right = 560.0
+offset_bottom = 54.0
+theme_override_colors/font_color = Color(0.97, 0.96, 0.92, 1)
+theme_override_font_sizes/font_size = 24
+text = "HELLGATE PARTY"
+horizontal_alignment = 1
+
+[node name="ForceValue" type="Label" parent="PartyPanel" unique_id=1476101592]
+custom_minimum_size = Vector2(280, 22)
+layout_mode = 0
+offset_left = 140.0
+offset_top = 62.0
+offset_right = 420.0
+offset_bottom = 84.0
+theme_override_colors/font_color = Color(0.85, 0.92, 1, 1)
+theme_override_font_sizes/font_size = 16
+text = "FORCE 0 / HELL WINE 0"
+horizontal_alignment = 1
+
+[node name="Hint" type="Label" parent="PartyPanel" unique_id=1333488018]
+custom_minimum_size = Vector2(470, 20)
+layout_mode = 0
+offset_left = 45.0
+offset_top = 94.0
+offset_right = 515.0
+offset_bottom = 114.0
+theme_override_colors/font_color = Color(0.97, 0.96, 0.92, 1)
+theme_override_font_sizes/font_size = 14
+text = "8 slots, no duplicates, and swap support when reassigning an occupied card."
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="PartySlot0" type="TextureButton" parent="PartyPanel" unique_id=1368563258]
+custom_minimum_size = Vector2(112, 136)
+layout_mode = 0
+offset_left = 54.0
+offset_top = 148.0
+offset_right = 166.0
+offset_bottom = 284.0
+metadata/frame_set_normal = "card"
+metadata/frame_normal = "uicard_0_small.png"
+metadata/frame_set_pressed = "card"
+metadata/frame_pressed = "uicard_0_small.png"
+metadata/action = "ui:hellgate_party_slot:0"
+
+[node name="CardArt" type="TextureRect" parent="PartyPanel/PartySlot0" unique_id=1087796774]
+custom_minimum_size = Vector2(88, 112)
+layout_mode = 0
+offset_left = 12.0
+offset_top = 10.0
+offset_right = 100.0
+offset_bottom = 122.0
+
+[node name="SlotLabel" type="Label" parent="PartyPanel/PartySlot0" unique_id=1460270564]
+custom_minimum_size = Vector2(112, 18)
+layout_mode = 0
+offset_top = 116.0
+offset_right = 112.0
+offset_bottom = 134.0
+theme_override_colors/font_color = Color(0.97, 0.96, 0.92, 1)
+theme_override_font_sizes/font_size = 12
+text = "SLOT 1"
+horizontal_alignment = 1
+
+[node name="PartySlot1" type="TextureButton" parent="PartyPanel" unique_id=1110582538]
+custom_minimum_size = Vector2(112, 136)
+layout_mode = 0
+offset_left = 182.0
+offset_top = 148.0
+offset_right = 294.0
+offset_bottom = 284.0
+metadata/frame_set_normal = "card"
+metadata/frame_normal = "uicard_0_small.png"
+metadata/frame_set_pressed = "card"
+metadata/frame_pressed = "uicard_0_small.png"
+metadata/action = "ui:hellgate_party_slot:1"
+
+[node name="CardArt" type="TextureRect" parent="PartyPanel/PartySlot1" unique_id=1325312271]
+custom_minimum_size = Vector2(88, 112)
+layout_mode = 0
+offset_left = 12.0
+offset_top = 10.0
+offset_right = 100.0
+offset_bottom = 122.0
+
+[node name="SlotLabel" type="Label" parent="PartyPanel/PartySlot1" unique_id=1081094238]
+custom_minimum_size = Vector2(112, 18)
+layout_mode = 0
+offset_top = 116.0
+offset_right = 112.0
+offset_bottom = 134.0
+theme_override_colors/font_color = Color(0.97, 0.96, 0.92, 1)
+theme_override_font_sizes/font_size = 12
+text = "SLOT 2"
+horizontal_alignment = 1
+
+[node name="PartySlot2" type="TextureButton" parent="PartyPanel" unique_id=687938931]
+custom_minimum_size = Vector2(112, 136)
+layout_mode = 0
+offset_left = 310.0
+offset_top = 148.0
+offset_right = 422.0
+offset_bottom = 284.0
+metadata/frame_set_normal = "card"
+metadata/frame_normal = "uicard_0_small.png"
+metadata/frame_set_pressed = "card"
+metadata/frame_pressed = "uicard_0_small.png"
+metadata/action = "ui:hellgate_party_slot:2"
+
+[node name="CardArt" type="TextureRect" parent="PartyPanel/PartySlot2" unique_id=1103568172]
+custom_minimum_size = Vector2(88, 112)
+layout_mode = 0
+offset_left = 12.0
+offset_top = 10.0
+offset_right = 100.0
+offset_bottom = 122.0
+
+[node name="SlotLabel" type="Label" parent="PartyPanel/PartySlot2" unique_id=1433920105]
+custom_minimum_size = Vector2(112, 18)
+layout_mode = 0
+offset_top = 116.0
+offset_right = 112.0
+offset_bottom = 134.0
+theme_override_colors/font_color = Color(0.97, 0.96, 0.92, 1)
+theme_override_font_sizes/font_size = 12
+text = "SLOT 3"
+horizontal_alignment = 1
+
+[node name="PartySlot3" type="TextureButton" parent="PartyPanel" unique_id=1618681474]
+custom_minimum_size = Vector2(112, 136)
+layout_mode = 0
+offset_left = 438.0
+offset_top = 148.0
+offset_right = 550.0
+offset_bottom = 284.0
+metadata/frame_set_normal = "card"
+metadata/frame_normal = "uicard_0_small.png"
+metadata/frame_set_pressed = "card"
+metadata/frame_pressed = "uicard_0_small.png"
+metadata/action = "ui:hellgate_party_slot:3"
+
+[node name="CardArt" type="TextureRect" parent="PartyPanel/PartySlot3" unique_id=1675819862]
+custom_minimum_size = Vector2(88, 112)
+layout_mode = 0
+offset_left = 12.0
+offset_top = 10.0
+offset_right = 100.0
+offset_bottom = 122.0
+
+[node name="SlotLabel" type="Label" parent="PartyPanel/PartySlot3" unique_id=804556339]
+custom_minimum_size = Vector2(112, 18)
+layout_mode = 0
+offset_top = 116.0
+offset_right = 112.0
+offset_bottom = 134.0
+theme_override_colors/font_color = Color(0.97, 0.96, 0.92, 1)
+theme_override_font_sizes/font_size = 12
+text = "SLOT 4"
+horizontal_alignment = 1
+
+[node name="PartySlot4" type="TextureButton" parent="PartyPanel" unique_id=608684065]
+custom_minimum_size = Vector2(112, 136)
+layout_mode = 0
+offset_left = 54.0
+offset_top = 300.0
+offset_right = 166.0
+offset_bottom = 436.0
+metadata/frame_set_normal = "card"
+metadata/frame_normal = "uicard_0_small.png"
+metadata/frame_set_pressed = "card"
+metadata/frame_pressed = "uicard_0_small.png"
+metadata/action = "ui:hellgate_party_slot:4"
+
+[node name="CardArt" type="TextureRect" parent="PartyPanel/PartySlot4" unique_id=270776078]
+custom_minimum_size = Vector2(88, 112)
+layout_mode = 0
+offset_left = 12.0
+offset_top = 10.0
+offset_right = 100.0
+offset_bottom = 122.0
+
+[node name="SlotLabel" type="Label" parent="PartyPanel/PartySlot4" unique_id=1754182949]
+custom_minimum_size = Vector2(112, 18)
+layout_mode = 0
+offset_top = 116.0
+offset_right = 112.0
+offset_bottom = 134.0
+theme_override_colors/font_color = Color(0.97, 0.96, 0.92, 1)
+theme_override_font_sizes/font_size = 12
+text = "SLOT 5"
+horizontal_alignment = 1
+
+[node name="PartySlot5" type="TextureButton" parent="PartyPanel" unique_id=740037501]
+custom_minimum_size = Vector2(112, 136)
+layout_mode = 0
+offset_left = 182.0
+offset_top = 300.0
+offset_right = 294.0
+offset_bottom = 436.0
+metadata/frame_set_normal = "card"
+metadata/frame_normal = "uicard_0_small.png"
+metadata/frame_set_pressed = "card"
+metadata/frame_pressed = "uicard_0_small.png"
+metadata/action = "ui:hellgate_party_slot:5"
+
+[node name="CardArt" type="TextureRect" parent="PartyPanel/PartySlot5" unique_id=2059798106]
+custom_minimum_size = Vector2(88, 112)
+layout_mode = 0
+offset_left = 12.0
+offset_top = 10.0
+offset_right = 100.0
+offset_bottom = 122.0
+
+[node name="SlotLabel" type="Label" parent="PartyPanel/PartySlot5" unique_id=2101741394]
+custom_minimum_size = Vector2(112, 18)
+layout_mode = 0
+offset_top = 116.0
+offset_right = 112.0
+offset_bottom = 134.0
+theme_override_colors/font_color = Color(0.97, 0.96, 0.92, 1)
+theme_override_font_sizes/font_size = 12
+text = "SLOT 6"
+horizontal_alignment = 1
+
+[node name="PartySlot6" type="TextureButton" parent="PartyPanel" unique_id=252168685]
+custom_minimum_size = Vector2(112, 136)
+layout_mode = 0
+offset_left = 310.0
+offset_top = 300.0
+offset_right = 422.0
+offset_bottom = 436.0
+metadata/frame_set_normal = "card"
+metadata/frame_normal = "uicard_0_small.png"
+metadata/frame_set_pressed = "card"
+metadata/frame_pressed = "uicard_0_small.png"
+metadata/action = "ui:hellgate_party_slot:6"
+
+[node name="CardArt" type="TextureRect" parent="PartyPanel/PartySlot6" unique_id=1561503936]
+custom_minimum_size = Vector2(88, 112)
+layout_mode = 0
+offset_left = 12.0
+offset_top = 10.0
+offset_right = 100.0
+offset_bottom = 122.0
+
+[node name="SlotLabel" type="Label" parent="PartyPanel/PartySlot6" unique_id=1010458957]
+custom_minimum_size = Vector2(112, 18)
+layout_mode = 0
+offset_top = 116.0
+offset_right = 112.0
+offset_bottom = 134.0
+theme_override_colors/font_color = Color(0.97, 0.96, 0.92, 1)
+theme_override_font_sizes/font_size = 12
+text = "SLOT 7"
+horizontal_alignment = 1
+
+[node name="PartySlot7" type="TextureButton" parent="PartyPanel" unique_id=663483297]
+custom_minimum_size = Vector2(112, 136)
+layout_mode = 0
+offset_left = 438.0
+offset_top = 300.0
+offset_right = 550.0
+offset_bottom = 436.0
+metadata/frame_set_normal = "card"
+metadata/frame_normal = "uicard_0_small.png"
+metadata/frame_set_pressed = "card"
+metadata/frame_pressed = "uicard_0_small.png"
+metadata/action = "ui:hellgate_party_slot:7"
+
+[node name="CardArt" type="TextureRect" parent="PartyPanel/PartySlot7" unique_id=132032237]
+custom_minimum_size = Vector2(88, 112)
+layout_mode = 0
+offset_left = 12.0
+offset_top = 10.0
+offset_right = 100.0
+offset_bottom = 122.0
+
+[node name="SlotLabel" type="Label" parent="PartyPanel/PartySlot7" unique_id=1345756202]
+custom_minimum_size = Vector2(112, 18)
+layout_mode = 0
+offset_top = 116.0
+offset_right = 112.0
+offset_bottom = 134.0
+theme_override_colors/font_color = Color(0.97, 0.96, 0.92, 1)
+theme_override_font_sizes/font_size = 12
+text = "SLOT 8"
+horizontal_alignment = 1
+
+[node name="AutoButton" type="TextureButton" parent="PartyPanel" unique_id=626330330]
+custom_minimum_size = Vector2(120, 42)
+layout_mode = 0
+offset_left = 78.0
+offset_top = 508.0
+offset_right = 198.0
+offset_bottom = 550.0
+metadata/frame_set_normal = "common"
+metadata/frame_normal = "button_blue_small.png"
+metadata/frame_set_pressed = "common"
+metadata/frame_pressed = "button_blue_small_down.png"
+metadata/action = "ui:hellgate_party_auto"
+
+[node name="Text" type="Label" parent="PartyPanel/AutoButton" unique_id=816504997]
+custom_minimum_size = Vector2(120, 28)
+layout_mode = 0
+offset_right = 120.0
+offset_bottom = 28.0
+theme_override_colors/font_color = Color(0.97, 0.96, 0.92, 1)
+theme_override_font_sizes/font_size = 16
+text = "AUTO"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ClearButton" type="TextureButton" parent="PartyPanel" unique_id=195558141]
+custom_minimum_size = Vector2(120, 42)
+layout_mode = 0
+offset_left = 220.0
+offset_top = 508.0
+offset_right = 340.0
+offset_bottom = 550.0
+metadata/frame_set_normal = "common"
+metadata/frame_normal = "button_blue_small.png"
+metadata/frame_set_pressed = "common"
+metadata/frame_pressed = "button_blue_small_down.png"
+metadata/action = "ui:hellgate_party_clear"
+
+[node name="Text" type="Label" parent="PartyPanel/ClearButton" unique_id=1164970061]
+custom_minimum_size = Vector2(120, 28)
+layout_mode = 0
+offset_right = 120.0
+offset_bottom = 28.0
+theme_override_colors/font_color = Color(0.97, 0.96, 0.92, 1)
+theme_override_font_sizes/font_size = 16
+text = "CLEAR"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="DoneButton" type="TextureButton" parent="PartyPanel" unique_id=1263802481]
+custom_minimum_size = Vector2(120, 42)
+layout_mode = 0
+offset_left = 362.0
+offset_top = 508.0
+offset_right = 482.0
+offset_bottom = 550.0
+metadata/frame_set_normal = "common"
+metadata/frame_normal = "button_red.png"
+metadata/frame_set_pressed = "common"
+metadata/frame_pressed = "button_red_down.png"
+metadata/action = "ui:hellgate_panel:open"
+
+[node name="Text" type="Label" parent="PartyPanel/DoneButton" unique_id=1413801005]
+custom_minimum_size = Vector2(120, 28)
+layout_mode = 0
+offset_right = 120.0
+offset_bottom = 28.0
+theme_override_colors/font_color = Color(0.97, 0.96, 0.92, 1)
+theme_override_font_sizes/font_size = 16
+text = "DONE"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="RewardPanel" type="Control" parent="." unique_id=1741057996]
+visible = false
+z_index = 10
+custom_minimum_size = Vector2(560, 612)
+anchors_preset = 0
+offset_left = 40.0
+offset_top = 92.0
+offset_right = 600.0
+offset_bottom = 704.0
+
+[node name="PanelBg" type="TextureRect" parent="RewardPanel" unique_id=1814813901]
+custom_minimum_size = Vector2(560, 612)
+layout_mode = 0
+offset_right = 560.0
+offset_bottom = 612.0
+metadata/frame_set = "common"
+metadata/frame_name = "box_glass1.png"
+
+[node name="Title" type="Label" parent="RewardPanel" unique_id=1876355258]
+custom_minimum_size = Vector2(560, 30)
+layout_mode = 0
+offset_top = 24.0
+offset_right = 560.0
+offset_bottom = 54.0
+theme_override_colors/font_color = Color(0.97, 0.96, 0.92, 1)
+theme_override_font_sizes/font_size = 24
+text = "HELLGATE REWARD"
+horizontal_alignment = 1
+
+[node name="MyRank" type="Label" parent="RewardPanel" unique_id=836789229]
+custom_minimum_size = Vector2(560, 22)
+layout_mode = 0
+offset_top = 62.0
+offset_right = 560.0
+offset_bottom = 84.0
+theme_override_colors/font_color = Color(0.85, 0.92, 1, 1)
+theme_override_font_sizes/font_size = 16
+text = "My Rank #54"
+horizontal_alignment = 1
+
+[node name="RewardRow0" type="Control" parent="RewardPanel" unique_id=2053767844]
+custom_minimum_size = Vector2(492, 78)
+anchors_preset = 0
+offset_left = 34.0
+offset_top = 116.0
+offset_right = 526.0
+offset_bottom = 194.0
+
+[node name="Bg" type="TextureRect" parent="RewardPanel/RewardRow0" unique_id=342354182]
+custom_minimum_size = Vector2(492, 78)
+layout_mode = 0
+offset_right = 492.0
+offset_bottom = 78.0
+metadata/frame_set = "guild"
+metadata/frame_name = "guild_long_box_2.png"
+
+[node name="Icon" type="TextureRect" parent="RewardPanel/RewardRow0" unique_id=1942525184]
+custom_minimum_size = Vector2(46, 46)
+layout_mode = 0
+offset_left = 18.0
+offset_top = 16.0
+offset_right = 64.0
+offset_bottom = 62.0
+metadata/frame_set = "item_icon"
+metadata/frame_name = "rewardicon_gold.png"
+
+[node name="Name" type="Label" parent="RewardPanel/RewardRow0" unique_id=1593309934]
+custom_minimum_size = Vector2(260, 24)
+layout_mode = 0
+offset_left = 88.0
+offset_top = 14.0
+offset_right = 348.0
+offset_bottom = 38.0
+theme_override_colors/font_color = Color(0.97, 0.96, 0.92, 1)
+theme_override_font_sizes/font_size = 18
+text = "Gold Reward"
+
+[node name="Amount" type="Label" parent="RewardPanel/RewardRow0" unique_id=174168086]
+custom_minimum_size = Vector2(120, 24)
+layout_mode = 0
+offset_left = 352.0
+offset_top = 14.0
+offset_right = 472.0
+offset_bottom = 38.0
+theme_override_colors/font_color = Color(0.92, 0.86, 0.68, 1)
+theme_override_font_sizes/font_size = 18
+text = "18,000"
+horizontal_alignment = 2
+
+[node name="Note" type="Label" parent="RewardPanel/RewardRow0" unique_id=1669592122]
+custom_minimum_size = Vector2(360, 20)
+layout_mode = 0
+offset_left = 88.0
+offset_top = 42.0
+offset_right = 448.0
+offset_bottom = 62.0
+theme_override_colors/font_color = Color(0.85, 0.92, 1, 1)
+theme_override_font_sizes/font_size = 14
+text = "Reward preview / grant split"
+
+[node name="RewardRow1" type="Control" parent="RewardPanel" unique_id=1709971658]
+custom_minimum_size = Vector2(492, 78)
+anchors_preset = 0
+offset_left = 34.0
+offset_top = 210.0
+offset_right = 526.0
+offset_bottom = 288.0
+
+[node name="Bg" type="TextureRect" parent="RewardPanel/RewardRow1" unique_id=1725047775]
+custom_minimum_size = Vector2(492, 78)
+layout_mode = 0
+offset_right = 492.0
+offset_bottom = 78.0
+metadata/frame_set = "guild"
+metadata/frame_name = "guild_long_box_2.png"
+
+[node name="Icon" type="TextureRect" parent="RewardPanel/RewardRow1" unique_id=1226213280]
+custom_minimum_size = Vector2(46, 46)
+layout_mode = 0
+offset_left = 18.0
+offset_top = 16.0
+offset_right = 64.0
+offset_bottom = 62.0
+metadata/frame_set = "item_icon"
+metadata/frame_name = "rewardicon_hellwine.png"
+
+[node name="Name" type="Label" parent="RewardPanel/RewardRow1" unique_id=169948516]
+custom_minimum_size = Vector2(260, 24)
+layout_mode = 0
+offset_left = 88.0
+offset_top = 14.0
+offset_right = 348.0
+offset_bottom = 38.0
+theme_override_colors/font_color = Color(0.97, 0.96, 0.92, 1)
+theme_override_font_sizes/font_size = 18
+text = "Hell Wine"
+
+[node name="Amount" type="Label" parent="RewardPanel/RewardRow1" unique_id=629074115]
+custom_minimum_size = Vector2(120, 24)
+layout_mode = 0
+offset_left = 352.0
+offset_top = 14.0
+offset_right = 472.0
+offset_bottom = 38.0
+theme_override_colors/font_color = Color(0.92, 0.86, 0.68, 1)
+theme_override_font_sizes/font_size = 18
+text = "x1"
+horizontal_alignment = 2
+
+[node name="Note" type="Label" parent="RewardPanel/RewardRow1" unique_id=146866202]
+custom_minimum_size = Vector2(360, 20)
+layout_mode = 0
+offset_left = 88.0
+offset_top = 42.0
+offset_right = 448.0
+offset_bottom = 62.0
+theme_override_colors/font_color = Color(0.85, 0.92, 1, 1)
+theme_override_font_sizes/font_size = 14
+text = "Mini icon + name mapping traced from IDA"
+
+[node name="RewardRow2" type="Control" parent="RewardPanel" unique_id=1196429880]
+custom_minimum_size = Vector2(492, 78)
+anchors_preset = 0
+offset_left = 34.0
+offset_top = 304.0
+offset_right = 526.0
+offset_bottom = 382.0
+
+[node name="Bg" type="TextureRect" parent="RewardPanel/RewardRow2" unique_id=1131594019]
+custom_minimum_size = Vector2(492, 78)
+layout_mode = 0
+offset_right = 492.0
+offset_bottom = 78.0
+metadata/frame_set = "guild"
+metadata/frame_name = "guild_long_box_2.png"
+
+[node name="Icon" type="TextureRect" parent="RewardPanel/RewardRow2" unique_id=2034279299]
+custom_minimum_size = Vector2(46, 46)
+layout_mode = 0
+offset_left = 18.0
+offset_top = 16.0
+offset_right = 64.0
+offset_bottom = 62.0
+metadata/frame_set = "item_icon"
+metadata/frame_name = "rewardicon_battlecoin.png"
+
+[node name="Name" type="Label" parent="RewardPanel/RewardRow2" unique_id=1000097549]
+custom_minimum_size = Vector2(260, 24)
+layout_mode = 0
+offset_left = 88.0
+offset_top = 14.0
+offset_right = 348.0
+offset_bottom = 38.0
+theme_override_colors/font_color = Color(0.97, 0.96, 0.92, 1)
+theme_override_font_sizes/font_size = 18
+text = "Battle Coin"
+
+[node name="Amount" type="Label" parent="RewardPanel/RewardRow2" unique_id=577728486]
+custom_minimum_size = Vector2(120, 24)
+layout_mode = 0
+offset_left = 352.0
+offset_top = 14.0
+offset_right = 472.0
+offset_bottom = 38.0
+theme_override_colors/font_color = Color(0.92, 0.86, 0.68, 1)
+theme_override_font_sizes/font_size = 18
+text = "240"
+horizontal_alignment = 2
+
+[node name="Note" type="Label" parent="RewardPanel/RewardRow2" unique_id=556097574]
+custom_minimum_size = Vector2(360, 20)
+layout_mode = 0
+offset_left = 88.0
+offset_top = 42.0
+offset_right = 448.0
+offset_bottom = 62.0
+theme_override_colors/font_color = Color(0.85, 0.92, 1, 1)
+theme_override_font_sizes/font_size = 14
+text = "Reward list and chest reveal are separate scenes"
+
+[node name="EnvelopeButton" type="TextureButton" parent="RewardPanel" unique_id=1928968692]
+custom_minimum_size = Vector2(140, 42)
+layout_mode = 0
+offset_left = 62.0
+offset_top = 438.0
+offset_right = 202.0
+offset_bottom = 480.0
+metadata/frame_set_normal = "common"
+metadata/frame_normal = "button_blue_small.png"
+metadata/frame_set_pressed = "common"
+metadata/frame_pressed = "button_blue_small_down.png"
+metadata/action = "ui:hellgate_envelope"
+
+[node name="Text" type="Label" parent="RewardPanel/EnvelopeButton" unique_id=727272455]
+custom_minimum_size = Vector2(140, 28)
+layout_mode = 0
+offset_right = 140.0
+offset_bottom = 28.0
+theme_override_colors/font_color = Color(0.97, 0.96, 0.92, 1)
+theme_override_font_sizes/font_size = 15
+text = "ENVELOPE"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ChestButton" type="TextureButton" parent="RewardPanel" unique_id=1184145994]
+custom_minimum_size = Vector2(140, 42)
+layout_mode = 0
+offset_left = 218.0
+offset_top = 438.0
+offset_right = 358.0
+offset_bottom = 480.0
+metadata/frame_set_normal = "common"
+metadata/frame_normal = "button_blue_small.png"
+metadata/frame_set_pressed = "common"
+metadata/frame_pressed = "button_blue_small_down.png"
+metadata/action = "ui:hellgate_panel:chest"
+
+[node name="Text" type="Label" parent="RewardPanel/ChestButton" unique_id=1497007444]
+custom_minimum_size = Vector2(140, 28)
+layout_mode = 0
+offset_right = 140.0
+offset_bottom = 28.0
+theme_override_colors/font_color = Color(0.97, 0.96, 0.92, 1)
+theme_override_font_sizes/font_size = 15
+text = "ITEM BOX"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BackButton" type="TextureButton" parent="RewardPanel" unique_id=783928742]
+custom_minimum_size = Vector2(140, 42)
+layout_mode = 0
+offset_left = 374.0
+offset_top = 438.0
+offset_right = 514.0
+offset_bottom = 480.0
+metadata/frame_set_normal = "common"
+metadata/frame_normal = "button_red.png"
+metadata/frame_set_pressed = "common"
+metadata/frame_pressed = "button_red_down.png"
+metadata/action = "ui:hellgate_panel:open"
+
+[node name="Text" type="Label" parent="RewardPanel/BackButton" unique_id=250312284]
+custom_minimum_size = Vector2(140, 28)
+layout_mode = 0
+offset_right = 140.0
+offset_bottom = 28.0
+theme_override_colors/font_color = Color(0.97, 0.96, 0.92, 1)
+theme_override_font_sizes/font_size = 15
+text = "BACK"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="RewardNote" type="Label" parent="RewardPanel" unique_id=965100846]
+custom_minimum_size = Vector2(480, 58)
+layout_mode = 0
+offset_left = 40.0
+offset_top = 516.0
+offset_right = 520.0
+offset_bottom = 574.0
+theme_override_colors/font_color = Color(0.97, 0.96, 0.92, 1)
+theme_override_font_sizes/font_size = 14
+text = "Reward previews, envelope opens, and item-box reveals stay separate from the hub and pre-battle detail screen."
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="ChestPanel" type="Control" parent="." unique_id=1054861737]
+visible = false
+z_index = 10
+custom_minimum_size = Vector2(560, 612)
+anchors_preset = 0
+offset_left = 40.0
+offset_top = 92.0
+offset_right = 600.0
+offset_bottom = 704.0
+
+[node name="PanelBg" type="TextureRect" parent="ChestPanel" unique_id=418347833]
+custom_minimum_size = Vector2(560, 612)
+layout_mode = 0
+offset_right = 560.0
+offset_bottom = 612.0
+metadata/frame_set = "common"
+metadata/frame_name = "box_glass1.png"
+
+[node name="Title" type="Label" parent="ChestPanel" unique_id=1739008419]
+custom_minimum_size = Vector2(560, 30)
+layout_mode = 0
+offset_top = 24.0
+offset_right = 560.0
+offset_bottom = 54.0
+theme_override_colors/font_color = Color(0.97, 0.96, 0.92, 1)
+theme_override_font_sizes/font_size = 24
+text = "HELLGATE ITEM BOX"
+horizontal_alignment = 1
+
+[node name="Chest0" type="TextureButton" parent="ChestPanel" unique_id=2052620216]
+custom_minimum_size = Vector2(92, 100)
+layout_mode = 0
+offset_left = 62.0
+offset_top = 108.0
+offset_right = 154.0
+offset_bottom = 208.0
+metadata/frame_set_normal = "hellgate_new"
+metadata/frame_normal = "hellgate_box_a_up.png"
+metadata/frame_set_pressed = "hellgate_new"
+metadata/frame_pressed = "hellgate_box_a_down.png"
+metadata/action = "ui:hellgate_chest_pick:0"
+
+[node name="Chest1" type="TextureButton" parent="ChestPanel" unique_id=1277173837]
+custom_minimum_size = Vector2(92, 100)
+layout_mode = 0
+offset_left = 184.0
+offset_top = 108.0
+offset_right = 276.0
+offset_bottom = 208.0
+metadata/frame_set_normal = "hellgate_new"
+metadata/frame_normal = "hellgate_box_b_up.png"
+metadata/frame_set_pressed = "hellgate_new"
+metadata/frame_pressed = "hellgate_box_b_down.png"
+metadata/action = "ui:hellgate_chest_pick:1"
+
+[node name="Chest2" type="TextureButton" parent="ChestPanel" unique_id=1394782599]
+custom_minimum_size = Vector2(92, 100)
+layout_mode = 0
+offset_left = 306.0
+offset_top = 108.0
+offset_right = 398.0
+offset_bottom = 208.0
+metadata/frame_set_normal = "hellgate_new"
+metadata/frame_normal = "hellgate_box_c_up.png"
+metadata/frame_set_pressed = "hellgate_new"
+metadata/frame_pressed = "hellgate_box_c_down.png"
+metadata/action = "ui:hellgate_chest_pick:2"
+
+[node name="Chest3" type="TextureButton" parent="ChestPanel" unique_id=727094170]
+custom_minimum_size = Vector2(92, 100)
+layout_mode = 0
+offset_left = 428.0
+offset_top = 108.0
+offset_right = 520.0
+offset_bottom = 208.0
+metadata/frame_set_normal = "hellgate_new"
+metadata/frame_normal = "hellgate_box_d_up.png"
+metadata/frame_set_pressed = "hellgate_new"
+metadata/frame_pressed = "hellgate_box_d_down.png"
+metadata/action = "ui:hellgate_chest_pick:3"
+
+[node name="RewardIcon" type="TextureRect" parent="ChestPanel" unique_id=1717878085]
+custom_minimum_size = Vector2(72, 72)
+layout_mode = 0
+offset_left = 244.0
+offset_top = 268.0
+offset_right = 316.0
+offset_bottom = 340.0
+metadata/frame_set = "item_icon"
+metadata/frame_name = "rewardicon_randombox.png"
+
+[node name="RewardName" type="Label" parent="ChestPanel" unique_id=1127819310]
+custom_minimum_size = Vector2(360, 26)
+layout_mode = 0
+offset_left = 100.0
+offset_top = 360.0
+offset_right = 460.0
+offset_bottom = 386.0
+theme_override_colors/font_color = Color(0.97, 0.96, 0.92, 1)
+theme_override_font_sizes/font_size = 22
+text = "Discovery Chest"
+horizontal_alignment = 1
+
+[node name="RewardNote" type="Label" parent="ChestPanel" unique_id=1664561693]
+custom_minimum_size = Vector2(420, 38)
+layout_mode = 0
+offset_left = 70.0
+offset_top = 398.0
+offset_right = 490.0
+offset_bottom = 436.0
+theme_override_colors/font_color = Color(0.85, 0.92, 1, 1)
+theme_override_font_sizes/font_size = 15
+text = "Chest reveal chooses a reward tier and then shows rank-tied reward output."
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="OpenButton" type="TextureButton" parent="ChestPanel" unique_id=200035063]
+custom_minimum_size = Vector2(160, 42)
+layout_mode = 0
+offset_left = 114.0
+offset_top = 478.0
+offset_right = 274.0
+offset_bottom = 520.0
+metadata/frame_set_normal = "common"
+metadata/frame_normal = "button_red.png"
+metadata/frame_set_pressed = "common"
+metadata/frame_pressed = "button_red_down.png"
+metadata/action = "ui:hellgate_chest_open"
+
+[node name="Text" type="Label" parent="ChestPanel/OpenButton" unique_id=2075468207]
+custom_minimum_size = Vector2(160, 28)
+layout_mode = 0
+offset_right = 160.0
+offset_bottom = 28.0
+theme_override_colors/font_color = Color(0.97, 0.96, 0.92, 1)
+theme_override_font_sizes/font_size = 16
+text = "OPEN"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BackButton" type="TextureButton" parent="ChestPanel" unique_id=743077244]
+custom_minimum_size = Vector2(160, 42)
+layout_mode = 0
+offset_left = 286.0
+offset_top = 478.0
+offset_right = 446.0
+offset_bottom = 520.0
+metadata/frame_set_normal = "common"
+metadata/frame_normal = "button_blue_small.png"
+metadata/frame_set_pressed = "common"
+metadata/frame_pressed = "button_blue_small_down.png"
+metadata/action = "ui:hellgate_panel:reward"
+
+[node name="Text" type="Label" parent="ChestPanel/BackButton" unique_id=537325930]
+custom_minimum_size = Vector2(160, 28)
+layout_mode = 0
+offset_right = 160.0
+offset_bottom = 28.0
+theme_override_colors/font_color = Color(0.97, 0.96, 0.92, 1)
+theme_override_font_sizes/font_size = 16
+text = "BACK"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TutorialPanel" type="Control" parent="." unique_id=799303035]
+visible = false
+z_index = 20
+custom_minimum_size = Vector2(480, 184)
+anchors_preset = 0
+offset_left = 80.0
+offset_top = 220.0
+offset_right = 560.0
+offset_bottom = 404.0
+
+[node name="Bg" type="TextureRect" parent="TutorialPanel" unique_id=1282985291]
+custom_minimum_size = Vector2(480, 184)
+layout_mode = 0
+offset_right = 480.0
+offset_bottom = 184.0
+metadata/frame_set = "common"
+metadata/frame_name = "box_glass1.png"
+
+[node name="Title" type="Label" parent="TutorialPanel" unique_id=689026749]
+custom_minimum_size = Vector2(480, 26)
+layout_mode = 0
+offset_top = 18.0
+offset_right = 480.0
+offset_bottom = 44.0
+theme_override_colors/font_color = Color(0.97, 0.96, 0.92, 1)
+theme_override_font_sizes/font_size = 22
+text = "HELLGATE GUIDE"
+horizontal_alignment = 1
+
+[node name="Body" type="Label" parent="TutorialPanel" unique_id=803608212]
+custom_minimum_size = Vector2(412, 66)
+layout_mode = 0
+offset_left = 34.0
+offset_top = 56.0
+offset_right = 446.0
+offset_bottom = 122.0
+theme_override_colors/font_color = Color(0.97, 0.96, 0.92, 1)
+theme_override_font_sizes/font_size = 15
+text = "Hellgate info popup with a don't-show-again option. The panel is movable in the editor and closable in-game."
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="CloseButton" type="TextureButton" parent="TutorialPanel" unique_id=1590703891]
+custom_minimum_size = Vector2(160, 42)
+layout_mode = 0
+offset_left = 160.0
+offset_top = 130.0
+offset_right = 320.0
+offset_bottom = 172.0
+metadata/frame_set_normal = "common"
+metadata/frame_normal = "button_red.png"
+metadata/frame_set_pressed = "common"
+metadata/frame_pressed = "button_red_down.png"
+metadata/action = "ui:hellgate_tutorial_close"
+
+[node name="Text" type="Label" parent="TutorialPanel/CloseButton" unique_id=80490120]
+custom_minimum_size = Vector2(160, 28)
+layout_mode = 0
+offset_right = 160.0
+offset_bottom = 28.0
+theme_override_colors/font_color = Color(0.97, 0.96, 0.92, 1)
+theme_override_font_sizes/font_size = 16
+text = "GOT IT"
+horizontal_alignment = 1
+vertical_alignment = 1

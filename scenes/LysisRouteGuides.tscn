@@ -1,0 +1,163 @@
+[gd_scene format=3 uid="uid://b4cdlj1aqw73p"]
+
+[node name="LysisRouteGuides" type="Node2D" unique_id=151037509]
+
+[node name="VillagePlains" type="Node2D" parent="." unique_id=332868637]
+position = Vector2(-162.5, -162.5)
+
+[node name="FlagAnchor" type="Marker2D" parent="VillagePlains" unique_id=550687795]
+position = Vector2(-16.666666, 8.333333)
+
+[node name="ArrowAnchor" type="Marker2D" parent="VillagePlains" unique_id=1541378515]
+position = Vector2(4.1666665, -33.333332)
+
+[node name="BannerAnchor" type="Marker2D" parent="VillagePlains" unique_id=2143043591]
+position = Vector2(54.166668, -100)
+
+[node name="HotspotGuide" type="Control" parent="VillagePlains"]
+layout_mode = 0
+offset_left = -95.0
+offset_top = -70.0
+offset_right = 95.0
+offset_bottom = 70.0
+mouse_filter = 2
+
+[node name="GreenTerrace" type="Node2D" parent="." unique_id=1834511147]
+position = Vector2(-8.333336, -148.95833)
+
+[node name="FlagAnchor" type="Marker2D" parent="GreenTerrace" unique_id=1096161205]
+position = Vector2(-16.666666, 8.333333)
+
+[node name="ArrowAnchor" type="Marker2D" parent="GreenTerrace" unique_id=1654945316]
+position = Vector2(4.1666665, -33.333332)
+
+[node name="BannerAnchor" type="Marker2D" parent="GreenTerrace" unique_id=100803572]
+position = Vector2(33.333332, -100)
+
+[node name="HotspotGuide" type="Control" parent="GreenTerrace"]
+layout_mode = 0
+offset_left = -95.0
+offset_top = -75.0
+offset_right = 95.0
+offset_bottom = 75.0
+mouse_filter = 2
+
+[node name="StoneLocks" type="Node2D" parent="." unique_id=840079327]
+position = Vector2(-15.624996, -7.6293945e-06)
+
+[node name="FlagAnchor" type="Marker2D" parent="StoneLocks" unique_id=1703685192]
+position = Vector2(-16.666666, 8.333333)
+
+[node name="ArrowAnchor" type="Marker2D" parent="StoneLocks" unique_id=36808572]
+position = Vector2(4.1666665, -33.333332)
+
+[node name="BannerAnchor" type="Marker2D" parent="StoneLocks" unique_id=472164]
+position = Vector2(54.166668, -100)
+
+[node name="HotspotGuide" type="Control" parent="StoneLocks"]
+layout_mode = 0
+offset_left = -80.0
+offset_top = -80.0
+offset_right = 80.0
+offset_bottom = 80.0
+mouse_filter = 2
+
+[node name="BridgeGate" type="Node2D" parent="." unique_id=2003688867]
+position = Vector2(-172.91667, -27.083347)
+
+[node name="FlagAnchor" type="Marker2D" parent="BridgeGate" unique_id=251912457]
+position = Vector2(-16.666666, 8.333333)
+
+[node name="ArrowAnchor" type="Marker2D" parent="BridgeGate" unique_id=1224116568]
+position = Vector2(4.1666665, -33.333332)
+
+[node name="BannerAnchor" type="Marker2D" parent="BridgeGate" unique_id=1325832352]
+position = Vector2(37.5, -91.666664)
+
+[node name="HotspotGuide" type="Control" parent="BridgeGate"]
+layout_mode = 0
+offset_left = -95.0
+offset_top = -60.0
+offset_right = 95.0
+offset_bottom = 60.0
+mouse_filter = 2
+
+[node name="FirePit" type="Node2D" parent="." unique_id=2115980119]
+position = Vector2(-210.41667, 68.749985)
+
+[node name="FlagAnchor" type="Marker2D" parent="FirePit" unique_id=1783772056]
+position = Vector2(-16.666666, 8.333333)
+
+[node name="ArrowAnchor" type="Marker2D" parent="FirePit" unique_id=2128768430]
+position = Vector2(4.1666665, -33.333332)
+
+[node name="BannerAnchor" type="Marker2D" parent="FirePit" unique_id=54892843]
+position = Vector2(-95.833336, -87.5)
+
+[node name="HotspotGuide" type="Control" parent="FirePit"]
+layout_mode = 0
+offset_left = -80.0
+offset_top = -65.0
+offset_right = 80.0
+offset_bottom = 65.0
+mouse_filter = 2
+
+[node name="DragonRoost" type="Node2D" parent="." unique_id=415248258]
+position = Vector2(112.5, 62.5)
+
+[node name="FlagAnchor" type="Marker2D" parent="DragonRoost" unique_id=433725011]
+position = Vector2(-16.666666, 8.333333)
+
+[node name="ArrowAnchor" type="Marker2D" parent="DragonRoost" unique_id=1081520273]
+position = Vector2(4.1666665, -33.333332)
+
+[node name="BannerAnchor" type="Marker2D" parent="DragonRoost" unique_id=1851773238]
+position = Vector2(-154.16667, -91.666664)
+
+[node name="HotspotGuide" type="Control" parent="DragonRoost"]
+layout_mode = 0
+offset_left = -85.0
+offset_top = -95.0
+offset_right = 85.0
+offset_bottom = 95.0
+mouse_filter = 2
+
+[node name="RoyalSpire" type="Node2D" parent="." unique_id=1768331585]
+position = Vector2(172.91666, -112.5)
+
+[node name="FlagAnchor" type="Marker2D" parent="RoyalSpire" unique_id=1524737664]
+position = Vector2(-16.666666, 8.333333)
+
+[node name="ArrowAnchor" type="Marker2D" parent="RoyalSpire" unique_id=337847428]
+position = Vector2(4.1666665, -33.333332)
+
+[node name="BannerAnchor" type="Marker2D" parent="RoyalSpire" unique_id=1857061677]
+position = Vector2(-125, -95.833336)
+
+[node name="HotspotGuide" type="Control" parent="RoyalSpire"]
+layout_mode = 0
+offset_left = -90.0
+offset_top = -85.0
+offset_right = 90.0
+offset_bottom = 85.0
+mouse_filter = 2
+
+[node name="WhirlpoolCrag" type="Node2D" parent="." unique_id=1474483592]
+position = Vector2(226.0417, 30.208319)
+
+[node name="FlagAnchor" type="Marker2D" parent="WhirlpoolCrag" unique_id=403340261]
+position = Vector2(-16.666666, 8.333333)
+
+[node name="ArrowAnchor" type="Marker2D" parent="WhirlpoolCrag" unique_id=960995120]
+position = Vector2(4.1666665, -33.333332)
+
+[node name="BannerAnchor" type="Marker2D" parent="WhirlpoolCrag" unique_id=405222842]
+position = Vector2(-154.16667, -79.166664)
+
+[node name="HotspotGuide" type="Control" parent="WhirlpoolCrag"]
+layout_mode = 0
+offset_left = -65.0
+offset_top = -115.0
+offset_right = 65.0
+offset_bottom = 115.0
+mouse_filter = 2

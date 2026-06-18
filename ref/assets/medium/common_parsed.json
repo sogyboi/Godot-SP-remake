@@ -1,0 +1,2923 @@
+{
+    "metadata": {
+        "source_file": "common.plist",
+        "source_path": "C:\\Users\\kylep\\Documents\\godot-spirit-stone-remake\\ref\\assets\\medium\\common.plist",
+        "texture_name": "common.png",
+        "format": 2,
+        "pixel_format": null,
+        "size": "{1024,1024}",
+        "sprite_count": 97
+    },
+    "sprites": [
+        {
+            "sprite_name": "ani_add_0.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 892,
+            "y": 910,
+            "w": 51,
+            "h": 51,
+            "rect": {
+                "x": 892,
+                "y": 910,
+                "w": 51,
+                "h": 51
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 51,
+                "h": 51
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 51,
+                "h": 51
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "ani_add_1.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 839,
+            "y": 872,
+            "w": 51,
+            "h": 51,
+            "rect": {
+                "x": 839,
+                "y": 872,
+                "w": 51,
+                "h": 51
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 51,
+                "h": 51
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 51,
+                "h": 51
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "ani_add_2.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 728,
+            "y": 969,
+            "w": 51,
+            "h": 51,
+            "rect": {
+                "x": 728,
+                "y": 969,
+                "w": 51,
+                "h": 51
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 51,
+                "h": 51
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 51,
+                "h": 51
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "ani_add_3.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 956,
+            "y": 882,
+            "w": 51,
+            "h": 51,
+            "rect": {
+                "x": 956,
+                "y": 882,
+                "w": 51,
+                "h": 51
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 51,
+                "h": 51
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 51,
+                "h": 51
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "ani_add_4.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 903,
+            "y": 857,
+            "w": 51,
+            "h": 51,
+            "rect": {
+                "x": 903,
+                "y": 857,
+                "w": 51,
+                "h": 51
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 51,
+                "h": 51
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 51,
+                "h": 51
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "ani_add_5.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 958,
+            "y": 829,
+            "w": 51,
+            "h": 51,
+            "rect": {
+                "x": 958,
+                "y": 829,
+                "w": 51,
+                "h": 51
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 51,
+                "h": 51
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 51,
+                "h": 51
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "ani_add_6.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 905,
+            "y": 804,
+            "w": 51,
+            "h": 51,
+            "rect": {
+                "x": 905,
+                "y": 804,
+                "w": 51,
+                "h": 51
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 51,
+                "h": 51
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 51,
+                "h": 51
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "blackbox.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 644,
+            "y": 565,
+            "w": 40,
+            "h": 117,
+            "rect": {
+                "x": 644,
+                "y": 565,
+                "w": 40,
+                "h": 117
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 40,
+                "h": 117
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 40,
+                "h": 117
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "boss_pic_frame.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 699,
+            "y": 280,
+            "w": 112,
+            "h": 113,
+            "rect": {
+                "x": 699,
+                "y": 280,
+                "w": 112,
+                "h": 113
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 126,
+                "h": 127
+            },
+            "source_color_rect": {
+                "x": 7,
+                "y": 7,
+                "w": 112,
+                "h": 113
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "box_common.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 2,
+            "y": 248,
+            "w": 590,
+            "h": 144,
+            "rect": {
+                "x": 2,
+                "y": 248,
+                "w": 590,
+                "h": 144
+            },
+            "offset": {
+                "x": -1,
+                "y": 0
+            },
+            "original_size": {
+                "w": 592,
+                "h": 146
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 1,
+                "w": 590,
+                "h": 144
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "box_glass.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 2,
+            "y": 394,
+            "w": 590,
+            "h": 115,
+            "rect": {
+                "x": 2,
+                "y": 394,
+                "w": 590,
+                "h": 115
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 590,
+                "h": 117
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 1,
+                "w": 590,
+                "h": 115
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "box_glass1.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 2,
+            "y": 102,
+            "w": 590,
+            "h": 144,
+            "rect": {
+                "x": 2,
+                "y": 102,
+                "w": 590,
+                "h": 144
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 590,
+                "h": 144
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 590,
+                "h": 144
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "box_money_cost.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 594,
+            "y": 299,
+            "w": 184,
+            "h": 57,
+            "rect": {
+                "x": 594,
+                "y": 299,
+                "w": 184,
+                "h": 57
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 184,
+                "h": 57
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 184,
+                "h": 57
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "button_back.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 686,
+            "y": 741,
+            "w": 76,
+            "h": 62,
+            "rect": {
+                "x": 686,
+                "y": 741,
+                "w": 76,
+                "h": 62
+            },
+            "offset": {
+                "x": -12,
+                "y": 9
+            },
+            "original_size": {
+                "w": 100,
+                "h": 80
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 76,
+                "h": 62
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "button_back1.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 764,
+            "y": 751,
+            "w": 75,
+            "h": 61,
+            "rect": {
+                "x": 764,
+                "y": 751,
+                "w": 75,
+                "h": 61
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 75,
+                "h": 61
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 75,
+                "h": 61
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "button_back1_down.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 514,
+            "y": 694,
+            "w": 75,
+            "h": 61,
+            "rect": {
+                "x": 514,
+                "y": 694,
+                "w": 75,
+                "h": 61
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 75,
+                "h": 61
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 75,
+                "h": 61
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "button_back_down.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 768,
+            "y": 687,
+            "w": 76,
+            "h": 62,
+            "rect": {
+                "x": 768,
+                "y": 687,
+                "w": 76,
+                "h": 62
+            },
+            "offset": {
+                "x": -12,
+                "y": 9
+            },
+            "original_size": {
+                "w": 100,
+                "h": 80
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 76,
+                "h": 62
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "button_back_un.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 459,
+            "y": 958,
+            "w": 76,
+            "h": 62,
+            "rect": {
+                "x": 459,
+                "y": 958,
+                "w": 76,
+                "h": 62
+            },
+            "offset": {
+                "x": -12,
+                "y": 9
+            },
+            "original_size": {
+                "w": 100,
+                "h": 80
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 76,
+                "h": 62
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "button_blue.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 862,
+            "y": 206,
+            "w": 142,
+            "h": 60,
+            "rect": {
+                "x": 862,
+                "y": 206,
+                "w": 142,
+                "h": 60
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 150,
+                "h": 72
+            },
+            "source_color_rect": {
+                "x": 4,
+                "y": 6,
+                "w": 142,
+                "h": 60
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "button_blue_disable.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 809,
+            "y": 482,
+            "w": 140,
+            "h": 44,
+            "rect": {
+                "x": 809,
+                "y": 482,
+                "w": 140,
+                "h": 44
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 150,
+                "h": 56
+            },
+            "source_color_rect": {
+                "x": 5,
+                "y": 6,
+                "w": 140,
+                "h": 44
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "button_blue_down.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 924,
+            "y": 62,
+            "w": 142,
+            "h": 60,
+            "rect": {
+                "x": 924,
+                "y": 62,
+                "w": 142,
+                "h": 60
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 150,
+                "h": 72
+            },
+            "source_color_rect": {
+                "x": 4,
+                "y": 6,
+                "w": 142,
+                "h": 60
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "button_blue_long_small.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 653,
+            "y": 299,
+            "w": 167,
+            "h": 44,
+            "rect": {
+                "x": 653,
+                "y": 299,
+                "w": 167,
+                "h": 44
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 167,
+                "h": 44
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 167,
+                "h": 44
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "button_blue_long_small_down.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 816,
+            "y": 110,
+            "w": 167,
+            "h": 44,
+            "rect": {
+                "x": 816,
+                "y": 110,
+                "w": 167,
+                "h": 44
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 167,
+                "h": 44
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 167,
+                "h": 44
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "button_blue_small.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 813,
+            "y": 375,
+            "w": 140,
+            "h": 44,
+            "rect": {
+                "x": 813,
+                "y": 375,
+                "w": 140,
+                "h": 44
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 150,
+                "h": 56
+            },
+            "source_color_rect": {
+                "x": 5,
+                "y": 6,
+                "w": 140,
+                "h": 44
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "button_blue_small_down.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 862,
+            "y": 268,
+            "w": 140,
+            "h": 44,
+            "rect": {
+                "x": 862,
+                "y": 268,
+                "w": 140,
+                "h": 44
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 150,
+                "h": 56
+            },
+            "source_color_rect": {
+                "x": 5,
+                "y": 6,
+                "w": 140,
+                "h": 44
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "button_disable.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 862,
+            "y": 62,
+            "w": 142,
+            "h": 60,
+            "rect": {
+                "x": 862,
+                "y": 62,
+                "w": 142,
+                "h": 60
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 150,
+                "h": 72
+            },
+            "source_color_rect": {
+                "x": 4,
+                "y": 6,
+                "w": 142,
+                "h": 60
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "button_green.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 472,
+            "y": 814,
+            "w": 142,
+            "h": 60,
+            "rect": {
+                "x": 472,
+                "y": 814,
+                "w": 142,
+                "h": 60
+            },
+            "offset": {
+                "x": 0,
+                "y": 1
+            },
+            "original_size": {
+                "w": 150,
+                "h": 72
+            },
+            "source_color_rect": {
+                "x": 4,
+                "y": 5,
+                "w": 142,
+                "h": 60
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "button_green_down.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 410,
+            "y": 814,
+            "w": 142,
+            "h": 60,
+            "rect": {
+                "x": 410,
+                "y": 814,
+                "w": 142,
+                "h": 60
+            },
+            "offset": {
+                "x": 0,
+                "y": 1
+            },
+            "original_size": {
+                "w": 150,
+                "h": 72
+            },
+            "source_color_rect": {
+                "x": 4,
+                "y": 5,
+                "w": 142,
+                "h": 60
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "button_green_small.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 813,
+            "y": 375,
+            "w": 140,
+            "h": 44,
+            "rect": {
+                "x": 813,
+                "y": 375,
+                "w": 140,
+                "h": 44
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 150,
+                "h": 56
+            },
+            "source_color_rect": {
+                "x": 5,
+                "y": 6,
+                "w": 140,
+                "h": 44
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "button_green_small_down.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 862,
+            "y": 268,
+            "w": 140,
+            "h": 44,
+            "rect": {
+                "x": 862,
+                "y": 268,
+                "w": 140,
+                "h": 44
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 150,
+                "h": 56
+            },
+            "source_color_rect": {
+                "x": 5,
+                "y": 6,
+                "w": 140,
+                "h": 44
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "button_help.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 907,
+            "y": 675,
+            "w": 75,
+            "h": 59,
+            "rect": {
+                "x": 907,
+                "y": 675,
+                "w": 75,
+                "h": 59
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 75,
+                "h": 61
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 1,
+                "w": 75,
+                "h": 59
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "button_help_down.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 846,
+            "y": 687,
+            "w": 75,
+            "h": 59,
+            "rect": {
+                "x": 846,
+                "y": 687,
+                "w": 75,
+                "h": 59
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 75,
+                "h": 61
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 1,
+                "w": 75,
+                "h": 59
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "button_lock.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 653,
+            "y": 468,
+            "w": 34,
+            "h": 44,
+            "rect": {
+                "x": 653,
+                "y": 468,
+                "w": 34,
+                "h": 44
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 34,
+                "h": 44
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 34,
+                "h": 44
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "button_option.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 809,
+            "y": 421,
+            "w": 140,
+            "h": 59,
+            "rect": {
+                "x": 809,
+                "y": 421,
+                "w": 140,
+                "h": 59
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 140,
+                "h": 59
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 140,
+                "h": 59
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "button_option_disable.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 813,
+            "y": 314,
+            "w": 140,
+            "h": 59,
+            "rect": {
+                "x": 813,
+                "y": 314,
+                "w": 140,
+                "h": 59
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 140,
+                "h": 59
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 140,
+                "h": 59
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "button_protect.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 771,
+            "y": 638,
+            "w": 91,
+            "h": 47,
+            "rect": {
+                "x": 771,
+                "y": 638,
+                "w": 91,
+                "h": 47
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 91,
+                "h": 47
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 91,
+                "h": 47
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "button_protect_disable.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 618,
+            "y": 607,
+            "w": 91,
+            "h": 47,
+            "rect": {
+                "x": 618,
+                "y": 607,
+                "w": 91,
+                "h": 47
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 91,
+                "h": 47
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 91,
+                "h": 47
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "button_red.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 315,
+            "y": 962,
+            "w": 142,
+            "h": 60,
+            "rect": {
+                "x": 315,
+                "y": 962,
+                "w": 142,
+                "h": 60
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 150,
+                "h": 72
+            },
+            "source_color_rect": {
+                "x": 4,
+                "y": 6,
+                "w": 142,
+                "h": 60
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "button_red_down.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 171,
+            "y": 962,
+            "w": 142,
+            "h": 60,
+            "rect": {
+                "x": 171,
+                "y": 962,
+                "w": 142,
+                "h": 60
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 150,
+                "h": 72
+            },
+            "source_color_rect": {
+                "x": 4,
+                "y": 6,
+                "w": 142,
+                "h": 60
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "button_x_original.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 762,
+            "y": 814,
+            "w": 75,
+            "h": 59,
+            "rect": {
+                "x": 762,
+                "y": 814,
+                "w": 75,
+                "h": 59
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 75,
+                "h": 61
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 1,
+                "w": 75,
+                "h": 59
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "button_x_original_down.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 685,
+            "y": 805,
+            "w": 75,
+            "h": 59,
+            "rect": {
+                "x": 685,
+                "y": 805,
+                "w": 75,
+                "h": 59
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 75,
+                "h": 61
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 1,
+                "w": 75,
+                "h": 59
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "codebox.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 654,
+            "y": 62,
+            "w": 187,
+            "h": 46,
+            "rect": {
+                "x": 654,
+                "y": 62,
+                "w": 187,
+                "h": 46
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 187,
+                "h": 46
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 187,
+                "h": 46
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "direction_arrow.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 598,
+            "y": 914,
+            "w": 74,
+            "h": 74,
+            "rect": {
+                "x": 598,
+                "y": 914,
+                "w": 74,
+                "h": 74
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 74,
+                "h": 74
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 74,
+                "h": 74
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "direction_arrow_down.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 595,
+            "y": 838,
+            "w": 74,
+            "h": 74,
+            "rect": {
+                "x": 595,
+                "y": 838,
+                "w": 74,
+                "h": 74
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 74,
+                "h": 74
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 74,
+                "h": 74
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "envelope_battle.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 537,
+            "y": 954,
+            "w": 68,
+            "h": 59,
+            "rect": {
+                "x": 537,
+                "y": 954,
+                "w": 68,
+                "h": 59
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 68,
+                "h": 59
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 68,
+                "h": 59
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "envelope_hellgate.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 534,
+            "y": 884,
+            "w": 68,
+            "h": 59,
+            "rect": {
+                "x": 534,
+                "y": 884,
+                "w": 68,
+                "h": 59
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 68,
+                "h": 59
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 68,
+                "h": 59
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "hand_click_0.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 841,
+            "y": 764,
+            "w": 48,
+            "h": 62,
+            "rect": {
+                "x": 841,
+                "y": 764,
+                "w": 48,
+                "h": 62
+            },
+            "offset": {
+                "x": 0,
+                "y": 1
+            },
+            "original_size": {
+                "w": 48,
+                "h": 64
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 48,
+                "h": 62
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "hand_click_1.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 968,
+            "y": 675,
+            "w": 48,
+            "h": 54,
+            "rect": {
+                "x": 968,
+                "y": 675,
+                "w": 48,
+                "h": 54
+            },
+            "offset": {
+                "x": 0,
+                "y": -4
+            },
+            "original_size": {
+                "w": 48,
+                "h": 64
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 9,
+                "w": 48,
+                "h": 54
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "hand_click_2.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 968,
+            "y": 725,
+            "w": 48,
+            "h": 52,
+            "rect": {
+                "x": 968,
+                "y": 725,
+                "w": 48,
+                "h": 52
+            },
+            "offset": {
+                "x": 0,
+                "y": -6
+            },
+            "original_size": {
+                "w": 48,
+                "h": 64
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 12,
+                "w": 48,
+                "h": 52
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "icon_battlecoin.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 494,
+            "y": 757,
+            "w": 38,
+            "h": 39,
+            "rect": {
+                "x": 494,
+                "y": 757,
+                "w": 38,
+                "h": 39
+            },
+            "offset": {
+                "x": 1,
+                "y": -1
+            },
+            "original_size": {
+                "w": 42,
+                "h": 41
+            },
+            "source_color_rect": {
+                "x": 3,
+                "y": 2,
+                "w": 38,
+                "h": 39
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "icon_bigbattlecoin.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 955,
+            "y": 314,
+            "w": 66,
+            "h": 67,
+            "rect": {
+                "x": 955,
+                "y": 314,
+                "w": 66,
+                "h": 67
+            },
+            "offset": {
+                "x": -2,
+                "y": 1
+            },
+            "original_size": {
+                "w": 80,
+                "h": 81
+            },
+            "source_color_rect": {
+                "x": 5,
+                "y": 6,
+                "w": 66,
+                "h": 67
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "icon_biggem.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 951,
+            "y": 437,
+            "w": 70,
+            "h": 81,
+            "rect": {
+                "x": 951,
+                "y": 437,
+                "w": 70,
+                "h": 81
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 70,
+                "h": 81
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 70,
+                "h": 81
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "icon_biggold.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 686,
+            "y": 658,
+            "w": 80,
+            "h": 81,
+            "rect": {
+                "x": 686,
+                "y": 658,
+                "w": 80,
+                "h": 81
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 80,
+                "h": 81
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 80,
+                "h": 81
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "icon_equipticket.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 907,
+            "y": 752,
+            "w": 52,
+            "h": 50,
+            "rect": {
+                "x": 907,
+                "y": 752,
+                "w": 52,
+                "h": 50
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 52,
+                "h": 50
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 52,
+                "h": 50
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "icon_gem.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 711,
+            "y": 607,
+            "w": 49,
+            "h": 58,
+            "rect": {
+                "x": 711,
+                "y": 607,
+                "w": 49,
+                "h": 58
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 49,
+                "h": 58
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 49,
+                "h": 58
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "icon_gold.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 945,
+            "y": 935,
+            "w": 42,
+            "h": 41,
+            "rect": {
+                "x": 945,
+                "y": 935,
+                "w": 42,
+                "h": 41
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 42,
+                "h": 41
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 42,
+                "h": 41
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "icon_goldticket.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 674,
+            "y": 969,
+            "w": 52,
+            "h": 50,
+            "rect": {
+                "x": 674,
+                "y": 969,
+                "w": 52,
+                "h": 50
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 52,
+                "h": 50
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 52,
+                "h": 50
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "icon_heart.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 732,
+            "y": 925,
+            "w": 43,
+            "h": 42,
+            "rect": {
+                "x": 732,
+                "y": 925,
+                "w": 43,
+                "h": 42
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 43,
+                "h": 42
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 43,
+                "h": 42
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "icon_notice.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 881,
+            "y": 528,
+            "w": 103,
+            "h": 103,
+            "rect": {
+                "x": 881,
+                "y": 528,
+                "w": 103,
+                "h": 103
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 103,
+                "h": 103
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 103,
+                "h": 103
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "icon_small_battlewine.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 986,
+            "y": 567,
+            "w": 33,
+            "h": 45,
+            "rect": {
+                "x": 986,
+                "y": 567,
+                "w": 33,
+                "h": 45
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 33,
+                "h": 45
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 33,
+                "h": 45
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "icon_small_hellwine.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 986,
+            "y": 520,
+            "w": 33,
+            "h": 45,
+            "rect": {
+                "x": 986,
+                "y": 520,
+                "w": 33,
+                "h": 45
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 33,
+                "h": 45
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 33,
+                "h": 45
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "icon_small_ticket.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 961,
+            "y": 775,
+            "w": 52,
+            "h": 52,
+            "rect": {
+                "x": 961,
+                "y": 775,
+                "w": 52,
+                "h": 52
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 52,
+                "h": 52
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 52,
+                "h": 52
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "icon_small_wine.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 939,
+            "y": 2,
+            "w": 33,
+            "h": 45,
+            "rect": {
+                "x": 939,
+                "y": 2,
+                "w": 33,
+                "h": 45
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 33,
+                "h": 45
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 33,
+                "h": 45
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "list_selectbox.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 986,
+            "y": 2,
+            "w": 127,
+            "h": 36,
+            "rect": {
+                "x": 986,
+                "y": 2,
+                "w": 127,
+                "h": 36
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 137,
+                "h": 44
+            },
+            "source_color_rect": {
+                "x": 5,
+                "y": 4,
+                "w": 127,
+                "h": 36
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "list_selectbox_down.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 843,
+            "y": 62,
+            "w": 27,
+            "h": 16,
+            "rect": {
+                "x": 843,
+                "y": 62,
+                "w": 27,
+                "h": 16
+            },
+            "offset": {
+                "x": -44,
+                "y": 0
+            },
+            "original_size": {
+                "w": 137,
+                "h": 44
+            },
+            "source_color_rect": {
+                "x": 11,
+                "y": 14,
+                "w": 27,
+                "h": 16
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "list_selectbox_up.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 171,
+            "y": 934,
+            "w": 27,
+            "h": 16,
+            "rect": {
+                "x": 171,
+                "y": 934,
+                "w": 27,
+                "h": 16
+            },
+            "offset": {
+                "x": -44,
+                "y": 1
+            },
+            "original_size": {
+                "w": 137,
+                "h": 44
+            },
+            "source_color_rect": {
+                "x": 11,
+                "y": 13,
+                "w": 27,
+                "h": 16
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "list_shadow.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 881,
+            "y": 633,
+            "w": 40,
+            "h": 93,
+            "rect": {
+                "x": 881,
+                "y": 633,
+                "w": 40,
+                "h": 93
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 40,
+                "h": 93
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 40,
+                "h": 93
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "list_shadow_long.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 654,
+            "y": 110,
+            "w": 40,
+            "h": 186,
+            "rect": {
+                "x": 654,
+                "y": 110,
+                "w": 40,
+                "h": 186
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 40,
+                "h": 186
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 40,
+                "h": 186
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "loding_coner.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 258,
+            "y": 814,
+            "w": 146,
+            "h": 150,
+            "rect": {
+                "x": 258,
+                "y": 814,
+                "w": 146,
+                "h": 150
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 146,
+                "h": 150
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 146,
+                "h": 150
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "monster_thumb_frame.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 2,
+            "y": 934,
+            "w": 88,
+            "h": 88,
+            "rect": {
+                "x": 2,
+                "y": 934,
+                "w": 88,
+                "h": 88
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 88,
+                "h": 88
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 88,
+                "h": 88
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "notice_arrow.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 92,
+            "y": 934,
+            "w": 77,
+            "h": 88,
+            "rect": {
+                "x": 92,
+                "y": 934,
+                "w": 77,
+                "h": 88
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 77,
+                "h": 88
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 77,
+                "h": 88
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "page_arrow.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 674,
+            "y": 905,
+            "w": 56,
+            "h": 62,
+            "rect": {
+                "x": 674,
+                "y": 905,
+                "w": 56,
+                "h": 62
+            },
+            "offset": {
+                "x": -1,
+                "y": 0
+            },
+            "original_size": {
+                "w": 120,
+                "h": 70
+            },
+            "source_color_rect": {
+                "x": 31,
+                "y": 4,
+                "w": 56,
+                "h": 62
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "page_arrow_down.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 839,
+            "y": 814,
+            "w": 56,
+            "h": 62,
+            "rect": {
+                "x": 839,
+                "y": 814,
+                "w": 56,
+                "h": 62
+            },
+            "offset": {
+                "x": -1,
+                "y": 0
+            },
+            "original_size": {
+                "w": 120,
+                "h": 70
+            },
+            "source_color_rect": {
+                "x": 31,
+                "y": 4,
+                "w": 56,
+                "h": 62
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "people_icon.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 671,
+            "y": 866,
+            "w": 50,
+            "h": 37,
+            "rect": {
+                "x": 671,
+                "y": 866,
+                "w": 50,
+                "h": 37
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 50,
+                "h": 37
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 50,
+                "h": 37
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "pic_default.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 771,
+            "y": 528,
+            "w": 108,
+            "h": 108,
+            "rect": {
+                "x": 771,
+                "y": 528,
+                "w": 108,
+                "h": 108
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 108,
+                "h": 108
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 108,
+                "h": 108
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "question_mark.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 986,
+            "y": 131,
+            "w": 36,
+            "h": 36,
+            "rect": {
+                "x": 986,
+                "y": 131,
+                "w": 36,
+                "h": 36
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 36,
+                "h": 36
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 36,
+                "h": 36
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "representative_icon.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 699,
+            "y": 395,
+            "w": 108,
+            "h": 108,
+            "rect": {
+                "x": 699,
+                "y": 395,
+                "w": 108,
+                "h": 108
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 108,
+                "h": 108
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 108,
+                "h": 108
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "sns_facebook.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 594,
+            "y": 747,
+            "w": 89,
+            "h": 89,
+            "rect": {
+                "x": 594,
+                "y": 747,
+                "w": 89,
+                "h": 89
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 89,
+                "h": 89
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 89,
+                "h": 89
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "sns_mail.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 955,
+            "y": 382,
+            "w": 67,
+            "h": 53,
+            "rect": {
+                "x": 955,
+                "y": 382,
+                "w": 67,
+                "h": 53
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 67,
+                "h": 53
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 67,
+                "h": 53
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "sns_twitter.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 595,
+            "y": 656,
+            "w": 89,
+            "h": 89,
+            "rect": {
+                "x": 595,
+                "y": 656,
+                "w": 89,
+                "h": 89
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 89,
+                "h": 89
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 89,
+                "h": 89
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "spliter.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 2,
+            "y": 691,
+            "w": 585,
+            "h": 1,
+            "rect": {
+                "x": 2,
+                "y": 691,
+                "w": 585,
+                "h": 1
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 587,
+                "h": 1
+            },
+            "source_color_rect": {
+                "x": 1,
+                "y": 0,
+                "w": 585,
+                "h": 1
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "text_end_error.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 671,
+            "y": 838,
+            "w": 20,
+            "h": 12,
+            "rect": {
+                "x": 671,
+                "y": 838,
+                "w": 20,
+                "h": 12
+            },
+            "offset": {
+                "x": 0,
+                "y": -6
+            },
+            "original_size": {
+                "w": 20,
+                "h": 24
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 12,
+                "w": 20,
+                "h": 12
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "topic.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 2,
+            "y": 631,
+            "w": 591,
+            "h": 58,
+            "rect": {
+                "x": 2,
+                "y": 631,
+                "w": 591,
+                "h": 58
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 591,
+                "h": 62
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 2,
+                "w": 591,
+                "h": 58
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "topic_spliter.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 2,
+            "y": 511,
+            "w": 640,
+            "h": 62,
+            "rect": {
+                "x": 2,
+                "y": 511,
+                "w": 640,
+                "h": 62
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 640,
+                "h": 62
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 640,
+                "h": 62
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "topic_spliter_topic.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 2,
+            "y": 2,
+            "w": 640,
+            "h": 98,
+            "rect": {
+                "x": 2,
+                "y": 2,
+                "w": 640,
+                "h": 98
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 640,
+                "h": 98
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 640,
+                "h": 98
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "topic_sub.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 2,
+            "y": 575,
+            "w": 614,
+            "h": 54,
+            "rect": {
+                "x": 2,
+                "y": 575,
+                "w": 614,
+                "h": 54
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 614,
+                "h": 58
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 2,
+                "w": 614,
+                "h": 54
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "topic_tab1d2.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 2,
+            "y": 874,
+            "w": 254,
+            "h": 58,
+            "rect": {
+                "x": 2,
+                "y": 874,
+                "w": 254,
+                "h": 58
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 254,
+                "h": 62
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 2,
+                "w": 254,
+                "h": 58
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "topic_tab1d2_selected.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 2,
+            "y": 814,
+            "w": 254,
+            "h": 58,
+            "rect": {
+                "x": 2,
+                "y": 814,
+                "w": 254,
+                "h": 58
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 254,
+                "h": 62
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 2,
+                "w": 254,
+                "h": 58
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "topic_tab1d2full.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 2,
+            "y": 754,
+            "w": 293,
+            "h": 58,
+            "rect": {
+                "x": 2,
+                "y": 754,
+                "w": 293,
+                "h": 58
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 293,
+                "h": 62
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 2,
+                "w": 293,
+                "h": 58
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "topic_tab1d2full_selected.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 644,
+            "y": 2,
+            "w": 293,
+            "h": 58,
+            "rect": {
+                "x": 644,
+                "y": 2,
+                "w": 293,
+                "h": 58
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 293,
+                "h": 62
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 2,
+                "w": 293,
+                "h": 58
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "topic_tab1d3.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 756,
+            "y": 110,
+            "w": 168,
+            "h": 58,
+            "rect": {
+                "x": 756,
+                "y": 110,
+                "w": 168,
+                "h": 58
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 168,
+                "h": 62
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 2,
+                "w": 168,
+                "h": 58
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "topic_tab1d3_selected.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 696,
+            "y": 110,
+            "w": 168,
+            "h": 58,
+            "rect": {
+                "x": 696,
+                "y": 110,
+                "w": 168,
+                "h": 58
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 168,
+                "h": 62
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 2,
+                "w": 168,
+                "h": 58
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "topic_tab1d3full.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 594,
+            "y": 102,
+            "w": 195,
+            "h": 58,
+            "rect": {
+                "x": 594,
+                "y": 102,
+                "w": 195,
+                "h": 58
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 195,
+                "h": 62
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 2,
+                "w": 195,
+                "h": 58
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "topic_tab1d3full_selected.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 297,
+            "y": 754,
+            "w": 195,
+            "h": 58,
+            "rect": {
+                "x": 297,
+                "y": 754,
+                "w": 195,
+                "h": 58
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 195,
+                "h": 62
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 2,
+                "w": 195,
+                "h": 58
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "topic_tab1d4.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 644,
+            "y": 505,
+            "w": 125,
+            "h": 58,
+            "rect": {
+                "x": 644,
+                "y": 505,
+                "w": 125,
+                "h": 58
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 125,
+                "h": 62
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 2,
+                "w": 125,
+                "h": 58
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "topic_tab1d4_selected.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 534,
+            "y": 757,
+            "w": 125,
+            "h": 58,
+            "rect": {
+                "x": 534,
+                "y": 757,
+                "w": 125,
+                "h": 58
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 125,
+                "h": 62
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 2,
+                "w": 125,
+                "h": 58
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "topic_with_back.png",
+            "source_texture": "common.png",
+            "texture_name": "common.png",
+            "x": 2,
+            "y": 694,
+            "w": 510,
+            "h": 58,
+            "rect": {
+                "x": 2,
+                "y": 694,
+                "w": 510,
+                "h": 58
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 512,
+                "h": 62
+            },
+            "source_color_rect": {
+                "x": 1,
+                "y": 2,
+                "w": 510,
+                "h": 58
+            },
+            "rotated": false
+        }
+    ]
+}

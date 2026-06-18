@@ -1,0 +1,103 @@
+[gd_scene format=3]
+
+[node name="TrialsRouteGuides" type="Node2D"]
+
+[node name="CastleHeights" type="Node2D" parent="."]
+position = Vector2(-138.54167, -148.95834)
+
+[node name="FlagAnchor" type="Marker2D" parent="CastleHeights"]
+position = Vector2(-16.6666667, 8.3333333)
+
+[node name="ArrowAnchor" type="Marker2D" parent="CastleHeights"]
+position = Vector2(4.1666667, -33.3333333)
+
+[node name="BannerAnchor" type="Marker2D" parent="CastleHeights"]
+position = Vector2(50.0, -100.0)
+
+[node name="HotspotGuide" type="Control" parent="CastleHeights"]
+layout_mode = 0
+offset_left = -105.0
+offset_top = -75.0
+offset_right = 105.0
+offset_bottom = 75.0
+mouse_filter = 2
+
+[node name="FrostShelf" type="Node2D" parent="."]
+position = Vector2(142.70834, -152.08331)
+
+[node name="FlagAnchor" type="Marker2D" parent="FrostShelf"]
+position = Vector2(-16.6666667, 8.3333333)
+
+[node name="ArrowAnchor" type="Marker2D" parent="FrostShelf"]
+position = Vector2(4.1666667, -33.3333333)
+
+[node name="BannerAnchor" type="Marker2D" parent="FrostShelf"]
+position = Vector2(-125.0, -95.8333333)
+
+[node name="HotspotGuide" type="Control" parent="FrostShelf"]
+layout_mode = 0
+offset_left = -105.0
+offset_top = -75.0
+offset_right = 105.0
+offset_bottom = 75.0
+mouse_filter = 2
+
+[node name="BonePlateau" type="Node2D" parent="."]
+position = Vector2(3.124992, -54.166668)
+
+[node name="FlagAnchor" type="Marker2D" parent="BonePlateau"]
+position = Vector2(-16.6666667, 8.3333333)
+
+[node name="ArrowAnchor" type="Marker2D" parent="BonePlateau"]
+position = Vector2(4.1666667, -33.3333333)
+
+[node name="BannerAnchor" type="Marker2D" parent="BonePlateau"]
+position = Vector2(37.5, -95.8333333)
+
+[node name="HotspotGuide" type="Control" parent="BonePlateau"]
+layout_mode = 0
+offset_left = -105.0
+offset_top = -75.0
+offset_right = 105.0
+offset_bottom = 75.0
+mouse_filter = 2
+
+[node name="TrialVolcano" type="Node2D" parent="."]
+position = Vector2(137.50002, 56.250023)
+
+[node name="FlagAnchor" type="Marker2D" parent="TrialVolcano"]
+position = Vector2(-16.6666667, 8.3333333)
+
+[node name="ArrowAnchor" type="Marker2D" parent="TrialVolcano"]
+position = Vector2(4.1666667, -33.3333333)
+
+[node name="BannerAnchor" type="Marker2D" parent="TrialVolcano"]
+position = Vector2(-125.0, -91.6666667)
+
+[node name="HotspotGuide" type="Control" parent="TrialVolcano"]
+layout_mode = 0
+offset_left = -105.0
+offset_top = -75.0
+offset_right = 105.0
+offset_bottom = 75.0
+mouse_filter = 2
+
+[node name="DesertBasin" type="Node2D" parent="."]
+position = Vector2(-154.16667, 62.50001)
+
+[node name="FlagAnchor" type="Marker2D" parent="DesertBasin"]
+position = Vector2(-16.6666667, 8.3333333)
+
+[node name="ArrowAnchor" type="Marker2D" parent="DesertBasin"]
+position = Vector2(4.1666667, -33.3333333)
+
+[node name="BannerAnchor" type="Marker2D" parent="DesertBasin"]
+position = Vector2(41.6666667, -95.8333333)
+
+[node name="HotspotGuide" type="Control" parent="DesertBasin"]
+layout_mode = 0
+offset_left = -105.0
+offset_top = -75.0
+offset_right = 105.0
+offset_bottom = 75.0
+mouse_filter = 2

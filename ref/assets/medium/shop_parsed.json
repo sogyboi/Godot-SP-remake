@@ -1,0 +1,1093 @@
+{
+    "metadata": {
+        "source_file": "shop.plist",
+        "source_path": "C:\\Users\\kylep\\Documents\\godot-spirit-stone-remake\\ref\\assets\\medium\\shop.plist",
+        "texture_name": "shop.png",
+        "format": 2,
+        "pixel_format": null,
+        "size": "{1024,1024}",
+        "sprite_count": 36
+    },
+    "sprites": [
+        {
+            "sprite_name": "icon_small_mixstone.png",
+            "source_texture": "shop.png",
+            "texture_name": "shop.png",
+            "x": 193,
+            "y": 646,
+            "w": 36,
+            "h": 31,
+            "rect": {
+                "x": 193,
+                "y": 646,
+                "w": 36,
+                "h": 31
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 36,
+                "h": 31
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 36,
+                "h": 31
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "icon_superrandombox.png",
+            "source_texture": "shop.png",
+            "texture_name": "shop.png",
+            "x": 127,
+            "y": 656,
+            "w": 61,
+            "h": 64,
+            "rect": {
+                "x": 127,
+                "y": 656,
+                "w": 61,
+                "h": 64
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 61,
+                "h": 64
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 61,
+                "h": 64
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "icon_ticket.png",
+            "source_texture": "shop.png",
+            "texture_name": "shop.png",
+            "x": 181,
+            "y": 592,
+            "w": 52,
+            "h": 52,
+            "rect": {
+                "x": 181,
+                "y": 592,
+                "w": 52,
+                "h": 52
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 52,
+                "h": 52
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 52,
+                "h": 52
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "key_1.png",
+            "source_texture": "shop.png",
+            "texture_name": "shop.png",
+            "x": 87,
+            "y": 943,
+            "w": 75,
+            "h": 83,
+            "rect": {
+                "x": 87,
+                "y": 943,
+                "w": 75,
+                "h": 83
+            },
+            "offset": {
+                "x": -1,
+                "y": 0
+            },
+            "original_size": {
+                "w": 83,
+                "h": 83
+            },
+            "source_color_rect": {
+                "x": 3,
+                "y": 0,
+                "w": 75,
+                "h": 83
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "key_2.png",
+            "source_texture": "shop.png",
+            "texture_name": "shop.png",
+            "x": 326,
+            "y": 927,
+            "w": 75,
+            "h": 81,
+            "rect": {
+                "x": 326,
+                "y": 927,
+                "w": 75,
+                "h": 81
+            },
+            "offset": {
+                "x": -1,
+                "y": 0
+            },
+            "original_size": {
+                "w": 83,
+                "h": 83
+            },
+            "source_color_rect": {
+                "x": 3,
+                "y": 1,
+                "w": 75,
+                "h": 81
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "key_3.png",
+            "source_texture": "shop.png",
+            "texture_name": "shop.png",
+            "x": 403,
+            "y": 927,
+            "w": 73,
+            "h": 81,
+            "rect": {
+                "x": 403,
+                "y": 927,
+                "w": 73,
+                "h": 81
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 83,
+                "h": 83
+            },
+            "source_color_rect": {
+                "x": 5,
+                "y": 1,
+                "w": 73,
+                "h": 81
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "key_4.png",
+            "source_texture": "shop.png",
+            "texture_name": "shop.png",
+            "x": 249,
+            "y": 927,
+            "w": 75,
+            "h": 81,
+            "rect": {
+                "x": 249,
+                "y": 927,
+                "w": 75,
+                "h": 81
+            },
+            "offset": {
+                "x": -1,
+                "y": 0
+            },
+            "original_size": {
+                "w": 83,
+                "h": 83
+            },
+            "source_color_rect": {
+                "x": 3,
+                "y": 1,
+                "w": 75,
+                "h": 81
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "key_5.png",
+            "source_texture": "shop.png",
+            "texture_name": "shop.png",
+            "x": 2,
+            "y": 943,
+            "w": 75,
+            "h": 83,
+            "rect": {
+                "x": 2,
+                "y": 943,
+                "w": 75,
+                "h": 83
+            },
+            "offset": {
+                "x": -1,
+                "y": 0
+            },
+            "original_size": {
+                "w": 83,
+                "h": 83
+            },
+            "source_color_rect": {
+                "x": 3,
+                "y": 0,
+                "w": 75,
+                "h": 83
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "key_6.png",
+            "source_texture": "shop.png",
+            "texture_name": "shop.png",
+            "x": 172,
+            "y": 927,
+            "w": 75,
+            "h": 81,
+            "rect": {
+                "x": 172,
+                "y": 927,
+                "w": 75,
+                "h": 81
+            },
+            "offset": {
+                "x": -1,
+                "y": 0
+            },
+            "original_size": {
+                "w": 83,
+                "h": 83
+            },
+            "source_color_rect": {
+                "x": 3,
+                "y": 1,
+                "w": 75,
+                "h": 81
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "randum_key_minibox.png",
+            "source_texture": "shop.png",
+            "texture_name": "shop.png",
+            "x": 235,
+            "y": 592,
+            "w": 83,
+            "h": 120,
+            "rect": {
+                "x": 235,
+                "y": 592,
+                "w": 83,
+                "h": 120
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 83,
+                "h": 120
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 83,
+                "h": 120
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "sale_50percent.png",
+            "source_texture": "shop.png",
+            "texture_name": "shop.png",
+            "x": 127,
+            "y": 592,
+            "w": 52,
+            "h": 52,
+            "rect": {
+                "x": 127,
+                "y": 592,
+                "w": 52,
+                "h": 52
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 52,
+                "h": 52
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 52,
+                "h": 52
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "sale_img.png",
+            "source_texture": "shop.png",
+            "texture_name": "shop.png",
+            "x": 504,
+            "y": 495,
+            "w": 111,
+            "h": 28,
+            "rect": {
+                "x": 504,
+                "y": 495,
+                "w": 111,
+                "h": 28
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 111,
+                "h": 28
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 111,
+                "h": 28
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "sale_img1.png",
+            "source_texture": "shop.png",
+            "texture_name": "shop.png",
+            "x": 504,
+            "y": 608,
+            "w": 104,
+            "h": 35,
+            "rect": {
+                "x": 504,
+                "y": 608,
+                "w": 104,
+                "h": 35
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 104,
+                "h": 35
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 104,
+                "h": 35
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "sale_img2.png",
+            "source_texture": "shop.png",
+            "texture_name": "shop.png",
+            "x": 537,
+            "y": 326,
+            "w": 195,
+            "h": 46,
+            "rect": {
+                "x": 537,
+                "y": 326,
+                "w": 195,
+                "h": 46
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 195,
+                "h": 46
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 195,
+                "h": 46
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "sale_img_line.png",
+            "source_texture": "shop.png",
+            "texture_name": "shop.png",
+            "x": 1016,
+            "y": 501,
+            "w": 75,
+            "h": 3,
+            "rect": {
+                "x": 1016,
+                "y": 501,
+                "w": 75,
+                "h": 3
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 75,
+                "h": 3
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 75,
+                "h": 3
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "shop_box.png",
+            "source_texture": "shop.png",
+            "texture_name": "shop.png",
+            "x": 2,
+            "y": 59,
+            "w": 589,
+            "h": 265,
+            "rect": {
+                "x": 2,
+                "y": 59,
+                "w": 589,
+                "h": 265
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 593,
+                "h": 267
+            },
+            "source_color_rect": {
+                "x": 2,
+                "y": 1,
+                "w": 589,
+                "h": 265
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "shop_item_battlecoin.png",
+            "source_texture": "shop.png",
+            "texture_name": "shop.png",
+            "x": 883,
+            "y": 2,
+            "w": 137,
+            "h": 138,
+            "rect": {
+                "x": 883,
+                "y": 2,
+                "w": 137,
+                "h": 138
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 137,
+                "h": 138
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 137,
+                "h": 138
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "shop_item_battlewine.png",
+            "source_texture": "shop.png",
+            "texture_name": "shop.png",
+            "x": 537,
+            "y": 720,
+            "w": 205,
+            "h": 189,
+            "rect": {
+                "x": 537,
+                "y": 720,
+                "w": 205,
+                "h": 189
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 205,
+                "h": 189
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 205,
+                "h": 189
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "shop_item_gacha.png",
+            "source_texture": "shop.png",
+            "texture_name": "shop.png",
+            "x": 2,
+            "y": 326,
+            "w": 182,
+            "h": 159,
+            "rect": {
+                "x": 2,
+                "y": 326,
+                "w": 182,
+                "h": 159
+            },
+            "offset": {
+                "x": 0,
+                "y": -1
+            },
+            "original_size": {
+                "w": 182,
+                "h": 167
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 5,
+                "w": 182,
+                "h": 159
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "shop_item_gem_0.png",
+            "source_texture": "shop.png",
+            "texture_name": "shop.png",
+            "x": 878,
+            "y": 720,
+            "w": 141,
+            "h": 127,
+            "rect": {
+                "x": 878,
+                "y": 720,
+                "w": 141,
+                "h": 127
+            },
+            "offset": {
+                "x": 6,
+                "y": 2
+            },
+            "original_size": {
+                "w": 153,
+                "h": 131
+            },
+            "source_color_rect": {
+                "x": 12,
+                "y": 0,
+                "w": 141,
+                "h": 127
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "shop_item_gem_1.png",
+            "source_texture": "shop.png",
+            "texture_name": "shop.png",
+            "x": 2,
+            "y": 592,
+            "w": 123,
+            "h": 125,
+            "rect": {
+                "x": 2,
+                "y": 592,
+                "w": 123,
+                "h": 125
+            },
+            "offset": {
+                "x": 1,
+                "y": 0
+            },
+            "original_size": {
+                "w": 125,
+                "h": 125
+            },
+            "source_color_rect": {
+                "x": 2,
+                "y": 0,
+                "w": 123,
+                "h": 125
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "shop_item_gem_2.png",
+            "source_texture": "shop.png",
+            "texture_name": "shop.png",
+            "x": 883,
+            "y": 501,
+            "w": 153,
+            "h": 131,
+            "rect": {
+                "x": 883,
+                "y": 501,
+                "w": 153,
+                "h": 131
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 153,
+                "h": 131
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 153,
+                "h": 131
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "shop_item_gem_3.png",
+            "source_texture": "shop.png",
+            "texture_name": "shop.png",
+            "x": 186,
+            "y": 326,
+            "w": 156,
+            "h": 128,
+            "rect": {
+                "x": 186,
+                "y": 326,
+                "w": 156,
+                "h": 128
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 156,
+                "h": 128
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 156,
+                "h": 128
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "shop_item_gem_4.png",
+            "source_texture": "shop.png",
+            "texture_name": "shop.png",
+            "x": 728,
+            "y": 849,
+            "w": 174,
+            "h": 156,
+            "rect": {
+                "x": 728,
+                "y": 849,
+                "w": 174,
+                "h": 156
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 174,
+                "h": 156
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 174,
+                "h": 156
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "shop_item_gem_5.png",
+            "source_texture": "shop.png",
+            "texture_name": "shop.png",
+            "x": 2,
+            "y": 720,
+            "w": 221,
+            "h": 151,
+            "rect": {
+                "x": 2,
+                "y": 720,
+                "w": 221,
+                "h": 151
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 221,
+                "h": 151
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 221,
+                "h": 151
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "shop_item_gem_6.png",
+            "source_texture": "shop.png",
+            "texture_name": "shop.png",
+            "x": 883,
+            "y": 280,
+            "w": 219,
+            "h": 136,
+            "rect": {
+                "x": 883,
+                "y": 280,
+                "w": 219,
+                "h": 136
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 219,
+                "h": 136
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 219,
+                "h": 136
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "shop_item_gold.png",
+            "source_texture": "shop.png",
+            "texture_name": "shop.png",
+            "x": 728,
+            "y": 592,
+            "w": 148,
+            "h": 158,
+            "rect": {
+                "x": 728,
+                "y": 592,
+                "w": 148,
+                "h": 158
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 148,
+                "h": 158
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 148,
+                "h": 158
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "shop_item_hellwine.png",
+            "source_texture": "shop.png",
+            "texture_name": "shop.png",
+            "x": 346,
+            "y": 720,
+            "w": 205,
+            "h": 189,
+            "rect": {
+                "x": 346,
+                "y": 720,
+                "w": 205,
+                "h": 189
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 205,
+                "h": 189
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 205,
+                "h": 189
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "shop_item_lock.png",
+            "source_texture": "shop.png",
+            "texture_name": "shop.png",
+            "x": 353,
+            "y": 326,
+            "w": 182,
+            "h": 167,
+            "rect": {
+                "x": 353,
+                "y": 326,
+                "w": 182,
+                "h": 167
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 182,
+                "h": 167
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 182,
+                "h": 167
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "shop_item_mixstone.png",
+            "source_texture": "shop.png",
+            "texture_name": "shop.png",
+            "x": 320,
+            "y": 495,
+            "w": 182,
+            "h": 159,
+            "rect": {
+                "x": 320,
+                "y": 495,
+                "w": 182,
+                "h": 159
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 182,
+                "h": 167
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 4,
+                "w": 182,
+                "h": 159
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "shop_item_wine.png",
+            "source_texture": "shop.png",
+            "texture_name": "shop.png",
+            "x": 155,
+            "y": 720,
+            "w": 205,
+            "h": 189,
+            "rect": {
+                "x": 155,
+                "y": 720,
+                "w": 205,
+                "h": 189
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 205,
+                "h": 189
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 205,
+                "h": 189
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "shop_special_box.png",
+            "source_texture": "shop.png",
+            "texture_name": "shop.png",
+            "x": 596,
+            "y": 2,
+            "w": 588,
+            "h": 285,
+            "rect": {
+                "x": 596,
+                "y": 2,
+                "w": 588,
+                "h": 285
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 588,
+                "h": 285
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 588,
+                "h": 285
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "shop_special_box_mini.png",
+            "source_texture": "shop.png",
+            "texture_name": "shop.png",
+            "x": 883,
+            "y": 141,
+            "w": 137,
+            "h": 137,
+            "rect": {
+                "x": 883,
+                "y": 141,
+                "w": 137,
+                "h": 137
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 137,
+                "h": 137
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 137,
+                "h": 137
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "shop_spliter.png",
+            "source_texture": "shop.png",
+            "texture_name": "shop.png",
+            "x": 1016,
+            "y": 578,
+            "w": 2,
+            "h": 140,
+            "rect": {
+                "x": 1016,
+                "y": 578,
+                "w": 2,
+                "h": 140
+            },
+            "offset": {
+                "x": -71,
+                "y": -29
+            },
+            "original_size": {
+                "w": 594,
+                "h": 222
+            },
+            "source_color_rect": {
+                "x": 225,
+                "y": 70,
+                "w": 2,
+                "h": 140
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "top_sale_bar.png",
+            "source_texture": "shop.png",
+            "texture_name": "shop.png",
+            "x": 2,
+            "y": 2,
+            "w": 592,
+            "h": 55,
+            "rect": {
+                "x": 2,
+                "y": 2,
+                "w": 592,
+                "h": 55
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 592,
+                "h": 55
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 592,
+                "h": 55
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "trade_arrow.png",
+            "source_texture": "shop.png",
+            "texture_name": "shop.png",
+            "x": 320,
+            "y": 656,
+            "w": 51,
+            "h": 31,
+            "rect": {
+                "x": 320,
+                "y": 656,
+                "w": 51,
+                "h": 31
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 51,
+                "h": 31
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 51,
+                "h": 31
+            },
+            "rotated": true
+        }
+    ]
+}

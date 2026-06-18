@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OG Block Atlas - All Types by Gimmick</title>
+<script>p5.disableFriendlyErrors = true;</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.11.3/p5.min.js"></script>
+<style>
+  html, body { margin: 0; padding: 0; background: #14141e; overflow-x: auto; }
+  canvas { display: block; margin: 0 auto; }
+</style>
+</head>
+<body>
+<script>
+// ============================================================
+// OG Block Atlas — All 32 Block Types + Gimmick Overlays
+// Sorted by type: Base Colors, Player Skills, Stage Gimmicks, Fixed Blocks
+// ============================================================
+
+const BLOCK_TYPES = [
+  // === BASE COLORS (0-4) ===
+  { id: 0, name: "Red", cat: "Base Colors", color: [230, 50, 50], gimmick: null, desc: "Normal red block" },
+  { id: 1, name: "Blue", cat: "Base Colors", color: [50, 100, 230], gimmick: null, desc: "Normal blue block" },
+  { id: 2, name: "Green", cat: "Base Colors", color: [50, 190, 70], gimmick: null, desc: "Normal green block" },
+  { id: 3, name: "Yellow", cat: "Base Colors", color: [230, 200, 30], gimmick: null, desc: "Normal yellow block" },
+  { id: 4, name: "Rainbow", cat: "Base Colors", color: [255, 100, 180], gimmick: "rainbow", desc: "Matches any color" },
+
+  // === PLAYER SKILL BLOCKS (5-14) ===
+  { id: 5, name: "Sword", cat: "Player Skills", color: [180, 140, 255], gimmick: "sword", desc: "Doubles unit damage" },
+  { id: 6, name: "Potion", cat: "Player Skills", color: [255, 100, 180], gimmick: "potion", desc: "Heals unit HP" },
+  { id: 7, name: "Bomb", cat: "Player Skills", color: [255, 130, 50], gimmick: "bomb", desc: "Area/smash damage" },
+  { id: 8, name: "Arrow", cat: "Player Skills", color: [100, 200, 180], gimmick: "arrow", desc: "Hits enemy" },
+  { id: 9, name: "Holy Water", cat: "Player Skills", color: [255, 220, 80], gimmick: "holywater", desc: "Burns enemy" },
+  { id: 10, name: "Devil", cat: "Player Skills", color: [180, 50, 200], gimmick: "devil", desc: "Dark/curse effect" },
+  { id: 11, name: "X Block", cat: "Player Skills", color: [80, 80, 80], gimmick: "x", desc: "Cannot match" },
+  { id: 12, name: "Lightning", cat: "Player Skills", color: [100, 200, 255], gimmick: "lightning", desc: "Hits multiple" },
+  { id: 13, name: "Dark HW", cat: "Player Skills", color: [140, 60, 180], gimmick: "darkhw", desc: "Poison variant" },
+  { id: 14, name: "Hammer", cat: "Player Skills", color: [200, 160, 100], gimmick: "hammer", desc: "Breaks adjacent" },
+
+  // === SPECIAL BLOCKS (15-19) ===
+  { id: 15, name: "Skull", cat: "Special Blocks", color: [60, 60, 60], gimmick: "skull", desc: "Death timer countdown" },
+  { id: 16, name: "Bubble", cat: "Special Blocks", color: [130, 200, 240], gimmick: "bubble", desc: "Floats upward" },
+  { id: 17, name: "Ignition", cat: "Special Blocks", color: [255, 80, 20], gimmick: "ignition", desc: "Chain reaction" },
+  { id: 18, name: "Brush", cat: "Special Blocks", color: [240, 180, 80], gimmick: "brush", desc: "Paints neighbors" },
+  { id: 19, name: "Shield", cat: "Special Blocks", color: [70, 120, 200], gimmick: "shield", desc: "Protective (5 hits)" },
+
+  // === GIMMICK / STAGE OBSTACLES (20-31) ===
+  { id: 20, name: "Wood", cat: "Stage Obstacles", color: [140, 90, 50], gimmick: "wood", desc: "Destructible wall" },
+  { id: 21, name: "Fire Buff", cat: "Stage Obstacles", color: [255, 150, 30], gimmick: "fire", desc: "Power-up fire" },
+  { id: 22, name: "FA Red", cat: "Stage Obstacles", color: [200, 60, 60], gimmick: "fixed", desc: "Floor-anchored red" },
+  { id: 23, name: "FA Blue", cat: "Stage Obstacles", color: [60, 100, 200], gimmick: "fixed", desc: "Floor-anchored blue" },
+  { id: 24, name: "FA Green", cat: "Stage Obstacles", color: [60, 180, 80], gimmick: "fixed", desc: "Floor-anchored green" },
+  { id: 25, name: "FA Yellow", cat: "Stage Obstacles", color: [200, 180, 40], gimmick: "fixed", desc: "Floor-anchored yellow" },
+  { id: 26, name: "Smog", cat: "Stage Obstacles", color: [80, 80, 90], gimmick: "smog", desc: "Obscuring fog" },
+  { id: 27, name: "Debuff", cat: "Stage Obstacles", color: [160, 50, 120], gimmick: "debuff", desc: "Applies debuff" },
+  { id: 28, name: "Cannon", cat: "Stage Obstacles", color: [100, 100, 110], gimmick: "cannon", desc: "Fires cannonballs" },
+  { id: 29, name: "Anchor Lv2", cat: "Stage Obstacles", color: [120, 120, 140], gimmick: "anchor", desc: "Heavy (3-5 hits)" },
+  { id: 30, name: "Anchor Lv1", cat: "Stage Obstacles", color: [140, 140, 160], gimmick: "anchor_light", desc: "Light anchored" },
+  { id: 31, name: "Ghost", cat: "Stage Obstacles", color: [160, 140, 220], gimmick: "ghost", desc: "Phases through" },
+];
+
+const GIMMICK_OVERLAYS = [
+  { name: "Lock", frames: ["lock_0", "lock_1", "lock_2"] },
+  { name: "Chain", frames: ["chain"] },
+  { name: "Ivy", frames: [], desc: "Anim block_ivy_ani0-7" },
+  { name: "Bone", frames: [], desc: "Anim block_bone0-4" },
+  { name: "Ice", frames: [], desc: "Advanced sprite variant" },
+  { name: "Eye", frames: [], desc: "Color cycler" },
+  { name: "Shift", frames: [], desc: "Moves position" },
+  { name: "Pipe", frames: [], desc: "Teleport" },
+  { name: "Door", frames: [], desc: "Gate" },
+  { name: "Double Dmg", frames: [], desc: "X2 damage zone" },
+];
+
+const cols = 8;
+const bs = 84; // block size
+const pad = 16;
+const labelH = 22;
+const sectionTitleH = 36;
+const sectionGap = 30;
+const topMargin = 30;
+const leftMargin = 24;
+
+function setup() {
+  let cats = [...new Set(BLOCK_TYPES.map(b => b.cat))];
+  let rowsPerCat = cats.map(c => Math.ceil(BLOCK_TYPES.filter(b => b.cat === c).length / cols));
+  let totalRows = rowsPerCat.reduce((a, r) => a + r, 0);
+  let totalH = topMargin + cats.length * sectionTitleH + totalRows * (bs + labelH + 6) + (cats.length - 1) * sectionGap + 60;
+  let totalW = cols * (bs + pad) + leftMargin * 2 + 60;
+
+  createCanvas(totalW, totalH);
+  pixelDensity(1);
+  noLoop();
+  drawAtlas();
+}
+
+function drawAtlas() {
+  background(20, 20, 32);
+  noStroke();
+
+  let y = topMargin;
+
+  let cats = [...new Set(BLOCK_TYPES.map(b => b.cat))];
+  for (let cat of cats) {
+    // Section title background
+    fill(40, 42, 60);
+    noStroke();
+    rect(leftMargin - 6, y - 4, cols * (bs + pad) + 12, sectionTitleH + 4, 4);
+
+    fill(255, 200, 100);
+    textSize(16);
+    textFont("Arial");
+    textStyle(BOLD);
+    text(cat, leftMargin + 8, y + 20);
+    textStyle(NORMAL);
+    y += sectionTitleH;
+
+    let items = BLOCK_TYPES.filter(b => b.cat === cat);
+    for (let i = 0; i < items.length; i++) {
+      let bx = leftMargin + (i % cols) * (bs + pad);
+      let by = y + floor(i / cols) * (bs + labelH + 6);
+
+      drawBlock(bx, by, bs, items[i]);
+    }
+
+    y += Math.ceil(items.length / cols) * (bs + labelH + 6) + sectionGap;
+  }
+
+  // Title
+  fill(220, 220, 240, 60);
+  textSize(22);
+  textFont("Arial");
+  textStyle(BOLD);
+  textAlign(CENTER);
+  text("OG Spirit Stones — All Block Types & Gimmick Overlays", width/2, 50);
+  textStyle(NORMAL);
+  textAlign(LEFT);
+}
+
+function drawBlock(x, y, s, block) {
+  // Block body
+  let col = block.color;
+  let c = color(col[0], col[1], col[2]);
+  let darkC = color(max(0, col[0]*0.6), max(0, col[1]*0.6), max(0, col[2]*0.6));
+  let lightC = color(min(255, col[0]*1.3), min(255, col[1]*1.3), min(255, col[2]*1.3));
+
+  // Shadow
+  fill(0, 30);
+  noStroke();
+  rect(x + 3, y + 3, s, s, 8);
+
+  // Main block background
+  fill(c);
+  stroke(darkC);
+  strokeWeight(1.5);
+  rect(x, y, s, s, 8);
+
+  // Inner highlight
+  noStroke();
+  fill(lightC);
+  rect(x + 4, y + 4, s - 8, s * 0.35, 4);
+
+  // Draw gimmick symbol
+  drawGimmickSymbol(x + s/2, y + s/2, block);
+
+  // Block ID badge
+  fill(0, 160);
+  noStroke();
+  rect(x + 3, y + 3, 20, 16, 3);
+  fill(255);
+  textSize(10);
+  textAlign(LEFT);
+  text(block.id, x + 6, y + 15);
+  textAlign(CENTER);
+
+  // Border indicator for gimmick overlay types
+  if (block.gimmick === "fixed" || block.gimmick === "anchor" || block.gimmick === "anchor_light") {
+    stroke(180, 180, 200, 120);
+    strokeWeight(2);
+    noFill();
+    rect(x + 2, y + 2, s - 4, s - 4, 6);
+  }
+
+  // Label
+  fill(200, 200, 220);
+  textSize(10);
+  textFont("Arial");
+  noStroke();
+  textAlign(CENTER);
+  text(block.name, x + s/2, y + s + 14);
+  textAlign(LEFT);
+}
+
+function drawGimmickSymbol(cx, cy, block) {
+  push();
+  translate(cx, cy);
+  let g = block.gimmick;
+  let col = block.color;
+
+  if (!g || g === "none") {
+    // Plain block - draw subtle inner shape
+    noFill();
+    stroke(255, 60);
+    strokeWeight(1);
+    ellipse(0, 0, bs * 0.35);
+  } else if (g === "rainbow") {
+    // Rainbow arcs
+    let hues = [0, 40, 80, 160, 240, 300];
+    for (let i = 0; i < 6; i++) {
+      stroke(color(hues[i], 80, 90));
+      strokeWeight(3);
+      noFill();
+      let r = 10 + i * 3;
+      arc(0, 4, r*2, r*2, PI, TWO_PI);
+    }
+  } else if (g === "sword") {
+    stroke(255, 255, 200);
+    strokeWeight(3);
+    line(0, -22, 0, 18);
+    line(0, -22, -8, -14);
+    line(0, -22, 8, -14);
+    noStroke();
+    fill(200, 170, 100);
+    rect(-6, 16, 12, 5, 2);
+  } else if (g === "potion") {
+    noStroke();
+    fill(255, 255, 255, 120);
+    rect(-8, -6, 16, 20, 4);
+    fill(200, 200, 255, 150);
+    rect(-5, -4, 10, 16, 3);
+    fill(255, 255, 255, 180);
+    rect(-4, 2, 8, 8, 2);
+    // Neck
+    fill(255, 255, 255, 120);
+    rect(-6, -14, 12, 8, 2);
+  } else if (g === "bomb") {
+    fill(80, 80, 80);
+    ellipse(0, 4, 28, 28);
+    fill(200, 200, 200);
+    ellipse(0, 4, 22, 22);
+    // Fuse
+    stroke(180, 120, 60);
+    strokeWeight(2);
+    noFill();
+    bezier(0, -12, 8, -20, 12, -20, 8, -26);
+    // Spark
+    noStroke();
+    fill(255, 200, 50);
+    ellipse(8, -26, 4, 4);
+  } else if (g === "arrow") {
+    stroke(255, 230, 150);
+    strokeWeight(3);
+    line(-18, 0, 18, 0);
+    line(18, 0, 10, -8);
+    line(18, 0, 10, 8);
+    // Arrow rest
+    stroke(180, 160, 100);
+    strokeWeight(2);
+    line(-18, -6, -18, 6);
+  } else if (g === "holywater") {
+    fill(255, 220, 80, 200);
+    noStroke();
+    // Water drop shape
+    beginShape();
+    vertex(0, -16);
+    vertex(-10, 4);
+    vertex(-6, 14);
+    vertex(6, 14);
+    vertex(10, 4);
+    endShape(CLOSE);
+    fill(255, 255, 200, 100);
+    ellipse(-2, 4, 6, 8);
+  } else if (g === "devil") {
+    fill(100, 30, 120, 200);
+    noStroke();
+    ellipse(0, 4, 26, 24);
+    // Horns
+    fill(60, 20, 80);
+    triangle(-12, -6, -8, -22, -4, -6);
+    triangle(4, -6, 8, -22, 12, -6);
+    // Eyes
+    fill(255, 50, 50);
+    ellipse(-5, 0, 5, 5);
+    ellipse(5, 0, 5, 5);
+  } else if (g === "x") {
+    stroke(200, 50, 50);
+    strokeWeight(5);
+    line(-16, -16, 16, 16);
+    line(16, -16, -16, 16);
+  } else if (g === "lightning") {
+    stroke(100, 200, 255);
+    strokeWeight(3);
+    noFill();
+    beginShape();
+    vertex(-8, -22);
+    vertex(2, -6);
+    vertex(-2, -2);
+    vertex(6, 18);
+    endShape();
+  } else if (g === "darkhw") {
+    fill(100, 30, 140, 200);
+    noStroke();
+    beginShape();
+    vertex(0, -16);
+    vertex(-10, 4);
+    vertex(-6, 14);
+    vertex(6, 14);
+    vertex(10, 4);
+    endShape(CLOSE);
+    fill(150, 60, 180, 100);
+    ellipse(-2, 4, 6, 8);
+    // Skull emblem
+    fill(60, 20, 80);
+    ellipse(0, -2, 8, 6);
+  } else if (g === "hammer") {
+    stroke(180, 160, 120);
+    strokeWeight(3);
+    line(0, -20, 20, 0);
+    noStroke();
+    fill(140, 130, 100);
+    rect(-10, -4, 20, 18, 3);
+    fill(160, 150, 120);
+    rect(-8, -2, 16, 14, 2);
+  } else if (g === "skull") {
+    fill(80, 80, 90);
+    noStroke();
+    ellipse(0, 0, 22, 20);
+    fill(60, 60, 70);
+    ellipse(-5, -2, 5, 6);
+    ellipse(5, -2, 5, 6);
+    // Mouth
+    fill(40, 40, 50);
+    rect(-6, 5, 12, 4, 2);
+    rect(-3, 5, 2, 4);
+    rect(1, 5, 2, 4);
+  } else if (g === "bubble") {
+    noFill();
+    stroke(180, 220, 255, 150);
+    strokeWeight(2);
+    ellipse(0, 0, 30, 28);
+    fill(200, 230, 255, 60);
+    noStroke();
+    ellipse(0, 0, 26, 24);
+    fill(255, 255, 255, 100);
+    ellipse(-5, -6, 6, 5);
+  } else if (g === "ignition") {
+    noStroke();
+    fill(255, 100, 30, 200);
+    beginShape();
+    vertex(0, -18);
+    vertex(-8, 0);
+    vertex(-4, -2);
+    vertex(-2, 8);
+    vertex(4, -2);
+    vertex(8, 0);
+    endShape(CLOSE);
+    fill(255, 200, 50, 150);
+    ellipse(0, -6, 6, 8);
+  } else if (g === "brush") {
+    stroke(200, 170, 100);
+    strokeWeight(3);
+    line(0, 16, 0, -10);
+    noStroke();
+    fill(200, 180, 120);
+    beginShape();
+    vertex(-10, -10);
+    vertex(10, -10);
+    vertex(12, -2);
+    vertex(-12, -2);
+    endShape(CLOSE);
+    fill(220, 200, 140);
+    rect(-8, -10, 16, 6, 2);
+  } else if (g === "shield") {
+    stroke(100, 160, 220);
+    strokeWeight(3);
+    noFill();
+    beginShape();
+    vertex(0, -20);
+    vertex(16, -12);
+    vertex(16, 4);
+    vertex(0, 18);
+    vertex(-16, 4);
+    vertex(-16, -12);
+    endShape(CLOSE);
+    fill(100, 160, 220, 40);
+    beginShape();
+    vertex(0, -16);
+    vertex(12, -8);
+    vertex(12, 2);
+    vertex(0, 14);
+    vertex(-12, 2);
+    vertex(-12, -8);
+    endShape(CLOSE);
+  } else if (g === "wood") {
+    fill(140, 90, 50, 200);
+    noStroke();
+    rect(-14, -12, 28, 24, 3);
+    stroke(160, 110, 60);
+    strokeWeight(1);
+    line(-10, -4, 10, -4);
+    line(-10, 2, 10, 2);
+    line(-10, 8, 10, 8);
+  } else if (g === "fire") {
+    noStroke();
+    fill(255, 200, 50);
+    ellipse(0, 0, 18, 20);
+    fill(255, 100, 30);
+    ellipse(0, 4, 12, 14);
+    fill(255, 60, 20);
+    ellipse(0, 8, 8, 10);
+  } else if (g === "fixed") {
+    // Floor-anchored - U-bracket symbol
+    stroke(255, 255, 255, 100);
+    strokeWeight(2);
+    noFill();
+    line(-12, 14, -12, -10);
+    line(-12, 14, 12, 14);
+    line(12, 14, 12, -10);
+  } else if (g === "smog") {
+    fill(120, 120, 140, 80);
+    noStroke();
+    ellipse(0, -4, 28, 20);
+    ellipse(-6, 2, 20, 16);
+    ellipse(6, 2, 20, 16);
+  } else if (g === "debuff") {
+    fill(100, 30, 80, 180);
+    noStroke();
+    ellipse(0, 0, 24, 24);
+    fill(80, 20, 60);
+    triangle(-10, -10, -6, 10, 6, 6);
+    triangle(10, -10, 6, 10, -6, 6);
+  } else if (g === "cannon") {
+    fill(120, 120, 130);
+    noStroke();
+    rect(-16, -8, 32, 16, 4);
+    fill(100, 100, 110);
+    rect(-12, -12, 24, 8, 3);
+    fill(180, 180, 180);
+    ellipse(0, 8, 32, 8);
+    fill(80, 80, 90);
+    rect(-4, -16, 8, 8, 2);
+  } else if (g === "anchor") {
+    fill(180, 180, 200, 100);
+    noStroke();
+    ellipse(0, 8, 20, 8);
+    line(0, 8, 0, -14);
+    line(-10, 6, 10, 6);
+    line(-8, -8, -4, -4);
+    line(8, -8, 4, -4);
+  } else if (g === "anchor_light") {
+    fill(200, 200, 220, 80);
+    noStroke();
+    ellipse(0, 8, 16, 6);
+    line(0, 8, 0, -12);
+    line(-8, 6, 8, 6);
+  } else if (g === "ghost") {
+    fill(160, 140, 220, 120);
+    noStroke();
+    ellipse(0, -4, 22, 20);
+    beginShape();
+    vertex(-10, 4);
+    vertex(-6, 16);
+    vertex(-2, 10);
+    vertex(2, 16);
+    vertex(6, 10);
+    vertex(10, 4);
+    endShape(CLOSE);
+    fill(200, 200, 255, 80);
+    ellipse(-5, -4, 5, 5);
+    ellipse(5, -4, 5, 5);
+  }
+
+  pop();
+}
+
+function keyPressed() {
+  if (key === 's' || key === 'S') saveCanvas('og_block_atlas', 'png');
+}
+</script>
+</body>
+</html>

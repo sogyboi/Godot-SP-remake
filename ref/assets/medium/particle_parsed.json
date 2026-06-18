@@ -1,0 +1,193 @@
+{
+    "metadata": {
+        "source_file": "particle.plist",
+        "source_path": "C:\\Users\\kylep\\Documents\\godot-spirit-stone-remake\\ref\\assets\\medium\\particle.plist",
+        "texture_name": "particle.png",
+        "format": 2,
+        "pixel_format": null,
+        "size": "{256,256}",
+        "sprite_count": 6
+    },
+    "sprites": [
+        {
+            "sprite_name": "block_particle_0.png",
+            "source_texture": "particle.png",
+            "texture_name": "particle.png",
+            "x": 2,
+            "y": 132,
+            "w": 62,
+            "h": 68,
+            "rect": {
+                "x": 2,
+                "y": 132,
+                "w": 62,
+                "h": 68
+            },
+            "offset": {
+                "x": -2,
+                "y": 3
+            },
+            "original_size": {
+                "w": 120,
+                "h": 120
+            },
+            "source_color_rect": {
+                "x": 27,
+                "y": 23,
+                "w": 62,
+                "h": 68
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "block_particle_1.png",
+            "source_texture": "particle.png",
+            "texture_name": "particle.png",
+            "x": 170,
+            "y": 2,
+            "w": 70,
+            "h": 68,
+            "rect": {
+                "x": 170,
+                "y": 2,
+                "w": 70,
+                "h": 68
+            },
+            "offset": {
+                "x": -1,
+                "y": 3
+            },
+            "original_size": {
+                "w": 120,
+                "h": 120
+            },
+            "source_color_rect": {
+                "x": 24,
+                "y": 23,
+                "w": 70,
+                "h": 68
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "block_particle_2.png",
+            "source_texture": "particle.png",
+            "texture_name": "particle.png",
+            "x": 2,
+            "y": 64,
+            "w": 76,
+            "h": 66,
+            "rect": {
+                "x": 2,
+                "y": 64,
+                "w": 76,
+                "h": 66
+            },
+            "offset": {
+                "x": -2,
+                "y": 1
+            },
+            "original_size": {
+                "w": 120,
+                "h": 120
+            },
+            "source_color_rect": {
+                "x": 20,
+                "y": 26,
+                "w": 76,
+                "h": 66
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "block_particle_3.png",
+            "source_texture": "particle.png",
+            "texture_name": "particle.png",
+            "x": 88,
+            "y": 2,
+            "w": 80,
+            "h": 66,
+            "rect": {
+                "x": 88,
+                "y": 2,
+                "w": 80,
+                "h": 66
+            },
+            "offset": {
+                "x": -2,
+                "y": 0
+            },
+            "original_size": {
+                "w": 120,
+                "h": 120
+            },
+            "source_color_rect": {
+                "x": 18,
+                "y": 27,
+                "w": 80,
+                "h": 66
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "block_particle_4.png",
+            "source_texture": "particle.png",
+            "texture_name": "particle.png",
+            "x": 2,
+            "y": 2,
+            "w": 84,
+            "h": 60,
+            "rect": {
+                "x": 2,
+                "y": 2,
+                "w": 84,
+                "h": 60
+            },
+            "offset": {
+                "x": -2,
+                "y": 2
+            },
+            "original_size": {
+                "w": 120,
+                "h": 120
+            },
+            "source_color_rect": {
+                "x": 16,
+                "y": 28,
+                "w": 84,
+                "h": 60
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "block_particle_5.png",
+            "source_texture": "particle.png",
+            "texture_name": "particle.png",
+            "x": 80,
+            "y": 70,
+            "w": 70,
+            "h": 64,
+            "rect": {
+                "x": 80,
+                "y": 70,
+                "w": 70,
+                "h": 64
+            },
+            "offset": {
+                "x": 6,
+                "y": 2
+            },
+            "original_size": {
+                "w": 120,
+                "h": 120
+            },
+            "source_color_rect": {
+                "x": 31,
+                "y": 26,
+                "w": 70,
+                "h": 64
+            },
+            "rotated": false
+        }
+    ]
+}

@@ -1,0 +1,54 @@
+{
+	"mission_id": "land1_loc1_dun1",
+	"schema_version": 3,
+	"stage_id": "land1_loc1_dun1_stage1",
+	"stage_number": 1,
+	"stage_overrides": {
+		"background_path": "res://ref/sprites/puzzle_bg_1.png",
+		"beneficial_specials": [
+			"potion",
+			"bomb"
+		],
+		"blocked_cells": [],
+		"board_refill_pool": [],
+		"board_seed": 0,
+		"boss_defeat_quote": "",
+		"boss_intro_quote": "",
+		"boss_stage": false,
+		"boss_title": "",
+		"elite_presentation": false,
+		"enemy_notes": {
+			"1": {
+				"1": ""
+			},
+			"1": {
+				"1": ""
+			}
+		},
+		"gimmicks": [],
+		"opening_board_layout": [],
+		"recommended_power": 160,
+		"refill_injection": {
+
+		},
+		"reward_overrides": {
+
+		},
+		"scripted_orb_spawns": [],
+		"stage_music_override": "",
+		"stage_note": "",
+		"timeline_events": [],
+		"treasure_entry": {
+			"amount": 188,
+			"best_fit": false,
+			"label": "COIN",
+			"source": "mission_forge",
+			"type": 3,
+			"value": 188
+		},
+		"wave_notes": {
+			"1": "",
+			"1": ""
+		}
+	}
+}

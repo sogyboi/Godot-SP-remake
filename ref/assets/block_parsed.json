@@ -1,0 +1,897 @@
+{
+    "metadata": {
+        "version_code": 101,
+        "texture_count": 4,
+        "entry_count": 98,
+        "textures": [
+            "block_0.png",
+            "fx_block_1.png",
+            "block_2.png",
+            "block_1.png"
+        ]
+    },
+    "entries": [
+        {
+            "sprite_index": 0,
+            "texture_index": 0,
+            "texture_name": "block_0.png",
+            "x": 4,
+            "y": 4,
+            "w": 45,
+            "h": 45
+        },
+        {
+            "sprite_index": 1,
+            "texture_index": 0,
+            "texture_name": "block_0.png",
+            "x": 51,
+            "y": 4,
+            "w": 45,
+            "h": 45
+        },
+        {
+            "sprite_index": 2,
+            "texture_index": 0,
+            "texture_name": "block_0.png",
+            "x": 145,
+            "y": 4,
+            "w": 45,
+            "h": 45
+        },
+        {
+            "sprite_index": 3,
+            "texture_index": 0,
+            "texture_name": "block_0.png",
+            "x": 98,
+            "y": 4,
+            "w": 45,
+            "h": 45
+        },
+        {
+            "sprite_index": 4,
+            "texture_index": 0,
+            "texture_name": "block_0.png",
+            "x": 192,
+            "y": 4,
+            "w": 45,
+            "h": 45
+        },
+        {
+            "sprite_index": 5,
+            "texture_index": 0,
+            "texture_name": "block_0.png",
+            "x": 1,
+            "y": 54,
+            "w": 45,
+            "h": 45
+        },
+        {
+            "sprite_index": 6,
+            "texture_index": 0,
+            "texture_name": "block_0.png",
+            "x": 48,
+            "y": 55,
+            "w": 45,
+            "h": 45
+        },
+        {
+            "sprite_index": 7,
+            "texture_index": 0,
+            "texture_name": "block_0.png",
+            "x": 97,
+            "y": 52,
+            "w": 45,
+            "h": 45
+        },
+        {
+            "sprite_index": 8,
+            "texture_index": 0,
+            "texture_name": "block_0.png",
+            "x": 48,
+            "y": 106,
+            "w": 45,
+            "h": 45
+        },
+        {
+            "sprite_index": 9,
+            "texture_index": 0,
+            "texture_name": "block_0.png",
+            "x": 154,
+            "y": 61,
+            "w": 27,
+            "h": 28
+        },
+        {
+            "sprite_index": 10,
+            "texture_index": 0,
+            "texture_name": "block_0.png",
+            "x": 123,
+            "y": 189,
+            "w": 62,
+            "h": 60
+        },
+        {
+            "sprite_index": 11,
+            "texture_index": 0,
+            "texture_name": "block_0.png",
+            "x": 192,
+            "y": 50,
+            "w": 45,
+            "h": 46
+        },
+        {
+            "sprite_index": 12,
+            "texture_index": 0,
+            "texture_name": "block_0.png",
+            "x": 98,
+            "y": 97,
+            "w": 45,
+            "h": 46
+        },
+        {
+            "sprite_index": 13,
+            "texture_index": 0,
+            "texture_name": "block_0.png",
+            "x": 145,
+            "y": 97,
+            "w": 45,
+            "h": 46
+        },
+        {
+            "sprite_index": 14,
+            "texture_index": 0,
+            "texture_name": "block_0.png",
+            "x": 192,
+            "y": 97,
+            "w": 45,
+            "h": 46
+        },
+        {
+            "sprite_index": 15,
+            "texture_index": 0,
+            "texture_name": "block_0.png",
+            "x": 192,
+            "y": 144,
+            "w": 45,
+            "h": 46
+        },
+        {
+            "sprite_index": 16,
+            "texture_index": 0,
+            "texture_name": "block_0.png",
+            "x": 192,
+            "y": 191,
+            "w": 45,
+            "h": 46
+        },
+        {
+            "sprite_index": 17,
+            "texture_index": 0,
+            "texture_name": "block_0.png",
+            "x": 13,
+            "y": 115,
+            "w": 21,
+            "h": 14
+        },
+        {
+            "sprite_index": 18,
+            "texture_index": 2,
+            "texture_name": "block_2.png",
+            "x": 5,
+            "y": 6,
+            "w": 31,
+            "h": 32
+        },
+        {
+            "sprite_index": 19,
+            "texture_index": 2,
+            "texture_name": "block_2.png",
+            "x": 41,
+            "y": 6,
+            "w": 35,
+            "h": 36
+        },
+        {
+            "sprite_index": 20,
+            "texture_index": 2,
+            "texture_name": "block_2.png",
+            "x": 84,
+            "y": 8,
+            "w": 35,
+            "h": 29
+        },
+        {
+            "sprite_index": 21,
+            "texture_index": 2,
+            "texture_name": "block_2.png",
+            "x": 128,
+            "y": 8,
+            "w": 16,
+            "h": 19
+        },
+        {
+            "sprite_index": 22,
+            "texture_index": 2,
+            "texture_name": "block_2.png",
+            "x": 164,
+            "y": 10,
+            "w": 22,
+            "h": 23
+        },
+        {
+            "sprite_index": 23,
+            "texture_index": 2,
+            "texture_name": "block_2.png",
+            "x": 203,
+            "y": 13,
+            "w": 26,
+            "h": 22
+        },
+        {
+            "sprite_index": 24,
+            "texture_index": 2,
+            "texture_name": "block_2.png",
+            "x": 12,
+            "y": 53,
+            "w": 14,
+            "h": 23
+        },
+        {
+            "sprite_index": 25,
+            "texture_index": 2,
+            "texture_name": "block_2.png",
+            "x": 44,
+            "y": 53,
+            "w": 28,
+            "h": 31
+        },
+        {
+            "sprite_index": 26,
+            "texture_index": 2,
+            "texture_name": "block_2.png",
+            "x": 91,
+            "y": 51,
+            "w": 17,
+            "h": 27
+        },
+        {
+            "sprite_index": 27,
+            "texture_index": 2,
+            "texture_name": "block_2.png",
+            "x": 122,
+            "y": 45,
+            "w": 20,
+            "h": 37
+        },
+        {
+            "sprite_index": 28,
+            "texture_index": 2,
+            "texture_name": "block_2.png",
+            "x": 161,
+            "y": 44,
+            "w": 37,
+            "h": 39
+        },
+        {
+            "sprite_index": 29,
+            "texture_index": 2,
+            "texture_name": "block_2.png",
+            "x": 208,
+            "y": 49,
+            "w": 28,
+            "h": 27
+        },
+        {
+            "sprite_index": 30,
+            "texture_index": 0,
+            "texture_name": "block_0.png",
+            "x": 98,
+            "y": 145,
+            "w": 44,
+            "h": 34
+        },
+        {
+            "sprite_index": 31,
+            "texture_index": 3,
+            "texture_name": "block_1.png",
+            "x": 122,
+            "y": 122,
+            "w": 58,
+            "h": 51
+        },
+        {
+            "sprite_index": 32,
+            "texture_index": 3,
+            "texture_name": "block_1.png",
+            "x": 0,
+            "y": 122,
+            "w": 58,
+            "h": 51
+        },
+        {
+            "sprite_index": 33,
+            "texture_index": 3,
+            "texture_name": "block_1.png",
+            "x": 61,
+            "y": 122,
+            "w": 58,
+            "h": 51
+        },
+        {
+            "sprite_index": 34,
+            "texture_index": 3,
+            "texture_name": "block_1.png",
+            "x": 183,
+            "y": 122,
+            "w": 58,
+            "h": 51
+        },
+        {
+            "sprite_index": 35,
+            "texture_index": 0,
+            "texture_name": "block_0.png",
+            "x": 1,
+            "y": 0,
+            "w": 0,
+            "h": 0
+        },
+        {
+            "sprite_index": 36,
+            "texture_index": 65514,
+            "texture_name": "UNKNOWN",
+            "x": 65514,
+            "y": 0,
+            "w": 1,
+            "h": 1
+        },
+        {
+            "sprite_index": 37,
+            "texture_index": 0,
+            "texture_name": "block_0.png",
+            "x": 0,
+            "y": 65514,
+            "w": 65514,
+            "h": 0
+        },
+        {
+            "sprite_index": 38,
+            "texture_index": 1,
+            "texture_name": "fx_block_1.png",
+            "x": 3,
+            "y": 0,
+            "w": 0,
+            "h": 65514
+        },
+        {
+            "sprite_index": 39,
+            "texture_index": 65514,
+            "texture_name": "UNKNOWN",
+            "x": 0,
+            "y": 1,
+            "w": 2,
+            "h": 0
+        },
+        {
+            "sprite_index": 40,
+            "texture_index": 0,
+            "texture_name": "block_0.png",
+            "x": 65514,
+            "y": 65514,
+            "w": 0,
+            "h": 1
+        },
+        {
+            "sprite_index": 41,
+            "texture_index": 4,
+            "texture_name": "UNKNOWN",
+            "x": 0,
+            "y": 0,
+            "w": 65514,
+            "h": 65514
+        },
+        {
+            "sprite_index": 42,
+            "texture_index": 0,
+            "texture_name": "block_0.png",
+            "x": 1,
+            "y": 5,
+            "w": 0,
+            "h": 0
+        },
+        {
+            "sprite_index": 43,
+            "texture_index": 65520,
+            "texture_name": "UNKNOWN",
+            "x": 65511,
+            "y": 0,
+            "w": 1,
+            "h": 6
+        },
+        {
+            "sprite_index": 44,
+            "texture_index": 0,
+            "texture_name": "block_0.png",
+            "x": 0,
+            "y": 65515,
+            "w": 65513,
+            "h": 0
+        },
+        {
+            "sprite_index": 45,
+            "texture_index": 1,
+            "texture_name": "fx_block_1.png",
+            "x": 7,
+            "y": 0,
+            "w": 0,
+            "h": 65517
+        },
+        {
+            "sprite_index": 46,
+            "texture_index": 65511,
+            "texture_name": "UNKNOWN",
+            "x": 0,
+            "y": 1,
+            "w": 9,
+            "h": 0
+        },
+        {
+            "sprite_index": 47,
+            "texture_index": 0,
+            "texture_name": "block_0.png",
+            "x": 65520,
+            "y": 65531,
+            "w": 0,
+            "h": 1
+        },
+        {
+            "sprite_index": 48,
+            "texture_index": 8,
+            "texture_name": "UNKNOWN",
+            "x": 0,
+            "y": 0,
+            "w": 65519,
+            "h": 65515
+        },
+        {
+            "sprite_index": 49,
+            "texture_index": 0,
+            "texture_name": "block_0.png",
+            "x": 1,
+            "y": 17,
+            "w": 0,
+            "h": 0
+        },
+        {
+            "sprite_index": 50,
+            "texture_index": 65526,
+            "texture_name": "UNKNOWN",
+            "x": 65504,
+            "y": 0,
+            "w": 1,
+            "h": 18
+        },
+        {
+            "sprite_index": 51,
+            "texture_index": 0,
+            "texture_name": "block_0.png",
+            "x": 0,
+            "y": 65515,
+            "w": 65526,
+            "h": 0
+        },
+        {
+            "sprite_index": 52,
+            "texture_index": 1,
+            "texture_name": "fx_block_1.png",
+            "x": 19,
+            "y": 0,
+            "w": 0,
+            "h": 65520
+        },
+        {
+            "sprite_index": 53,
+            "texture_index": 65520,
+            "texture_name": "UNKNOWN",
+            "x": 0,
+            "y": 1,
+            "w": 20,
+            "h": 0
+        },
+        {
+            "sprite_index": 54,
+            "texture_index": 0,
+            "texture_name": "block_0.png",
+            "x": 65523,
+            "y": 65514,
+            "w": 0,
+            "h": 1
+        },
+        {
+            "sprite_index": 55,
+            "texture_index": 21,
+            "texture_name": "UNKNOWN",
+            "x": 0,
+            "y": 0,
+            "w": 65516,
+            "h": 3
+        },
+        {
+            "sprite_index": 56,
+            "texture_index": 0,
+            "texture_name": "block_0.png",
+            "x": 1,
+            "y": 22,
+            "w": 0,
+            "h": 0
+        },
+        {
+            "sprite_index": 57,
+            "texture_index": 65525,
+            "texture_name": "UNKNOWN",
+            "x": 65527,
+            "y": 0,
+            "w": 1,
+            "h": 23
+        },
+        {
+            "sprite_index": 58,
+            "texture_index": 0,
+            "texture_name": "block_0.png",
+            "x": 0,
+            "y": 65528,
+            "w": 65515,
+            "h": 0
+        },
+        {
+            "sprite_index": 59,
+            "texture_index": 1,
+            "texture_name": "fx_block_1.png",
+            "x": 24,
+            "y": 0,
+            "w": 0,
+            "h": 65521
+        },
+        {
+            "sprite_index": 60,
+            "texture_index": 65534,
+            "texture_name": "UNKNOWN",
+            "x": 0,
+            "y": 1,
+            "w": 25,
+            "h": 0
+        },
+        {
+            "sprite_index": 61,
+            "texture_index": 0,
+            "texture_name": "block_0.png",
+            "x": 65521,
+            "y": 65521,
+            "w": 0,
+            "h": 1
+        },
+        {
+            "sprite_index": 62,
+            "texture_index": 26,
+            "texture_name": "UNKNOWN",
+            "x": 0,
+            "y": 0,
+            "w": 65534,
+            "h": 65516
+        },
+        {
+            "sprite_index": 63,
+            "texture_index": 0,
+            "texture_name": "block_0.png",
+            "x": 1,
+            "y": 27,
+            "w": 0,
+            "h": 0
+        },
+        {
+            "sprite_index": 64,
+            "texture_index": 65517,
+            "texture_name": "UNKNOWN",
+            "x": 65519,
+            "y": 0,
+            "w": 1,
+            "h": 28
+        },
+        {
+            "sprite_index": 65,
+            "texture_index": 0,
+            "texture_name": "block_0.png",
+            "x": 0,
+            "y": 65517,
+            "w": 65517,
+            "h": 0
+        },
+        {
+            "sprite_index": 66,
+            "texture_index": 1,
+            "texture_name": "fx_block_1.png",
+            "x": 29,
+            "y": 0,
+            "w": 0,
+            "h": 65524
+        },
+        {
+            "sprite_index": 67,
+            "texture_index": 65518,
+            "texture_name": "UNKNOWN",
+            "x": 0,
+            "y": 1,
+            "w": 11,
+            "h": 0
+        },
+        {
+            "sprite_index": 68,
+            "texture_index": 0,
+            "texture_name": "block_0.png",
+            "x": 65514,
+            "y": 65514,
+            "w": 0,
+            "h": 1
+        },
+        {
+            "sprite_index": 69,
+            "texture_index": 12,
+            "texture_name": "UNKNOWN",
+            "x": 0,
+            "y": 0,
+            "w": 65514,
+            "h": 65514
+        },
+        {
+            "sprite_index": 70,
+            "texture_index": 0,
+            "texture_name": "block_0.png",
+            "x": 1,
+            "y": 13,
+            "w": 0,
+            "h": 0
+        },
+        {
+            "sprite_index": 71,
+            "texture_index": 65514,
+            "texture_name": "UNKNOWN",
+            "x": 65514,
+            "y": 0,
+            "w": 1,
+            "h": 14
+        },
+        {
+            "sprite_index": 72,
+            "texture_index": 0,
+            "texture_name": "block_0.png",
+            "x": 0,
+            "y": 65514,
+            "w": 65514,
+            "h": 0
+        },
+        {
+            "sprite_index": 73,
+            "texture_index": 1,
+            "texture_name": "fx_block_1.png",
+            "x": 15,
+            "y": 0,
+            "w": 0,
+            "h": 65514
+        },
+        {
+            "sprite_index": 74,
+            "texture_index": 65514,
+            "texture_name": "UNKNOWN",
+            "x": 0,
+            "y": 1,
+            "w": 16,
+            "h": 0
+        },
+        {
+            "sprite_index": 75,
+            "texture_index": 0,
+            "texture_name": "block_0.png",
+            "x": 65514,
+            "y": 65514,
+            "w": 3,
+            "h": 11
+        },
+        {
+            "sprite_index": 76,
+            "texture_index": 2,
+            "texture_name": "block_2.png",
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0
+        },
+        {
+            "sprite_index": 77,
+            "texture_index": 12,
+            "texture_name": "UNKNOWN",
+            "x": 2,
+            "y": 0,
+            "w": 0,
+            "h": 0
+        },
+        {
+            "sprite_index": 78,
+            "texture_index": 0,
+            "texture_name": "block_0.png",
+            "x": 13,
+            "y": 2,
+            "w": 0,
+            "h": 0
+        },
+        {
+            "sprite_index": 79,
+            "texture_index": 0,
+            "texture_name": "block_0.png",
+            "x": 0,
+            "y": 3,
+            "w": 14,
+            "h": 2
+        },
+        {
+            "sprite_index": 80,
+            "texture_index": 0,
+            "texture_name": "block_0.png",
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 15
+        },
+        {
+            "sprite_index": 81,
+            "texture_index": 2,
+            "texture_name": "block_2.png",
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0
+        },
+        {
+            "sprite_index": 82,
+            "texture_index": 16,
+            "texture_name": "UNKNOWN",
+            "x": 2,
+            "y": 0,
+            "w": 0,
+            "h": 0
+        },
+        {
+            "sprite_index": 83,
+            "texture_index": 0,
+            "texture_name": "block_0.png",
+            "x": 3,
+            "y": 17,
+            "w": 2,
+            "h": 0
+        },
+        {
+            "sprite_index": 84,
+            "texture_index": 0,
+            "texture_name": "block_0.png",
+            "x": 0,
+            "y": 0,
+            "w": 18,
+            "h": 2
+        },
+        {
+            "sprite_index": 85,
+            "texture_index": 0,
+            "texture_name": "block_0.png",
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 19
+        },
+        {
+            "sprite_index": 86,
+            "texture_index": 2,
+            "texture_name": "block_2.png",
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0
+        },
+        {
+            "sprite_index": 87,
+            "texture_index": 3,
+            "texture_name": "block_1.png",
+            "x": 20,
+            "y": 2,
+            "w": 0,
+            "h": 0
+        },
+        {
+            "sprite_index": 88,
+            "texture_index": 0,
+            "texture_name": "block_0.png",
+            "x": 0,
+            "y": 21,
+            "w": 2,
+            "h": 0
+        },
+        {
+            "sprite_index": 89,
+            "texture_index": 0,
+            "texture_name": "block_0.png",
+            "x": 0,
+            "y": 0,
+            "w": 22,
+            "h": 2
+        },
+        {
+            "sprite_index": 90,
+            "texture_index": 0,
+            "texture_name": "block_0.png",
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 6
+        },
+        {
+            "sprite_index": 91,
+            "texture_index": 23,
+            "texture_name": "UNKNOWN",
+            "x": 1,
+            "y": 0,
+            "w": 0,
+            "h": 0
+        },
+        {
+            "sprite_index": 92,
+            "texture_index": 0,
+            "texture_name": "block_0.png",
+            "x": 24,
+            "y": 1,
+            "w": 0,
+            "h": 0
+        },
+        {
+            "sprite_index": 93,
+            "texture_index": 0,
+            "texture_name": "block_0.png",
+            "x": 0,
+            "y": 25,
+            "w": 1,
+            "h": 0
+        },
+        {
+            "sprite_index": 94,
+            "texture_index": 0,
+            "texture_name": "block_0.png",
+            "x": 0,
+            "y": 0,
+            "w": 26,
+            "h": 1
+        },
+        {
+            "sprite_index": 95,
+            "texture_index": 0,
+            "texture_name": "block_0.png",
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 27
+        },
+        {
+            "sprite_index": 96,
+            "texture_index": 1,
+            "texture_name": "fx_block_1.png",
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0
+        },
+        {
+            "sprite_index": 97,
+            "texture_index": 28,
+            "texture_name": "UNKNOWN",
+            "x": 1,
+            "y": 0,
+            "w": 0,
+            "h": 0
+        }
+    ]
+}

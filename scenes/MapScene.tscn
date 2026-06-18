@@ -1,0 +1,1141 @@
+[gd_scene format=3 uid="uid://3xdr40kkegsa"]
+
+[ext_resource type="Script" uid="uid://cixpjl783nq53" path="res://scripts/map_scene.gd" id="1_script"]
+[ext_resource type="Texture2D" uid="uid://kpgw5gaxvssl" path="res://ref/assets/medium/common.png" id="2_common"]
+[ext_resource type="Texture2D" uid="uid://c61d6djae7q8f" path="res://ref/assets/medium/quest.png" id="3_quest"]
+[ext_resource type="Texture2D" uid="uid://bg2pa5utc4klb" path="res://ref/assets/medium/map_0.png" id="4_map_one"]
+[ext_resource type="Texture2D" uid="uid://dma5bkkxys6bw" path="res://ref/assets/medium/second_map_0.png" id="5_map_two"]
+[ext_resource type="Texture2D" uid="uid://dyodk5xchnmcf" path="res://ref/assets/medium/third_map_0.png" id="6_map_three"]
+[ext_resource type="FontFile" uid="uid://bbhpir0edbixp" path="res://ref/assets/russia.ttf" id="7_font"]
+[ext_resource type="AudioStream" uid="uid://clfrf4v261j1c" path="res://ref/assets/ui_bgm.mp3" id="8_bgm"]
+[ext_resource type="AudioStream" uid="uid://do4vhh7jf56kt" path="res://ref/sfx/ok_btn.mp3" id="9_ok"]
+[ext_resource type="AudioStream" uid="uid://b32du573p62jf" path="res://ref/sfx/back_btn.mp3" id="10_back"]
+[ext_resource type="AudioStream" uid="uid://b2m3cucj6jg2y" path="res://ref/sfx/popup_on.mp3" id="11_popup"]
+[ext_resource type="AudioStream" uid="uid://bnu0302541iq4" path="res://ref/sfx/go_btn.mp3" id="12_go"]
+[ext_resource type="AudioStream" uid="uid://ct3jfiq61yn7k" path="res://ref/sfx/ss_btn_02.mp3" id="14_land_enter"]
+[ext_resource type="PackedScene" path="res://scenes/BrikeazRouteGuides.tscn" id="15_brikeaz_guides"]
+[ext_resource type="PackedScene" path="res://scenes/LysisRouteGuides.tscn" id="16_lysis_guides"]
+[ext_resource type="PackedScene" path="res://scenes/TrialsRouteGuides.tscn" id="17_trials_guides"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_header"]
+atlas = ExtResource("2_common")
+region = Rect2(2, 694, 510, 58)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_help_up"]
+atlas = ExtResource("2_common")
+region = Rect2(846, 687, 58, 74)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_help_down"]
+atlas = ExtResource("2_common")
+region = Rect2(907, 675, 58, 74)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_back_up"]
+atlas = ExtResource("2_common")
+region = Rect2(685, 806, 74, 58)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_back_down"]
+atlas = ExtResource("2_common")
+region = Rect2(762, 815, 74, 58)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xxjsi"]
+atlas = ExtResource("3_quest")
+region = Rect2(594, 316, 325, 80)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2h434"]
+atlas = ExtResource("3_quest")
+region = Rect2(594, 399, 325, 80)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tab_up"]
+atlas = ExtResource("3_quest")
+region = Rect2(594, 482, 325, 80)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tab_down"]
+atlas = ExtResource("3_quest")
+region = Rect2(594, 399, 325, 80)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_map_one_full"]
+atlas = ExtResource("4_map_one")
+region = Rect2(10, 10, 591, 521)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_map_one_desert"]
+atlas = ExtResource("4_map_one")
+region = Rect2(16, 568, 232, 168)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_map_one_shrubland"]
+atlas = ExtResource("4_map_one")
+region = Rect2(848, 496, 160, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_map_one_hill"]
+atlas = ExtResource("4_map_one")
+region = Rect2(464, 544, 232, 200)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_map_one_volcanic"]
+atlas = ExtResource("4_map_one")
+region = Rect2(712, 584, 128, 208)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_map_one_ice"]
+atlas = ExtResource("4_map_one")
+region = Rect2(872, 368, 152, 144)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_map_one_center"]
+atlas = ExtResource("4_map_one")
+region = Rect2(632, 328, 216, 240)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_map_one_pine"]
+atlas = ExtResource("4_map_one")
+region = Rect2(888, 88, 136, 152)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_map_one_glacier"]
+atlas = ExtResource("4_map_one")
+region = Rect2(632, 88, 256, 120)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_map_one_island"]
+atlas = ExtResource("4_map_one")
+region = Rect2(912, 664, 104, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_map_one_savanna"]
+atlas = ExtResource("4_map_one")
+region = Rect2(648, 224, 168, 104)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_map_one_blue"]
+atlas = ExtResource("4_map_one")
+region = Rect2(256, 536, 208, 176)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_map_one_barren"]
+atlas = ExtResource("4_map_one")
+region = Rect2(840, 232, 160, 120)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_map_one_underwater"]
+atlas = ExtResource("4_map_one")
+region = Rect2(8, 752, 120, 168)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_map_two_full"]
+atlas = ExtResource("5_map_two")
+region = Rect2(10, 10, 594, 524)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_map_two_village"]
+atlas = ExtResource("5_map_two")
+region = Rect2(16, 566, 212, 156)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_map_two_greenterrace"]
+atlas = ExtResource("5_map_two")
+region = Rect2(6, 750, 210, 174)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_map_two_stonelocks"]
+atlas = ExtResource("5_map_two")
+region = Rect2(630, 14, 176, 188)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_map_two_bridgegate"]
+atlas = ExtResource("5_map_two")
+region = Rect2(628, 362, 188, 114)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_map_two_firepit"]
+atlas = ExtResource("5_map_two")
+region = Rect2(624, 204, 154, 124)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_map_two_dragon"]
+atlas = ExtResource("5_map_two")
+region = Rect2(502, 570, 170, 316)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_map_two_royalspire"]
+atlas = ExtResource("5_map_two")
+region = Rect2(274, 750, 196, 250)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_map_two_whirlpool"]
+atlas = ExtResource("5_map_two")
+region = Rect2(736, 568, 130, 302)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_prey2"]
+atlas = ExtResource("5_map_two")
+region = Rect2(279, 549, 189, 159)
+filter_clip = true
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_mvot7"]
+load_path = "res://.godot/imported/second_map_0.png-eecdbeab163699d38acc61e3be9f06d7.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jylts"]
+atlas = SubResource("CompressedTexture2D_mvot7")
+region = Rect2(838, 44, 155, 137)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_60j6u"]
+atlas = SubResource("CompressedTexture2D_mvot7")
+region = Rect2(851, 227, 119, 96)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_s6fll"]
+atlas = SubResource("CompressedTexture2D_mvot7")
+region = Rect2(862, 383, 87, 76)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_map_three_full"]
+atlas = ExtResource("6_map_three")
+region = Rect2(10, 10, 594, 524)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_map_three_castle"]
+atlas = ExtResource("6_map_three")
+region = Rect2(620, 76, 256, 196)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_map_three_frost"]
+atlas = ExtResource("6_map_three")
+region = Rect2(18, 566, 256, 196)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_map_three_bone"]
+atlas = ExtResource("6_map_three")
+region = Rect2(636, 280, 256, 196)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_map_three_volcano"]
+atlas = ExtResource("6_map_three")
+region = Rect2(620, 560, 256, 196)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_map_three_desert"]
+atlas = ExtResource("6_map_three")
+region = Rect2(294, 568, 256, 196)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_flag"]
+atlas = ExtResource("4_map_one")
+region = Rect2(632, 0, 88, 80)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_flag_arrow"]
+atlas = ExtResource("4_map_one")
+region = Rect2(144, 832, 40, 120)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_banner"]
+atlas = ExtResource("4_map_one")
+region = Rect2(728, 24, 224, 48)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_info_panel"]
+atlas = ExtResource("3_quest")
+region = Rect2(2, 228, 590, 220)
+filter_clip = true
+
+[node name="MapScene" type="Node2D" unique_id=360465050]
+script = ExtResource("1_script")
+
+[node name="Screen" type="Control" parent="." unique_id=1289797285]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 640
+offset_bottom = 1136
+scale = Vector2(1, 1)
+
+[node name="Backdrop" type="ColorRect" parent="Screen" unique_id=1884911044]
+layout_mode = 0
+offset_right = 640
+offset_bottom = 1136
+color = Color(0.0784314, 0.105882, 0.14902, 1)
+
+[node name="HeaderShadow" type="ColorRect" parent="Screen" unique_id=2095011909]
+layout_mode = 0
+offset_left = 103
+offset_top = 59
+offset_right = 559
+offset_bottom = 81
+color = Color(0, 0, 0, 0.35)
+
+[node name="HeaderBar" type="TextureRect" parent="Screen" unique_id=2103222763]
+layout_mode = 0
+offset_left = 82
+offset_top = 17
+offset_right = 598.685753
+offset_bottom = 75.760341
+scale = Vector2(1, 1)
+texture = SubResource("AtlasTexture_header")
+stretch_mode = 6
+
+[node name="HeaderTitle" type="Label" parent="Screen" unique_id=1522345208]
+layout_mode = 0
+offset_left = 133
+offset_top = 17
+offset_right = 218.101183
+offset_bottom = 43.340842
+scale = Vector2(1, 1)
+theme_override_fonts/font = ExtResource("7_font")
+theme_override_font_sizes/font_size = 15
+text = "QUEST MAP"
+vertical_alignment = 1
+
+[node name="HeaderLandName" type="Label" parent="Screen" unique_id=1328468068]
+layout_mode = 0
+offset_left = 213
+offset_top = 17
+offset_right = 369.018835
+offset_bottom = 43.340842
+scale = Vector2(1, 1)
+theme_override_colors/font_color = Color(0.980392, 0.960784, 0.898039, 1)
+theme_override_fonts/font = ExtResource("7_font")
+theme_override_font_sizes/font_size = 12
+text = "Brikeaz Continent"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="HelpButton" type="TextureButton" parent="Screen" unique_id=777723912]
+layout_mode = 0
+offset_left = 20.000004
+offset_top = 75
+offset_right = 95.000002
+offset_bottom = 149
+rotation = -1.5707964
+scale = Vector2(1, 1)
+texture_normal = SubResource("AtlasTexture_help_up")
+texture_pressed = SubResource("AtlasTexture_help_down")
+
+[node name="BackButton" type="TextureButton" parent="Screen" unique_id=502689849]
+layout_mode = 0
+offset_left = 525
+offset_top = 17
+offset_right = 599.434521
+offset_bottom = 75.34057
+scale = Vector2(1, 1)
+texture_normal = SubResource("AtlasTexture_back_up")
+texture_pressed = SubResource("AtlasTexture_back_down")
+
+[node name="LandButtons" type="Control" parent="Screen" unique_id=1663751167]
+anchors_preset = 0
+offset_left = 20
+offset_top = 88
+offset_right = 620
+offset_bottom = 154
+
+[node name="LandButton1" type="TextureButton" parent="Screen/LandButtons" unique_id=1020855994]
+layout_mode = 0
+offset_right = 188.5
+offset_bottom = 46.98
+scale = Vector2(1, 1)
+toggle_mode = true
+button_pressed = true
+texture_normal = SubResource("AtlasTexture_xxjsi")
+texture_pressed = SubResource("AtlasTexture_2h434")
+
+[node name="Label" type="Label" parent="Screen/LandButtons/LandButton1" unique_id=451377925]
+layout_mode = 0
+offset_left = 17.98
+offset_top = 11.02
+offset_right = 170.52
+offset_bottom = 33.64
+theme_override_colors/font_color = Color(0.960784, 0.937255, 0.866667, 1)
+theme_override_fonts/font = ExtResource("7_font")
+theme_override_font_sizes/font_size = 13
+text = "BRIKEAZ"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="LandButton2" type="TextureButton" parent="Screen/LandButtons" unique_id=1777866134]
+layout_mode = 0
+offset_left = 194
+offset_right = 382.5
+offset_bottom = 46.98
+scale = Vector2(1, 1)
+toggle_mode = true
+texture_normal = SubResource("AtlasTexture_tab_up")
+texture_pressed = SubResource("AtlasTexture_tab_down")
+
+[node name="Label" type="Label" parent="Screen/LandButtons/LandButton2" unique_id=411673888]
+layout_mode = 0
+offset_left = 27.26
+offset_top = 11.02
+offset_right = 161.24
+offset_bottom = 33.64
+theme_override_colors/font_color = Color(0.960784, 0.937255, 0.866667, 1)
+theme_override_fonts/font = ExtResource("7_font")
+theme_override_font_sizes/font_size = 13
+text = "LYSIS"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="LandButton3" type="TextureButton" parent="Screen/LandButtons" unique_id=1231812374]
+layout_mode = 0
+offset_left = 388
+offset_right = 576.5
+offset_bottom = 46.98
+scale = Vector2(1, 1)
+toggle_mode = true
+texture_normal = SubResource("AtlasTexture_tab_up")
+texture_pressed = SubResource("AtlasTexture_tab_down")
+
+[node name="Label" type="Label" parent="Screen/LandButtons/LandButton3" unique_id=1069375388]
+layout_mode = 0
+offset_left = 17.98
+offset_top = 11.02
+offset_right = 170.52
+offset_bottom = 33.64
+theme_override_colors/font_color = Color(0.960784, 0.937255, 0.866667, 1)
+theme_override_fonts/font = ExtResource("7_font")
+theme_override_font_sizes/font_size = 12
+text = "TRIALS"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MapBacking" type="ColorRect" parent="Screen" unique_id=526868924]
+layout_mode = 0
+offset_left = 26
+offset_top = 148
+offset_right = 614
+offset_bottom = 662
+color = Color(0, 0, 0, 0.24)
+
+[node name="MapViewport" type="Node2D" parent="Screen" unique_id=2035504963]
+position = Vector2(320, 404)
+
+[node name="MapBrikeaz" type="Node2D" parent="Screen/MapViewport" unique_id=147239555]
+scale = Vector2(0.96, 0.96)
+
+[node name="Background" type="Sprite2D" parent="Screen/MapViewport/MapBrikeaz" unique_id=358932516]
+texture = SubResource("AtlasTexture_map_one_full")
+
+[node name="Desert" type="Sprite2D" parent="Screen/MapViewport/MapBrikeaz" unique_id=660386490]
+visible = false
+position = Vector2(98, 77)
+texture = SubResource("AtlasTexture_map_one_desert")
+
+[node name="Shrubland" type="Sprite2D" parent="Screen/MapViewport/MapBrikeaz" unique_id=1567577116]
+position = Vector2(-46, 163)
+texture = SubResource("AtlasTexture_map_one_shrubland")
+
+[node name="HillLand" type="Sprite2D" parent="Screen/MapViewport/MapBrikeaz" unique_id=1708571116]
+position = Vector2(97, -121)
+texture = SubResource("AtlasTexture_map_one_hill")
+
+[node name="Volcanic" type="Sprite2D" parent="Screen/MapViewport/MapBrikeaz" unique_id=943563424]
+position = Vector2(195, -155)
+texture = SubResource("AtlasTexture_map_one_volcanic")
+
+[node name="Ice" type="Sprite2D" parent="Screen/MapViewport/MapBrikeaz" unique_id=1724918317]
+position = Vector2(106, 13)
+texture = SubResource("AtlasTexture_map_one_ice")
+
+[node name="CenterMountain" type="Sprite2D" parent="Screen/MapViewport/MapBrikeaz" unique_id=197320552]
+position = Vector2(-19, -48)
+texture = SubResource("AtlasTexture_map_one_center")
+
+[node name="PineForest" type="Sprite2D" parent="Screen/MapViewport/MapBrikeaz" unique_id=1188886944]
+position = Vector2(206, -46)
+texture = SubResource("AtlasTexture_map_one_pine")
+
+[node name="Glacier" type="Sprite2D" parent="Screen/MapViewport/MapBrikeaz" unique_id=908687294]
+position = Vector2(-116, -157)
+texture = SubResource("AtlasTexture_map_one_glacier")
+
+[node name="Island" type="Sprite2D" parent="Screen/MapViewport/MapBrikeaz" unique_id=1638462077]
+position = Vector2(-239, 192)
+texture = SubResource("AtlasTexture_map_one_island")
+
+[node name="Savanna" type="Sprite2D" parent="Screen/MapViewport/MapBrikeaz" unique_id=1118379755]
+position = Vector2(-173, -60)
+texture = SubResource("AtlasTexture_map_one_savanna")
+
+[node name="BlueLands" type="Sprite2D" parent="Screen/MapViewport/MapBrikeaz" unique_id=62877527]
+position = Vector2(-125, 88)
+texture = SubResource("AtlasTexture_map_one_blue")
+
+[node name="Barren" type="Sprite2D" parent="Screen/MapViewport/MapBrikeaz" unique_id=549767750]
+position = Vector2(-175, 44)
+texture = SubResource("AtlasTexture_map_one_barren")
+
+[node name="Underwater" type="Sprite2D" parent="Screen/MapViewport/MapBrikeaz" unique_id=1270743614]
+position = Vector2(219, 140)
+texture = SubResource("AtlasTexture_map_one_underwater")
+
+[node name="Markers" type="Node2D" parent="Screen/MapViewport/MapBrikeaz" unique_id=1807286434]
+
+[node name="Desert" type="Marker2D" parent="Screen/MapViewport/MapBrikeaz/Markers" unique_id=1463972631]
+position = Vector2(98, 77)
+
+[node name="Shrubland" type="Marker2D" parent="Screen/MapViewport/MapBrikeaz/Markers" unique_id=1540442577]
+position = Vector2(-46, 163)
+
+[node name="HillLand" type="Marker2D" parent="Screen/MapViewport/MapBrikeaz/Markers" unique_id=49911517]
+position = Vector2(97, -121)
+
+[node name="Volcanic" type="Marker2D" parent="Screen/MapViewport/MapBrikeaz/Markers" unique_id=826084471]
+position = Vector2(195, -155)
+
+[node name="Ice" type="Marker2D" parent="Screen/MapViewport/MapBrikeaz/Markers" unique_id=419254184]
+position = Vector2(106, 13)
+
+[node name="CenterMountain" type="Marker2D" parent="Screen/MapViewport/MapBrikeaz/Markers" unique_id=97043771]
+position = Vector2(-19, -48)
+
+[node name="PineForest" type="Marker2D" parent="Screen/MapViewport/MapBrikeaz/Markers" unique_id=100259797]
+position = Vector2(206, -46)
+
+[node name="Glacier" type="Marker2D" parent="Screen/MapViewport/MapBrikeaz/Markers" unique_id=1088049639]
+position = Vector2(-116, -157)
+
+[node name="Island" type="Marker2D" parent="Screen/MapViewport/MapBrikeaz/Markers" unique_id=775436305]
+position = Vector2(-239, 192)
+
+[node name="Savanna" type="Marker2D" parent="Screen/MapViewport/MapBrikeaz/Markers" unique_id=255344126]
+position = Vector2(-173, -60)
+
+[node name="BlueLands" type="Marker2D" parent="Screen/MapViewport/MapBrikeaz/Markers" unique_id=1135611908]
+position = Vector2(-125, 88)
+
+[node name="Barren" type="Marker2D" parent="Screen/MapViewport/MapBrikeaz/Markers" unique_id=1097802990]
+position = Vector2(-175, 44)
+
+[node name="Underwater" type="Marker2D" parent="Screen/MapViewport/MapBrikeaz/Markers" unique_id=430801260]
+position = Vector2(219, 140)
+
+[node name="RouteGuides" parent="Screen/MapViewport/MapBrikeaz" unique_id=519046138 instance=ExtResource("15_brikeaz_guides")]
+
+[node name="MapLysis" type="Node2D" parent="Screen/MapViewport" unique_id=686523939]
+scale = Vector2(0.96, 0.96)
+
+[node name="Background" type="Sprite2D" parent="Screen/MapViewport/MapLysis" unique_id=1057574023]
+texture = SubResource("AtlasTexture_map_two_full")
+
+[node name="VillagePlains" type="Sprite2D" parent="Screen/MapViewport/MapLysis" unique_id=1499281755]
+position = Vector2(-162.5, -162.5)
+texture = SubResource("AtlasTexture_map_two_village")
+
+[node name="GreenTerrace" type="Sprite2D" parent="Screen/MapViewport/MapLysis" unique_id=1433054765]
+position = Vector2(-8.333336, -148.95833)
+texture = SubResource("AtlasTexture_map_two_greenterrace")
+
+[node name="StoneLocks" type="Sprite2D" parent="Screen/MapViewport/MapLysis" unique_id=1222393458]
+position = Vector2(-15.624996, -7.6293945e-06)
+texture = SubResource("AtlasTexture_map_two_stonelocks")
+
+[node name="BridgeGate" type="Sprite2D" parent="Screen/MapViewport/MapLysis" unique_id=1572933186]
+position = Vector2(-172.91667, -27.083347)
+texture = SubResource("AtlasTexture_map_two_bridgegate")
+
+[node name="FirePit" type="Sprite2D" parent="Screen/MapViewport/MapLysis" unique_id=2085094966]
+position = Vector2(-210.41667, 68.749985)
+texture = SubResource("AtlasTexture_map_two_firepit")
+
+[node name="DragonRoost" type="Sprite2D" parent="Screen/MapViewport/MapLysis" unique_id=163420050]
+position = Vector2(112.5, 62.5)
+texture = SubResource("AtlasTexture_map_two_dragon")
+
+[node name="RoyalSpire" type="Sprite2D" parent="Screen/MapViewport/MapLysis" unique_id=1450345169]
+position = Vector2(172.91666, -112.5)
+texture = SubResource("AtlasTexture_map_two_royalspire")
+
+[node name="WhirlpoolCrag" type="Sprite2D" parent="Screen/MapViewport/MapLysis" unique_id=1269330956]
+position = Vector2(226.0417, 30.208319)
+texture = SubResource("AtlasTexture_map_two_whirlpool")
+
+[node name="WhirlpoolCrag2" type="Sprite2D" parent="Screen/MapViewport/MapLysis" unique_id=1220816118]
+position = Vector2(-48.958336, 122.91665)
+texture = SubResource("AtlasTexture_prey2")
+
+[node name="WhirlpoolCrag3" type="Sprite2D" parent="Screen/MapViewport/MapLysis" unique_id=1558674329]
+position = Vector2(-175, 160.41666)
+texture = SubResource("AtlasTexture_jylts")
+
+[node name="WhirlpoolCrag4" type="Sprite2D" parent="Screen/MapViewport/MapLysis" unique_id=1176837218]
+position = Vector2(-52.083336, 39.583324)
+texture = SubResource("AtlasTexture_60j6u")
+
+[node name="WhirlpoolCrag5" type="Sprite2D" parent="Screen/MapViewport/MapLysis" unique_id=1038593294]
+position = Vector2(-170.83334, -100)
+texture = SubResource("AtlasTexture_s6fll")
+
+[node name="Markers" type="Node2D" parent="Screen/MapViewport/MapLysis" unique_id=373797728]
+
+[node name="VillagePlains" type="Marker2D" parent="Screen/MapViewport/MapLysis/Markers" unique_id=563719627]
+position = Vector2(-162.5, -162.5)
+
+[node name="GreenTerrace" type="Marker2D" parent="Screen/MapViewport/MapLysis/Markers" unique_id=1280176818]
+position = Vector2(-8.333336, -148.95833)
+
+[node name="StoneLocks" type="Marker2D" parent="Screen/MapViewport/MapLysis/Markers" unique_id=54058478]
+position = Vector2(-15.624996, -7.6293945e-06)
+
+[node name="BridgeGate" type="Marker2D" parent="Screen/MapViewport/MapLysis/Markers" unique_id=467182354]
+position = Vector2(-172.91667, -27.083347)
+
+[node name="FirePit" type="Marker2D" parent="Screen/MapViewport/MapLysis/Markers" unique_id=235926143]
+position = Vector2(-210.41667, 68.749985)
+
+[node name="DragonRoost" type="Marker2D" parent="Screen/MapViewport/MapLysis/Markers" unique_id=1567260853]
+position = Vector2(112.5, 62.5)
+
+[node name="RoyalSpire" type="Marker2D" parent="Screen/MapViewport/MapLysis/Markers" unique_id=566807754]
+position = Vector2(172.91666, -112.5)
+
+[node name="WhirlpoolCrag" type="Marker2D" parent="Screen/MapViewport/MapLysis/Markers" unique_id=868614686]
+position = Vector2(226.0417, 30.208319)
+
+[node name="RouteGuides" parent="Screen/MapViewport/MapLysis" unique_id=1242706878 instance=ExtResource("16_lysis_guides")]
+
+[node name="MapTrials" type="Node2D" parent="Screen/MapViewport" unique_id=296363468]
+visible = false
+scale = Vector2(0.96, 0.96)
+
+[node name="Background" type="Sprite2D" parent="Screen/MapViewport/MapTrials" unique_id=1078493100]
+texture = SubResource("AtlasTexture_map_three_full")
+
+[node name="CastleHeights" type="Sprite2D" parent="Screen/MapViewport/MapTrials" unique_id=1145619856]
+position = Vector2(-138.54167, -148.95834)
+texture = SubResource("AtlasTexture_map_three_castle")
+
+[node name="FrostShelf" type="Sprite2D" parent="Screen/MapViewport/MapTrials" unique_id=1711847254]
+position = Vector2(142.70834, -152.08331)
+texture = SubResource("AtlasTexture_map_three_frost")
+
+[node name="BonePlateau" type="Sprite2D" parent="Screen/MapViewport/MapTrials" unique_id=322489838]
+position = Vector2(3.124992, -54.166668)
+texture = SubResource("AtlasTexture_map_three_bone")
+
+[node name="TrialVolcano" type="Sprite2D" parent="Screen/MapViewport/MapTrials" unique_id=186387707]
+position = Vector2(137.50002, 56.250023)
+texture = SubResource("AtlasTexture_map_three_volcano")
+
+[node name="DesertBasin" type="Sprite2D" parent="Screen/MapViewport/MapTrials" unique_id=75480512]
+position = Vector2(-154.16667, 62.50001)
+texture = SubResource("AtlasTexture_map_three_desert")
+
+[node name="Markers" type="Node2D" parent="Screen/MapViewport/MapTrials" unique_id=1816697162]
+
+[node name="CastleHeights" type="Marker2D" parent="Screen/MapViewport/MapTrials/Markers" unique_id=899632785]
+position = Vector2(-138.54167, -148.95834)
+
+[node name="FrostShelf" type="Marker2D" parent="Screen/MapViewport/MapTrials/Markers" unique_id=1839062418]
+position = Vector2(142.70834, -152.08331)
+
+[node name="BonePlateau" type="Marker2D" parent="Screen/MapViewport/MapTrials/Markers" unique_id=643480850]
+position = Vector2(3.124992, -54.166668)
+
+[node name="TrialVolcano" type="Marker2D" parent="Screen/MapViewport/MapTrials/Markers" unique_id=789731572]
+position = Vector2(137.50002, 56.250023)
+
+[node name="DesertBasin" type="Marker2D" parent="Screen/MapViewport/MapTrials/Markers" unique_id=1112258805]
+position = Vector2(-154.16667, 62.50001)
+
+[node name="RouteGuides" parent="Screen/MapViewport/MapTrials" unique_id=1856020205 instance=ExtResource("17_trials_guides")]
+
+[node name="SelectionFlag" type="Sprite2D" parent="Screen" unique_id=102918963]
+visible = false
+scale = Vector2(0.96, 0.96)
+texture = SubResource("AtlasTexture_flag")
+
+[node name="SelectionArrow" type="Sprite2D" parent="Screen" unique_id=1595202289]
+visible = false
+rotation = 0.2617994
+scale = Vector2(0.96, 0.96)
+texture = SubResource("AtlasTexture_flag_arrow")
+
+[node name="FloatingBanner" type="TextureButton" parent="Screen" unique_id=242538592]
+layout_mode = 0
+offset_left = 114
+offset_top = 258
+offset_right = 320.08
+offset_bottom = 302.16
+scale = Vector2(1, 1)
+texture_normal = SubResource("AtlasTexture_banner")
+texture_pressed = SubResource("AtlasTexture_banner")
+
+[node name="BannerLabel" type="Label" parent="Screen/FloatingBanner" unique_id=990880876]
+layout_mode = 0
+offset_left = 22.08
+offset_top = 8.28
+offset_right = 187.68
+offset_bottom = 34.96
+theme_override_colors/font_color = Color(0.0431373, 0.0392157, 0.0235294, 1)
+theme_override_fonts/font = ExtResource("7_font")
+theme_override_font_sizes/font_size = 17
+text = "Shrubland"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MarkerButtons" type="Control" parent="Screen" unique_id=1990584403]
+anchors_preset = 0
+offset_right = 640
+offset_bottom = 1136
+mouse_filter = 2
+
+[node name="HelpPanel" type="Control" parent="Screen" unique_id=1909386048]
+visible = false
+anchors_preset = 0
+offset_left = 36
+offset_top = 984
+offset_right = 604
+offset_bottom = 1084
+
+[node name="Backdrop" type="ColorRect" parent="Screen/HelpPanel" unique_id=1494655165]
+layout_mode = 0
+offset_right = 568
+offset_bottom = 100
+color = Color(0.054902, 0.0745098, 0.113725, 0.92)
+
+[node name="HelpText" type="Label" parent="Screen/HelpPanel" unique_id=1891214315]
+layout_mode = 0
+offset_left = 24
+offset_top = 12
+offset_right = 544
+offset_bottom = 86
+theme_override_colors/font_color = Color(0.92549, 0.901961, 0.827451, 1)
+theme_override_fonts/font = ExtResource("7_font")
+theme_override_font_sizes/font_size = 14
+text = "World map flow connects land selection, locations, dungeons, and mission entry."
+autowrap_mode = 2
+
+[node name="AreaMissionPanel" type="Control" parent="Screen" unique_id=1266892241]
+visible = false
+anchors_preset = 0
+offset_left = 24
+offset_top = 172
+offset_right = 616
+offset_bottom = 648
+
+[node name="Background" type="TextureRect" parent="Screen/AreaMissionPanel" unique_id=1923350631]
+layout_mode = 0
+offset_right = 595.515127
+offset_bottom = 474.090876
+scale = Vector2(1, 1)
+texture = SubResource("AtlasTexture_info_panel")
+stretch_mode = 6
+
+[node name="LocationTitleLabel" type="Label" parent="Screen/AreaMissionPanel" unique_id=478149564]
+layout_mode = 0
+offset_left = 32
+offset_top = 20
+offset_right = 534
+offset_bottom = 60
+theme_override_colors/font_color = Color(0.980392, 0.960784, 0.898039, 1)
+theme_override_fonts/font = ExtResource("7_font")
+theme_override_font_sizes/font_size = 24
+text = "1. Normal Forest"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="LocationSubtitleLabel" type="Label" parent="Screen/AreaMissionPanel" unique_id=866324172]
+layout_mode = 0
+offset_left = 32
+offset_top = 60
+offset_right = 534
+offset_bottom = 94
+theme_override_colors/font_color = Color(0.901961, 0.866667, 0.772549, 1)
+theme_override_fonts/font = ExtResource("7_font")
+theme_override_font_sizes/font_size = 16
+text = "Shrubland / Brikeaz Continent"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="LocationNoteLabel" type="Label" parent="Screen/AreaMissionPanel" unique_id=729927155]
+layout_mode = 0
+offset_left = 28
+offset_top = 100
+offset_right = 564
+offset_bottom = 176
+theme_override_colors/font_color = Color(0.858824, 0.811765, 0.560784, 1)
+theme_override_fonts/font = ExtResource("7_font")
+theme_override_font_sizes/font_size = 12
+text = "Brikeaz location bridge note."
+autowrap_mode = 2
+
+[node name="DungeonButtons" type="Control" parent="Screen/AreaMissionPanel" unique_id=1107748]
+anchors_preset = 0
+offset_left = 24
+offset_top = 196
+offset_right = 568
+offset_bottom = 388
+
+[node name="DungeonButton1" type="TextureButton" parent="Screen/AreaMissionPanel/DungeonButtons" unique_id=1951765742]
+layout_mode = 0
+offset_left = 4
+offset_top = 4
+offset_right = 264
+offset_bottom = 50.98
+scale = Vector2(1, 1)
+texture_normal = SubResource("AtlasTexture_tab_up")
+texture_pressed = SubResource("AtlasTexture_tab_down")
+
+[node name="Label" type="Label" parent="Screen/AreaMissionPanel/DungeonButtons/DungeonButton1" unique_id=2104005171]
+layout_mode = 0
+offset_left = 19.2
+offset_top = 11.02
+offset_right = 238.4
+offset_bottom = 32.48
+theme_override_colors/font_color = Color(0.960784, 0.937255, 0.866667, 1)
+theme_override_fonts/font = ExtResource("7_font")
+theme_override_font_sizes/font_size = 10
+text = "Windy Forest"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="DungeonButton2" type="TextureButton" parent="Screen/AreaMissionPanel/DungeonButtons" unique_id=349359264]
+layout_mode = 0
+offset_left = 276
+offset_top = 4
+offset_right = 536
+offset_bottom = 50.98
+scale = Vector2(1, 1)
+texture_normal = SubResource("AtlasTexture_tab_up")
+texture_pressed = SubResource("AtlasTexture_tab_down")
+
+[node name="Label" type="Label" parent="Screen/AreaMissionPanel/DungeonButtons/DungeonButton2" unique_id=764517863]
+layout_mode = 0
+offset_left = 19.2
+offset_top = 11.02
+offset_right = 238.4
+offset_bottom = 32.48
+theme_override_colors/font_color = Color(0.960784, 0.937255, 0.866667, 1)
+theme_override_fonts/font = ExtResource("7_font")
+theme_override_font_sizes/font_size = 10
+text = "Echoing Cave"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="DungeonButton3" type="TextureButton" parent="Screen/AreaMissionPanel/DungeonButtons" unique_id=620368943]
+layout_mode = 0
+offset_left = 4
+offset_top = 66
+offset_right = 264
+offset_bottom = 112.98
+scale = Vector2(1, 1)
+texture_normal = SubResource("AtlasTexture_tab_up")
+texture_pressed = SubResource("AtlasTexture_tab_down")
+
+[node name="Label" type="Label" parent="Screen/AreaMissionPanel/DungeonButtons/DungeonButton3" unique_id=1779356760]
+layout_mode = 0
+offset_left = 19.2
+offset_top = 11.02
+offset_right = 238.4
+offset_bottom = 32.48
+theme_override_colors/font_color = Color(0.960784, 0.937255, 0.866667, 1)
+theme_override_fonts/font = ExtResource("7_font")
+theme_override_font_sizes/font_size = 10
+text = "Windy Plain"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="DungeonButton4" type="TextureButton" parent="Screen/AreaMissionPanel/DungeonButtons" unique_id=70438368]
+layout_mode = 0
+offset_left = 276
+offset_top = 66
+offset_right = 536
+offset_bottom = 112.98
+scale = Vector2(1, 1)
+texture_normal = SubResource("AtlasTexture_tab_up")
+texture_pressed = SubResource("AtlasTexture_tab_down")
+
+[node name="Label" type="Label" parent="Screen/AreaMissionPanel/DungeonButtons/DungeonButton4" unique_id=1668429930]
+layout_mode = 0
+offset_left = 19.2
+offset_top = 11.02
+offset_right = 238.4
+offset_bottom = 32.48
+theme_override_colors/font_color = Color(0.960784, 0.937255, 0.866667, 1)
+theme_override_fonts/font = ExtResource("7_font")
+theme_override_font_sizes/font_size = 10
+text = "Forest of Silence"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="DungeonButton5" type="TextureButton" parent="Screen/AreaMissionPanel/DungeonButtons" unique_id=299422234]
+layout_mode = 0
+offset_left = 4
+offset_top = 128
+offset_right = 264
+offset_bottom = 174.98
+scale = Vector2(1, 1)
+texture_normal = SubResource("AtlasTexture_tab_up")
+texture_pressed = SubResource("AtlasTexture_tab_down")
+
+[node name="Label" type="Label" parent="Screen/AreaMissionPanel/DungeonButtons/DungeonButton5" unique_id=367073463]
+layout_mode = 0
+offset_left = 19.2
+offset_top = 11.02
+offset_right = 238.4
+offset_bottom = 32.48
+theme_override_colors/font_color = Color(0.960784, 0.937255, 0.866667, 1)
+theme_override_fonts/font = ExtResource("7_font")
+theme_override_font_sizes/font_size = 10
+text = "Deep in Echoing Cave"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="DungeonButton6" type="TextureButton" parent="Screen/AreaMissionPanel/DungeonButtons" unique_id=1631520658]
+layout_mode = 0
+offset_left = 276
+offset_top = 128
+offset_right = 536
+offset_bottom = 174.98
+scale = Vector2(1, 1)
+texture_normal = SubResource("AtlasTexture_tab_up")
+texture_pressed = SubResource("AtlasTexture_tab_down")
+
+[node name="Label" type="Label" parent="Screen/AreaMissionPanel/DungeonButtons/DungeonButton6" unique_id=170343161]
+layout_mode = 0
+offset_left = 19.2
+offset_top = 11.02
+offset_right = 238.4
+offset_bottom = 32.48
+theme_override_colors/font_color = Color(0.960784, 0.937255, 0.866667, 1)
+theme_override_fonts/font = ExtResource("7_font")
+theme_override_font_sizes/font_size = 10
+text = "End of Echoing Cave"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="DungeonStatusLabel" type="Label" parent="Screen/AreaMissionPanel" unique_id=2116604047]
+layout_mode = 0
+offset_left = 36
+offset_top = 410
+offset_right = 552
+offset_bottom = 440
+theme_override_colors/font_color = Color(0.980392, 0.913725, 0.611765, 1)
+theme_override_fonts/font = ExtResource("7_font")
+theme_override_font_sizes/font_size = 16
+text = "Dungeon list ready."
+horizontal_alignment = 1
+
+[node name="PrevPageButton" type="TextureButton" parent="Screen/AreaMissionPanel" unique_id=101415620]
+layout_mode = 0
+offset_left = 36
+offset_top = 438
+offset_right = 72
+offset_bottom = 452.96
+scale = Vector2(1, 1)
+texture_normal = SubResource("AtlasTexture_tab_up")
+texture_pressed = SubResource("AtlasTexture_tab_down")
+
+[node name="Label" type="Label" parent="Screen/AreaMissionPanel/PrevPageButton" unique_id=997759391]
+layout_mode = 0
+offset_left = 31.68
+offset_top = 9.68
+offset_right = 120.96
+offset_bottom = 25.52
+theme_override_colors/font_color = Color(0.960784, 0.937255, 0.866667, 1)
+theme_override_fonts/font = ExtResource("7_font")
+theme_override_font_sizes/font_size = 8
+text = "PREV"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="NextPageButton" type="TextureButton" parent="Screen/AreaMissionPanel" unique_id=1723955287]
+layout_mode = 0
+offset_left = 426
+offset_top = 438
+offset_right = 462
+offset_bottom = 452.96
+scale = Vector2(1, 1)
+texture_normal = SubResource("AtlasTexture_tab_up")
+texture_pressed = SubResource("AtlasTexture_tab_down")
+
+[node name="Label" type="Label" parent="Screen/AreaMissionPanel/NextPageButton" unique_id=919645729]
+layout_mode = 0
+offset_left = 31.68
+offset_top = 9.68
+offset_right = 120.96
+offset_bottom = 25.52
+theme_override_colors/font_color = Color(0.960784, 0.937255, 0.866667, 1)
+theme_override_fonts/font = ExtResource("7_font")
+theme_override_font_sizes/font_size = 8
+text = "NEXT"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="PageLabel" type="Label" parent="Screen/AreaMissionPanel" unique_id=170738719]
+layout_mode = 0
+offset_left = 194
+offset_top = 450
+offset_right = 418
+offset_bottom = 486
+theme_override_colors/font_color = Color(0.92549, 0.901961, 0.827451, 1)
+theme_override_fonts/font = ExtResource("7_font")
+theme_override_font_sizes/font_size = 16
+text = "PAGE 1 / 3"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BackToMapButton" type="TextureButton" parent="Screen/AreaMissionPanel" unique_id=1615207034]
+layout_mode = 0
+offset_left = 411.52
+offset_top = 14.55
+offset_right = 574.020065
+offset_bottom = 95.55
+scale = Vector2(0.58, 0.58)
+texture_normal = SubResource("AtlasTexture_tab_up")
+texture_pressed = SubResource("AtlasTexture_tab_down")
+
+[node name="Label" type="Label" parent="Screen/AreaMissionPanel/BackToMapButton" unique_id=2023392236]
+layout_mode = 0
+offset_left = 69.0
+offset_top = 19.0
+offset_right = 257.0
+offset_bottom = 57.0
+theme_override_colors/font_color = Color(0.960784, 0.937255, 0.866667, 1)
+theme_override_fonts/font = ExtResource("7_font")
+theme_override_font_sizes/font_size = 22
+text = "Back To Map"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="InfoPanel" type="Control" parent="." unique_id=1089852975]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 36.0
+offset_top = 700.0
+offset_right = 604.0
+offset_bottom = 980.0
+
+[node name="Background" type="TextureRect" parent="InfoPanel" unique_id=96340322]
+layout_mode = 0
+offset_right = 625.5411
+offset_bottom = 322.5108
+scale = Vector2(0.924, 0.924)
+texture = SubResource("AtlasTexture_info_panel")
+stretch_mode = 6
+
+[node name="SourceLabel" type="Label" parent="InfoPanel" unique_id=644850469]
+layout_mode = 0
+offset_left = 28.0
+offset_top = 24.0
+offset_right = 526.0
+offset_bottom = 52.0
+theme_override_colors/font_color = Color(0.854902, 0.823529, 0.721569, 1)
+theme_override_fonts/font = ExtResource("7_font")
+theme_override_font_sizes/font_size = 16
+text = "World-map route"
+
+[node name="AreaNameLabel" type="Label" parent="InfoPanel" unique_id=1607007319]
+layout_mode = 0
+offset_left = 28.0
+offset_top = 52.0
+offset_right = 384.0
+offset_bottom = 96.0
+theme_override_colors/font_color = Color(0.980392, 0.960784, 0.898039, 1)
+theme_override_fonts/font = ExtResource("7_font")
+theme_override_font_sizes/font_size = 24
+text = "Shrubland"
+
+[node name="AreaDetailLabel" type="Label" parent="InfoPanel" unique_id=1570520774]
+layout_mode = 0
+offset_left = 28.0
+offset_top = 98.0
+offset_right = 358.0
+offset_bottom = 176.0
+theme_override_colors/font_color = Color(0.917647, 0.898039, 0.839216, 1)
+theme_override_fonts/font = ExtResource("7_font")
+theme_override_font_sizes/font_size = 14
+text = "Early-map region and current flag position."
+autowrap_mode = 2
+
+[node name="AreaPreviewLabel" type="Label" parent="InfoPanel" unique_id=1914387735]
+layout_mode = 0
+offset_left = 28.0
+offset_top = 180.0
+offset_right = 358.0
+offset_bottom = 238.0
+theme_override_colors/font_color = Color(0.752941, 0.737255, 0.690196, 1)
+theme_override_fonts/font = ExtResource("7_font")
+theme_override_font_sizes/font_size = 14
+text = "MainMenu starts with this region and the flag visible. / Good default anchor for the first playable area."
+autowrap_mode = 2
+
+[node name="LandHintLabel" type="Label" parent="InfoPanel" unique_id=1183775421]
+layout_mode = 0
+offset_left = 28.0
+offset_top = 242.0
+offset_right = 532.0
+offset_bottom = 298.0
+theme_override_colors/font_color = Color(0.858824, 0.811765, 0.560784, 1)
+theme_override_fonts/font = ExtResource("7_font")
+theme_override_font_sizes/font_size = 12
+text = "Some story location pairings are still best-fit for this alpha."
+autowrap_mode = 2
+
+[node name="OpenAreaButton" type="TextureButton" parent="InfoPanel" unique_id=1052421765]
+layout_mode = 0
+offset_left = 376.0
+offset_top = 116.0
+offset_right = 701.0
+offset_bottom = 197.0
+scale = Vector2(0.58, 0.58)
+texture_normal = SubResource("AtlasTexture_tab_up")
+texture_pressed = SubResource("AtlasTexture_tab_down")
+
+[node name="Label" type="Label" parent="InfoPanel/OpenAreaButton" unique_id=674885382]
+layout_mode = 0
+offset_left = 69.0
+offset_top = 19.0
+offset_right = 257.0
+offset_bottom = 57.0
+theme_override_colors/font_color = Color(0.960784, 0.937255, 0.866667, 1)
+theme_override_fonts/font = ExtResource("7_font")
+theme_override_font_sizes/font_size = 22
+text = "OPEN"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="StatusLabel" type="Label" parent="InfoPanel" unique_id=1176649127]
+layout_mode = 0
+offset_left = 376.0
+offset_top = 226.0
+offset_right = 530.0
+offset_bottom = 298.0
+theme_override_colors/font_color = Color(0.980392, 0.913725, 0.611765, 1)
+theme_override_fonts/font = ExtResource("7_font")
+theme_override_font_sizes/font_size = 12
+text = "Map ready."
+autowrap_mode = 2
+
+[node name="sound effects" type="Node" parent="." unique_id=263883294]
+
+[node name="MenuBgm" type="AudioStreamPlayer" parent="sound effects" unique_id=1319032229]
+stream = ExtResource("8_bgm")
+volume_db = -6.0
+
+[node name="UiSelect" type="AudioStreamPlayer" parent="sound effects" unique_id=99209918]
+stream = ExtResource("9_ok")
+volume_db = -4.0
+
+[node name="UiBack" type="AudioStreamPlayer" parent="sound effects" unique_id=181169373]
+stream = ExtResource("10_back")
+volume_db = -4.0
+
+[node name="PopupOn" type="AudioStreamPlayer" parent="sound effects" unique_id=1911418954]
+stream = ExtResource("11_popup")
+volume_db = -4.0
+
+[node name="GoConfirm" type="AudioStreamPlayer" parent="sound effects" unique_id=1902859268]
+stream = ExtResource("12_go")
+volume_db = -4.0
+
+[node name="LandEnter" type="AudioStreamPlayer" parent="sound effects" unique_id=1747151170]
+stream = ExtResource("14_land_enter")
+volume_db = -4.0

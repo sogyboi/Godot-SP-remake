@@ -1,0 +1,89 @@
+[gd_scene format=3]
+
+[node name="MyInfoActionRow" type="Control"]
+custom_minimum_size = Vector2(560, 136)
+layout_mode = 3
+anchors_preset = 0
+offset_right = 560.0
+offset_bottom = 136.0
+
+[node name="Bg" type="TextureRect" parent="."]
+custom_minimum_size = Vector2(560, 136)
+layout_mode = 0
+offset_right = 560.0
+offset_bottom = 136.0
+metadata/frame_set = "myinfo"
+metadata/frame_name = "myinfo_box.png"
+
+[node name="Icon" type="TextureRect" parent="."]
+custom_minimum_size = Vector2(70, 88)
+layout_mode = 0
+offset_left = 26.0
+offset_top = 22.0
+offset_right = 96.0
+offset_bottom = 110.0
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Title" type="Label" parent="."]
+custom_minimum_size = Vector2(170, 28)
+layout_mode = 0
+offset_left = 118.0
+offset_top = 20.0
+offset_right = 288.0
+offset_bottom = 48.0
+theme_override_colors/font_color = Color(1, 0.68, 0.19, 1)
+theme_override_font_sizes/font_size = 23
+text = "ITEM"
+vertical_alignment = 1
+
+[node name="Desc" type="Label" parent="."]
+custom_minimum_size = Vector2(298, 52)
+layout_mode = 0
+offset_left = 118.0
+offset_top = 54.0
+offset_right = 416.0
+offset_bottom = 106.0
+theme_override_colors/font_color = Color(0.92, 0.9, 0.84, 1)
+theme_override_font_sizes/font_size = 14
+text = "Action description"
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Value" type="Label" parent="."]
+custom_minimum_size = Vector2(74, 28)
+layout_mode = 0
+offset_left = 318.0
+offset_top = 20.0
+offset_right = 392.0
+offset_bottom = 48.0
+theme_override_colors/font_color = Color(1, 0.98, 0.95, 1)
+theme_override_font_sizes/font_size = 22
+text = "x0"
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="ActionButton" type="TextureButton" parent="."]
+custom_minimum_size = Vector2(118, 38)
+layout_mode = 0
+offset_left = 418.0
+offset_top = 74.0
+offset_right = 536.0
+offset_bottom = 112.0
+metadata/frame_set_normal = "common"
+metadata/frame_normal = "button_green_small.png"
+metadata/frame_set_pressed = "common"
+metadata/frame_pressed = "button_green_small_down.png"
+metadata/fit_to_rect = true
+
+[node name="Text" type="Label" parent="ActionButton"]
+custom_minimum_size = Vector2(118, 22)
+layout_mode = 0
+offset_top = 8.0
+offset_right = 118.0
+offset_bottom = 30.0
+theme_override_colors/font_color = Color(0.98, 0.97, 0.94, 1)
+theme_override_font_sizes/font_size = 15
+text = "USE"
+horizontal_alignment = 1
+vertical_alignment = 1

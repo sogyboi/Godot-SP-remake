@@ -1,0 +1,297 @@
+[gd_scene format=3 uid="uid://ypon4lqcu0cd"]
+
+[ext_resource type="Script" uid="uid://ckuncvomkmwnf" path="res://scripts/battle_end_chest_reward_reveal.gd" id="1_script"]
+[ext_resource type="Texture2D" uid="uid://b271bcme15njh" path="res://ref/sprites/temple_bg.jpg" id="2_temple"]
+[ext_resource type="Texture2D" uid="uid://esng8xwpi2pv" path="res://ref/assets/medium/effect.png" id="3_effect"]
+[ext_resource type="Texture2D" uid="uid://4uiv2w2qiyfa" path="res://ref/assets/medium/item_icon.png" id="5_itemicon"]
+[ext_resource type="AudioStream" uid="uid://yvn4ofgciw17" path="res://ref/sfx/chest_open.mp3" id="6_chestopen"]
+[ext_resource type="AudioStream" uid="uid://dcqlu12femdrb" path="res://ref/sfx/chest_get.mp3" id="7_chestget"]
+[ext_resource type="AudioStream" uid="uid://bir7nt4ayoy3a" path="res://ref/sfx/get_coin.mp3" id="8_coin"]
+
+[sub_resource type="AtlasTexture" id="EffectImg1"]
+atlas = ExtResource("3_effect")
+region = Rect2(331, 414, 640, 124)
+filter_clip = true
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_shbb0"]
+load_path = "res://.godot/imported/hellgate_new.png-ee4d0da086819fff64bdf80b6ec6e230.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_85kdc"]
+resource_name = "ChestClosed2 AtlasTexture"
+atlas = SubResource("CompressedTexture2D_shbb0")
+region = Rect2(496, 465, 109, 160)
+filter_clip = true
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_fw8kf"]
+load_path = "res://.godot/imported/hellgate_new.png-ee4d0da086819fff64bdf80b6ec6e230.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r3sk0"]
+resource_name = "ChestClosed2 AtlasTexture"
+atlas = SubResource("CompressedTexture2D_fw8kf")
+region = Rect2(640, 405, 165, 103)
+filter_clip = true
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_85kdc"]
+load_path = "res://.godot/imported/hellgate_new.png-ee4d0da086819fff64bdf80b6ec6e230.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fw8kf"]
+atlas = SubResource("CompressedTexture2D_85kdc")
+region = Rect2(358, 302, 165, 103)
+
+[sub_resource type="AtlasTexture" id="GoldIcon"]
+atlas = ExtResource("5_itemicon")
+region = Rect2(399, 448, 109, 110)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_shbb0"]
+atlas = ExtResource("5_itemicon")
+region = Rect2(132, 758, 119, 100)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rjxo2"]
+atlas = ExtResource("5_itemicon")
+region = Rect2(389, 670, 119, 118)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_piehr"]
+atlas = ExtResource("5_itemicon")
+region = Rect2(174, 18, 131, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uurje"]
+atlas = ExtResource("5_itemicon")
+region = Rect2(16, 18, 131, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x6n6o"]
+atlas = ExtResource("5_itemicon")
+region = Rect2(332, 18, 131, 128)
+filter_clip = true
+
+[node name="BattleEndChestRewardReveal" type="Node2D" unique_id=94117477]
+script = ExtResource("1_script")
+
+[node name="TempleBg" type="Sprite2D" parent="." unique_id=2075448642]
+position = Vector2(320, 568)
+scale = Vector2(1.72, 1.72)
+texture = ExtResource("2_temple")
+
+[node name="DarkOverlay" type="ColorRect" parent="." unique_id=2062788248]
+offset_right = 640.0
+offset_bottom = 1136.0
+color = Color(0, 0, 0, 0.72)
+
+[node name="Header" type="Node2D" parent="." unique_id=476622257]
+
+[node name="HeaderBurst" type="Sprite2D" parent="Header" unique_id=1738696916]
+position = Vector2(320, 86)
+texture = SubResource("EffectImg1")
+
+[node name="TitleLabel" type="Label" parent="Header" unique_id=1577497026]
+offset_left = 92.0
+offset_top = 58.0
+offset_right = 548.0
+offset_bottom = 114.0
+theme_override_colors/font_color = Color(1, 0.91, 0.58, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.95)
+theme_override_constants/shadow_offset_x = 2
+theme_override_constants/shadow_offset_y = 2
+theme_override_font_sizes/font_size = 34
+text = "TREASURE OPEN"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ChestGroup" type="Node2D" parent="." unique_id=2027015025]
+position = Vector2(320, 548)
+
+[node name="ChestShadow" type="ColorRect" parent="ChestGroup" unique_id=1758964150]
+offset_left = -106.0
+offset_top = 84.0
+offset_right = 106.0
+offset_bottom = 112.0
+color = Color(0, 0, 0, 0.42)
+
+[node name="ChestOpen" type="Sprite2D" parent="ChestGroup" unique_id=1069120481]
+position = Vector2(8.583069e-06, 35.000015)
+rotation = -1.5707964
+scale = Vector2(2.0104575, 2.0104575)
+texture = SubResource("AtlasTexture_85kdc")
+
+[node name="ChestClosed" type="Sprite2D" parent="ChestGroup" unique_id=562064605]
+position = Vector2(0, 35)
+rotation = -1.5707964
+scale = Vector2(2.0104575, 2.0104575)
+texture = SubResource("AtlasTexture_85kdc")
+
+[node name="Chesttop" type="Sprite2D" parent="ChestGroup/ChestClosed" unique_id=995458460]
+position = Vector2(47.25293, 0)
+rotation = 1.5707964
+texture = SubResource("AtlasTexture_r3sk0")
+
+[node name="ChestFlash" type="Sprite2D" parent="ChestGroup/ChestClosed" unique_id=80377038]
+position = Vector2(48.74512, -4.7683716e-06)
+rotation = 1.5707964
+scale = Vector2(1.0280472, 1.0280472)
+texture = SubResource("AtlasTexture_fw8kf")
+
+[node name="RewardIconHost" type="Node2D" parent="ChestGroup" unique_id=1396900296]
+position = Vector2(0, -98)
+
+[node name="RewardIcon coin" type="Sprite2D" parent="ChestGroup/RewardIconHost" unique_id=138238302]
+rotation = -1.5707964
+scale = Vector2(1.3, 1.3)
+texture = SubResource("GoldIcon")
+
+[node name="RewardIcon gem" type="Sprite2D" parent="ChestGroup/RewardIconHost" unique_id=157945434]
+rotation = -1.5707964
+scale = Vector2(1.3, 1.3)
+texture = SubResource("AtlasTexture_shbb0")
+
+[node name="RewardIcon box" type="Sprite2D" parent="ChestGroup/RewardIconHost" unique_id=1684840063]
+rotation = -1.5707964
+scale = Vector2(1.3, 1.3)
+texture = SubResource("AtlasTexture_rjxo2")
+
+[node name="RewardIcon red wine" type="Sprite2D" parent="ChestGroup/RewardIconHost" unique_id=981169781]
+scale = Vector2(1.3, 1.3)
+texture = SubResource("AtlasTexture_piehr")
+
+[node name="RewardIcon purple wine" type="Sprite2D" parent="ChestGroup/RewardIconHost" unique_id=714557136]
+scale = Vector2(1.3, 1.3)
+texture = SubResource("AtlasTexture_uurje")
+
+[node name="RewardIcon green wine" type="Sprite2D" parent="ChestGroup/RewardIconHost" unique_id=1812386816]
+scale = Vector2(1.3, 1.3)
+texture = SubResource("AtlasTexture_x6n6o")
+
+[node name="RewardPanel" type="Control" parent="." unique_id=1994098948]
+visible = false
+layout_mode = 3
+anchors_preset = 0
+offset_left = 54.0
+offset_top = 706.0
+offset_right = 586.0
+offset_bottom = 946.0
+
+[node name="PanelBack" type="ColorRect" parent="RewardPanel" unique_id=336980541]
+layout_mode = 0
+offset_right = 532.0
+offset_bottom = 240.0
+color = Color(0.09, 0.045, 0.022, 0.92)
+
+[node name="PanelTopLine" type="ColorRect" parent="RewardPanel" unique_id=758730470]
+layout_mode = 0
+offset_right = 532.0
+offset_bottom = 4.0
+color = Color(1, 0.69, 0.2, 1)
+
+[node name="PanelBottomLine" type="ColorRect" parent="RewardPanel" unique_id=85351186]
+layout_mode = 0
+offset_top = 236.0
+offset_right = 532.0
+offset_bottom = 240.0
+color = Color(0.76, 0.43, 0.14, 1)
+
+[node name="PanelLeftLine" type="ColorRect" parent="RewardPanel" unique_id=1434192326]
+layout_mode = 0
+offset_right = 4.0
+offset_bottom = 240.0
+color = Color(0.76, 0.43, 0.14, 1)
+
+[node name="PanelRightLine" type="ColorRect" parent="RewardPanel" unique_id=499930664]
+layout_mode = 0
+offset_left = 528.0
+offset_right = 532.0
+offset_bottom = 240.0
+color = Color(0.76, 0.43, 0.14, 1)
+
+[node name="KindLabel" type="Label" parent="RewardPanel" unique_id=666930484]
+layout_mode = 0
+offset_left = 28.0
+offset_top = 18.0
+offset_right = 504.0
+offset_bottom = 48.0
+theme_override_colors/font_color = Color(1, 0.73, 0.28, 1)
+theme_override_font_sizes/font_size = 20
+text = "GOLD"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="NameLabel" type="Label" parent="RewardPanel" unique_id=1570617829]
+layout_mode = 0
+offset_left = 28.0
+offset_top = 52.0
+offset_right = 504.0
+offset_bottom = 96.0
+theme_override_colors/font_color = Color(1, 0.96, 0.78, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 2
+theme_override_constants/shadow_offset_y = 2
+theme_override_font_sizes/font_size = 34
+text = "Gold"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="AmountLabel" type="Label" parent="RewardPanel" unique_id=1209112909]
+layout_mode = 0
+offset_left = 110.0
+offset_top = 100.0
+offset_right = 422.0
+offset_bottom = 136.0
+theme_override_colors/font_color = Color(0.95, 0.78, 0.22, 1)
+theme_override_font_sizes/font_size = 30
+text = "+1,500"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="DescriptionLabel" type="Label" parent="RewardPanel" unique_id=2049366579]
+layout_mode = 0
+offset_left = 42.0
+offset_top = 144.0
+offset_right = 490.0
+offset_bottom = 184.0
+theme_override_colors/font_color = Color(0.94, 0.88, 0.74, 1)
+theme_override_font_sizes/font_size = 18
+text = "Gold added to your account."
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="DetailLabel" type="Label" parent="RewardPanel" unique_id=1990927297]
+layout_mode = 0
+offset_left = 42.0
+offset_top = 175.0
+offset_right = 490.0
+offset_bottom = 230.0
+theme_override_colors/font_color = Color(0.72, 0.89, 1, 1)
+theme_override_font_sizes/font_size = 18
+text = "Spend this on upgrades, equipment, and card growth."
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="ContinuePrompt" type="Label" parent="." unique_id=2111151907]
+offset_left = 122.0
+offset_top = 998.0
+offset_right = 518.0
+offset_bottom = 1038.0
+theme_override_colors/font_color = Color(1, 0.89, 0.52, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.95)
+theme_override_constants/shadow_offset_x = 2
+theme_override_constants/shadow_offset_y = 2
+theme_override_font_sizes/font_size = 22
+text = "Tap to continue"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Audio" type="Node" parent="." unique_id=807690111]
+
+[node name="ChestOpen" type="AudioStreamPlayer" parent="Audio" unique_id=1957068501]
+stream = ExtResource("6_chestopen")
+volume_db = -2.0
+
+[node name="ChestReward" type="AudioStreamPlayer" parent="Audio" unique_id=2099296992]
+stream = ExtResource("7_chestget")
+volume_db = -2.0
+
+[node name="Coin" type="AudioStreamPlayer" parent="Audio" unique_id=213439532]
+stream = ExtResource("8_coin")
+volume_db = -4.0

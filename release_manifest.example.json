@@ -1,0 +1,26 @@
+{
+    "schema":  1,
+    "latest_version":  "0.2.1-alpha",
+    "latest_version_code":  13,
+    "required":  false,
+    "release_page_url":  "https://github.com/sogyboi/spirit-stone-tester-builds/releases/tag/0.2.1-alpha",
+    "notes":  [
+                  "Spirit Stone Remake v0.2.1-alpha tester release",
+                  "- Version code: 13",
+                  "- Required update: No",
+                  "- windows: tester package included.",
+                  "- android: tester package included."
+              ],
+    "platforms":  {
+                      "android":  {
+                                      "artifact":  "SpiritStone-android-v0.2.1-alpha.apk",
+                                      "url":  "https://github.com/sogyboi/spirit-stone-tester-builds/releases/download/0.2.1-alpha/SpiritStone-android-v0.2.1-alpha.apk",
+                                      "sha256":  "\u003capk-sha256\u003e"
+                                  },
+                      "windows":  {
+                                      "artifact":  "SpiritStone-windows-v0.2.1-alpha.zip",
+                                      "url":  "https://github.com/sogyboi/spirit-stone-tester-builds/releases/download/0.2.1-alpha/SpiritStone-windows-v0.2.1-alpha.zip",
+                                      "sha256":  "\u003czip-sha256\u003e"
+                                  }
+                  }
+}

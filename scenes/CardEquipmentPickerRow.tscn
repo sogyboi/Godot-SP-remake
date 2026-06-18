@@ -1,0 +1,89 @@
+[gd_scene format=3]
+
+[node name="CardEquipmentPickerRow" type="TextureButton"]
+custom_minimum_size = Vector2(452, 82)
+layout_mode = 3
+anchors_preset = 0
+offset_right = 452.0
+offset_bottom = 82.0
+mouse_default_cursor_shape = 2
+
+[node name="Fill" type="ColorRect" parent="."]
+layout_mode = 0
+offset_right = 452.0
+offset_bottom = 82.0
+mouse_filter = 2
+color = Color(0.18, 0.12, 0.09, 0.96)
+
+[node name="Panel" type="ColorRect" parent="."]
+custom_minimum_size = Vector2(452, 82)
+layout_mode = 0
+offset_right = 452.0
+offset_bottom = 82.0
+mouse_filter = 2
+color = Color(0.16, 0.11, 0.09, 0.82)
+
+[node name="Icon" type="TextureRect" parent="."]
+custom_minimum_size = Vector2(58, 58)
+layout_mode = 0
+offset_left = 16.0
+offset_top = 12.0
+offset_right = 74.0
+offset_bottom = 70.0
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="NameLabel" type="Label" parent="."]
+custom_minimum_size = Vector2(224, 22)
+layout_mode = 0
+offset_left = 92.0
+offset_top = 12.0
+offset_right = 316.0
+offset_bottom = 34.0
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.99, 0.98, 0.94, 1)
+theme_override_font_sizes/font_size = 17
+text = "ITEM"
+vertical_alignment = 1
+
+[node name="StatLabel" type="Label" parent="."]
+custom_minimum_size = Vector2(224, 20)
+layout_mode = 0
+offset_left = 92.0
+offset_top = 42.0
+offset_right = 316.0
+offset_bottom = 62.0
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.9, 0.89, 0.85, 1)
+theme_override_font_sizes/font_size = 15
+text = "ATK +0 / HP +0"
+vertical_alignment = 1
+
+[node name="NoteLabel" type="Label" parent="."]
+custom_minimum_size = Vector2(116, 22)
+layout_mode = 0
+offset_left = 320.0
+offset_top = 14.0
+offset_right = 436.0
+offset_bottom = 36.0
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.76, 0.98, 0.83, 1)
+theme_override_font_sizes/font_size = 13
+text = "MATCH"
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="DescLabel" type="Label" parent="."]
+custom_minimum_size = Vector2(116, 22)
+layout_mode = 0
+offset_left = 320.0
+offset_top = 42.0
+offset_right = 436.0
+offset_bottom = 64.0
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.78, 0.81, 0.86, 1)
+theme_override_font_sizes/font_size = 13
+text = "DESCRIPTION"
+horizontal_alignment = 2
+vertical_alignment = 1

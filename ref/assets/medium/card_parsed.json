@@ -1,0 +1,3193 @@
+{
+    "metadata": {
+        "source_file": "card.plist",
+        "source_path": "C:\\Users\\kylep\\Documents\\godot-spirit-stone-remake\\ref\\assets\\medium\\card.plist",
+        "texture_name": "card.png",
+        "format": 2,
+        "pixel_format": null,
+        "size": "{1024,1024}",
+        "sprite_count": 106
+    },
+    "sprites": [
+        {
+            "sprite_name": "card_arrow.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 943,
+            "y": 325,
+            "w": 77,
+            "h": 88,
+            "rect": {
+                "x": 943,
+                "y": 325,
+                "w": 77,
+                "h": 88
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 77,
+                "h": 88
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 77,
+                "h": 88
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "card_check.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 594,
+            "y": 434,
+            "w": 114,
+            "h": 104,
+            "rect": {
+                "x": 594,
+                "y": 434,
+                "w": 114,
+                "h": 104
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 114,
+                "h": 104
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 114,
+                "h": 104
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "card_frame_hero_archer_face.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 692,
+            "y": 542,
+            "w": 106,
+            "h": 106,
+            "rect": {
+                "x": 692,
+                "y": 542,
+                "w": 106,
+                "h": 106
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 108,
+                "h": 108
+            },
+            "source_color_rect": {
+                "x": 1,
+                "y": 1,
+                "w": 106,
+                "h": 106
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "card_frame_hero_bishop_face.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 584,
+            "y": 540,
+            "w": 106,
+            "h": 106,
+            "rect": {
+                "x": 584,
+                "y": 540,
+                "w": 106,
+                "h": 106
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 108,
+                "h": 108
+            },
+            "source_color_rect": {
+                "x": 1,
+                "y": 1,
+                "w": 106,
+                "h": 106
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "card_frame_hero_chaser_face.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 387,
+            "y": 470,
+            "w": 106,
+            "h": 106,
+            "rect": {
+                "x": 387,
+                "y": 470,
+                "w": 106,
+                "h": 106
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 108,
+                "h": 108
+            },
+            "source_color_rect": {
+                "x": 1,
+                "y": 1,
+                "w": 106,
+                "h": 106
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "card_frame_hero_fighter_face.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 279,
+            "y": 470,
+            "w": 106,
+            "h": 106,
+            "rect": {
+                "x": 279,
+                "y": 470,
+                "w": 106,
+                "h": 106
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 108,
+                "h": 108
+            },
+            "source_color_rect": {
+                "x": 1,
+                "y": 1,
+                "w": 106,
+                "h": 106
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "card_frame_hero_guardian_face.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 110,
+            "y": 895,
+            "w": 106,
+            "h": 106,
+            "rect": {
+                "x": 110,
+                "y": 895,
+                "w": 106,
+                "h": 106
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 108,
+                "h": 108
+            },
+            "source_color_rect": {
+                "x": 1,
+                "y": 1,
+                "w": 106,
+                "h": 106
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "card_frame_hero_hermit_face.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 110,
+            "y": 787,
+            "w": 106,
+            "h": 106,
+            "rect": {
+                "x": 110,
+                "y": 787,
+                "w": 106,
+                "h": 106
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 108,
+                "h": 108
+            },
+            "source_color_rect": {
+                "x": 1,
+                "y": 1,
+                "w": 106,
+                "h": 106
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "card_frame_hero_knight_face.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 110,
+            "y": 679,
+            "w": 106,
+            "h": 106,
+            "rect": {
+                "x": 110,
+                "y": 679,
+                "w": 106,
+                "h": 106
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 108,
+                "h": 108
+            },
+            "source_color_rect": {
+                "x": 1,
+                "y": 1,
+                "w": 106,
+                "h": 106
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "card_frame_hero_magic_face.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 2,
+            "y": 895,
+            "w": 106,
+            "h": 106,
+            "rect": {
+                "x": 2,
+                "y": 895,
+                "w": 106,
+                "h": 106
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 108,
+                "h": 108
+            },
+            "source_color_rect": {
+                "x": 1,
+                "y": 1,
+                "w": 106,
+                "h": 106
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "card_frame_hero_sword_face.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 2,
+            "y": 787,
+            "w": 106,
+            "h": 106,
+            "rect": {
+                "x": 2,
+                "y": 787,
+                "w": 106,
+                "h": 106
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 108,
+                "h": 108
+            },
+            "source_color_rect": {
+                "x": 1,
+                "y": 1,
+                "w": 106,
+                "h": 106
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "card_frame_hero_thief_face.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 2,
+            "y": 679,
+            "w": 106,
+            "h": 106,
+            "rect": {
+                "x": 2,
+                "y": 679,
+                "w": 106,
+                "h": 106
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 108,
+                "h": 108
+            },
+            "source_color_rect": {
+                "x": 1,
+                "y": 1,
+                "w": 106,
+                "h": 106
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "card_frame_troop_face.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 710,
+            "y": 434,
+            "w": 106,
+            "h": 106,
+            "rect": {
+                "x": 710,
+                "y": 434,
+                "w": 106,
+                "h": 106
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 108,
+                "h": 108
+            },
+            "source_color_rect": {
+                "x": 1,
+                "y": 1,
+                "w": 106,
+                "h": 106
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "card_lock.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 156,
+            "y": 470,
+            "w": 75,
+            "h": 59,
+            "rect": {
+                "x": 156,
+                "y": 470,
+                "w": 75,
+                "h": 59
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 75,
+                "h": 61
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 1,
+                "w": 75,
+                "h": 59
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "card_lock_down.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 79,
+            "y": 470,
+            "w": 75,
+            "h": 59,
+            "rect": {
+                "x": 79,
+                "y": 470,
+                "w": 75,
+                "h": 59
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 75,
+                "h": 61
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 1,
+                "w": 75,
+                "h": 59
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "card_new.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 241,
+            "y": 577,
+            "w": 94,
+            "h": 35,
+            "rect": {
+                "x": 241,
+                "y": 577,
+                "w": 94,
+                "h": 35
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 94,
+                "h": 35
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 94,
+                "h": 35
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "card_unlock.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 2,
+            "y": 470,
+            "w": 75,
+            "h": 59,
+            "rect": {
+                "x": 2,
+                "y": 470,
+                "w": 75,
+                "h": 59
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 75,
+                "h": 61
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 1,
+                "w": 75,
+                "h": 59
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "card_unlock_down.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 118,
+            "y": 542,
+            "w": 75,
+            "h": 59,
+            "rect": {
+                "x": 118,
+                "y": 542,
+                "w": 75,
+                "h": 59
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 75,
+                "h": 61
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 1,
+                "w": 75,
+                "h": 59
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "cardinfobox.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 2,
+            "y": 2,
+            "w": 590,
+            "h": 466,
+            "rect": {
+                "x": 2,
+                "y": 2,
+                "w": 590,
+                "h": 466
+            },
+            "offset": {
+                "x": -1,
+                "y": 1
+            },
+            "original_size": {
+                "w": 592,
+                "h": 468
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 590,
+                "h": 466
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "cardlist_lock.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 818,
+            "y": 522,
+            "w": 64,
+            "h": 83,
+            "rect": {
+                "x": 818,
+                "y": 522,
+                "w": 64,
+                "h": 83
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 64,
+                "h": 83
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 64,
+                "h": 83
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "class_block_archer.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 319,
+            "y": 712,
+            "w": 31,
+            "h": 32,
+            "rect": {
+                "x": 319,
+                "y": 712,
+                "w": 31,
+                "h": 32
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 31,
+                "h": 32
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 31,
+                "h": 32
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "class_block_thief.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 250,
+            "y": 542,
+            "w": 27,
+            "h": 33,
+            "rect": {
+                "x": 250,
+                "y": 542,
+                "w": 27,
+                "h": 33
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 27,
+                "h": 33
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 27,
+                "h": 33
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "class_block_warrior.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 250,
+            "y": 673,
+            "w": 25,
+            "h": 33,
+            "rect": {
+                "x": 250,
+                "y": 673,
+                "w": 25,
+                "h": 33
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 25,
+                "h": 33
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 25,
+                "h": 33
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "class_block_wizard.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 241,
+            "y": 731,
+            "w": 31,
+            "h": 33,
+            "rect": {
+                "x": 241,
+                "y": 731,
+                "w": 31,
+                "h": 33
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 31,
+                "h": 33
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 31,
+                "h": 33
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "enhance_box.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 594,
+            "y": 2,
+            "w": 348,
+            "h": 308,
+            "rect": {
+                "x": 594,
+                "y": 2,
+                "w": 348,
+                "h": 308
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 348,
+                "h": 308
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 348,
+                "h": 308
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "exp_bar.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 594,
+            "y": 332,
+            "w": 293,
+            "h": 12,
+            "rect": {
+                "x": 594,
+                "y": 332,
+                "w": 293,
+                "h": 12
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 293,
+                "h": 12
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 293,
+                "h": 12
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "exp_bar_bg.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 594,
+            "y": 312,
+            "w": 301,
+            "h": 18,
+            "rect": {
+                "x": 594,
+                "y": 312,
+                "w": 301,
+                "h": 18
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 301,
+                "h": 18
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 301,
+                "h": 18
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "gauge_card.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 936,
+            "y": 493,
+            "w": 84,
+            "h": 12,
+            "rect": {
+                "x": 936,
+                "y": 493,
+                "w": 84,
+                "h": 12
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 84,
+                "h": 12
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 84,
+                "h": 12
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "gauge_card_bg.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 57,
+            "y": 1003,
+            "w": 92,
+            "h": 18,
+            "rect": {
+                "x": 57,
+                "y": 1003,
+                "w": 92,
+                "h": 18
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 92,
+                "h": 18
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 92,
+                "h": 18
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "grade_n.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 352,
+            "y": 713,
+            "w": 41,
+            "h": 42,
+            "rect": {
+                "x": 352,
+                "y": 713,
+                "w": 41,
+                "h": 42
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 41,
+                "h": 42
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 41,
+                "h": 42
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "grade_n_big.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 936,
+            "y": 507,
+            "w": 81,
+            "h": 83,
+            "rect": {
+                "x": 936,
+                "y": 507,
+                "w": 81,
+                "h": 83
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 81,
+                "h": 83
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 81,
+                "h": 83
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "grade_n_mini.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 670,
+            "y": 672,
+            "w": 20,
+            "h": 21,
+            "rect": {
+                "x": 670,
+                "y": 672,
+                "w": 20,
+                "h": 21
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 20,
+                "h": 21
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 20,
+                "h": 21
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "grade_r.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 274,
+            "y": 754,
+            "w": 39,
+            "h": 42,
+            "rect": {
+                "x": 274,
+                "y": 754,
+                "w": 39,
+                "h": 42
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 39,
+                "h": 42
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 39,
+                "h": 42
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "grade_r_big.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 936,
+            "y": 415,
+            "w": 76,
+            "h": 86,
+            "rect": {
+                "x": 936,
+                "y": 415,
+                "w": 76,
+                "h": 86
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 76,
+                "h": 86
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 76,
+                "h": 86
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "grade_r_mini.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 2,
+            "y": 1003,
+            "w": 19,
+            "h": 21,
+            "rect": {
+                "x": 2,
+                "y": 1003,
+                "w": 19,
+                "h": 21
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 19,
+                "h": 21
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 19,
+                "h": 21
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "grade_small_t.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 220,
+            "y": 673,
+            "w": 21,
+            "h": 39,
+            "rect": {
+                "x": 220,
+                "y": 673,
+                "w": 21,
+                "h": 39
+            },
+            "offset": {
+                "x": 0,
+                "y": -2
+            },
+            "original_size": {
+                "w": 21,
+                "h": 43
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 4,
+                "w": 21,
+                "h": 39
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "grade_small_t_big.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 944,
+            "y": 282,
+            "w": 41,
+            "h": 78,
+            "rect": {
+                "x": 944,
+                "y": 282,
+                "w": 41,
+                "h": 78
+            },
+            "offset": {
+                "x": 0,
+                "y": -3
+            },
+            "original_size": {
+                "w": 41,
+                "h": 86
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 7,
+                "w": 41,
+                "h": 78
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "grade_small_t_mini.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 45,
+            "y": 1003,
+            "w": 10,
+            "h": 19,
+            "rect": {
+                "x": 45,
+                "y": 1003,
+                "w": 10,
+                "h": 19
+            },
+            "offset": {
+                "x": 0,
+                "y": -1
+            },
+            "original_size": {
+                "w": 10,
+                "h": 21
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 2,
+                "w": 10,
+                "h": 19
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "grade_sr.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 800,
+            "y": 607,
+            "w": 75,
+            "h": 43,
+            "rect": {
+                "x": 800,
+                "y": 607,
+                "w": 75,
+                "h": 43
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 75,
+                "h": 43
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 75,
+                "h": 43
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "grade_sr_big.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 594,
+            "y": 346,
+            "w": 149,
+            "h": 86,
+            "rect": {
+                "x": 594,
+                "y": 346,
+                "w": 149,
+                "h": 86
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 149,
+                "h": 86
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 149,
+                "h": 86
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "grade_sr_mini.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 456,
+            "y": 641,
+            "w": 34,
+            "h": 21,
+            "rect": {
+                "x": 456,
+                "y": 641,
+                "w": 34,
+                "h": 21
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 34,
+                "h": 21
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 34,
+                "h": 21
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "grade_t.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 456,
+            "y": 664,
+            "w": 33,
+            "h": 43,
+            "rect": {
+                "x": 456,
+                "y": 664,
+                "w": 33,
+                "h": 43
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 33,
+                "h": 43
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 33,
+                "h": 43
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "grade_t_big.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 818,
+            "y": 434,
+            "w": 66,
+            "h": 86,
+            "rect": {
+                "x": 818,
+                "y": 434,
+                "w": 66,
+                "h": 86
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 66,
+                "h": 86
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 66,
+                "h": 86
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "grade_t_mini.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 220,
+            "y": 621,
+            "w": 17,
+            "h": 21,
+            "rect": {
+                "x": 220,
+                "y": 621,
+                "w": 17,
+                "h": 21
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 17,
+                "h": 21
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 17,
+                "h": 21
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "grade_ur.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 278,
+            "y": 667,
+            "w": 72,
+            "h": 43,
+            "rect": {
+                "x": 278,
+                "y": 667,
+                "w": 72,
+                "h": 43
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 72,
+                "h": 43
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 72,
+                "h": 43
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "grade_ur_big.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 745,
+            "y": 346,
+            "w": 139,
+            "h": 86,
+            "rect": {
+                "x": 745,
+                "y": 346,
+                "w": 139,
+                "h": 86
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 141,
+                "h": 86
+            },
+            "source_color_rect": {
+                "x": 1,
+                "y": 0,
+                "w": 139,
+                "h": 86
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "grade_ur_mini.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 456,
+            "y": 618,
+            "w": 35,
+            "h": 21,
+            "rect": {
+                "x": 456,
+                "y": 618,
+                "w": 35,
+                "h": 21
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 35,
+                "h": 21
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 35,
+                "h": 21
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "in_party_mark.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 220,
+            "y": 588,
+            "w": 18,
+            "h": 31,
+            "rect": {
+                "x": 220,
+                "y": 588,
+                "w": 18,
+                "h": 31
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 18,
+                "h": 31
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 18,
+                "h": 31
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "in_party_mark_2.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 217,
+            "y": 1003,
+            "w": 18,
+            "h": 31,
+            "rect": {
+                "x": 217,
+                "y": 1003,
+                "w": 18,
+                "h": 31
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 18,
+                "h": 31
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 18,
+                "h": 31
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "in_party_mark_3.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 184,
+            "y": 1003,
+            "w": 18,
+            "h": 31,
+            "rect": {
+                "x": 184,
+                "y": 1003,
+                "w": 18,
+                "h": 31
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 18,
+                "h": 31
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 18,
+                "h": 31
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "in_party_mark_4.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 151,
+            "y": 1003,
+            "w": 18,
+            "h": 31,
+            "rect": {
+                "x": 151,
+                "y": 1003,
+                "w": 18,
+                "h": 31
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 18,
+                "h": 31
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 18,
+                "h": 31
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "list_costbox.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 897,
+            "y": 312,
+            "w": 44,
+            "h": 46,
+            "rect": {
+                "x": 897,
+                "y": 312,
+                "w": 44,
+                "h": 46
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 44,
+                "h": 46
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 44,
+                "h": 46
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "party_battle_mark.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 944,
+            "y": 212,
+            "w": 78,
+            "h": 68,
+            "rect": {
+                "x": 944,
+                "y": 212,
+                "w": 78,
+                "h": 68
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 78,
+                "h": 68
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 78,
+                "h": 68
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "party_guild_mark.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 944,
+            "y": 142,
+            "w": 78,
+            "h": 68,
+            "rect": {
+                "x": 944,
+                "y": 142,
+                "w": 78,
+                "h": 68
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 78,
+                "h": 68
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 78,
+                "h": 68
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "party_hell_mark.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 944,
+            "y": 72,
+            "w": 78,
+            "h": 68,
+            "rect": {
+                "x": 944,
+                "y": 72,
+                "w": 78,
+                "h": 68
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 78,
+                "h": 68
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 78,
+                "h": 68
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "party_in_icon.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 2,
+            "y": 542,
+            "w": 48,
+            "h": 89,
+            "rect": {
+                "x": 2,
+                "y": 542,
+                "w": 48,
+                "h": 89
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 48,
+                "h": 89
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 48,
+                "h": 89
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "party_in_icon_2.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 884,
+            "y": 542,
+            "w": 48,
+            "h": 89,
+            "rect": {
+                "x": 884,
+                "y": 542,
+                "w": 48,
+                "h": 89
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 48,
+                "h": 89
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 48,
+                "h": 89
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "party_in_icon_3.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 886,
+            "y": 451,
+            "w": 48,
+            "h": 89,
+            "rect": {
+                "x": 886,
+                "y": 451,
+                "w": 48,
+                "h": 89
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 48,
+                "h": 89
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 48,
+                "h": 89
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "party_in_icon_4.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 886,
+            "y": 360,
+            "w": 48,
+            "h": 89,
+            "rect": {
+                "x": 886,
+                "y": 360,
+                "w": 48,
+                "h": 89
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 48,
+                "h": 89
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 48,
+                "h": 89
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "party_reader_mark.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 944,
+            "y": 2,
+            "w": 78,
+            "h": 68,
+            "rect": {
+                "x": 944,
+                "y": 2,
+                "w": 78,
+                "h": 68
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 78,
+                "h": 68
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 78,
+                "h": 68
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "quest_battle_mark.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 233,
+            "y": 516,
+            "w": 28,
+            "h": 24,
+            "rect": {
+                "x": 233,
+                "y": 516,
+                "w": 28,
+                "h": 24
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 28,
+                "h": 24
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 28,
+                "h": 24
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "quest_guild_mark.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 112,
+            "y": 607,
+            "w": 28,
+            "h": 24,
+            "rect": {
+                "x": 112,
+                "y": 607,
+                "w": 28,
+                "h": 24
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 28,
+                "h": 24
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 28,
+                "h": 24
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "quest_hell_mark.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 82,
+            "y": 607,
+            "w": 28,
+            "h": 24,
+            "rect": {
+                "x": 82,
+                "y": 607,
+                "w": 28,
+                "h": 24
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 28,
+                "h": 24
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 28,
+                "h": 24
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "quest_reader_mark.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 52,
+            "y": 607,
+            "w": 28,
+            "h": 24,
+            "rect": {
+                "x": 52,
+                "y": 607,
+                "w": 28,
+                "h": 24
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 28,
+                "h": 24
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 28,
+                "h": 24
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "uicard_0.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 870,
+            "y": 679,
+            "w": 87,
+            "h": 87,
+            "rect": {
+                "x": 870,
+                "y": 679,
+                "w": 87,
+                "h": 87
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 87,
+                "h": 87
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 87,
+                "h": 87
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "uicard_0_mini.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 398,
+            "y": 667,
+            "w": 44,
+            "h": 44,
+            "rect": {
+                "x": 398,
+                "y": 667,
+                "w": 44,
+                "h": 44
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 44,
+                "h": 44
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 44,
+                "h": 44
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "uicard_0_small.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 396,
+            "y": 736,
+            "w": 21,
+            "h": 21,
+            "rect": {
+                "x": 396,
+                "y": 736,
+                "w": 21,
+                "h": 21
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 21,
+                "h": 21
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 21,
+                "h": 21
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "uicard_1.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 781,
+            "y": 652,
+            "w": 87,
+            "h": 87,
+            "rect": {
+                "x": 781,
+                "y": 652,
+                "w": 87,
+                "h": 87
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 87,
+                "h": 87
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 87,
+                "h": 87
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "uicard_1_mini.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 352,
+            "y": 667,
+            "w": 44,
+            "h": 44,
+            "rect": {
+                "x": 352,
+                "y": 667,
+                "w": 44,
+                "h": 44
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 44,
+                "h": 44
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 44,
+                "h": 44
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "uicard_1_small.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 419,
+            "y": 713,
+            "w": 21,
+            "h": 21,
+            "rect": {
+                "x": 419,
+                "y": 713,
+                "w": 21,
+                "h": 21
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 21,
+                "h": 21
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 21,
+                "h": 21
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "uicard_2.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 692,
+            "y": 650,
+            "w": 87,
+            "h": 87,
+            "rect": {
+                "x": 692,
+                "y": 650,
+                "w": 87,
+                "h": 87
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 87,
+                "h": 87
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 87,
+                "h": 87
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "uicard_2_mini.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 959,
+            "y": 725,
+            "w": 44,
+            "h": 44,
+            "rect": {
+                "x": 959,
+                "y": 725,
+                "w": 44,
+                "h": 44
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 44,
+                "h": 44
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 44,
+                "h": 44
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "uicard_2_small.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 396,
+            "y": 713,
+            "w": 21,
+            "h": 21,
+            "rect": {
+                "x": 396,
+                "y": 713,
+                "w": 21,
+                "h": 21
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 21,
+                "h": 21
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 21,
+                "h": 21
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "uicard_3.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 581,
+            "y": 648,
+            "w": 87,
+            "h": 87,
+            "rect": {
+                "x": 581,
+                "y": 648,
+                "w": 87,
+                "h": 87
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 87,
+                "h": 87
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 87,
+                "h": 87
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "uicard_3_mini.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 959,
+            "y": 679,
+            "w": 44,
+            "h": 44,
+            "rect": {
+                "x": 959,
+                "y": 679,
+                "w": 44,
+                "h": 44
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 44,
+                "h": 44
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 44,
+                "h": 44
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "uicard_3_small.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 218,
+            "y": 806,
+            "w": 21,
+            "h": 21,
+            "rect": {
+                "x": 218,
+                "y": 806,
+                "w": 21,
+                "h": 21
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 21,
+                "h": 21
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 21,
+                "h": 21
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "uicard_4.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 274,
+            "y": 712,
+            "w": 40,
+            "h": 43,
+            "rect": {
+                "x": 274,
+                "y": 712,
+                "w": 40,
+                "h": 43
+            },
+            "offset": {
+                "x": -1,
+                "y": 0
+            },
+            "original_size": {
+                "w": 42,
+                "h": 47
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 2,
+                "w": 40,
+                "h": 43
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "uicard_4_mini.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 670,
+            "y": 648,
+            "w": 20,
+            "h": 22,
+            "rect": {
+                "x": 670,
+                "y": 648,
+                "w": 20,
+                "h": 22
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 20,
+                "h": 22
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 20,
+                "h": 22
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "uicard_4_small.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 889,
+            "y": 332,
+            "w": 6,
+            "h": 8,
+            "rect": {
+                "x": 889,
+                "y": 332,
+                "w": 6,
+                "h": 8
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 6,
+                "h": 8
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 6,
+                "h": 8
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "uicard_5.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 444,
+            "y": 709,
+            "w": 40,
+            "h": 43,
+            "rect": {
+                "x": 444,
+                "y": 709,
+                "w": 40,
+                "h": 43
+            },
+            "offset": {
+                "x": -1,
+                "y": 0
+            },
+            "original_size": {
+                "w": 42,
+                "h": 47
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 2,
+                "w": 40,
+                "h": 43
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "uicard_5_mini.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 250,
+            "y": 708,
+            "w": 21,
+            "h": 22,
+            "rect": {
+                "x": 250,
+                "y": 708,
+                "w": 21,
+                "h": 22
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 21,
+                "h": 24
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 1,
+                "w": 21,
+                "h": 22
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "uicard_5_small.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 886,
+            "y": 346,
+            "w": 7,
+            "h": 7,
+            "rect": {
+                "x": 886,
+                "y": 346,
+                "w": 7,
+                "h": 7
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 7,
+                "h": 7
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 7,
+                "h": 7
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "uicard_6.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 52,
+            "y": 542,
+            "w": 64,
+            "h": 63,
+            "rect": {
+                "x": 52,
+                "y": 542,
+                "w": 64,
+                "h": 63
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 64,
+                "h": 63
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 64,
+                "h": 63
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "uicard_6_mini.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 319,
+            "y": 746,
+            "w": 32,
+            "h": 31,
+            "rect": {
+                "x": 319,
+                "y": 746,
+                "w": 32,
+                "h": 31
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 32,
+                "h": 31
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 32,
+                "h": 31
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "uicard_6_small.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 220,
+            "y": 644,
+            "w": 16,
+            "h": 15,
+            "rect": {
+                "x": 220,
+                "y": 644,
+                "w": 16,
+                "h": 15
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 16,
+                "h": 15
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 16,
+                "h": 15
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "uicard_7.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 142,
+            "y": 603,
+            "w": 76,
+            "h": 74,
+            "rect": {
+                "x": 142,
+                "y": 603,
+                "w": 76,
+                "h": 74
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 76,
+                "h": 74
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 76,
+                "h": 74
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "uicard_7_mini.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 456,
+            "y": 578,
+            "w": 38,
+            "h": 37,
+            "rect": {
+                "x": 456,
+                "y": 578,
+                "w": 38,
+                "h": 37
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 38,
+                "h": 37
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 38,
+                "h": 37
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "uicard_7_small.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 25,
+            "y": 1003,
+            "w": 19,
+            "h": 18,
+            "rect": {
+                "x": 25,
+                "y": 1003,
+                "w": 19,
+                "h": 18
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 19,
+                "h": 18
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 19,
+                "h": 18
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "uicard_bishop.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 492,
+            "y": 648,
+            "w": 87,
+            "h": 87,
+            "rect": {
+                "x": 492,
+                "y": 648,
+                "w": 87,
+                "h": 87
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 87,
+                "h": 87
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 87,
+                "h": 87
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "uicard_bishop_mini.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 877,
+            "y": 633,
+            "w": 44,
+            "h": 44,
+            "rect": {
+                "x": 877,
+                "y": 633,
+                "w": 44,
+                "h": 44
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 44,
+                "h": 44
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 44,
+                "h": 44
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "uicard_bishop_small.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 218,
+            "y": 783,
+            "w": 21,
+            "h": 21,
+            "rect": {
+                "x": 218,
+                "y": 783,
+                "w": 21,
+                "h": 21
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 21,
+                "h": 21
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 21,
+                "h": 21
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "uicard_chaser.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 367,
+            "y": 578,
+            "w": 87,
+            "h": 87,
+            "rect": {
+                "x": 367,
+                "y": 578,
+                "w": 87,
+                "h": 87
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 87,
+                "h": 87
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 87,
+                "h": 87
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "uicard_chaser_mini.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 233,
+            "y": 470,
+            "w": 44,
+            "h": 44,
+            "rect": {
+                "x": 233,
+                "y": 470,
+                "w": 44,
+                "h": 44
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 44,
+                "h": 44
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 44,
+                "h": 44
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "uicard_chaser_small.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 250,
+            "y": 789,
+            "w": 21,
+            "h": 21,
+            "rect": {
+                "x": 250,
+                "y": 789,
+                "w": 21,
+                "h": 21
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 21,
+                "h": 21
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 21,
+                "h": 21
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "uicard_fighter.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 278,
+            "y": 578,
+            "w": 87,
+            "h": 87,
+            "rect": {
+                "x": 278,
+                "y": 578,
+                "w": 87,
+                "h": 87
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 87,
+                "h": 87
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 87,
+                "h": 87
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "uicard_fighter_mini.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 195,
+            "y": 542,
+            "w": 44,
+            "h": 44,
+            "rect": {
+                "x": 195,
+                "y": 542,
+                "w": 44,
+                "h": 44
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 44,
+                "h": 44
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 44,
+                "h": 44
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "uicard_fighter_small.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 250,
+            "y": 766,
+            "w": 21,
+            "h": 21,
+            "rect": {
+                "x": 250,
+                "y": 766,
+                "w": 21,
+                "h": 21
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 21,
+                "h": 21
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 21,
+                "h": 21
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "uicard_guardian.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 495,
+            "y": 559,
+            "w": 87,
+            "h": 87,
+            "rect": {
+                "x": 495,
+                "y": 559,
+                "w": 87,
+                "h": 87
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 87,
+                "h": 87
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 87,
+                "h": 87
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "uicard_guardian_mini.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 94,
+            "y": 633,
+            "w": 44,
+            "h": 44,
+            "rect": {
+                "x": 94,
+                "y": 633,
+                "w": 44,
+                "h": 44
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 44,
+                "h": 44
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 44,
+                "h": 44
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "uicard_guardian_small.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 218,
+            "y": 760,
+            "w": 21,
+            "h": 21,
+            "rect": {
+                "x": 218,
+                "y": 760,
+                "w": 21,
+                "h": 21
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 21,
+                "h": 21
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 21,
+                "h": 21
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "uicard_hermit.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 495,
+            "y": 470,
+            "w": 87,
+            "h": 87,
+            "rect": {
+                "x": 495,
+                "y": 470,
+                "w": 87,
+                "h": 87
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 87,
+                "h": 87
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 87,
+                "h": 87
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "uicard_hermit_mini.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 48,
+            "y": 633,
+            "w": 44,
+            "h": 44,
+            "rect": {
+                "x": 48,
+                "y": 633,
+                "w": 44,
+                "h": 44
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 44,
+                "h": 44
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 44,
+                "h": 44
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "uicard_hermit_small.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 218,
+            "y": 737,
+            "w": 21,
+            "h": 21,
+            "rect": {
+                "x": 218,
+                "y": 737,
+                "w": 21,
+                "h": 21
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 21,
+                "h": 21
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 21,
+                "h": 21
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "uicard_knight.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 934,
+            "y": 590,
+            "w": 87,
+            "h": 87,
+            "rect": {
+                "x": 934,
+                "y": 590,
+                "w": 87,
+                "h": 87
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 87,
+                "h": 87
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 87,
+                "h": 87
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "uicard_knight_mini.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 2,
+            "y": 633,
+            "w": 44,
+            "h": 44,
+            "rect": {
+                "x": 2,
+                "y": 633,
+                "w": 44,
+                "h": 44
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 44,
+                "h": 44
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 44,
+                "h": 44
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "uicard_knight_small.png",
+            "source_texture": "card.png",
+            "texture_name": "card.png",
+            "x": 218,
+            "y": 714,
+            "w": 21,
+            "h": 21,
+            "rect": {
+                "x": 218,
+                "y": 714,
+                "w": 21,
+                "h": 21
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 21,
+                "h": 21
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 21,
+                "h": 21
+            },
+            "rotated": false
+        }
+    ]
+}

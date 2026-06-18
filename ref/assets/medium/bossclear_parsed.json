@@ -1,0 +1,73 @@
+{
+    "metadata": {
+        "source_file": "bossclear.plist",
+        "source_path": "C:\\Users\\kylep\\Documents\\godot-spirit-stone-remake\\ref\\assets\\medium\\bossclear.plist",
+        "texture_name": "bossclear.png",
+        "format": 2,
+        "pixel_format": null,
+        "size": "{1024,512}",
+        "sprite_count": 2
+    },
+    "sprites": [
+        {
+            "sprite_name": "boss_clear_bg.png",
+            "source_texture": "bossclear.png",
+            "texture_name": "bossclear.png",
+            "x": 2,
+            "y": 2,
+            "w": 421,
+            "h": 556,
+            "rect": {
+                "x": 2,
+                "y": 2,
+                "w": 421,
+                "h": 556
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 421,
+                "h": 556
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 421,
+                "h": 556
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "boss_clear_img.png",
+            "source_texture": "bossclear.png",
+            "texture_name": "bossclear.png",
+            "x": 560,
+            "y": 2,
+            "w": 379,
+            "h": 208,
+            "rect": {
+                "x": 560,
+                "y": 2,
+                "w": 379,
+                "h": 208
+            },
+            "offset": {
+                "x": 1,
+                "y": 0
+            },
+            "original_size": {
+                "w": 421,
+                "h": 556
+            },
+            "source_color_rect": {
+                "x": 22,
+                "y": 174,
+                "w": 379,
+                "h": 208
+            },
+            "rotated": false
+        }
+    ]
+}

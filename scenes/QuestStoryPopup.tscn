@@ -1,0 +1,167 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/quest_story_popup.gd" id="1_script"]
+[ext_resource type="Texture2D" path="res://ref/assets/medium/common.png" id="2_common"]
+
+[sub_resource type="AtlasTexture" id="1"]
+atlas = ExtResource("2_common")
+region = Rect2(2, 575, 614, 54)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="2"]
+atlas = ExtResource("2_common")
+region = Rect2(862, 206, 142, 60)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="3"]
+atlas = ExtResource("2_common")
+region = Rect2(813, 314, 140, 59)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="4"]
+atlas = ExtResource("2_common")
+region = Rect2(813, 375, 140, 44)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="5"]
+atlas = ExtResource("2_common")
+region = Rect2(862, 268, 140, 44)
+filter_clip = true
+
+[node name="QuestStoryPopup" type="Control"]
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_script")
+
+[node name="Shade" type="ColorRect" parent="."]
+layout_mode = 0
+offset_right = 640.0
+offset_bottom = 1136.0
+color = Color(0, 0, 0, 0.78)
+
+[node name="Panel" type="Control" parent="."]
+layout_mode = 0
+offset_right = 340.0
+offset_bottom = 320.0
+
+[node name="Background" type="ColorRect" parent="Panel"]
+layout_mode = 0
+offset_right = 340.0
+offset_bottom = 320.0
+color = Color(0.0941176, 0.109804, 0.152941, 0.97)
+
+[node name="HeaderBar" type="TextureRect" parent="Panel"]
+layout_mode = 0
+offset_left = 28.0
+offset_top = 0.0
+offset_right = 642.0
+offset_bottom = 54.0
+scale = Vector2(0.458, 0.458)
+texture = SubResource("1")
+stretch_mode = 6
+
+[node name="HeaderLabel" type="Label" parent="Panel"]
+layout_mode = 0
+offset_left = 92.0
+offset_top = 6.0
+offset_right = 248.0
+offset_bottom = 26.0
+theme_override_font_sizes/font_size = 13
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="PortraitFrame" type="ColorRect" parent="Panel"]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 40.0
+offset_right = 100.0
+offset_bottom = 124.0
+color = Color(0.121569, 0.152941, 0.223529, 1)
+
+[node name="Portrait" type="TextureRect" parent="Panel"]
+layout_mode = 0
+offset_left = 18.0
+offset_top = 42.0
+offset_right = 98.0
+offset_bottom = 122.0
+stretch_mode = 5
+
+[node name="StoryTitleLabel" type="Label" parent="Panel"]
+layout_mode = 0
+offset_left = 112.0
+offset_top = 44.0
+offset_right = 316.0
+offset_bottom = 68.0
+theme_override_colors/font_color = Color(0.980392, 0.960784, 0.898039, 1)
+theme_override_font_sizes/font_size = 11
+vertical_alignment = 1
+
+[node name="SpeakerLabel" type="Label" parent="Panel"]
+layout_mode = 0
+offset_left = 112.0
+offset_top = 68.0
+offset_right = 316.0
+offset_bottom = 86.0
+theme_override_colors/font_color = Color(0.862745, 0.835294, 0.729412, 1)
+theme_override_font_sizes/font_size = 8
+vertical_alignment = 1
+
+[node name="BodyLabel" type="Label" parent="Panel"]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 136.0
+offset_right = 312.0
+offset_bottom = 234.0
+theme_override_colors/font_color = Color(0.956863, 0.937255, 0.87451, 1)
+theme_override_font_sizes/font_size = 8
+autowrap_mode = 3
+
+[node name="PageLabel" type="Label" parent="Panel"]
+layout_mode = 0
+offset_left = 144.0
+offset_top = 240.0
+offset_right = 196.0
+offset_bottom = 258.0
+theme_override_colors/font_color = Color(0.980392, 0.913725, 0.611765, 1)
+theme_override_font_sizes/font_size = 8
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="PrimaryButton" type="TextureButton" parent="Panel"]
+layout_mode = 0
+offset_left = 30.0
+offset_top = 256.0
+offset_right = 170.0
+offset_bottom = 300.0
+texture_normal = SubResource("4")
+texture_pressed = SubResource("5")
+
+[node name="Label" type="Label" parent="Panel/PrimaryButton"]
+layout_mode = 0
+offset_right = 140.0
+offset_bottom = 44.0
+theme_override_font_sizes/font_size = 9
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="SecondaryButton" type="TextureButton" parent="Panel"]
+layout_mode = 0
+offset_left = 170.0
+offset_top = 256.0
+offset_right = 310.0
+offset_bottom = 300.0
+texture_normal = SubResource("2")
+texture_pressed = SubResource("3")
+
+[node name="Label" type="Label" parent="Panel/SecondaryButton"]
+layout_mode = 0
+offset_right = 140.0
+offset_bottom = 44.0
+theme_override_font_sizes/font_size = 9
+horizontal_alignment = 1
+vertical_alignment = 1

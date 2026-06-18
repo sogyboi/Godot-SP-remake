@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://bb3fuibre40r1"]
+
+[ext_resource type="Texture2D" uid="uid://byofivvo6oe6b" path="res://Spritebrokenup/mainBGevening.png" id="1_ty3ja"]
+[ext_resource type="AudioStream" uid="uid://vopm5txsvbsw" path="res://Spritebrokenup/spirit_stones_menu_revival.mp3" id="2_arguk"]
+[ext_resource type="Script" uid="uid://dene8l5m01lqo" path="res://scripts/splash_screen.gd" id="2_bx0wh"]
+[ext_resource type="Texture2D" uid="uid://bhx3unspv27ls" path="res://Spritebrokenup/craiyon_010706_image.png" id="4_craiy"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_el3v4"]
+resource_name = "MainBGevening AtlasTexture"
+atlas = ExtResource("1_ty3ja")
+region = Rect2(0, 0, 935, 1682)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_74eti"]
+resource_name = "Craiyon010706Image AtlasTexture"
+atlas = ExtResource("4_craiy")
+region = Rect2(20, 43, 1311, 992)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r8bb4"]
+resource_name = "Craiyon010706Image AtlasTexture"
+atlas = ExtResource("4_craiy")
+region = Rect2(-14, 1094, 1377, 937)
+filter_clip = true
+
+[node name="Splash screen" type="Node2D" unique_id=1465004825]
+script = ExtResource("2_bx0wh")
+
+[node name="SpiritStonesMenuRevival" type="AudioStreamPlayer" parent="." unique_id=1523068632]
+stream = ExtResource("2_arguk")
+autoplay = false
+
+[node name="MainBGevening" type="Sprite2D" parent="." unique_id=393837824]
+position = Vector2(319.75, 568)
+scale = Vector2(0.68502676, 0.67657554)
+texture = SubResource("AtlasTexture_el3v4")
+
+[node name="Craiyon010706Image" type="Sprite2D" parent="." unique_id=904858894]
+position = Vector2(334, 527)
+scale = Vector2(0.46270162, 0.46270162)
+texture = SubResource("AtlasTexture_74eti")
+
+[node name="Craiyon010706Image2" type="Sprite2D" parent="." unique_id=728802994]
+position = Vector2(331, 547.00006)
+scale = Vector2(0.46270162, 0.46270162)
+texture = SubResource("AtlasTexture_r8bb4")

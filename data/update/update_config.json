@@ -1,0 +1,10 @@
+{
+    "schema":  1,
+    "enabled":  true,
+    "current_version":  "0.2.1-alpha",
+    "current_version_code":  13,
+    "manifest_url":  "https://github.com/sogyboi/spirit-stone-tester-builds/releases/latest/download/release_manifest.json",
+    "release_page_url":  "https://github.com/sogyboi/spirit-stone-tester-builds/releases",
+    "manifest_url_hint":  "The Notice tab checks this GitHub Releases manifest for APK and Windows update packages.",
+    "release_page_hint":  "The Notice tab opens this page when the player wants to review releases manually."
+}

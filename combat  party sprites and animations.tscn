@@ -1,0 +1,425 @@
+[gd_scene format=3 uid="uid://81iftpa3b5ji"]
+
+[ext_resource type="Texture2D" uid="uid://dnfely64w326e" path="res://ref/sprites/monster_001.png" id="1_a38mq"]
+[ext_resource type="Texture2D" uid="uid://0vdaxmymppdg" path="res://ref/sprites/skilleffect_2.png" id="2_h56r0"]
+[ext_resource type="Texture2D" uid="uid://dniqt5na7osl2" path="res://ref/sprites/skilleffect_3.png" id="3_16oxq"]
+[ext_resource type="Texture2D" uid="uid://ii4wig5kul2i" path="res://ref/sprites/skilleffect_0.png" id="4_ov6qg"]
+[ext_resource type="Texture2D" uid="uid://dj80rrp3hu5m1" path="res://ref/sprites/unit_035.png" id="5_16oxq"]
+[ext_resource type="Texture2D" uid="uid://ds0nlc3jy1pya" path="res://ref/sprites/unit_093.png" id="6_ov6qg"]
+[ext_resource type="Texture2D" uid="uid://dh4tprvtgxrfx" path="res://ref/sprites/unit_095.png" id="7_3eq31"]
+[ext_resource type="Texture2D" uid="uid://d2j1s4i5dhkx6" path="res://ref/sprites/skilleffect_9.png" id="8_3f7tj"]
+[ext_resource type="Texture2D" uid="uid://ctujdjhp2sodn" path="res://ref/sprites/unit_337.png" id="9_l26qh"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_f8w7k"]
+load_path = "res://.godot/imported/skilleffect_2.png-f40947e6c534acb124e1c78aa907284d.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3eq31"]
+resource_name = "Skilleffect3 AtlasTexture"
+atlas = SubResource("CompressedTexture2D_f8w7k")
+region = Rect2(811, 258, 177, 60)
+filter_clip = true
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_3f7tj"]
+load_path = "res://.godot/imported/skilleffect_2.png-f40947e6c534acb124e1c78aa907284d.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_l26qh"]
+resource_name = "Skilleffect3 AtlasTexture"
+atlas = SubResource("CompressedTexture2D_3f7tj")
+region = Rect2(879, 336, 139, 140)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nry5c"]
+resource_name = "Skilleffect3 AtlasTexture"
+atlas = SubResource("CompressedTexture2D_3f7tj")
+region = Rect2(342, 704, 162, 155)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ya6kq"]
+resource_name = "Skilleffect3 AtlasTexture"
+atlas = SubResource("CompressedTexture2D_3f7tj")
+region = Rect2(520, 715, 161, 157)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p8wcd"]
+resource_name = "Skilleffect3 AtlasTexture"
+atlas = SubResource("CompressedTexture2D_3f7tj")
+region = Rect2(719, 700, 159, 160)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pmcwo"]
+resource_name = "Skilleffect3 AtlasTexture"
+atlas = ExtResource("2_h56r0")
+region = Rect2(138, 340, 152, 137)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4edu1"]
+resource_name = "Skilleffect3 AtlasTexture"
+atlas = ExtResource("2_h56r0")
+region = Rect2(303, 310, 241, 169)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_43xws"]
+resource_name = "Skilleffect3 AtlasTexture"
+atlas = ExtResource("2_h56r0")
+region = Rect2(552, 330, 314, 156)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ex1rw"]
+resource_name = "Skilleffect3 AtlasTexture"
+atlas = ExtResource("3_16oxq")
+region = Rect2(63, 314, 68, 171)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nio3a"]
+resource_name = "Skilleffect0 AtlasTexture"
+atlas = ExtResource("4_ov6qg")
+region = Rect2(10, 5, 145, 101)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nyvnb"]
+resource_name = "Skilleffect0 AtlasTexture"
+atlas = ExtResource("4_ov6qg")
+region = Rect2(165, 5, 162, 134)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ffk21"]
+resource_name = "Skilleffect0 AtlasTexture"
+atlas = ExtResource("4_ov6qg")
+region = Rect2(531, 33, 166, 121)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xiao1"]
+resource_name = "rogue HIT monster effect AtlasTexture"
+atlas = ExtResource("2_h56r0")
+region = Rect2(351, 895, 190, 112)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yiwt5"]
+resource_name = "rogue HIT monster effect AtlasTexture"
+atlas = ExtResource("2_h56r0")
+region = Rect2(900, 484, 105, 136)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pjf0f"]
+resource_name = "rogue HIT monster effect AtlasTexture"
+atlas = ExtResource("2_h56r0")
+region = Rect2(552, 894, 166, 97)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xh72v"]
+resource_name = "rogue HIT monster effect AtlasTexture"
+atlas = ExtResource("2_h56r0")
+region = Rect2(899, 630, 116, 147)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5u5dh"]
+resource_name = "rogue HIT monster effect AtlasTexture"
+atlas = ExtResource("2_h56r0")
+region = Rect2(727, 894, 143, 84)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nyt37"]
+resource_name = "rogue HIT monster effect AtlasTexture"
+atlas = ExtResource("2_h56r0")
+region = Rect2(920, 808, 86, 68)
+filter_clip = true
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_3eq31"]
+load_path = "res://.godot/imported/skilleffect_9.png-40642b0c0d486f879ac7f02138d70830.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3f7tj"]
+resource_name = "Skilleffect10 AtlasTexture"
+atlas = SubResource("CompressedTexture2D_3eq31")
+region = Rect2(5, 373, 94, 30)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5kl0p"]
+resource_name = "Skilleffect10 AtlasTexture"
+atlas = SubResource("CompressedTexture2D_3eq31")
+region = Rect2(112, 373, 118, 50)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2p6gn"]
+resource_name = "Skilleffect10 AtlasTexture"
+atlas = SubResource("CompressedTexture2D_3eq31")
+region = Rect2(237, 374, 116, 69)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3hycv"]
+resource_name = "Skilleffect10 AtlasTexture"
+atlas = SubResource("CompressedTexture2D_3eq31")
+region = Rect2(5, 429, 146, 120)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bjnun"]
+resource_name = "Skilleffect10 AtlasTexture"
+atlas = SubResource("CompressedTexture2D_3eq31")
+region = Rect2(307, 449, 130, 135)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lw4wa"]
+resource_name = "Skilleffect10 AtlasTexture"
+atlas = SubResource("CompressedTexture2D_3eq31")
+region = Rect2(152, 615, 87, 120)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bmbcj"]
+resource_name = "Skilleffect10 AtlasTexture"
+atlas = SubResource("CompressedTexture2D_3eq31")
+region = Rect2(898, 88, 32, 32)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_be5o7"]
+resource_name = "Skilleffect10 AtlasTexture"
+atlas = SubResource("CompressedTexture2D_3eq31")
+region = Rect2(832, 88, 48, 34)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6i3a4"]
+resource_name = "Skilleffect10 AtlasTexture"
+atlas = SubResource("CompressedTexture2D_3eq31")
+region = Rect2(739, 87, 80, 39)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kg0ar"]
+resource_name = "Mage entrance animation frame 1 AtlasTexture"
+atlas = ExtResource("8_3f7tj")
+region = Rect2(748, 130, 52, 52)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d2vxu"]
+resource_name = "Mage entrance animation frame 1 AtlasTexture"
+atlas = ExtResource("8_3f7tj")
+region = Rect2(804, 130, 74, 74)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_k1ply"]
+resource_name = "Mage entrance animation frame 1 AtlasTexture"
+atlas = ExtResource("8_3f7tj")
+region = Rect2(882, 130, 98, 98)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hkl7x"]
+resource_name = "Mage entrance animation frame 1 AtlasTexture"
+atlas = ExtResource("8_3f7tj")
+region = Rect2(882, 232, 88, 88)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_oqy6e"]
+resource_name = "Mage entrance animation frame 1 AtlasTexture"
+atlas = ExtResource("8_3f7tj")
+region = Rect2(678, 232, 60, 100)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gw1gv"]
+resource_name = "Mage entrance animation frame 1 AtlasTexture"
+atlas = ExtResource("8_3f7tj")
+region = Rect2(974, 232, 44, 110)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vh6v6"]
+resource_name = "archer enter animation AtlasTexture"
+atlas = ExtResource("8_3f7tj")
+region = Rect2(737, 7, 131, 32)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jykej"]
+resource_name = "archer enter animation AtlasTexture"
+atlas = ExtResource("8_3f7tj")
+region = Rect2(738, 44, 153, 38)
+filter_clip = true
+
+[node name="Node2D" type="Node2D" unique_id=986029716]
+position = Vector2(3, 0)
+
+[node name="monster size for ref4" type="Sprite2D" parent="." unique_id=1310925871]
+position = Vector2(570, 580)
+texture = ExtResource("1_a38mq")
+
+[node name="SHOT projectile shot from archers" type="Sprite2D" parent="." unique_id=874517641]
+position = Vector2(93, 542)
+texture = SubResource("AtlasTexture_3eq31")
+
+[node name="SHOT arrow hit effect frame 1" type="Sprite2D" parent="." unique_id=406395697]
+position = Vector2(570, 572)
+texture = SubResource("AtlasTexture_l26qh")
+
+[node name="SHOT arrow hit effect frame 2" type="Sprite2D" parent="." unique_id=676669935]
+position = Vector2(570, 572)
+texture = SubResource("AtlasTexture_nry5c")
+
+[node name="SHOT arrow hit effect frame 3" type="Sprite2D" parent="." unique_id=487180373]
+position = Vector2(570, 572)
+texture = SubResource("AtlasTexture_ya6kq")
+
+[node name="SHOT arrow hit effect frame 4" type="Sprite2D" parent="." unique_id=317447330]
+position = Vector2(570, 572)
+texture = SubResource("AtlasTexture_p8wcd")
+
+[node name="monster size for ref3" type="Sprite2D" parent="." unique_id=56380237]
+position = Vector2(49, 346)
+texture = ExtResource("1_a38mq")
+
+[node name="Mage fireball hit offect frame 1" type="Sprite2D" parent="." unique_id=519233210]
+position = Vector2(69, 343)
+texture = SubResource("AtlasTexture_pmcwo")
+
+[node name="Mage fireball hit offect frame 2" type="Sprite2D" parent="." unique_id=2056846019]
+position = Vector2(99, 335)
+texture = SubResource("AtlasTexture_4edu1")
+
+[node name="Mage fireball hit offect frame 3" type="Sprite2D" parent="." unique_id=1120111671]
+position = Vector2(115, 345)
+texture = SubResource("AtlasTexture_43xws")
+
+[node name="MAGE fileball projetile" type="Sprite2D" parent="." unique_id=1352364342]
+position = Vector2(86, 152)
+rotation = -1.5707964
+texture = SubResource("AtlasTexture_ex1rw")
+
+[node name="monster size for ref2" type="Sprite2D" parent="." unique_id=1286302119]
+position = Vector2(140, 1080)
+texture = ExtResource("1_a38mq")
+
+[node name="warrior atk HIT FEECT this effect plays when red moves forward on bard to hit enemy frame 1" type="Sprite2D" parent="." unique_id=1479123300]
+position = Vector2(73, 1040)
+texture = SubResource("AtlasTexture_nio3a")
+
+[node name="warrior atk HIT FEECT this effect plays when red moves forward on bard to hit enemy frame 2" type="Sprite2D" parent="." unique_id=1831563838]
+position = Vector2(110, 1061)
+texture = SubResource("AtlasTexture_nyvnb")
+
+[node name="warrior atk HIT FEECT this effect plays when red moves forward on bard to hit enemy frame 3" type="Sprite2D" parent="." unique_id=2001842603]
+position = Vector2(182, 1067)
+texture = SubResource("AtlasTexture_ffk21")
+
+[node name="monster size for ref" type="Sprite2D" parent="." unique_id=879925816]
+position = Vector2(117, 730)
+texture = ExtResource("1_a38mq")
+
+[node name="rogue HIT monster effect frame 1" type="Sprite2D" parent="." unique_id=629071407]
+position = Vector2(99, 724)
+texture = SubResource("AtlasTexture_xiao1")
+
+[node name="rogue HIT monster effect frame" type="Sprite2D" parent="rogue HIT monster effect frame 1" unique_id=1652961589]
+position = Vector2(0, -20)
+texture = SubResource("AtlasTexture_yiwt5")
+
+[node name="rogue HIT monster effect frame 2" type="Sprite2D" parent="." unique_id=1847306768]
+position = Vector2(108, 729)
+texture = SubResource("AtlasTexture_pjf0f")
+
+[node name="rogue HIT monster effect frame" type="Sprite2D" parent="rogue HIT monster effect frame 2" unique_id=1737336396]
+position = Vector2(0, -20)
+texture = SubResource("AtlasTexture_xh72v")
+
+[node name="rogue HIT monster effect frame 3" type="Sprite2D" parent="." unique_id=1778351944]
+position = Vector2(120, 735)
+texture = SubResource("AtlasTexture_5u5dh")
+
+[node name="rogue HIT monster effect frame" type="Sprite2D" parent="rogue HIT monster effect frame 3" unique_id=1055464031]
+position = Vector2(8, 0)
+texture = SubResource("AtlasTexture_nyt37")
+
+[node name="Yellow_rogue entrance animation the rogue also just apears in the spot having a wind effect swarl around" type="Node2D" parent="." unique_id=186479777]
+position = Vector2(56, 1282)
+
+[node name="unit test for size" type="Sprite2D" parent="Yellow_rogue entrance animation the rogue also just apears in the spot having a wind effect swarl around" unique_id=314573937]
+texture = ExtResource("5_16oxq")
+
+[node name="Yellow_rogue entrance animation frame 1" type="Sprite2D" parent="Yellow_rogue entrance animation the rogue also just apears in the spot having a wind effect swarl around" unique_id=1483150473]
+position = Vector2(-9, 46)
+texture = SubResource("AtlasTexture_3f7tj")
+
+[node name="Yellow_rogue entrance animation frame 2" type="Sprite2D" parent="Yellow_rogue entrance animation the rogue also just apears in the spot having a wind effect swarl around" unique_id=352793642]
+position = Vector2(-9, 40)
+texture = SubResource("AtlasTexture_5kl0p")
+
+[node name="Yellow_rogue entrance animation frame 3" type="Sprite2D" parent="Yellow_rogue entrance animation the rogue also just apears in the spot having a wind effect swarl around" unique_id=572248265]
+position = Vector2(-7, 31)
+texture = SubResource("AtlasTexture_2p6gn")
+
+[node name="Yellow_rogue entrance animation frame 4" type="Sprite2D" parent="Yellow_rogue entrance animation the rogue also just apears in the spot having a wind effect swarl around" unique_id=1609487202]
+position = Vector2(0, 15)
+texture = SubResource("AtlasTexture_3hycv")
+
+[node name="Yellow_rogue entrance animation frame 5" type="Sprite2D" parent="Yellow_rogue entrance animation the rogue also just apears in the spot having a wind effect swarl around" unique_id=477676427]
+position = Vector2(0, 15)
+texture = SubResource("AtlasTexture_bjnun")
+
+[node name="Yellow_rogue entrance animation frame 6" type="Sprite2D" parent="Yellow_rogue entrance animation the rogue also just apears in the spot having a wind effect swarl around" unique_id=551451933]
+position = Vector2(0, 15)
+texture = SubResource("AtlasTexture_lw4wa")
+
+[node name="warrior enter combat animation this effect is a little wind effect at the feet when red jumps into screen" type="Node2D" parent="." unique_id=1563222015]
+position = Vector2(56, 1282)
+
+[node name="red warrior entrence frame one" type="Sprite2D" parent="warrior enter combat animation this effect is a little wind effect at the feet when red jumps into screen" unique_id=1377994316]
+position = Vector2(11, 288)
+rotation = -6.283185
+texture = SubResource("AtlasTexture_bmbcj")
+flip_h = true
+
+[node name="red warrior entrence frame one2" type="Sprite2D" parent="warrior enter combat animation this effect is a little wind effect at the feet when red jumps into screen" unique_id=1230033993]
+position = Vector2(11, 288)
+rotation = -6.283185
+texture = SubResource("AtlasTexture_be5o7")
+flip_h = true
+
+[node name="red warrior entrence frame one3" type="Sprite2D" parent="warrior enter combat animation this effect is a little wind effect at the feet when red jumps into screen" unique_id=953163328]
+position = Vector2(11, 288)
+rotation = -6.283185
+texture = SubResource("AtlasTexture_6i3a4")
+flip_h = true
+
+[node name="Unit093 size" type="Sprite2D" parent="warrior enter combat animation this effect is a little wind effect at the feet when red jumps into screen" unique_id=1298226324]
+position = Vector2(-6, 230)
+texture = ExtResource("6_ov6qg")
+
+[node name="Mage combat entrice animation the mage does not jump into the board_ the mage uses a portal to teleport into the spot shes at which is the animation below a protal open and close effect_" type="Node2D" parent="." unique_id=1638678474]
+
+[node name="Unit095 size" type="Sprite2D" parent="Mage combat entrice animation the mage does not jump into the board_ the mage uses a portal to teleport into the spot shes at which is the animation below a protal open and close effect_" unique_id=2033617141]
+position = Vector2(51, 1727)
+texture = ExtResource("7_3eq31")
+
+[node name="Mage entrance animation frame 1" type="Sprite2D" parent="Mage combat entrice animation the mage does not jump into the board_ the mage uses a portal to teleport into the spot shes at which is the animation below a protal open and close effect_" unique_id=303765424]
+position = Vector2(47, 1737)
+texture = SubResource("AtlasTexture_kg0ar")
+
+[node name="Mage entrance animation frame 2" type="Sprite2D" parent="Mage combat entrice animation the mage does not jump into the board_ the mage uses a portal to teleport into the spot shes at which is the animation below a protal open and close effect_" unique_id=1112235152]
+position = Vector2(47, 1737)
+texture = SubResource("AtlasTexture_d2vxu")
+
+[node name="Mage entrance animation frame 3" type="Sprite2D" parent="Mage combat entrice animation the mage does not jump into the board_ the mage uses a portal to teleport into the spot shes at which is the animation below a protal open and close effect_" unique_id=1978549834]
+position = Vector2(47, 1737)
+texture = SubResource("AtlasTexture_k1ply")
+
+[node name="Mage entrance animation frame 4" type="Sprite2D" parent="Mage combat entrice animation the mage does not jump into the board_ the mage uses a portal to teleport into the spot shes at which is the animation below a protal open and close effect_" unique_id=1147982673]
+position = Vector2(47, 1737)
+texture = SubResource("AtlasTexture_hkl7x")
+
+[node name="Mage entrance animation frame 5" type="Sprite2D" parent="Mage combat entrice animation the mage does not jump into the board_ the mage uses a portal to teleport into the spot shes at which is the animation below a protal open and close effect_" unique_id=701192718]
+position = Vector2(47, 1737)
+texture = SubResource("AtlasTexture_hkl7x")
+
+[node name="Mage entrance animation frame 6" type="Sprite2D" parent="Mage combat entrice animation the mage does not jump into the board_ the mage uses a portal to teleport into the spot shes at which is the animation below a protal open and close effect_" unique_id=1072459606]
+position = Vector2(47, 1737)
+texture = SubResource("AtlasTexture_oqy6e")
+
+[node name="Mage entrance animation frame 7" type="Sprite2D" parent="Mage combat entrice animation the mage does not jump into the board_ the mage uses a portal to teleport into the spot shes at which is the animation below a protal open and close effect_" unique_id=813348239]
+position = Vector2(47, 1737)
+texture = SubResource("AtlasTexture_gw1gv")
+
+[node name="yellow, arrow entrence annimation, yellow drops from the sky and lands_" type="Node2D" parent="." unique_id=1054799412]
+
+[node name="archer enter animation frame 1" type="Sprite2D" parent="yellow, arrow entrence annimation, yellow drops from the sky and lands_" unique_id=1619476113]
+position = Vector2(49, 1975)
+texture = SubResource("AtlasTexture_vh6v6")
+
+[node name="archer enter animation frame 2" type="Sprite2D" parent="yellow, arrow entrence annimation, yellow drops from the sky and lands_" unique_id=341555598]
+position = Vector2(49, 1975)
+texture = SubResource("AtlasTexture_jykej")
+
+[node name="Unit337 size" type="Sprite2D" parent="yellow, arrow entrence annimation, yellow drops from the sky and lands_" unique_id=321722645]
+position = Vector2(58, 1918)
+texture = ExtResource("9_l26qh")

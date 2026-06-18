@@ -1,0 +1,364 @@
+﻿{
+	"BATTLE_SKILL" : [
+				{
+					"KEY" : 1,
+					"TYPE" : 1,
+					"PARA" : 5,
+					"POS" : 10,
+					"NAME" : "BA_SK_1",
+					"SK_DSC" : "BA_SK_DSC_1",
+					"SK_DSC_POPUP" : "BA_SK_DSC_POPUP_1"
+				},
+				{
+					"KEY" : 2,
+					"TYPE" : 1,
+					"PARA" : 5,
+					"POS" : 30,
+					"NAME" : "BA_SK_2",
+					"SK_DSC" : "BA_SK_DSC_1",
+					"SK_DSC_POPUP" : "BA_SK_DSC_POPUP_1"
+				},
+				{
+					"KEY" : 3,
+					"TYPE" : 1,
+					"PARA" : 5,
+					"POS" : 15,
+					"NAME" : "BA_SK_3",
+					"SK_DSC" : "BA_SK_DSC_1",
+					"SK_DSC_POPUP" : "BA_SK_DSC_POPUP_1"
+				},
+				{
+					"KEY" : 4,
+					"TYPE" : 1,
+					"PARA" : 10,
+					"POS" : 70,
+					"NAME" : "BA_SK_4",
+					"SK_DSC" : "BA_SK_DSC_1",
+					"SK_DSC_POPUP" : "BA_SK_DSC_POPUP_1"
+				},
+				{
+					"KEY" : 5,
+					"TYPE" : 2,
+					"PARA" : 30,
+					"POS" : 10,
+					"NAME" : "BA_SK_5",
+					"SK_DSC" : "BA_SK_DSC_2",
+					"SK_DSC_POPUP" : "BA_SK_DSC_POPUP_2"
+				},
+				{
+					"KEY" : 6,
+					"TYPE" : 2,
+					"PARA" : 50,
+					"POS" : 30,
+					"NAME" : "BA_SK_6",
+					"SK_DSC" : "BA_SK_DSC_2",
+					"SK_DSC_POPUP" : "BA_SK_DSC_POPUP_2"
+				},
+				{
+					"KEY" : 7,
+					"TYPE" : 2,
+					"PARA" : 30,
+					"POS" : 15,
+					"NAME" : "BA_SK_7",
+					"SK_DSC" : "BA_SK_DSC_2",
+					"SK_DSC_POPUP" : "BA_SK_DSC_POPUP_2"
+				},
+				{
+					"KEY" : 8,
+					"TYPE" : 2,
+					"PARA" : 50,
+					"POS" : 70,
+					"NAME" : "BA_SK_8",
+					"SK_DSC" : "BA_SK_DSC_2",
+					"SK_DSC_POPUP" : "BA_SK_DSC_POPUP_2"
+				},
+				{
+					"KEY" : 9,
+					"TYPE" : 3,
+					"PARA" : 4,
+					"POS" : 10,
+					"NAME" : "BA_SK_9",
+					"SK_DSC" : "BA_SK_DSC_3",
+					"SK_DSC_POPUP" : "BA_SK_DSC_POPUP_3"
+				},
+				{
+					"KEY" : 10,
+					"TYPE" : 3,
+					"PARA" : 4,
+					"POS" : 30,
+					"NAME" : "BA_SK_10",
+					"SK_DSC" : "BA_SK_DSC_3",
+					"SK_DSC_POPUP" : "BA_SK_DSC_POPUP_3"
+				},
+				{
+					"KEY" : 11,
+					"TYPE" : 3,
+					"PARA" : 4,
+					"POS" : 15,
+					"NAME" : "BA_SK_11",
+					"SK_DSC" : "BA_SK_DSC_3",
+					"SK_DSC_POPUP" : "BA_SK_DSC_POPUP_3"
+				},
+				{
+					"KEY" : 12,
+					"TYPE" : 3,
+					"PARA" : 6,
+					"POS" : 50,
+					"NAME" : "BA_SK_12",
+					"SK_DSC" : "BA_SK_DSC_3",
+					"SK_DSC_POPUP" : "BA_SK_DSC_POPUP_3"
+				},
+				{
+					"KEY" : 13,
+					"TYPE" : 4,
+					"PARA" : 20,
+					"POS" : 10,
+					"NAME" : "BA_SK_13",
+					"SK_DSC" : "BA_SK_DSC_4",
+					"SK_DSC_POPUP" : "BA_SK_DSC_POPUP_4"
+				},
+				{
+					"KEY" : 14,
+					"TYPE" : 4,
+					"PARA" : 40,
+					"POS" : 30,
+					"NAME" : "BA_SK_14",
+					"SK_DSC" : "BA_SK_DSC_4",
+					"SK_DSC_POPUP" : "BA_SK_DSC_POPUP_4"
+				},
+				{
+					"KEY" : 15,
+					"TYPE" : 4,
+					"PARA" : 20,
+					"POS" : 15,
+					"NAME" : "BA_SK_15",
+					"SK_DSC" : "BA_SK_DSC_4",
+					"SK_DSC_POPUP" : "BA_SK_DSC_POPUP_4"
+				},
+				{
+					"KEY" : 16,
+					"TYPE" : 4,
+					"PARA" : 40,
+					"POS" : 70,
+					"NAME" : "BA_SK_16",
+					"SK_DSC" : "BA_SK_DSC_4",
+					"SK_DSC_POPUP" : "BA_SK_DSC_POPUP_4"
+				},
+				{
+					"KEY" : 17,
+					"TYPE" : 5,
+					"PARA" : 4,
+					"POS" : 5,
+					"NAME" : "BA_SK_17",
+					"SK_DSC" : "BA_SK_DSC_5",
+					"SK_DSC_POPUP" : "BA_SK_DSC_POPUP_5"
+				},
+				{
+					"KEY" : 18,
+					"TYPE" : 5,
+					"PARA" : 4,
+					"POS" : 10,
+					"NAME" : "BA_SK_18",
+					"SK_DSC" : "BA_SK_DSC_5",
+					"SK_DSC_POPUP" : "BA_SK_DSC_POPUP_5"
+				},
+				{
+					"KEY" : 19,
+					"TYPE" : 5,
+					"PARA" : 4,
+					"POS" : 30,
+					"NAME" : "BA_SK_19",
+					"SK_DSC" : "BA_SK_DSC_5",
+					"SK_DSC_POPUP" : "BA_SK_DSC_POPUP_5"
+				},
+				{
+					"KEY" : 20,
+					"TYPE" : 5,
+					"PARA" : 6,
+					"POS" : 50,
+					"NAME" : "BA_SK_20",
+					"SK_DSC" : "BA_SK_DSC_5",
+					"SK_DSC_POPUP" : "BA_SK_DSC_POPUP_5"
+				},
+				{
+					"KEY" : 21,
+					"TYPE" : 6,
+					"PARA" : 3,
+					"POS" : 5,
+					"NAME" : "BA_SK_21",
+					"SK_DSC" : "BA_SK_DSC_6",
+					"SK_DSC_POPUP" : "BA_SK_DSC_POPUP_6"
+				},
+				{
+					"KEY" : 22,
+					"TYPE" : 6,
+					"PARA" : 3,
+					"POS" : 10,
+					"NAME" : "BA_SK_22",
+					"SK_DSC" : "BA_SK_DSC_6",
+					"SK_DSC_POPUP" : "BA_SK_DSC_POPUP_6"
+				},
+				{
+					"KEY" : 23,
+					"TYPE" : 6,
+					"PARA" : 3,
+					"POS" : 30,
+					"NAME" : "BA_SK_23",
+					"SK_DSC" : "BA_SK_DSC_6",
+					"SK_DSC_POPUP" : "BA_SK_DSC_POPUP_6"
+				},
+				{
+					"KEY" : 24,
+					"TYPE" : 6,
+					"PARA" : 5,
+					"POS" : 50,
+					"NAME" : "BA_SK_24",
+					"SK_DSC" : "BA_SK_DSC_6",
+					"SK_DSC_POPUP" : "BA_SK_DSC_POPUP_6"
+				},
+				{
+					"KEY" : 25,
+					"TYPE" : 7,
+					"PARA" : 1,
+					"POS" : 10,
+					"NAME" : "BA_SK_25",
+					"SK_DSC" : "BA_SK_DSC_7",
+					"SK_DSC_POPUP" : "BA_SK_DSC_POPUP_7"
+				},
+				{
+					"KEY" : 26,
+					"TYPE" : 7,
+					"PARA" : 1,
+					"POS" : 30,
+					"NAME" : "BA_SK_26",
+					"SK_DSC" : "BA_SK_DSC_7",
+					"SK_DSC_POPUP" : "BA_SK_DSC_POPUP_7"
+				},
+				{
+					"KEY" : 27,
+					"TYPE" : 7,
+					"PARA" : 1,
+					"POS" : 20,
+					"NAME" : "BA_SK_27",
+					"SK_DSC" : "BA_SK_DSC_7",
+					"SK_DSC_POPUP" : "BA_SK_DSC_POPUP_7"
+				},
+				{
+					"KEY" : 28,
+					"TYPE" : 7,
+					"PARA" : 1,
+					"POS" : 50,
+					"NAME" : "BA_SK_28",
+					"SK_DSC" : "BA_SK_DSC_7",
+					"SK_DSC_POPUP" : "BA_SK_DSC_POPUP_7"
+				},
+				{
+					"KEY" : 29,
+					"TYPE" : 8,
+					"PARA" : 10,
+					"POS" : 10,
+					"NAME" : "BA_SK_29",
+					"SK_DSC" : "BA_SK_DSC_8",
+					"SK_DSC_POPUP" : "BA_SK_DSC_POPUP_8"
+				},
+				{
+					"KEY" : 30,
+					"TYPE" : 8,
+					"PARA" : 10,
+					"POS" : 30,
+					"NAME" : "BA_SK_30",
+					"SK_DSC" : "BA_SK_DSC_8",
+					"SK_DSC_POPUP" : "BA_SK_DSC_POPUP_8"
+				},
+				{
+					"KEY" : 31,
+					"TYPE" : 8,
+					"PARA" : 10,
+					"POS" : 20,
+					"NAME" : "BA_SK_31",
+					"SK_DSC" : "BA_SK_DSC_8",
+					"SK_DSC_POPUP" : "BA_SK_DSC_POPUP_8"
+				},
+				{
+					"KEY" : 32,
+					"TYPE" : 8,
+					"PARA" : 10,
+					"POS" : 50,
+					"NAME" : "BA_SK_32",
+					"SK_DSC" : "BA_SK_DSC_8",
+					"SK_DSC_POPUP" : "BA_SK_DSC_POPUP_8"
+				},
+				{
+					"KEY" : 33,
+					"TYPE" : 9,
+					"PARA" : 1000,
+					"POS" : 10,
+					"NAME" : "BA_SK_33",
+					"SK_DSC" : "BA_SK_DSC_9",
+					"SK_DSC_POPUP" : "BA_SK_DSC_POPUP_9"
+				},
+				{
+					"KEY" : 34,
+					"TYPE" : 9,
+					"PARA" : 1000,
+					"POS" : 30,
+					"NAME" : "BA_SK_34",
+					"SK_DSC" : "BA_SK_DSC_9",
+					"SK_DSC_POPUP" : "BA_SK_DSC_POPUP_9"
+				},
+				{
+					"KEY" : 35,
+					"TYPE" : 9,
+					"PARA" : 1000,
+					"POS" : 20,
+					"NAME" : "BA_SK_35",
+					"SK_DSC" : "BA_SK_DSC_9",
+					"SK_DSC_POPUP" : "BA_SK_DSC_POPUP_9"
+				},
+				{
+					"KEY" : 36,
+					"TYPE" : 9,
+					"PARA" : 1500,
+					"POS" : 50,
+					"NAME" : "BA_SK_36",
+					"SK_DSC" : "BA_SK_DSC_9",
+					"SK_DSC_POPUP" : "BA_SK_DSC_POPUP_9"
+				},
+				{
+					"KEY" : 37,
+					"TYPE" : 10,
+					"PARA" : 30,
+					"POS" : 20,
+					"NAME" : "BA_SK_37",
+					"SK_DSC" : "BA_SK_DSC_10",
+					"SK_DSC_POPUP" : "BA_SK_DSC_POPUP_10"
+				},
+				{
+					"KEY" : 38,
+					"TYPE" : 10,
+					"PARA" : 50,
+					"POS" : 30,
+					"NAME" : "BA_SK_38",
+					"SK_DSC" : "BA_SK_DSC_10",
+					"SK_DSC_POPUP" : "BA_SK_DSC_POPUP_10"
+				},
+				{
+					"KEY" : 39,
+					"TYPE" : 10,
+					"PARA" : 30,
+					"POS" : 10,
+					"NAME" : "BA_SK_39",
+					"SK_DSC" : "BA_SK_DSC_10",
+					"SK_DSC_POPUP" : "BA_SK_DSC_POPUP_10"
+				},
+				{
+					"KEY" : 40,
+					"TYPE" : 10,
+					"PARA" : 50,
+					"POS" : 50,
+					"NAME" : "BA_SK_40",
+					"SK_DSC" : "BA_SK_DSC_10",
+					"SK_DSC_POPUP" : "BA_SK_DSC_POPUP_10"
+				}
+				]
+}

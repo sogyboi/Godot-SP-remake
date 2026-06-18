@@ -1,0 +1,223 @@
+{
+    "metadata": {
+        "source_file": "fuse.plist",
+        "source_path": "C:\\Users\\kylep\\Documents\\godot-spirit-stone-remake\\ref\\assets\\medium\\fuse.plist",
+        "texture_name": "fuse.png",
+        "format": 2,
+        "pixel_format": null,
+        "size": "{1024,1024}",
+        "sprite_count": 7
+    },
+    "sprites": [
+        {
+            "sprite_name": "box_glass2.png",
+            "source_texture": "fuse.png",
+            "texture_name": "fuse.png",
+            "x": 2,
+            "y": 2,
+            "w": 590,
+            "h": 72,
+            "rect": {
+                "x": 2,
+                "y": 2,
+                "w": 590,
+                "h": 72
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 590,
+                "h": 74
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 1,
+                "w": 590,
+                "h": 72
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "cardmenu_select_button.png",
+            "source_texture": "fuse.png",
+            "texture_name": "fuse.png",
+            "x": 2,
+            "y": 908,
+            "w": 289,
+            "h": 81,
+            "rect": {
+                "x": 2,
+                "y": 908,
+                "w": 289,
+                "h": 81
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 289,
+                "h": 81
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 289,
+                "h": 81
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "cardmenu_select_button_ov.png",
+            "source_texture": "fuse.png",
+            "texture_name": "fuse.png",
+            "x": 2,
+            "y": 617,
+            "w": 289,
+            "h": 81,
+            "rect": {
+                "x": 2,
+                "y": 617,
+                "w": 289,
+                "h": 81
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 289,
+                "h": 81
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 289,
+                "h": 81
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "fuse_info_box.png",
+            "source_texture": "fuse.png",
+            "texture_name": "fuse.png",
+            "x": 2,
+            "y": 76,
+            "w": 589,
+            "h": 477,
+            "rect": {
+                "x": 2,
+                "y": 76,
+                "w": 589,
+                "h": 477
+            },
+            "offset": {
+                "x": -1,
+                "y": 1
+            },
+            "original_size": {
+                "w": 593,
+                "h": 481
+            },
+            "source_color_rect": {
+                "x": 1,
+                "y": 1,
+                "w": 589,
+                "h": 477
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "list_selectbox_long.png",
+            "source_texture": "fuse.png",
+            "texture_name": "fuse.png",
+            "x": 980,
+            "y": 2,
+            "w": 149,
+            "h": 36,
+            "rect": {
+                "x": 980,
+                "y": 2,
+                "w": 149,
+                "h": 36
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 161,
+                "h": 44
+            },
+            "source_color_rect": {
+                "x": 6,
+                "y": 4,
+                "w": 149,
+                "h": 36
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "set_info_box.png",
+            "source_texture": "fuse.png",
+            "texture_name": "fuse.png",
+            "x": 594,
+            "y": 2,
+            "w": 589,
+            "h": 384,
+            "rect": {
+                "x": 594,
+                "y": 2,
+                "w": 589,
+                "h": 384
+            },
+            "offset": {
+                "x": 0,
+                "y": 1
+            },
+            "original_size": {
+                "w": 593,
+                "h": 388
+            },
+            "source_color_rect": {
+                "x": 2,
+                "y": 1,
+                "w": 589,
+                "h": 384
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "set_info_minibox.png",
+            "source_texture": "fuse.png",
+            "texture_name": "fuse.png",
+            "x": 2,
+            "y": 555,
+            "w": 589,
+            "h": 60,
+            "rect": {
+                "x": 2,
+                "y": 555,
+                "w": 589,
+                "h": 60
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 593,
+                "h": 62
+            },
+            "source_color_rect": {
+                "x": 2,
+                "y": 1,
+                "w": 589,
+                "h": 60
+            },
+            "rotated": false
+        }
+    ]
+}

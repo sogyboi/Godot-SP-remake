@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "updated_at": "2026-05-24T00:00:00",
+  "known_patterns": [
+    {
+      "id": "objectdb_leaked_at_exit",
+      "match": "ObjectDB instances leaked at exit",
+      "severity": "warning",
+      "note": "Known shutdown noise on some graphical capture paths."
+    },
+    {
+      "id": "resources_still_in_use_at_exit",
+      "match": "Resources still in use at exit",
+      "severity": "warning",
+      "note": "Known shutdown cleanup chatter unless paired with a smoke failure."
+    },
+    {
+      "id": "integer_division_decimal_part_discarded",
+      "match": "Integer division, decimal part will be discarded",
+      "severity": "warning",
+      "note": "Known game_state warning present before this tooling pass."
+    },
+    {
+      "id": "stage_stamina_cost_shadowed",
+      "match": "stage_stamina_cost",
+      "severity": "warning",
+      "note": "Known quest_campaign_catalog shadow warning from existing project state."
+    },
+    {
+      "id": "reward_recovery_restores_backup",
+      "match": "Active save was missing or invalid. Restoring from backup.",
+      "severity": "warning",
+      "note": "Intentional reward_save_recovery smoke path that corrupts the live save to prove backup restore."
+    },
+    {
+      "id": "reward_recovery_double_invalid_fallback",
+      "match": "Unable to recover a valid save from",
+      "severity": "warning",
+      "note": "Intentional reward_save_recovery smoke path that corrupts both live and backup saves to prove starter fallback."
+    }
+  ]
+}

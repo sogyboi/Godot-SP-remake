@@ -1,0 +1,105 @@
+[gd_scene format=3]
+
+[node name="EvolvePickerRow" type="TextureButton"]
+custom_minimum_size = Vector2(472, 96)
+layout_mode = 3
+anchors_preset = 0
+offset_right = 472.0
+offset_bottom = 96.0
+mouse_default_cursor_shape = 2
+
+[node name="Panel" type="TextureRect" parent="."]
+custom_minimum_size = Vector2(472, 96)
+layout_mode = 0
+offset_right = 472.0
+offset_bottom = 96.0
+mouse_filter = 2
+metadata/frame_set = "common"
+metadata/frame_name = "box_common.png"
+
+[node name="CardBack" type="TextureRect" parent="."]
+custom_minimum_size = Vector2(72, 88)
+layout_mode = 0
+offset_left = 12.0
+offset_top = 4.0
+offset_right = 84.0
+offset_bottom = 92.0
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="CardFrame" type="TextureRect" parent="."]
+custom_minimum_size = Vector2(72, 88)
+layout_mode = 0
+offset_left = 12.0
+offset_top = 4.0
+offset_right = 84.0
+offset_bottom = 92.0
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="GradeBadge" type="TextureRect" parent="."]
+custom_minimum_size = Vector2(24, 24)
+layout_mode = 0
+offset_left = 12.0
+offset_top = 4.0
+offset_right = 36.0
+offset_bottom = 28.0
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="NameLabel" type="Label" parent="."]
+custom_minimum_size = Vector2(236, 24)
+layout_mode = 0
+offset_left = 98.0
+offset_top = 12.0
+offset_right = 334.0
+offset_bottom = 36.0
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.98, 0.97, 0.93, 1)
+theme_override_font_sizes/font_size = 18
+text = "CARD"
+vertical_alignment = 1
+
+[node name="MetaLabel" type="Label" parent="."]
+custom_minimum_size = Vector2(236, 44)
+layout_mode = 0
+offset_left = 98.0
+offset_top = 38.0
+offset_right = 334.0
+offset_bottom = 82.0
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.86, 0.88, 0.91, 1)
+theme_override_font_sizes/font_size = 14
+text = "Lv 1 / ATK 0 / HP 0"
+vertical_alignment = 1
+
+[node name="HintLabel" type="Label" parent="."]
+custom_minimum_size = Vector2(118, 22)
+layout_mode = 0
+offset_left = 342.0
+offset_top = 16.0
+offset_right = 460.0
+offset_bottom = 38.0
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.86, 0.95, 0.81, 1)
+theme_override_font_sizes/font_size = 13
+text = "READY"
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="TargetLabel" type="Label" parent="."]
+custom_minimum_size = Vector2(118, 34)
+layout_mode = 0
+offset_left = 342.0
+offset_top = 42.0
+offset_right = 460.0
+offset_bottom = 76.0
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.99, 0.92, 0.77, 1)
+theme_override_font_sizes/font_size = 13
+text = "Next: CARD"
+horizontal_alignment = 2
+vertical_alignment = 1

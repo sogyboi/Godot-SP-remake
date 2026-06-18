@@ -1,0 +1,63 @@
+{
+  "events": [
+    {
+      "id": "christmas_cards_december",
+      "title": "Christmas Cards",
+      "banner_path": "res://ref/events/christmas_banner.png",
+      "start_month": 12,
+      "start_day": 1,
+      "end_month": 12,
+      "end_day": 31,
+      "active_window": {
+        "mode": "local_month_day",
+        "start_month": 12,
+        "start_day": 1,
+        "end_month": 12,
+        "end_day": 31,
+        "label": "DECEMBER"
+      },
+      "preview_enabled": false,
+      "route": "cards",
+      "attendance_event_id": "daily_december_10_day",
+      "summon_tab": "card",
+      "summon_offer_ids": [
+        "christmas_anxo_pack_1",
+        "christmas_anxo_pack_5",
+        "christmas_anxo_pack_10",
+        "christmas_anxo_copy_pack"
+      ],
+      "card_ids": [703],
+      "featured_catalog_ids": [703],
+      "obtainable_catalog_ids": [703],
+      "evolution_preview_catalog_ids": [704],
+      "source_display": {
+        "source_catalog_id": 703,
+        "preview_catalog_id": 704,
+        "source_label": "Christmas ANXO",
+        "preview_label": "Christmas ANXO+",
+        "relationship": "evolution"
+      },
+      "summary": "Christmas ANXO is featured during December. Christmas ANXO+ is shown as the evolution preview.",
+      "how_to_get": "Summon Christmas ANXO from the December card-tab offers, then evolve copies to preview Christmas ANXO+.",
+      "drop_source_lines": [
+        "Attendance: day 10 of daily_december_10_day grants Christmas ANXO.",
+        "Summon: XMAS 1, XMAS 5, XMAS 10, and ANXO COPY are visible in December.",
+        "Rate: featured 12%; UR pity 120 pulls; featured pity 240 pulls.",
+        "Evolution: Christmas ANXO+ requires 2x Christmas ANXO."
+      ]
+    },
+    {
+      "id": "valentines_sr_cards",
+      "title": "Valentine's SR Cards",
+      "banner_path": "res://ref/events/valentines_banner.png",
+      "start_month": 2,
+      "start_day": 1,
+      "end_month": 2,
+      "end_day": 28,
+      "preview_enabled": true,
+      "card_ids": [419, 420, 421, 422],
+      "summary": "Limited Valentine's Day special cards are available until February 28.",
+      "how_to_get": "They are obtained like any other card during the event. Gold Packs have a better chance for Rare and SR cards."
+    }
+  ]
+}

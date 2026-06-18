@@ -1,0 +1,81 @@
+{
+    "notices":  [
+                    {
+                        "id":  "v0.2.1-alpha",
+                        "version":  "v0.2.1 Alpha",
+                        "date":  "2026.05.27",
+                        "category":  "Patch Notes",
+                        "title":  "0.2.1 Alpha Tester Update",
+                        "summary":  "Tester build 0.2.1-alpha is ready with updated APK, Windows package, manifest, and release notes.",
+                        "highlight":  "major",
+                        "pinned":  true,
+                        "body_md":  "Spirit Stone Remake v0.2.1-alpha tester release\n\n- Version code: 13\n- Required update: No\n- windows: tester package included.\r\n- android: tester package included."
+                    },
+                    {
+                        "id":  "v0.2.1-alpha hotfix",
+                        "version":  "v0.2.1 alpha hotfix",
+                        "date":  "2026.05.27",
+                        "category":  "Patch Notes",
+                        "title":  "0.2.1 alpha hotfix Tester Update",
+                        "summary":  "Tester build 0.2.1-alpha hotfix is ready with updated APK, Windows package, manifest, and release notes.",
+                        "highlight":  "major",
+                        "pinned":  false,
+                        "body_md":  "Spirit Stone Remake v0.2.1-alpha hotfix tester release\n\n- Version code: 13\n- Required update: No\n- windows: tester package included.\r\n- android: tester package included."
+                    },
+                    {
+                        "id":  "v0.2-alpha",
+                        "version":  "v0.2 Alpha",
+                        "date":  "2026.05.26",
+                        "category":  "Patch Notes",
+                        "title":  "0.2 Alpha Tester Update",
+                        "summary":  "Tester build 0.2-alpha is ready with updated APK, Windows package, manifest, and release notes.",
+                        "highlight":  "major",
+                        "pinned":  false,
+                        "body_md":  "new test build"
+                    },
+                    {
+                        "id":  "v0.1.6.1-alpha",
+                        "version":  "v0.1.6.1 Alpha",
+                        "date":  "2026.05.22",
+                        "category":  "Patch Notes",
+                        "title":  "0.1.6.1 Alpha Tester Update",
+                        "summary":  "Tester build 0.1.6.1-alpha is ready with updated APK, Windows package, manifest, and release notes.",
+                        "highlight":  "major",
+                        "pinned":  false,
+                        "body_md":  "Spirit Stone Remake v0.1.6.1-alpha tester release\n\n- Version code: 12\n- Required update: No\n- windows: tester package included.\r\n- android: tester package included."
+                    },
+                    {
+                        "id":  "v0.1.6-alpha",
+                        "version":  "v0.1.6 Alpha",
+                        "date":  "2026.05.09",
+                        "category":  "Patch Notes",
+                        "title":  "0.1.6 Alpha Tester Update",
+                        "summary":  "Tester build 0.1.6-alpha is ready with updated APK, Windows package, manifest, and release notes.",
+                        "highlight":  "major",
+                        "pinned":  false,
+                        "body_md":  "# Spirit Stones Remake 0.1.6 Alpha\n\n\n## Faster menus, cleaner boot, and safer loading\n\nLoading and menu have been dramatically improved from over 14 seconds down to almost 2. this is from splash screen all the way to main menu. \n\nLarge card libraries should be much less should now load fully and not lag on page changes.\n\n\n## Battle Mode and PvP groundwork\n\nBattle Mode and PvP have had a lot of system work.\n\nThe game now has more of the pieces needed for \"player-vs-player\" style battles, live battle flow, rival turns, and simulated battle checks. This still needs testing, but the foundation is much stronger than it was in 0.1.2.\n\nCombat board rules were also tightened up. no more connecting bombs, swords and potions all at the same time :O\n\n\n## Combat and reward polish\n\nReward screens should feel cleaner, there was a bug/ visual issue that one of the chest drops was a card drop when it was actually just saying \"you got a card pull for completing this stage\" it was confusing and not even a reward its now gone.\nRandom Box and Super Random Box behavior was improved too. They can now open in larger batches more like the chest reward flow, instead of feeling like you have to tap through everything one at a time.\n\nThere is also new account level-up popup plumbing. When battle EXP causes the account level to go up, the popup is handled back on the main menu instead of inside the battle. For now it shows the level change and EXP progress only. No extra level-up rewards are being invented yet until there is a real reward table for it.\n\nOlder players updating the APK should not get spammed with old level-up popups. Their current level is treated as the baseline the first time the new tracking is added.\n\n## Guild, explorer, and guild war updates\n\nGuild systems have had more cleanup and presentation work.\n\nGuild Explorer has a more complete expedition feel now, with clearer travel/reward presentation and safer handling around locked cards, recalls, and active expedition teams.\n\nGuild War and guild boss style screens have also had more work. Boss HP, guild stones, weekly progress, member contribution style info, and reward display should be clearer than before.\n\nSome of this still needs real player testing, especially anything involving timing, saves, or weekly-style progress.\n\n## Options, music, and phone controls\n\nOptions got a lot of practical cleanup for Android and touch screens.\n\nThere is now a main menu music picker in Options. Right now it has the classic menu music and the splash piano music. later when more music is added i\u0027d like to give players the option to change what music is being used. i love the main menu bg music, but when you hear it start over and over 4000x maybe putting another song might not burn into your mind hhaha\nIf the splash piano music is selected as the main menu music, it should keep playing smoothly from the splash screen into the main menu instead of restarting when the menu opens.\n\nA lot of menu scrolling was also cleaned up. Some vertical menus had a small left/right drift while scrolling, which made phone gestures feel worse. Those menus should now stay locked vertically where possible.\n\nAndroid notification options were added too. These are for local device reminders for timed game systems. They still need more APK testing, but the menu and system plumbing are in place.\n\n## Notice menu and tester update flow\n\nThe Notice menu on the main screen has been turned into a better patch notes and tester update center.\n\nThe game can check a tester release manifest from GitHub and show update information in-game. This is meant to make tester builds easier to follow without needing every note to be sent manually.\n\nThe in-APK update/download flow still needs more testing and may not be fully reliable yet, but the update center direction is in place.\n\n## Cards, party, and skill info\n\nCard and party screens have kept getting readability work.\n\nCard assignment chips and lock warnings are clearer, so it is easier to tell if a card is being used in Party, Hellgate, Guild, Explorer, or another locked state.\n\nSkill text and party info have been cleaned up to better match what actually happens in battle. Some active party skill work has also been connected deeper into the combat path, instead of only existing as menu text.\n\nThis is still an area that needs more testing because card data, skill text, and real battle behavior all need to keep matching each other.\n\n## Main menu polish\n\n\nMenu return behavior is safer, popup timing is cleaner, the top bar refreshes more reliably after certain changes, and newer systems like account level-up notices are owned by the main menu instead of being scattered through battle or loading.\n\nThis should make the game feel more stable when bouncing between battle, rewards, menus, options, guild, cards, and update screens.\n\n## Still needs testing\n\nThis is still an alpha tester build, so there are some areas that especially need more eyes.\n\nBattle Mode and PvP need real testing.\n\nGuild War, Guild Explorer, and timed systems need more save/load testing.\n\nAndroid notifications need APK testing.\n\nThe new music picker, account level-up popup, and special tile combat rules should be watched closely for weird edge cases.\n\nThere is a lot more that changed in small places, but these are the bigger system updates since 0.1.2."
+                    },
+                    {
+                        "id":  "v0.1.5-alpha",
+                        "version":  "v0.1.5 Alpha",
+                        "date":  "2026.05.09",
+                        "category":  "Patch Notes",
+                        "title":  "0.1.5 Alpha Tester Update",
+                        "summary":  "Tester build 0.1.5-alpha is ready with updated APK, Windows package, manifest, and release notes.",
+                        "highlight":  "major",
+                        "pinned":  false,
+                        "body_md":  "Spirit Stone Remake v0.1.5-alpha tester release\n\n- Version code: 11\n- Required update: No\n- windows: tester package included.\r\n- android: tester package included."
+                    },
+                    {
+                        "id":  "v0.1.4-alpha",
+                        "version":  "v0.1.4 Alpha",
+                        "date":  "2026.05.09",
+                        "category":  "Patch Notes",
+                        "title":  "0.1.4 Alpha: Loading, Battle, Guild, And Update Fixes",
+                        "summary":  "A tester update focused on faster menu handoff, clearer Battle Mode and Guild flows, stronger edge-case coverage, and a safer Android update download path.",
+                        "highlight":  "major",
+                        "pinned":  false,
+                        "body_md":  "# 0.1.4 Alpha Update Notes\n\n## Faster Startup And Menus\n- The first loading screen no longer waits on every hidden menu warmup before showing the main menu.\n- The main menu appears sooner while heavier secondary screens warm after the handoff.\n- Card catalog, monster catalog, battle block sprite data, and menu cache checks reuse more work instead of reparsing or rebuilding as often.\n\n## Battle Mode And PvP\n- Battle Mode now makes turn ownership, rival HP slots, KO state, and AI actions easier to understand during duels.\n- PvP rival setup, rating changes, Battle Wine, Battle Coins, shop offers, and ranking rewards received a focused tuning pass.\n- Edge cases now have stronger coverage, including abandon, mid-match close, empty party, no wine, defeat, and season rollover paths.\n\n## Guild War And Guild Explorer\n- Guild War explains boss HP, guild stones, weekly reward progress, and last battle result more clearly.\n- Guild War boss and reward loops received a balance and smoke-test pass.\n- Guild Explorer now has clearer timer, reward, and locked-slot messaging.\n\n## Tester Update Flow\n- Android update downloads now open the GitHub release page instead of direct APK asset links that could stall on some Android download screens.\n- The Notice Update Center verifies Android and Windows download targets separately.\n- 0.1.4 alpha build metadata is aligned across the project, export presets, and updater config.\n\n## Notes For Testers\n- This is still an offline alpha, and some data may remain placeholder while systems are rebuilt.\n- Android tester builds are debug-signed unless a release keystore is configured, so update installs may depend on matching the previous tester build signature.\n- Please focus testing on startup loading, Battle Mode duels, Guild War, Guild Explorer, and the Android update flow."
+                    }
+                ]
+}

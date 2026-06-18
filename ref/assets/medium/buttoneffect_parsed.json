@@ -1,0 +1,523 @@
+{
+    "metadata": {
+        "source_file": "buttoneffect.plist",
+        "source_path": "C:\\Users\\kylep\\Documents\\godot-spirit-stone-remake\\ref\\assets\\medium\\buttoneffect.plist",
+        "texture_name": "buttoneffect.png",
+        "format": 2,
+        "pixel_format": null,
+        "size": "{512,1024}",
+        "sprite_count": 17
+    },
+    "sprites": [
+        {
+            "sprite_name": "buttoneffect0.png",
+            "source_texture": "buttoneffect.png",
+            "texture_name": "buttoneffect.png",
+            "x": 225,
+            "y": 251,
+            "w": 221,
+            "h": 81,
+            "rect": {
+                "x": 225,
+                "y": 251,
+                "w": 221,
+                "h": 81
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 221,
+                "h": 81
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 221,
+                "h": 81
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "buttoneffect1.png",
+            "source_texture": "buttoneffect.png",
+            "texture_name": "buttoneffect.png",
+            "x": 2,
+            "y": 251,
+            "w": 221,
+            "h": 81,
+            "rect": {
+                "x": 2,
+                "y": 251,
+                "w": 221,
+                "h": 81
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 221,
+                "h": 81
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 221,
+                "h": 81
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "buttoneffect2.png",
+            "source_texture": "buttoneffect.png",
+            "texture_name": "buttoneffect.png",
+            "x": 225,
+            "y": 168,
+            "w": 221,
+            "h": 81,
+            "rect": {
+                "x": 225,
+                "y": 168,
+                "w": 221,
+                "h": 81
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 221,
+                "h": 81
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 221,
+                "h": 81
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "buttoneffect3.png",
+            "source_texture": "buttoneffect.png",
+            "texture_name": "buttoneffect.png",
+            "x": 2,
+            "y": 168,
+            "w": 221,
+            "h": 81,
+            "rect": {
+                "x": 2,
+                "y": 168,
+                "w": 221,
+                "h": 81
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 221,
+                "h": 81
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 221,
+                "h": 81
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "buttoneffect4.png",
+            "source_texture": "buttoneffect.png",
+            "texture_name": "buttoneffect.png",
+            "x": 2,
+            "y": 168,
+            "w": 221,
+            "h": 81,
+            "rect": {
+                "x": 2,
+                "y": 168,
+                "w": 221,
+                "h": 81
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 221,
+                "h": 81
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 221,
+                "h": 81
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "buttoneffect5.png",
+            "source_texture": "buttoneffect.png",
+            "texture_name": "buttoneffect.png",
+            "x": 225,
+            "y": 85,
+            "w": 221,
+            "h": 81,
+            "rect": {
+                "x": 225,
+                "y": 85,
+                "w": 221,
+                "h": 81
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 221,
+                "h": 81
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 221,
+                "h": 81
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "buttoneffect6.png",
+            "source_texture": "buttoneffect.png",
+            "texture_name": "buttoneffect.png",
+            "x": 2,
+            "y": 85,
+            "w": 221,
+            "h": 81,
+            "rect": {
+                "x": 2,
+                "y": 85,
+                "w": 221,
+                "h": 81
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 221,
+                "h": 81
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 221,
+                "h": 81
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "buttoneffect7.png",
+            "source_texture": "buttoneffect.png",
+            "texture_name": "buttoneffect.png",
+            "x": 225,
+            "y": 2,
+            "w": 221,
+            "h": 81,
+            "rect": {
+                "x": 225,
+                "y": 2,
+                "w": 221,
+                "h": 81
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 221,
+                "h": 81
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 221,
+                "h": 81
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "buttoneffect8.png",
+            "source_texture": "buttoneffect.png",
+            "texture_name": "buttoneffect.png",
+            "x": 2,
+            "y": 2,
+            "w": 221,
+            "h": 81,
+            "rect": {
+                "x": 2,
+                "y": 2,
+                "w": 221,
+                "h": 81
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 221,
+                "h": 81
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 221,
+                "h": 81
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "circleeffect0.png",
+            "source_texture": "buttoneffect.png",
+            "texture_name": "buttoneffect.png",
+            "x": 184,
+            "y": 850,
+            "w": 180,
+            "h": 170,
+            "rect": {
+                "x": 184,
+                "y": 850,
+                "w": 180,
+                "h": 170
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 180,
+                "h": 170
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 180,
+                "h": 170
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "circleeffect1.png",
+            "source_texture": "buttoneffect.png",
+            "texture_name": "buttoneffect.png",
+            "x": 2,
+            "y": 850,
+            "w": 180,
+            "h": 170,
+            "rect": {
+                "x": 2,
+                "y": 850,
+                "w": 180,
+                "h": 170
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 180,
+                "h": 170
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 180,
+                "h": 170
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "circleeffect2.png",
+            "source_texture": "buttoneffect.png",
+            "texture_name": "buttoneffect.png",
+            "x": 184,
+            "y": 678,
+            "w": 180,
+            "h": 170,
+            "rect": {
+                "x": 184,
+                "y": 678,
+                "w": 180,
+                "h": 170
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 180,
+                "h": 170
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 180,
+                "h": 170
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "circleeffect3.png",
+            "source_texture": "buttoneffect.png",
+            "texture_name": "buttoneffect.png",
+            "x": 2,
+            "y": 678,
+            "w": 180,
+            "h": 170,
+            "rect": {
+                "x": 2,
+                "y": 678,
+                "w": 180,
+                "h": 170
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 180,
+                "h": 170
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 180,
+                "h": 170
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "circleeffect4.png",
+            "source_texture": "buttoneffect.png",
+            "texture_name": "buttoneffect.png",
+            "x": 184,
+            "y": 506,
+            "w": 180,
+            "h": 170,
+            "rect": {
+                "x": 184,
+                "y": 506,
+                "w": 180,
+                "h": 170
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 180,
+                "h": 170
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 180,
+                "h": 170
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "circleeffect5.png",
+            "source_texture": "buttoneffect.png",
+            "texture_name": "buttoneffect.png",
+            "x": 2,
+            "y": 506,
+            "w": 180,
+            "h": 170,
+            "rect": {
+                "x": 2,
+                "y": 506,
+                "w": 180,
+                "h": 170
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 180,
+                "h": 170
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 180,
+                "h": 170
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "circleeffect6.png",
+            "source_texture": "buttoneffect.png",
+            "texture_name": "buttoneffect.png",
+            "x": 184,
+            "y": 334,
+            "w": 180,
+            "h": 170,
+            "rect": {
+                "x": 184,
+                "y": 334,
+                "w": 180,
+                "h": 170
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 180,
+                "h": 170
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 180,
+                "h": 170
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "circleeffect7.png",
+            "source_texture": "buttoneffect.png",
+            "texture_name": "buttoneffect.png",
+            "x": 2,
+            "y": 334,
+            "w": 180,
+            "h": 170,
+            "rect": {
+                "x": 2,
+                "y": 334,
+                "w": 180,
+                "h": 170
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 180,
+                "h": 170
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 180,
+                "h": 170
+            },
+            "rotated": false
+        }
+    ]
+}

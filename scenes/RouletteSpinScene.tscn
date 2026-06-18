@@ -1,0 +1,10 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/roulette_spin_scene.gd" id="1_roulette"]
+
+[node name="RouletteSpinScene" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 640.0
+offset_bottom = 1136.0
+script = ExtResource("1_roulette")

@@ -1,0 +1,850 @@
+{
+    "metadata": {
+        "source_file": "option.plist",
+        "source_path": "C:\\Users\\kylep\\Documents\\godot-spirit-stone-remake\\ref\\assets\\medium\\option.plist",
+        "texture_name": "option.png",
+        "format": 2,
+        "pixel_format": null,
+        "size": "{512,1024}",
+        "sprite_count": 28
+    },
+    "sprites": [
+        {
+            "sprite_name": "chinese.png",
+            "source_texture": "option.png",
+            "texture_name": "option.png",
+            "x": 281,
+            "y": 735,
+            "w": 84,
+            "h": 58,
+            "rect": {
+                "x": 281,
+                "y": 735,
+                "w": 84,
+                "h": 58
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 84,
+                "h": 58
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 84,
+                "h": 58
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "english.png",
+            "source_texture": "option.png",
+            "texture_name": "option.png",
+            "x": 367,
+            "y": 675,
+            "w": 84,
+            "h": 58,
+            "rect": {
+                "x": 367,
+                "y": 675,
+                "w": 84,
+                "h": 58
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 84,
+                "h": 58
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 84,
+                "h": 58
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "france.png",
+            "source_texture": "option.png",
+            "texture_name": "option.png",
+            "x": 281,
+            "y": 675,
+            "w": 84,
+            "h": 58,
+            "rect": {
+                "x": 281,
+                "y": 675,
+                "w": 84,
+                "h": 58
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 84,
+                "h": 58
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 84,
+                "h": 58
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "germany.png",
+            "source_texture": "option.png",
+            "texture_name": "option.png",
+            "x": 367,
+            "y": 615,
+            "w": 84,
+            "h": 58,
+            "rect": {
+                "x": 367,
+                "y": 615,
+                "w": 84,
+                "h": 58
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 84,
+                "h": 58
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 84,
+                "h": 58
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "indonesia.png",
+            "source_texture": "option.png",
+            "texture_name": "option.png",
+            "x": 281,
+            "y": 615,
+            "w": 84,
+            "h": 58,
+            "rect": {
+                "x": 281,
+                "y": 615,
+                "w": 84,
+                "h": 58
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 84,
+                "h": 58
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 84,
+                "h": 58
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "japanese.png",
+            "source_texture": "option.png",
+            "texture_name": "option.png",
+            "x": 221,
+            "y": 701,
+            "w": 84,
+            "h": 58,
+            "rect": {
+                "x": 221,
+                "y": 701,
+                "w": 84,
+                "h": 58
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 84,
+                "h": 58
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 84,
+                "h": 58
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "korean.png",
+            "source_texture": "option.png",
+            "texture_name": "option.png",
+            "x": 221,
+            "y": 615,
+            "w": 84,
+            "h": 58,
+            "rect": {
+                "x": 221,
+                "y": 615,
+                "w": 84,
+                "h": 58
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 84,
+                "h": 58
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 84,
+                "h": 58
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "malaysia.png",
+            "source_texture": "option.png",
+            "texture_name": "option.png",
+            "x": 194,
+            "y": 927,
+            "w": 84,
+            "h": 58,
+            "rect": {
+                "x": 194,
+                "y": 927,
+                "w": 84,
+                "h": 58
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 84,
+                "h": 58
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 84,
+                "h": 58
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "option_alpha.png",
+            "source_texture": "option.png",
+            "texture_name": "option.png",
+            "x": 2,
+            "y": 1017,
+            "w": 1,
+            "h": 1,
+            "rect": {
+                "x": 2,
+                "y": 1017,
+                "w": 1,
+                "h": 1
+            },
+            "offset": null,
+            "original_size": {
+                "w": 232,
+                "h": 77
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 1,
+                "h": 1
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "option_bg.png",
+            "source_texture": "option.png",
+            "texture_name": "option.png",
+            "x": 2,
+            "y": 2,
+            "w": 480,
+            "h": 611,
+            "rect": {
+                "x": 2,
+                "y": 2,
+                "w": 480,
+                "h": 611
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 488,
+                "h": 617
+            },
+            "source_color_rect": {
+                "x": 4,
+                "y": 3,
+                "w": 480,
+                "h": 611
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "option_bgm_off.png",
+            "source_texture": "option.png",
+            "texture_name": "option.png",
+            "x": 384,
+            "y": 873,
+            "w": 60,
+            "h": 62,
+            "rect": {
+                "x": 384,
+                "y": 873,
+                "w": 60,
+                "h": 62
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 60,
+                "h": 62
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 60,
+                "h": 62
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "option_bgm_on.png",
+            "source_texture": "option.png",
+            "texture_name": "option.png",
+            "x": 384,
+            "y": 807,
+            "w": 64,
+            "h": 62,
+            "rect": {
+                "x": 384,
+                "y": 807,
+                "w": 64,
+                "h": 62
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 64,
+                "h": 62
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 64,
+                "h": 62
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "option_box.png",
+            "source_texture": "option.png",
+            "texture_name": "option.png",
+            "x": 2,
+            "y": 615,
+            "w": 400,
+            "h": 70,
+            "rect": {
+                "x": 2,
+                "y": 615,
+                "w": 400,
+                "h": 70
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 400,
+                "h": 72
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 1,
+                "w": 400,
+                "h": 70
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "option_button.png",
+            "source_texture": "option.png",
+            "texture_name": "option.png",
+            "x": 153,
+            "y": 615,
+            "w": 224,
+            "h": 66,
+            "rect": {
+                "x": 153,
+                "y": 615,
+                "w": 224,
+                "h": 66
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 224,
+                "h": 66
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 224,
+                "h": 66
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "option_emblem_off.png",
+            "source_texture": "option.png",
+            "texture_name": "option.png",
+            "x": 383,
+            "y": 935,
+            "w": 67,
+            "h": 63,
+            "rect": {
+                "x": 383,
+                "y": 935,
+                "w": 67,
+                "h": 63
+            },
+            "offset": {
+                "x": 0,
+                "y": 2
+            },
+            "original_size": {
+                "w": 75,
+                "h": 67
+            },
+            "source_color_rect": {
+                "x": 4,
+                "y": 0,
+                "w": 67,
+                "h": 63
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "option_emblem_on.png",
+            "source_texture": "option.png",
+            "texture_name": "option.png",
+            "x": 317,
+            "y": 864,
+            "w": 69,
+            "h": 65,
+            "rect": {
+                "x": 317,
+                "y": 864,
+                "w": 69,
+                "h": 65
+            },
+            "offset": {
+                "x": 0,
+                "y": 1
+            },
+            "original_size": {
+                "w": 75,
+                "h": 67
+            },
+            "source_color_rect": {
+                "x": 3,
+                "y": 0,
+                "w": 69,
+                "h": 65
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "option_fx_off.png",
+            "source_texture": "option.png",
+            "texture_name": "option.png",
+            "x": 448,
+            "y": 807,
+            "w": 65,
+            "h": 62,
+            "rect": {
+                "x": 448,
+                "y": 807,
+                "w": 65,
+                "h": 62
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 65,
+                "h": 62
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 65,
+                "h": 62
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "option_fx_on.png",
+            "source_texture": "option.png",
+            "texture_name": "option.png",
+            "x": 318,
+            "y": 935,
+            "w": 67,
+            "h": 63,
+            "rect": {
+                "x": 318,
+                "y": 935,
+                "w": 67,
+                "h": 63
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 67,
+                "h": 63
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 67,
+                "h": 63
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "option_hellboss_off.png",
+            "source_texture": "option.png",
+            "texture_name": "option.png",
+            "x": 254,
+            "y": 945,
+            "w": 72,
+            "h": 62,
+            "rect": {
+                "x": 254,
+                "y": 945,
+                "w": 72,
+                "h": 62
+            },
+            "offset": {
+                "x": -1,
+                "y": 1
+            },
+            "original_size": {
+                "w": 82,
+                "h": 70
+            },
+            "source_color_rect": {
+                "x": 4,
+                "y": 3,
+                "w": 72,
+                "h": 62
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "option_hellboss_on.png",
+            "source_texture": "option.png",
+            "texture_name": "option.png",
+            "x": 367,
+            "y": 735,
+            "w": 82,
+            "h": 70,
+            "rect": {
+                "x": 367,
+                "y": 735,
+                "w": 82,
+                "h": 70
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 82,
+                "h": 70
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 82,
+                "h": 70
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "option_select.png",
+            "source_texture": "option.png",
+            "texture_name": "option.png",
+            "x": 74,
+            "y": 615,
+            "w": 232,
+            "h": 77,
+            "rect": {
+                "x": 74,
+                "y": 615,
+                "w": 232,
+                "h": 77
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 232,
+                "h": 77
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 232,
+                "h": 77
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "option_trade_off.png",
+            "source_texture": "option.png",
+            "texture_name": "option.png",
+            "x": 254,
+            "y": 864,
+            "w": 79,
+            "h": 61,
+            "rect": {
+                "x": 254,
+                "y": 864,
+                "w": 79,
+                "h": 61
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 79,
+                "h": 61
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 79,
+                "h": 61
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "option_trade_on.png",
+            "source_texture": "option.png",
+            "texture_name": "option.png",
+            "x": 254,
+            "y": 795,
+            "w": 81,
+            "h": 67,
+            "rect": {
+                "x": 254,
+                "y": 795,
+                "w": 81,
+                "h": 67
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 81,
+                "h": 67
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 81,
+                "h": 67
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "portugal.png",
+            "source_texture": "option.png",
+            "texture_name": "option.png",
+            "x": 194,
+            "y": 841,
+            "w": 84,
+            "h": 58,
+            "rect": {
+                "x": 194,
+                "y": 841,
+                "w": 84,
+                "h": 58
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 84,
+                "h": 58
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 84,
+                "h": 58
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "russia.png",
+            "source_texture": "option.png",
+            "texture_name": "option.png",
+            "x": 134,
+            "y": 935,
+            "w": 84,
+            "h": 58,
+            "rect": {
+                "x": 134,
+                "y": 935,
+                "w": 84,
+                "h": 58
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 84,
+                "h": 58
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 84,
+                "h": 58
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "spanish.png",
+            "source_texture": "option.png",
+            "texture_name": "option.png",
+            "x": 134,
+            "y": 849,
+            "w": 84,
+            "h": 58,
+            "rect": {
+                "x": 134,
+                "y": 849,
+                "w": 84,
+                "h": 58
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 84,
+                "h": 58
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 84,
+                "h": 58
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "thailand.png",
+            "source_texture": "option.png",
+            "texture_name": "option.png",
+            "x": 74,
+            "y": 935,
+            "w": 84,
+            "h": 58,
+            "rect": {
+                "x": 74,
+                "y": 935,
+                "w": 84,
+                "h": 58
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 84,
+                "h": 58
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 84,
+                "h": 58
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "vietnam.png",
+            "source_texture": "option.png",
+            "texture_name": "option.png",
+            "x": 74,
+            "y": 849,
+            "w": 84,
+            "h": 58,
+            "rect": {
+                "x": 74,
+                "y": 849,
+                "w": 84,
+                "h": 58
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 84,
+                "h": 58
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 84,
+                "h": 58
+            },
+            "rotated": true
+        }
+    ]
+}

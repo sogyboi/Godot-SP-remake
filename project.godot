@@ -1,0 +1,46 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[animation]
+
+compatibility/default_parent_skeleton_in_mesh_instance_3d=true
+
+[application]
+
+config/name="Godot spirit stone remake"
+config/version="0.2.1-alpha"
+run/main_scene="res://scenes/BootFlow.tscn"
+config/features=PackedStringArray("4.6", "Forward Plus")
+config/icon="res://ref/assets/app_icon_gold_ram_192.png"
+
+[autoload]
+
+GameState="*res://scripts/game_state.gd"
+RuntimeLayoutMover="*res://scripts/runtime_layout_mover.gd"
+
+[display]
+
+window/size/viewport_width=640
+window/size/viewport_height=1136
+window/stretch/mode="canvas_items"
+window/handheld/orientation=1
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/sprite_atlas_tools/plugin.cfg", "res://addons/sheet_to_sprite/plugin.cfg", "res://addons/layout_mover/plugin.cfg")
+
+[physics]
+
+3d/physics_engine="Jolt Physics"
+
+[rendering]
+
+rendering_device/driver.windows="d3d12"
+textures/vram_compression/import_etc2_astc=true

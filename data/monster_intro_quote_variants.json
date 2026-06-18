@@ -1,0 +1,14 @@
+{
+	"schema": 1,
+	"source_note": "Alpha-local quote variants for monsters whose recovered data only contains a single intro_quote.",
+	"variants": {
+		"1": [
+			"YAHHH, You don't belong here!",
+			"This forest is ours. Turn back!",
+			"Shiny stones? Hand them over!",
+			"You wandered into Goblin territory now.",
+			"I'll chase you out with my club!",
+			"No heroes pass through here alive!"
+		]
+	}
+}

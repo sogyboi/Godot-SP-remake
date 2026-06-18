@@ -1,0 +1,103 @@
+{
+    "metadata": {
+        "source_file": "logo.plist",
+        "source_path": "C:\\Users\\kylep\\Documents\\godot-spirit-stone-remake\\ref\\assets\\medium\\logo.plist",
+        "texture_name": "logo.png",
+        "format": 2,
+        "pixel_format": null,
+        "size": "{1024,512}",
+        "sprite_count": 3
+    },
+    "sprites": [
+        {
+            "sprite_name": "GAMEVIL_CI.png",
+            "source_texture": "logo.png",
+            "texture_name": "logo.png",
+            "x": 314,
+            "y": 144,
+            "w": 510,
+            "h": 140,
+            "rect": {
+                "x": 314,
+                "y": 144,
+                "w": 510,
+                "h": 140
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 510,
+                "h": 140
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 510,
+                "h": 140
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "enterfly.png",
+            "source_texture": "logo.png",
+            "texture_name": "logo.png",
+            "x": 2,
+            "y": 2,
+            "w": 464,
+            "h": 310,
+            "rect": {
+                "x": 2,
+                "y": 2,
+                "w": 464,
+                "h": 310
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 464,
+                "h": 310
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 464,
+                "h": 310
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "googleplay_logo.png",
+            "source_texture": "logo.png",
+            "texture_name": "logo.png",
+            "x": 314,
+            "y": 2,
+            "w": 594,
+            "h": 140,
+            "rect": {
+                "x": 314,
+                "y": 2,
+                "w": 594,
+                "h": 140
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 594,
+                "h": 140
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 594,
+                "h": 140
+            },
+            "rotated": false
+        }
+    ]
+}

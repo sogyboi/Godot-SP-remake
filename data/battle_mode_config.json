@@ -1,0 +1,163 @@
+{
+  "season": {
+    "rival_count": 48,
+    "legacy_rival_limit": 8,
+    "recent_log_limit": 30,
+    "sim_tick_seconds": 10800,
+    "max_catchup_ticks": 56,
+    "win_score": 120,
+    "loss_score": 20,
+    "nemesis_bonus": 20,
+    "base_rating": 1000,
+    "wine_cost": 1,
+    "match_coin_reward": 44,
+    "pending_forfeit_seconds": 1800
+  },
+  "names": {
+    "prefixes": [
+      "bigboot",
+      "Moon",
+      "Crimson",
+      "Ash",
+      "Velvet",
+      "Rook",
+      "Briar",
+      "Kite",
+      "Noct",
+      "Iron",
+      "Mika",
+      "Ghost",
+      "Tin",
+      "Ruin",
+      "Amber",
+      "Fang"
+    ],
+    "suffixes": [
+      "5",
+      "99",
+      "cat",
+      "loop",
+      "boss",
+      "jam",
+      "zero",
+      "fang",
+      "nova",
+      "grip",
+      "hex",
+      "bolt",
+      "toast",
+      "rush",
+      "owl",
+      "vex"
+    ],
+    "titles": [
+      "Wine Thief",
+      "Arena Menace",
+      "Quiet Climber",
+      "Combo Gremlin",
+      "Rank Bully",
+      "Glass Cannon",
+      "Streak Hunter",
+      "Late Night Grinder"
+    ]
+  },
+  "archetypes": [
+    {
+      "id": "balanced",
+      "title": "Balanced Bruiser",
+      "mood": "steady",
+      "description": "A flexible ladder grinder with no obvious weak color.",
+      "activity": 5,
+      "skill": 5,
+      "roster_colors": ["red", "blue", "green", "yellow"]
+    },
+    {
+      "id": "burst",
+      "title": "Burst Hunter",
+      "mood": "hot",
+      "description": "Wins in spikes and loves passing people overnight.",
+      "activity": 7,
+      "skill": 6,
+      "roster_colors": ["red", "yellow", "red", "green"]
+    },
+    {
+      "id": "wall",
+      "title": "Stone Wall",
+      "mood": "patient",
+      "description": "Slow, stubborn, and miserable to knock out of a rank.",
+      "activity": 4,
+      "skill": 7,
+      "roster_colors": ["blue", "green", "blue", "red"]
+    },
+    {
+      "id": "tempo",
+      "title": "Tempo Trickster",
+      "mood": "sneaky",
+      "description": "Swings between slumps and brutal streaks.",
+      "activity": 6,
+      "skill": 5,
+      "roster_colors": ["yellow", "green", "blue", "yellow"]
+    }
+  ],
+  "shop_offers": [
+    {
+      "id": "wine_cache",
+      "title": "Battle Wine Cache",
+      "description": "Keep climbing without waiting.",
+      "cost": 120,
+      "reward_rows": [
+        {
+          "grant_kind": "profile_counter",
+          "profile_key": "battle_wine",
+          "amount": 2,
+          "label": "Battle Wine",
+          "source": "battle_mode_shop"
+        }
+      ]
+    },
+    {
+      "id": "arena_gold",
+      "title": "Arena Gold",
+      "description": "A practical payout for upgrades.",
+      "cost": 220,
+      "reward_rows": [
+        {
+          "grant_kind": "profile_counter",
+          "profile_key": "gold",
+          "amount": 20000,
+          "label": "Gold",
+          "source": "battle_mode_shop"
+        }
+      ]
+    },
+    {
+      "id": "spirit_bundle",
+      "title": "Growth Bundle",
+      "description": "A weekly growth bundle for active rivals.",
+      "cost": 300,
+      "reward_rows": [
+        {
+          "grant_kind": "profile_counter",
+          "profile_key": "daily_key",
+          "amount": 2,
+          "label": "Daily Key",
+          "source": "battle_mode_shop"
+        },
+        {
+          "grant_kind": "profile_counter",
+          "profile_key": "random_box",
+          "amount": 2,
+          "label": "Random Box",
+          "source": "battle_mode_shop"
+        },
+        {
+          "grant_kind": "profile_counter",
+          "profile_key": "gold",
+          "amount": 20000,
+          "label": "Gold",
+          "source": "battle_mode_shop"
+        }
+      ]
+    }
+  ]
+}

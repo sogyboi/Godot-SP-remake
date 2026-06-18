@@ -1,0 +1,196 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" uid="uid://26ug0qxggpss" path="res://ref/assets/medium/card.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://cmd47a0gdd4p4" path="res://ref/assets/medium/mainpage.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://br2j2uovktgqj" path="res://ref/assets/medium/locallabel_en.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://sirqh1vch7om" path="res://ref/sprites/card_frame_hero_sword_m.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://bugmgok6ug6lg" path="res://ref/sprites/card_frame_hero_thief_m.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://bf8b02txcxy4r" path="res://ref/sprites/card_frame_hero_magic_m.png" id="6"]
+[ext_resource type="Texture2D" uid="uid://csa4wvrf2qsqr" path="res://ref/sprites/card_frame_hero_archer_m.png" id="7"]
+[ext_resource type="FontFile" uid="uid://bbhpir0edbixp" path="res://ref/assets/russia.ttf" id="8"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_grade"]
+atlas = ExtResource("1")
+region = Rect2(595, 350, 135, 82)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_evolve"]
+atlas = ExtResource("2")
+region = Rect2(437, 307, 59, 44)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_star_normal"]
+atlas = ExtResource("1")
+region = Rect2(52, 542, 63, 62)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_star_red"]
+atlas = ExtResource("1")
+region = Rect2(142, 603, 76, 73)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_level"]
+atlas = ExtResource("3")
+region = Rect2(149, 655, 27, 20)
+
+[node name="CardStandardDecor" type="Control"]
+custom_minimum_size = Vector2(300, 390)
+layout_mode = 3
+anchors_preset = 0
+offset_right = 300.0
+offset_bottom = 390.0
+mouse_filter = 2
+
+[node name="CardtypeFrame" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = -10.0
+offset_top = -2.0
+offset_right = 308.0
+offset_bottom = 410.0
+texture = ExtResource("4")
+expand_mode = 1
+
+[node name="CardFrameHeroThiefM" type="Sprite2D" parent="CardtypeFrame"]
+visible = false
+position = Vector2(-106, 289)
+texture = ExtResource("5")
+
+[node name="CardFrameHeroMagicM" type="Sprite2D" parent="CardtypeFrame"]
+visible = false
+position = Vector2(-161, 343)
+texture = ExtResource("6")
+
+[node name="CardFrameHeroArcherM" type="Sprite2D" parent="CardtypeFrame"]
+visible = false
+position = Vector2(-184, 373)
+texture = ExtResource("7")
+
+[node name="CardFrameHeroSwordM" type="Sprite2D" parent="CardtypeFrame"]
+visible = false
+position = Vector2(-134, 326)
+texture = ExtResource("4")
+
+[node name="GradeBadge" type="TextureRect" parent="."]
+custom_minimum_size = Vector2(128, 52)
+layout_mode = 0
+offset_left = -10.0
+offset_top = -5.0
+offset_right = 118.0
+offset_bottom = 47.0
+scale = Vector2(0.5704409, 0.5704409)
+texture = SubResource("AtlasTexture_grade")
+expand_mode = 1
+
+[node name="EvolveBadge" type="TextureRect" parent="."]
+custom_minimum_size = Vector2(54, 48)
+layout_mode = 0
+offset_left = 248.0
+offset_top = -2.0
+offset_right = 302.0
+offset_bottom = 46.0
+texture = SubResource("AtlasTexture_evolve")
+expand_mode = 1
+
+[node name="StarRow" type="Control" parent="."]
+custom_minimum_size = Vector2(260, 28)
+anchors_preset = 0
+offset_left = 36.0
+offset_top = 363.0
+offset_right = 296.0
+offset_bottom = 391.0
+mouse_filter = 2
+
+[node name="Star1" type="TextureRect" parent="StarRow"]
+custom_minimum_size = Vector2(24, 24)
+layout_mode = 0
+offset_left = 231.0
+offset_right = 255.0
+offset_bottom = 24.0
+scale = Vector2(1.5006557, 1.5006557)
+texture = SubResource("AtlasTexture_star_normal")
+expand_mode = 1
+
+[node name="Star2" type="TextureRect" parent="StarRow"]
+custom_minimum_size = Vector2(24, 24)
+layout_mode = 0
+offset_left = 195.0
+offset_right = 219.0
+offset_bottom = 24.0
+scale = Vector2(1.5006557, 1.5006557)
+texture = SubResource("AtlasTexture_star_normal")
+expand_mode = 1
+
+[node name="Star3" type="TextureRect" parent="StarRow"]
+custom_minimum_size = Vector2(24, 24)
+layout_mode = 0
+offset_left = 160.0
+offset_right = 184.0
+offset_bottom = 24.0
+scale = Vector2(1.5006557, 1.5006557)
+texture = SubResource("AtlasTexture_star_normal")
+expand_mode = 1
+
+[node name="Star4" type="TextureRect" parent="StarRow"]
+custom_minimum_size = Vector2(24, 24)
+layout_mode = 0
+offset_left = 124.0
+offset_right = 148.0
+offset_bottom = 24.0
+scale = Vector2(1.5006557, 1.5006557)
+texture = SubResource("AtlasTexture_star_normal")
+expand_mode = 1
+
+[node name="Star5" type="TextureRect" parent="StarRow"]
+custom_minimum_size = Vector2(24, 24)
+layout_mode = 0
+offset_left = 87.0
+offset_right = 111.0
+offset_bottom = 24.0
+scale = Vector2(1.5006557, 1.5006557)
+texture = SubResource("AtlasTexture_star_normal")
+expand_mode = 1
+
+[node name="RedStar1" type="TextureRect" parent="StarRow"]
+visible = false
+custom_minimum_size = Vector2(24, 24)
+layout_mode = 0
+offset_left = 231.0
+offset_right = 255.0
+offset_bottom = 24.0
+scale = Vector2(1.5006557, 1.5006557)
+texture = SubResource("AtlasTexture_star_red")
+expand_mode = 1
+
+[node name="RedStar2" type="TextureRect" parent="StarRow"]
+visible = false
+custom_minimum_size = Vector2(24, 24)
+layout_mode = 0
+offset_left = 195.0
+offset_right = 219.0
+offset_bottom = 24.0
+scale = Vector2(1.5006557, 1.5006557)
+texture = SubResource("AtlasTexture_star_red")
+expand_mode = 1
+
+[node name="LevelArt" type="TextureRect" parent="."]
+custom_minimum_size = Vector2(42, 28)
+layout_mode = 0
+offset_left = 222.0
+offset_top = 330.0
+offset_right = 264.0
+offset_bottom = 358.0
+texture = SubResource("AtlasTexture_level")
+expand_mode = 1
+
+[node name="LevelValue" type="Label" parent="."]
+custom_minimum_size = Vector2(96, 36)
+layout_mode = 0
+offset_left = 232.0
+offset_top = 328.0
+offset_right = 328.0
+offset_bottom = 364.0
+theme_override_colors/font_color = Color(0.05, 0.05, 0.05, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 9
+theme_override_fonts/font = ExtResource("8")
+theme_override_font_sizes/font_size = 30
+text = "30"
+horizontal_alignment = 1
+vertical_alignment = 1

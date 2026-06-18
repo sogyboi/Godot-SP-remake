@@ -1,0 +1,228 @@
+{
+	"draft": {
+		"mission_id": "land1_loc1_dun1",
+		"mission_overrides": {
+			"background_path": "res://ref/sprites/puzzle_bg_3.png",
+			"battle_music_path": "",
+			"boss_music_path": "",
+			"mission_description": "Normal Forest is the opening frontier of Brikeaz. Drive the first corrupted beasts out and secure the road ahead.",
+			"mission_name": "Windy Forest",
+			"recommended_party_power": 160
+		},
+		"schema_version": 3,
+		"stage_overrides": {
+			"2": {
+				"background_path": "res://ref/sprites/puzzle_bg_3.png",
+				"beneficial_specials": [
+					"potion",
+					"bomb"
+				],
+				"blocked_cells": [],
+				"board_refill_pool": [],
+				"board_seed": 0.0,
+				"boss_defeat_quote": "",
+				"boss_intro_quote": "",
+				"boss_stage": false,
+				"boss_title": "",
+				"elite_presentation": false,
+				"enemy_notes": {
+					"1": {
+						"1": ""
+					}
+				},
+				"gimmicks": [],
+				"opening_board_layout": [],
+				"recommended_power": 160,
+				"refill_injection": {
+
+				},
+				"reward_overrides": {
+
+				},
+				"scripted_orb_spawns": [],
+				"stage_music_override": "",
+				"stage_note": "",
+				"timeline_events": [],
+				"treasure_entry": {
+					"amount": 1,
+					"best_fit": false,
+					"label": "ITEM",
+					"source": "mission_forge",
+					"type": 2,
+					"value": 1
+				},
+				"wave_count": 3,
+				"wave_notes": {
+					"1": ""
+				},
+				"waves": [
+					[
+						{
+							"aType": "Standard Monster",
+							"ability": "Frequent attack",
+							"damage": 14,
+							"defeat_quote": "",
+							"intro_quote": "",
+							"level": 2,
+							"max_health": 74,
+							"monster_id": 3,
+							"name": "Goblin Archer",
+							"raw_damage": 14,
+							"raw_health": 74,
+							"size": 1,
+							"source": {
+								"source_monster_id": 3
+							},
+							"source_mode": "catalog",
+							"texture_path": "res://ref/sprites/monster_003.png",
+							"timer": 1,
+							"timer_reset": 1,
+							"weakness": 0
+						},
+						{
+							"aType": "Standard Monster",
+							"ability": "Heals the allies",
+							"damage": 14,
+							"defeat_quote": "",
+							"intro_quote": "",
+							"level": 2,
+							"max_health": 101,
+							"monster_id": 4,
+							"name": "Goblin Magician",
+							"raw_damage": 970,
+							"raw_health": 687,
+							"size": 1,
+							"source": {
+								"source_monster_id": 4
+							},
+							"source_mode": "catalog",
+							"texture_path": "res://ref/sprites/monster_004.png",
+							"timer": 1,
+							"timer_reset": 1,
+							"weakness": 0
+						},
+						{
+							"aType": "Standard Monster",
+							"ability": "Frequent attack",
+							"damage": 16,
+							"defeat_quote": "",
+							"intro_quote": "",
+							"level": 2,
+							"max_health": 86,
+							"monster_id": 9,
+							"name": "Black Bat",
+							"raw_damage": 1308,
+							"raw_health": 497,
+							"size": 1,
+							"source": {
+								"source_monster_id": 9
+							},
+							"source_mode": "catalog",
+							"texture_path": "res://ref/sprites/monster_009.png",
+							"timer": 1,
+							"timer_reset": 1,
+							"weakness": 0
+						}
+					],
+					[
+						{
+							"aType": "Standard Monster",
+							"ability": "More frequent and powerful attack",
+							"damage": 18,
+							"defeat_quote": "",
+							"intro_quote": "",
+							"level": 2,
+							"max_health": 94,
+							"monster_id": 10,
+							"name": "Red Bat",
+							"raw_damage": 1536,
+							"raw_health": 579,
+							"size": 1,
+							"source": {
+								"source_monster_id": 10
+							},
+							"source_mode": "catalog",
+							"texture_path": "res://ref/sprites/monster_010.png",
+							"timer": 1,
+							"timer_reset": 1,
+							"weakness": 0
+						},
+						{
+							"aType": "Standard Monster",
+							"ability": "Average ATK",
+							"damage": 17,
+							"defeat_quote": "",
+							"intro_quote": "",
+							"level": 2,
+							"max_health": 121,
+							"monster_id": 14,
+							"name": "Brown Wolf",
+							"raw_damage": 1331,
+							"raw_health": 947,
+							"size": 1,
+							"source": {
+								"source_monster_id": 14
+							},
+							"source_mode": "catalog",
+							"texture_path": "res://ref/sprites/monster_014.png",
+							"timer": 2,
+							"timer_reset": 2,
+							"weakness": 0
+						}
+					],
+					[
+						{
+							"aType": "Standard Monster",
+							"ability": "High ATK and HP",
+							"damage": 20,
+							"defeat_quote": "I still haven't revealed my true power.",
+							"intro_quote": "I'll give you 3 seconds before I tear you into pieces.",
+							"level": 3,
+							"max_health": 376,
+							"monster_id": 7,
+							"name": "Wolfman+",
+							"raw_damage": 2144,
+							"raw_health": 8968,
+							"size": 3,
+							"source": {
+								"source_monster_id": 7
+							},
+							"source_mode": "catalog",
+							"texture_path": "res://ref/sprites/monster_007.png",
+							"timer": 4,
+							"timer_reset": 4,
+							"weakness": 1
+						},
+						{
+							"aType": "Standard Monster",
+							"ability": "Heals the allies",
+							"damage": 15,
+							"defeat_quote": "",
+							"intro_quote": "",
+							"level": 3,
+							"max_health": 108,
+							"monster_id": 4,
+							"name": "Goblin Magician",
+							"raw_damage": 1026,
+							"raw_health": 733,
+							"size": 1,
+							"source": {
+								"source_monster_id": 4
+							},
+							"source_mode": "catalog",
+							"texture_path": "res://ref/sprites/monster_004.png",
+							"timer": 1,
+							"timer_reset": 1,
+							"weakness": 0
+						}
+					]
+				]
+			}
+		}
+	},
+	"draft_checksum": "1926098509",
+	"mission_id": "land1_loc1_dun1",
+	"saved_at_unix": 1777085197,
+	"schema_version": 3,
+	"stage_count": 1
+}

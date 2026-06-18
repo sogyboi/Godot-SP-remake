@@ -1,0 +1,43 @@
+{
+    "metadata": {
+        "source_file": "bossraid.plist",
+        "source_path": "C:\\Users\\kylep\\Documents\\godot-spirit-stone-remake\\ref\\assets\\medium\\bossraid.plist",
+        "texture_name": "bossraid.png",
+        "format": 2,
+        "pixel_format": null,
+        "size": "{512,1024}",
+        "sprite_count": 1
+    },
+    "sprites": [
+        {
+            "sprite_name": "boss_stat_box.png",
+            "source_texture": "bossraid.png",
+            "texture_name": "bossraid.png",
+            "x": 2,
+            "y": 2,
+            "w": 589,
+            "h": 322,
+            "rect": {
+                "x": 2,
+                "y": 2,
+                "w": 589,
+                "h": 322
+            },
+            "offset": {
+                "x": 0,
+                "y": 1
+            },
+            "original_size": {
+                "w": 591,
+                "h": 324
+            },
+            "source_color_rect": {
+                "x": 1,
+                "y": 0,
+                "w": 589,
+                "h": 322
+            },
+            "rotated": true
+        }
+    ]
+}

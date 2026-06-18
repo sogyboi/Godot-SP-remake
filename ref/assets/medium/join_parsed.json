@@ -1,0 +1,373 @@
+{
+    "metadata": {
+        "source_file": "join.plist",
+        "source_path": "C:\\Users\\kylep\\Documents\\godot-spirit-stone-remake\\ref\\assets\\medium\\join.plist",
+        "texture_name": "join.png",
+        "format": 2,
+        "pixel_format": null,
+        "size": "{1024,1024}",
+        "sprite_count": 12
+    },
+    "sprites": [
+        {
+            "sprite_name": "join_ch.png",
+            "source_texture": "join.png",
+            "texture_name": "join.png",
+            "x": 644,
+            "y": 2,
+            "w": 304,
+            "h": 371,
+            "rect": {
+                "x": 644,
+                "y": 2,
+                "w": 304,
+                "h": 371
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 304,
+                "h": 371
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 304,
+                "h": 371
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "join_des.png",
+            "source_texture": "join.png",
+            "texture_name": "join.png",
+            "x": 2,
+            "y": 201,
+            "w": 640,
+            "h": 134,
+            "rect": {
+                "x": 2,
+                "y": 201,
+                "w": 640,
+                "h": 134
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 640,
+                "h": 134
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 640,
+                "h": 134
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "joinbox.png",
+            "source_texture": "join.png",
+            "texture_name": "join.png",
+            "x": 20,
+            "y": 337,
+            "w": 401,
+            "h": 287,
+            "rect": {
+                "x": 20,
+                "y": 337,
+                "w": 401,
+                "h": 287
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 401,
+                "h": 287
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 401,
+                "h": 287
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "joinbox1.png",
+            "source_texture": "join.png",
+            "texture_name": "join.png",
+            "x": 309,
+            "y": 501,
+            "w": 587,
+            "h": 125,
+            "rect": {
+                "x": 309,
+                "y": 501,
+                "w": 587,
+                "h": 125
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 587,
+                "h": 125
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 587,
+                "h": 125
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "joinbox2.png",
+            "source_texture": "join.png",
+            "texture_name": "join.png",
+            "x": 2,
+            "y": 773,
+            "w": 246,
+            "h": 72,
+            "rect": {
+                "x": 2,
+                "y": 773,
+                "w": 246,
+                "h": 72
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 246,
+                "h": 72
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 246,
+                "h": 72
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "joinbox3.png",
+            "source_texture": "join.png",
+            "texture_name": "join.png",
+            "x": 2,
+            "y": 337,
+            "w": 428,
+            "h": 16,
+            "rect": {
+                "x": 2,
+                "y": 337,
+                "w": 428,
+                "h": 16
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 428,
+                "h": 16
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 428,
+                "h": 16
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "joinbox4.png",
+            "source_texture": "join.png",
+            "texture_name": "join.png",
+            "x": 972,
+            "y": 308,
+            "w": 463,
+            "h": 47,
+            "rect": {
+                "x": 972,
+                "y": 308,
+                "w": 463,
+                "h": 47
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 463,
+                "h": 47
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 463,
+                "h": 47
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "joinbox6.png",
+            "source_texture": "join.png",
+            "texture_name": "join.png",
+            "x": 2,
+            "y": 2,
+            "w": 640,
+            "h": 197,
+            "rect": {
+                "x": 2,
+                "y": 2,
+                "w": 640,
+                "h": 197
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 640,
+                "h": 197
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 640,
+                "h": 197
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "joinbutton0.png",
+            "source_texture": "join.png",
+            "texture_name": "join.png",
+            "x": 309,
+            "y": 419,
+            "w": 326,
+            "h": 80,
+            "rect": {
+                "x": 309,
+                "y": 419,
+                "w": 326,
+                "h": 80
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 326,
+                "h": 82
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 1,
+                "w": 326,
+                "h": 80
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "joinbutton0_ov.png",
+            "source_texture": "join.png",
+            "texture_name": "join.png",
+            "x": 637,
+            "y": 390,
+            "w": 326,
+            "h": 80,
+            "rect": {
+                "x": 637,
+                "y": 390,
+                "w": 326,
+                "h": 80
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 326,
+                "h": 82
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 1,
+                "w": 326,
+                "h": 80
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "joinbutton1.png",
+            "source_texture": "join.png",
+            "texture_name": "join.png",
+            "x": 309,
+            "y": 337,
+            "w": 326,
+            "h": 80,
+            "rect": {
+                "x": 309,
+                "y": 337,
+                "w": 326,
+                "h": 80
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 326,
+                "h": 82
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 1,
+                "w": 326,
+                "h": 80
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "joinbutton1_ov.png",
+            "source_texture": "join.png",
+            "texture_name": "join.png",
+            "x": 644,
+            "y": 308,
+            "w": 326,
+            "h": 80,
+            "rect": {
+                "x": 644,
+                "y": 308,
+                "w": 326,
+                "h": 80
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 326,
+                "h": 82
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 1,
+                "w": 326,
+                "h": 80
+            },
+            "rotated": false
+        }
+    ]
+}

@@ -1,0 +1,2519 @@
+{
+    "items": [
+        {
+            "item_id": 1,
+            "name": "Wooden Sword",
+            "description": "This sword is available for purchase at many tourist attractions as a souvenir for young children.",
+            "grade": 1,
+            "class": 1,
+            "stats": {
+                "atk": 2,
+                "hp": 0,
+                "price": 500
+            },
+            "sprite": {
+                "sprite_index": 1,
+                "texture_index": 0,
+                "texture_name": "item_0.png",
+                "x": 3,
+                "y": 3,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 2,
+            "name": "Short Sword",
+            "description": "Infantry units or low rank soldiers use this to attack.",
+            "grade": 1,
+            "class": 1,
+            "stats": {
+                "atk": 3,
+                "hp": 0,
+                "price": 1000
+            },
+            "sprite": {
+                "sprite_index": 2,
+                "texture_index": 0,
+                "texture_name": "item_0.png",
+                "x": 83,
+                "y": 3,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 3,
+            "name": "Long Sword",
+            "description": "Normal knights save money to buy a long sword.",
+            "grade": 1,
+            "class": 1,
+            "stats": {
+                "atk": 5,
+                "hp": 0,
+                "price": 1500
+            },
+            "sprite": {
+                "sprite_index": 3,
+                "texture_index": 0,
+                "texture_name": "item_0.png",
+                "x": 163,
+                "y": 3,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 4,
+            "name": "Great Sword",
+            "description": "If you have great skills, you will be invincible with this great sword.",
+            "grade": 2,
+            "class": 1,
+            "stats": {
+                "atk": 10,
+                "hp": 0,
+                "price": 2000
+            },
+            "sprite": {
+                "sprite_index": 4,
+                "texture_index": 0,
+                "texture_name": "item_0.png",
+                "x": 243,
+                "y": 3,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 5,
+            "name": "Magic Intro",
+            "description": "All students studying magic must read this book at least 3 times.",
+            "grade": 1,
+            "class": 2,
+            "stats": {
+                "atk": 2,
+                "hp": 0,
+                "price": 500
+            },
+            "sprite": {
+                "sprite_index": 5,
+                "texture_index": 0,
+                "texture_name": "item_0.png",
+                "x": 323,
+                "y": 3,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 6,
+            "name": "Wooden Magic Staff",
+            "description": "It's not about getting expensive equipment. You must equip what's right for you.",
+            "grade": 1,
+            "class": 2,
+            "stats": {
+                "atk": 3,
+                "hp": 0,
+                "price": 1000
+            },
+            "sprite": {
+                "sprite_index": 6,
+                "texture_index": 0,
+                "texture_name": "item_0.png",
+                "x": 403,
+                "y": 3,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 7,
+            "name": "Glass Orb",
+            "description": "A glass orb is widely used by magicians at the intermediate level.",
+            "grade": 1,
+            "class": 2,
+            "stats": {
+                "atk": 5,
+                "hp": 0,
+                "price": 1500
+            },
+            "sprite": {
+                "sprite_index": 7,
+                "texture_index": 0,
+                "texture_name": "item_0.png",
+                "x": 3,
+                "y": 83,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 8,
+            "name": "Crystal Orb",
+            "description": "This crystal orb concentrates the power of magic.",
+            "grade": 2,
+            "class": 2,
+            "stats": {
+                "atk": 10,
+                "hp": 0,
+                "price": 2000
+            },
+            "sprite": {
+                "sprite_index": 8,
+                "texture_index": 0,
+                "texture_name": "item_0.png",
+                "x": 83,
+                "y": 83,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 9,
+            "name": "Wooden Bow",
+            "description": "No one knows if the bow actually works.",
+            "grade": 1,
+            "class": 3,
+            "stats": {
+                "atk": 2,
+                "hp": 0,
+                "price": 500
+            },
+            "sprite": {
+                "sprite_index": 9,
+                "texture_index": 0,
+                "texture_name": "item_0.png",
+                "x": 163,
+                "y": 83,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 10,
+            "name": "Short Bow",
+            "description": "You can shoot anyone within short distance.",
+            "grade": 1,
+            "class": 3,
+            "stats": {
+                "atk": 3,
+                "hp": 0,
+                "price": 1000
+            },
+            "sprite": {
+                "sprite_index": 10,
+                "texture_index": 0,
+                "texture_name": "item_0.png",
+                "x": 243,
+                "y": 83,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 11,
+            "name": "Long Bow",
+            "description": "Ideal to attack the enemy from a distance, but far less accurate.",
+            "grade": 1,
+            "class": 3,
+            "stats": {
+                "atk": 5,
+                "hp": 0,
+                "price": 1500
+            },
+            "sprite": {
+                "sprite_index": 11,
+                "texture_index": 0,
+                "texture_name": "item_0.png",
+                "x": 323,
+                "y": 83,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 12,
+            "name": "Cross Bow",
+            "description": "Shoots arrows at the enemy's pressure points with more quantity, power, and accuracy.",
+            "grade": 2,
+            "class": 3,
+            "stats": {
+                "atk": 10,
+                "hp": 0,
+                "price": 2000
+            },
+            "sprite": {
+                "sprite_index": 12,
+                "texture_index": 0,
+                "texture_name": "item_0.png",
+                "x": 403,
+                "y": 83,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 13,
+            "name": "Wooden Dagger",
+            "description": "This is a souvenir handed out to children at the tourist attractions.",
+            "grade": 1,
+            "class": 4,
+            "stats": {
+                "atk": 2,
+                "hp": 0,
+                "price": 500
+            },
+            "sprite": {
+                "sprite_index": 13,
+                "texture_index": 0,
+                "texture_name": "item_0.png",
+                "x": 3,
+                "y": 163,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 14,
+            "name": "Bronze Dagger",
+            "description": "Use it only if you've mastered dagger skills.",
+            "grade": 1,
+            "class": 4,
+            "stats": {
+                "atk": 3,
+                "hp": 0,
+                "price": 1000
+            },
+            "sprite": {
+                "sprite_index": 14,
+                "texture_index": 0,
+                "texture_name": "item_0.png",
+                "x": 83,
+                "y": 163,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 15,
+            "name": "Hunting Dagger",
+            "description": "Hunters use this sharp dagger. It can even cut through a beast's thick skin.",
+            "grade": 1,
+            "class": 4,
+            "stats": {
+                "atk": 5,
+                "hp": 0,
+                "price": 1500
+            },
+            "sprite": {
+                "sprite_index": 15,
+                "texture_index": 0,
+                "texture_name": "item_0.png",
+                "x": 163,
+                "y": 163,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 16,
+            "name": "Dirk Dagger",
+            "description": "Ancient thieves in the mountain range have used this powerful weapon.",
+            "grade": 2,
+            "class": 4,
+            "stats": {
+                "atk": 10,
+                "hp": 0,
+                "price": 2000
+            },
+            "sprite": {
+                "sprite_index": 16,
+                "texture_index": 0,
+                "texture_name": "item_0.png",
+                "x": 243,
+                "y": 163,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 17,
+            "name": "Winged Spear",
+            "description": "Ride on a horse and pierce straight though the enemy's heart.",
+            "grade": 1,
+            "class": 1,
+            "stats": {
+                "atk": 5,
+                "hp": 0,
+                "price": 500
+            },
+            "sprite": {
+                "sprite_index": 17,
+                "texture_index": 1,
+                "texture_name": "item_1.png",
+                "x": 3,
+                "y": 3,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 18,
+            "name": "Allpike",
+            "description": "Knights use this sharp, long, nail-like weapon.",
+            "grade": 1,
+            "class": 1,
+            "stats": {
+                "atk": 5,
+                "hp": 0,
+                "price": 1000
+            },
+            "sprite": {
+                "sprite_index": 18,
+                "texture_index": 1,
+                "texture_name": "item_1.png",
+                "x": 83,
+                "y": 3,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 19,
+            "name": "Lance",
+            "description": "Cavalry units carry this long and powerful weapon.",
+            "grade": 1,
+            "class": 1,
+            "stats": {
+                "atk": 7,
+                "hp": 0,
+                "price": 1500
+            },
+            "sprite": {
+                "sprite_index": 19,
+                "texture_index": 1,
+                "texture_name": "item_1.png",
+                "x": 163,
+                "y": 3,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 20,
+            "name": "Corcesca",
+            "description": "Strikes the enemy on horseback and knocks him down.",
+            "grade": 2,
+            "class": 1,
+            "stats": {
+                "atk": 10,
+                "hp": 0,
+                "price": 2000
+            },
+            "sprite": {
+                "sprite_index": 20,
+                "texture_index": 1,
+                "texture_name": "item_1.png",
+                "x": 243,
+                "y": 3,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 21,
+            "name": "Grenade Gun",
+            "description": "You'll have to get closer to the enemy due to this weapon's short range.",
+            "grade": 1,
+            "class": 3,
+            "stats": {
+                "atk": 5,
+                "hp": 0,
+                "price": 3000
+            },
+            "sprite": {
+                "sprite_index": 21,
+                "texture_index": 1,
+                "texture_name": "item_1.png",
+                "x": 323,
+                "y": 3,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 22,
+            "name": "Pistol",
+            "description": "Small and light, yet powerful. Can quickly discharge bullets at the enemy.",
+            "grade": 1,
+            "class": 3,
+            "stats": {
+                "atk": 5,
+                "hp": 0,
+                "price": 2000
+            },
+            "sprite": {
+                "sprite_index": 22,
+                "texture_index": 1,
+                "texture_name": "item_1.png",
+                "x": 403,
+                "y": 3,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 23,
+            "name": "Petronel",
+            "description": "Able to chase the enemy on horseback and take aim at the same time.",
+            "grade": 1,
+            "class": 3,
+            "stats": {
+                "atk": 7,
+                "hp": 0,
+                "price": 1800
+            },
+            "sprite": {
+                "sprite_index": 23,
+                "texture_index": 1,
+                "texture_name": "item_1.png",
+                "x": 3,
+                "y": 83,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 24,
+            "name": "Wheellock Gun",
+            "description": "Faster reloading function gives you a big advantage in battle.",
+            "grade": 2,
+            "class": 3,
+            "stats": {
+                "atk": 10,
+                "hp": 0,
+                "price": 2000
+            },
+            "sprite": {
+                "sprite_index": 24,
+                "texture_index": 1,
+                "texture_name": "item_1.png",
+                "x": 83,
+                "y": 83,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 25,
+            "name": "Shuriken",
+            "description": "Practice makes perfect. You need practice to use this weapon.",
+            "grade": 1,
+            "class": 4,
+            "stats": {
+                "atk": 5,
+                "hp": 0,
+                "price": 2000
+            },
+            "sprite": {
+                "sprite_index": 25,
+                "texture_index": 1,
+                "texture_name": "item_1.png",
+                "x": 163,
+                "y": 83,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 26,
+            "name": "Boomerang",
+            "description": "This boomerang is very dangerous. Think before you use it!",
+            "grade": 1,
+            "class": 4,
+            "stats": {
+                "atk": 5,
+                "hp": 0,
+                "price": 2000
+            },
+            "sprite": {
+                "sprite_index": 26,
+                "texture_index": 1,
+                "texture_name": "item_1.png",
+                "x": 243,
+                "y": 83,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 27,
+            "name": "Hora",
+            "description": "Fighters wear this on their knuckles and deliver deadly punches.",
+            "grade": 1,
+            "class": 4,
+            "stats": {
+                "atk": 3,
+                "hp": 0,
+                "price": 2000
+            },
+            "sprite": {
+                "sprite_index": 27,
+                "texture_index": 1,
+                "texture_name": "item_1.png",
+                "x": 323,
+                "y": 83,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 28,
+            "name": "Scorpion Tail",
+            "description": "Use the force and strike the head. The helmet can't stop the attack.",
+            "grade": 2,
+            "class": 4,
+            "stats": {
+                "atk": 10,
+                "hp": 0,
+                "price": 2000
+            },
+            "sprite": {
+                "sprite_index": 28,
+                "texture_index": 1,
+                "texture_name": "item_1.png",
+                "x": 403,
+                "y": 83,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 29,
+            "name": "Crystal Staff",
+            "description": "Favorite graduation gift at magic school. Great for intermediate magicians.",
+            "grade": 1,
+            "class": 2,
+            "stats": {
+                "atk": 5,
+                "hp": 0,
+                "price": 2000
+            },
+            "sprite": {
+                "sprite_index": 29,
+                "texture_index": 1,
+                "texture_name": "item_1.png",
+                "x": 3,
+                "y": 163,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 30,
+            "name": "Devil Staff",
+            "description": "A beautiful staff with the mysterious power of the evil tribe.",
+            "grade": 1,
+            "class": 2,
+            "stats": {
+                "atk": 6,
+                "hp": 0,
+                "price": 2000
+            },
+            "sprite": {
+                "sprite_index": 30,
+                "texture_index": 1,
+                "texture_name": "item_1.png",
+                "x": 83,
+                "y": 163,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 31,
+            "name": "Ruby Orb",
+            "description": "Fill the elements in this ruby and create a magic power.",
+            "grade": 1,
+            "class": 2,
+            "stats": {
+                "atk": 7,
+                "hp": 0,
+                "price": 2000
+            },
+            "sprite": {
+                "sprite_index": 31,
+                "texture_index": 1,
+                "texture_name": "item_1.png",
+                "x": 163,
+                "y": 163,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 32,
+            "name": "Luna's Staff",
+            "description": "Powered by the moon controlling the tide, this staff can perform powerful magic spells.",
+            "grade": 2,
+            "class": 2,
+            "stats": {
+                "atk": 10,
+                "hp": 0,
+                "price": 2000
+            },
+            "sprite": {
+                "sprite_index": 32,
+                "texture_index": 1,
+                "texture_name": "item_1.png",
+                "x": 243,
+                "y": 163,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 33,
+            "name": "Big Bat",
+            "description": "Any monster will behave with this bat.",
+            "grade": 1,
+            "class": 0,
+            "stats": {
+                "atk": 3,
+                "hp": 0,
+                "price": 2000
+            },
+            "sprite": {
+                "sprite_index": 33,
+                "texture_index": 1,
+                "texture_name": "item_1.png",
+                "x": 323,
+                "y": 163,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 34,
+            "name": "Mace",
+            "description": "Thick armor means nothing in front of this mace.",
+            "grade": 1,
+            "class": 0,
+            "stats": {
+                "atk": 5,
+                "hp": 0,
+                "price": 2000
+            },
+            "sprite": {
+                "sprite_index": 34,
+                "texture_index": 1,
+                "texture_name": "item_1.png",
+                "x": 403,
+                "y": 163,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 35,
+            "name": "Battle Axe",
+            "description": "The best weapon for powerful warriors.",
+            "grade": 1,
+            "class": 0,
+            "stats": {
+                "atk": 6,
+                "hp": 0,
+                "price": 2000
+            },
+            "sprite": {
+                "sprite_index": 35,
+                "texture_index": 1,
+                "texture_name": "item_1.png",
+                "x": 3,
+                "y": 243,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 36,
+            "name": "Ball & Chain",
+            "description": "Close your eyes and imagine how it would feel to see this weapon flying at you.",
+            "grade": 1,
+            "class": 0,
+            "stats": {
+                "atk": 6,
+                "hp": 0,
+                "price": 2000
+            },
+            "sprite": {
+                "sprite_index": 36,
+                "texture_index": 1,
+                "texture_name": "item_1.png",
+                "x": 83,
+                "y": 243,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 37,
+            "name": "Wooden Shield",
+            "description": "This cheap and disposable product works great in battle.",
+            "grade": 1,
+            "class": 0,
+            "stats": {
+                "atk": 0,
+                "hp": 150,
+                "price": 2000
+            },
+            "sprite": {
+                "sprite_index": 37,
+                "texture_index": 0,
+                "texture_name": "item_0.png",
+                "x": 323,
+                "y": 163,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 38,
+            "name": "Leopard Shield",
+            "description": "This metal leopard design should scare the enemy.",
+            "grade": 1,
+            "class": 0,
+            "stats": {
+                "atk": 0,
+                "hp": 250,
+                "price": 2000
+            },
+            "sprite": {
+                "sprite_index": 38,
+                "texture_index": 0,
+                "texture_name": "item_0.png",
+                "x": 403,
+                "y": 163,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 39,
+            "name": "Leather Hat",
+            "description": "A light hat that is great for any outdoor activity. But it is risky to wear this due to low defensive abilities.",
+            "grade": 1,
+            "class": 0,
+            "stats": {
+                "atk": 0,
+                "hp": 200,
+                "price": 2000
+            },
+            "sprite": {
+                "sprite_index": 39,
+                "texture_index": 0,
+                "texture_name": "item_0.png",
+                "x": 3,
+                "y": 243,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 40,
+            "name": "Tin Helm",
+            "description": "This heavy helm protects your head in battle.",
+            "grade": 1,
+            "class": 0,
+            "stats": {
+                "atk": 0,
+                "hp": 250,
+                "price": 2000
+            },
+            "sprite": {
+                "sprite_index": 40,
+                "texture_index": 0,
+                "texture_name": "item_0.png",
+                "x": 83,
+                "y": 243,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 41,
+            "name": "Leather Gloves",
+            "description": "Perfect for an ambidextrous archer or thief.",
+            "grade": 1,
+            "class": 0,
+            "stats": {
+                "atk": 0,
+                "hp": 280,
+                "price": 2000
+            },
+            "sprite": {
+                "sprite_index": 41,
+                "texture_index": 0,
+                "texture_name": "item_0.png",
+                "x": 322,
+                "y": 243,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 42,
+            "name": "Metal Gloves",
+            "description": "Fighting without metal gloves? Dangerous!",
+            "grade": 1,
+            "class": 0,
+            "stats": {
+                "atk": 0,
+                "hp": 320,
+                "price": 2000
+            },
+            "sprite": {
+                "sprite_index": 42,
+                "texture_index": 0,
+                "texture_name": "item_0.png",
+                "x": 403,
+                "y": 242,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 43,
+            "name": "Hero's Necklace",
+            "description": "This is awarded to the winner of the annual competition hosted by the royal knights.",
+            "grade": 2,
+            "class": 0,
+            "stats": {
+                "atk": 0,
+                "hp": 500,
+                "price": 2000
+            },
+            "sprite": {
+                "sprite_index": 43,
+                "texture_index": 0,
+                "texture_name": "item_0.png",
+                "x": 163,
+                "y": 242,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 44,
+            "name": "Hero's Ring",
+            "description": "Made by the royal knights celebrating an honorable discharge.",
+            "grade": 3,
+            "class": 0,
+            "stats": {
+                "atk": 0,
+                "hp": 700,
+                "price": 2000
+            },
+            "sprite": {
+                "sprite_index": 44,
+                "texture_index": 0,
+                "texture_name": "item_0.png",
+                "x": 243,
+                "y": 243,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 45,
+            "name": "Marian's Bow",
+            "description": "The best bow in Maple family history. It remained hidden before the war.",
+            "grade": 3,
+            "class": 3,
+            "stats": {
+                "atk": 18,
+                "hp": 0,
+                "price": 10000
+            },
+            "sprite": {
+                "sprite_index": 45,
+                "texture_index": 1,
+                "texture_name": "item_1.png",
+                "x": 163,
+                "y": 243,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 46,
+            "name": "Thunderstorm Staff",
+            "description": "Brikeaz has many inheritances by Aegis like this staff here.",
+            "grade": 3,
+            "class": 2,
+            "stats": {
+                "atk": 18,
+                "hp": 0,
+                "price": 10000
+            },
+            "sprite": {
+                "sprite_index": 46,
+                "texture_index": 1,
+                "texture_name": "item_1.png",
+                "x": 243,
+                "y": 243,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 47,
+            "name": "Hell Sword",
+            "description": "In the world of arm dealers, this sword is a must!",
+            "grade": 3,
+            "class": 1,
+            "stats": {
+                "atk": 18,
+                "hp": 0,
+                "price": 10000
+            },
+            "sprite": {
+                "sprite_index": 47,
+                "texture_index": 1,
+                "texture_name": "item_1.png",
+                "x": 323,
+                "y": 243,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 48,
+            "name": "Clincher's Dagger",
+            "description": "Want to end this war? Aware your thief hero this dagger!",
+            "grade": 3,
+            "class": 4,
+            "stats": {
+                "atk": 18,
+                "hp": 0,
+                "price": 10000
+            },
+            "sprite": {
+                "sprite_index": 48,
+                "texture_index": 1,
+                "texture_name": "item_1.png",
+                "x": 403,
+                "y": 243,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 49,
+            "name": "Guardian's Bow",
+            "description": "The leader of Dulaz Kingdom's archer squad is awarded this bow. It's a great honor.",
+            "grade": 3,
+            "class": 3,
+            "stats": {
+                "atk": 20,
+                "hp": 0,
+                "price": 10000
+            },
+            "sprite": {
+                "sprite_index": 49,
+                "texture_index": 1,
+                "texture_name": "item_1.png",
+                "x": 163,
+                "y": 323,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 50,
+            "name": "Evil Tribe Heart",
+            "description": "The perfect staff made by the evil tribe. When the hero's heart is burning, the staff is also burning.",
+            "grade": 3,
+            "class": 2,
+            "stats": {
+                "atk": 20,
+                "hp": 0,
+                "price": 10000
+            },
+            "sprite": {
+                "sprite_index": 50,
+                "texture_index": 1,
+                "texture_name": "item_1.png",
+                "x": 243,
+                "y": 323,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 51,
+            "name": "Delight Magic Sword",
+            "description": "Delightful with this sword in any battlefield? You're worthy to use this divine weapon.",
+            "grade": 3,
+            "class": 1,
+            "stats": {
+                "atk": 20,
+                "hp": 0,
+                "price": 10000
+            },
+            "sprite": {
+                "sprite_index": 51,
+                "texture_index": 1,
+                "texture_name": "item_1.png",
+                "x": 323,
+                "y": 323,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 52,
+            "name": "Infinity Dagger",
+            "description": "Looking for the invincible dagger? This dagger destroys all other daggers around.",
+            "grade": 3,
+            "class": 4,
+            "stats": {
+                "atk": 20,
+                "hp": 0,
+                "price": 10000
+            },
+            "sprite": {
+                "sprite_index": 52,
+                "texture_index": 1,
+                "texture_name": "item_1.png",
+                "x": 403,
+                "y": 323,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 53,
+            "name": "Candy Necklace",
+            "description": "Use this necklace to get sweets anytime you want.",
+            "grade": 99,
+            "class": 0,
+            "stats": {
+                "atk": 6,
+                "hp": 0,
+                "price": 2000
+            },
+            "sprite": {
+                "sprite_index": 53,
+                "texture_index": 1,
+                "texture_name": "item_1.png",
+                "x": 243,
+                "y": 404,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 54,
+            "name": "Rudolph Antlers",
+            "description": "Use Rudolph's Antlers and fight 'til death!",
+            "grade": 99,
+            "class": 0,
+            "stats": {
+                "atk": 8,
+                "hp": 0,
+                "price": 2000
+            },
+            "sprite": {
+                "sprite_index": 54,
+                "texture_index": 1,
+                "texture_name": "item_1.png",
+                "x": 403,
+                "y": 404,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 55,
+            "name": "Santa Hat",
+            "description": "Do you believe in Santa? Your HP just has increased!",
+            "grade": 99,
+            "class": 0,
+            "stats": {
+                "atk": 0,
+                "hp": 300,
+                "price": 2000
+            },
+            "sprite": {
+                "sprite_index": 55,
+                "texture_index": 1,
+                "texture_name": "item_1.png",
+                "x": 323,
+                "y": 404,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 56,
+            "name": "Holy Earring",
+            "description": "May the holy power and blessing be with you with this necklace.",
+            "grade": 99,
+            "class": 0,
+            "stats": {
+                "atk": 0,
+                "hp": 400,
+                "price": 2000
+            },
+            "sprite": {
+                "sprite_index": 56,
+                "texture_index": 1,
+                "texture_name": "item_1.png",
+                "x": 163,
+                "y": 404,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 57,
+            "name": "Devil's Grail",
+            "description": "It is said that the devil is sealed in this grail. Shall we summon the devil?",
+            "grade": 3,
+            "class": 0,
+            "stats": {
+                "atk": 0,
+                "hp": 600,
+                "price": 10000
+            },
+            "sprite": {
+                "sprite_index": 57,
+                "texture_index": 0,
+                "texture_name": "item_0.png",
+                "x": 83,
+                "y": 403,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 58,
+            "name": "Devil's Ring",
+            "description": "The devil's vengeful spirit sleeps within this dangerous ring. Would you dare to put this ring on?",
+            "grade": 2,
+            "class": 0,
+            "stats": {
+                "atk": 0,
+                "hp": 450,
+                "price": 10000
+            },
+            "sprite": {
+                "sprite_index": 58,
+                "texture_index": 0,
+                "texture_name": "item_0.png",
+                "x": 243,
+                "y": 403,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 59,
+            "name": "Devil's Shield",
+            "description": "Not even the sharpest lance can pierce this shield, except for the Devil's Lance.",
+            "grade": 3,
+            "class": 0,
+            "stats": {
+                "atk": 0,
+                "hp": 700,
+                "price": 10000
+            },
+            "sprite": {
+                "sprite_index": 59,
+                "texture_index": 0,
+                "texture_name": "item_0.png",
+                "x": 323,
+                "y": 403,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 60,
+            "name": "Devil's Armor",
+            "description": "An armor that has been fortified with the blood of the devil. It emits an evil aura that fills the enemies with fear.",
+            "grade": 3,
+            "class": 0,
+            "stats": {
+                "atk": 0,
+                "hp": 750,
+                "price": 10000
+            },
+            "sprite": {
+                "sprite_index": 60,
+                "texture_index": 0,
+                "texture_name": "item_0.png",
+                "x": 163,
+                "y": 403,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 61,
+            "name": "Devil's Lance",
+            "description": "The fastest and most powerful spear that can pierce through any shield, except for the Devil's Shield.",
+            "grade": 3,
+            "class": 1,
+            "stats": {
+                "atk": 25,
+                "hp": 0,
+                "price": 10000
+            },
+            "sprite": {
+                "sprite_index": 61,
+                "texture_index": 0,
+                "texture_name": "item_0.png",
+                "x": 243,
+                "y": 323,
+                "w": 74,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 62,
+            "name": "Devil's Bow",
+            "description": "The most accurate bow, crafted to never miss its targets.",
+            "grade": 3,
+            "class": 3,
+            "stats": {
+                "atk": 25,
+                "hp": 0,
+                "price": 10000
+            },
+            "sprite": {
+                "sprite_index": 62,
+                "texture_index": 0,
+                "texture_name": "item_0.png",
+                "x": 83,
+                "y": 323,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 63,
+            "name": "Devil's Orb",
+            "description": "An orb that possesses the power of the devil. Be careful not to be possessed by its power.",
+            "grade": 3,
+            "class": 2,
+            "stats": {
+                "atk": 25,
+                "hp": 0,
+                "price": 10000
+            },
+            "sprite": {
+                "sprite_index": 63,
+                "texture_index": 0,
+                "texture_name": "item_0.png",
+                "x": 163,
+                "y": 323,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 64,
+            "name": "Devil's Fang",
+            "description": "The fang that has been pulled out by a valiant warrior. It is extremely sharp that you may use it as a dagger.",
+            "grade": 3,
+            "class": 4,
+            "stats": {
+                "atk": 25,
+                "hp": 0,
+                "price": 10000
+            },
+            "sprite": {
+                "sprite_index": 64,
+                "texture_index": 0,
+                "texture_name": "item_0.png",
+                "x": 323,
+                "y": 323,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 65,
+            "name": "Heavenly Helmet",
+            "description": "This helmet may look heavy, but it is, in fact, very light. Don't underestimate its defensive abilities because of its light weight.",
+            "grade": 99,
+            "class": 0,
+            "stats": {
+                "atk": 0,
+                "hp": 800,
+                "price": 10000
+            },
+            "sprite": {
+                "sprite_index": 65,
+                "texture_index": 0,
+                "texture_name": "item_0.png",
+                "x": 403,
+                "y": 323,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 66,
+            "name": "Heavenly Staff",
+            "description": "This staff is imbued with the power of the heavens. Inflicts major damage on the monsters from the dark.",
+            "grade": 99,
+            "class": 2,
+            "stats": {
+                "atk": 28,
+                "hp": 0,
+                "price": 10000
+            },
+            "sprite": {
+                "sprite_index": 66,
+                "texture_index": 0,
+                "texture_name": "item_0.png",
+                "x": 403,
+                "y": 403,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 67,
+            "name": "Heavenly Knuckle",
+            "description": "A trajectory of light can be seen with the knuckle's movements which shows how fast and sharp the attack is.",
+            "grade": 99,
+            "class": 4,
+            "stats": {
+                "atk": 28,
+                "hp": 0,
+                "price": 10000
+            },
+            "sprite": {
+                "sprite_index": 67,
+                "texture_index": 1,
+                "texture_name": "item_1.png",
+                "x": 83,
+                "y": 323,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 68,
+            "name": "Heavenly Bow",
+            "description": "Start gathering the holy power from the bowstring. Try drawing the bowstring now.",
+            "grade": 99,
+            "class": 3,
+            "stats": {
+                "atk": 28,
+                "hp": 0,
+                "price": 10000
+            },
+            "sprite": {
+                "sprite_index": 68,
+                "texture_index": 1,
+                "texture_name": "item_1.png",
+                "x": 83,
+                "y": 403,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 69,
+            "name": "Heavenly Sword",
+            "description": "This sword is imbued with the power of the heavens. If you are a real hero, try using this sword.",
+            "grade": 99,
+            "class": 1,
+            "stats": {
+                "atk": 28,
+                "hp": 0,
+                "price": 10000
+            },
+            "sprite": {
+                "sprite_index": 69,
+                "texture_index": 0,
+                "texture_name": "item_0.png",
+                "x": 3,
+                "y": 403,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 70,
+            "name": "Heavenly Shield",
+            "description": "With the shield's holy power, the monsters will not be able to get close to you.",
+            "grade": 99,
+            "class": 0,
+            "stats": {
+                "atk": 0,
+                "hp": 600,
+                "price": 10000
+            },
+            "sprite": {
+                "sprite_index": 70,
+                "texture_index": 1,
+                "texture_name": "item_1.png",
+                "x": 3,
+                "y": 404,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 71,
+            "name": "Pot of Gold",
+            "description": "In light of the festival, these enchanted gold coins will raise your ATK!",
+            "grade": 99,
+            "class": 0,
+            "stats": {
+                "atk": 25,
+                "hp": 0,
+                "price": 10000
+            },
+            "sprite": {
+                "sprite_index": 71,
+                "texture_index": 2,
+                "texture_name": "item_2.png",
+                "x": 163,
+                "y": 3,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 72,
+            "name": "Leprechaun Top Hat",
+            "description": "This top hat, charmed with the magic of Leprechauns, will enhance your HP!",
+            "grade": 99,
+            "class": 0,
+            "stats": {
+                "atk": 0,
+                "hp": 600,
+                "price": 10000
+            },
+            "sprite": {
+                "sprite_index": 72,
+                "texture_index": 2,
+                "texture_name": "item_2.png",
+                "x": 3,
+                "y": 3,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 73,
+            "name": "Lollipop",
+            "description": "Don't have anyone to give candy to? Then give this lollipop to a treasured card by equipping it in a slot!",
+            "grade": 99,
+            "class": 0,
+            "stats": {
+                "atk": 0,
+                "hp": 300,
+                "price": 10000
+            },
+            "sprite": {
+                "sprite_index": 73,
+                "texture_index": 2,
+                "texture_name": "item_2.png",
+                "x": 83,
+                "y": 3,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 74,
+            "name": "Blood Dagger",
+            "description": "This dagger is drenched with the poison that the Queen kept close to her heart.",
+            "grade": 99,
+            "class": 4,
+            "stats": {
+                "atk": 30,
+                "hp": 0,
+                "price": 12000
+            },
+            "sprite": {
+                "sprite_index": 74,
+                "texture_index": 2,
+                "texture_name": "item_2.png",
+                "x": 163,
+                "y": 83,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 75,
+            "name": "Blood Staff",
+            "description": "This staff is so dangerously powerful, it will inflict damage even on its wielder.",
+            "grade": 99,
+            "class": 2,
+            "stats": {
+                "atk": 30,
+                "hp": 0,
+                "price": 12000
+            },
+            "sprite": {
+                "sprite_index": 75,
+                "texture_index": 2,
+                "texture_name": "item_2.png",
+                "x": 83,
+                "y": 83,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 76,
+            "name": "Blood Bow",
+            "description": "The arrow pierces the heart and absorbs the blood to become even more powerful.",
+            "grade": 99,
+            "class": 3,
+            "stats": {
+                "atk": 30,
+                "hp": 0,
+                "price": 12000
+            },
+            "sprite": {
+                "sprite_index": 76,
+                "texture_index": 2,
+                "texture_name": "item_2.png",
+                "x": 3,
+                "y": 83,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 77,
+            "name": "Blood Sabre",
+            "description": "A blade that thirsts for blood will inflict greater damage on its enemies.",
+            "grade": 99,
+            "class": 1,
+            "stats": {
+                "atk": 30,
+                "hp": 0,
+                "price": 12000
+            },
+            "sprite": {
+                "sprite_index": 77,
+                "texture_index": 2,
+                "texture_name": "item_2.png",
+                "x": 402,
+                "y": 3,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 78,
+            "name": "Blood Pauldron",
+            "description": "This pauldron grows even stronger the more it devours the enemy's blood splatters.",
+            "grade": 99,
+            "class": 0,
+            "stats": {
+                "atk": 0,
+                "hp": 700,
+                "price": 12000
+            },
+            "sprite": {
+                "sprite_index": 78,
+                "texture_index": 2,
+                "texture_name": "item_2.png",
+                "x": 323,
+                "y": 3,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 79,
+            "name": "Blood Breastplate",
+            "description": "The faster the heart beats, the tougher this breastplate becomes.",
+            "grade": 99,
+            "class": 0,
+            "stats": {
+                "atk": 0,
+                "hp": 900,
+                "price": 12000
+            },
+            "sprite": {
+                "sprite_index": 79,
+                "texture_index": 2,
+                "texture_name": "item_2.png",
+                "x": 243,
+                "y": 3,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 80,
+            "name": "Ice Bow",
+            "description": "Stronger than metal, this ice bow shoots arrows that freeze everything in your path.",
+            "grade": 3,
+            "class": 3,
+            "stats": {
+                "atk": 32,
+                "hp": 0,
+                "price": 12000
+            },
+            "sprite": {
+                "sprite_index": 80,
+                "texture_index": 2,
+                "texture_name": "item_2.png",
+                "x": 243,
+                "y": 82,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 81,
+            "name": "Ice Knuckle",
+            "description": "This knuckle is infused with the cold winter frost. It can even freeze the enemy's injuries.",
+            "grade": 3,
+            "class": 4,
+            "stats": {
+                "atk": 32,
+                "hp": 0,
+                "price": 12000
+            },
+            "sprite": {
+                "sprite_index": 81,
+                "texture_index": 2,
+                "texture_name": "item_2.png",
+                "x": 323,
+                "y": 82,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 82,
+            "name": "Ice Staff",
+            "description": "A sage from the frozen continent has created this staff with the coldest ice.",
+            "grade": 3,
+            "class": 2,
+            "stats": {
+                "atk": 32,
+                "hp": 0,
+                "price": 12000
+            },
+            "sprite": {
+                "sprite_index": 82,
+                "texture_index": 2,
+                "texture_name": "item_2.png",
+                "x": 403,
+                "y": 82,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 83,
+            "name": "Ice Sword",
+            "description": "The snowflake dance of this sword will be the enemy's last memory before disappearing forever.",
+            "grade": 3,
+            "class": 1,
+            "stats": {
+                "atk": 32,
+                "hp": 0,
+                "price": 12000
+            },
+            "sprite": {
+                "sprite_index": 83,
+                "texture_index": 2,
+                "texture_name": "item_2.png",
+                "x": 3,
+                "y": 163,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 84,
+            "name": "Ice Necklace",
+            "description": "This necklace is infused with the ice spirit of a sage.",
+            "grade": 3,
+            "class": 0,
+            "stats": {
+                "atk": 0,
+                "hp": 800,
+                "price": 12000
+            },
+            "sprite": {
+                "sprite_index": 84,
+                "texture_index": 2,
+                "texture_name": "item_2.png",
+                "x": 83,
+                "y": 163,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 85,
+            "name": "Ice Tiara",
+            "description": "The one who wears the ice queen's tiara cannot be injured in any way.",
+            "grade": 3,
+            "class": 0,
+            "stats": {
+                "atk": 0,
+                "hp": 950,
+                "price": 12000
+            },
+            "sprite": {
+                "sprite_index": 85,
+                "texture_index": 2,
+                "texture_name": "item_2.png",
+                "x": 163,
+                "y": 163,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 86,
+            "name": "Prometheus's Ring",
+            "description": "This flaming ring is from Prometheus. He has dedicated himself to keeping you from harm's way.",
+            "grade": 99,
+            "class": 0,
+            "stats": {
+                "atk": 0,
+                "hp": 1000,
+                "price": 12000
+            },
+            "sprite": {
+                "sprite_index": 86,
+                "texture_index": 2,
+                "texture_name": "item_2.png",
+                "x": 83,
+                "y": 243,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 87,
+            "name": "Methane's Necklace",
+            "description": "The flames from the sun is imbued in this necklace. The owner of the necklace receives the sun's powerful protection.",
+            "grade": 99,
+            "class": 0,
+            "stats": {
+                "atk": 0,
+                "hp": 850,
+                "price": 12000
+            },
+            "sprite": {
+                "sprite_index": 87,
+                "texture_index": 2,
+                "texture_name": "item_2.png",
+                "x": 2,
+                "y": 242,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 88,
+            "name": "Yanartaş's Sword",
+            "description": "Forged with stones that were ablaze for thousands of years in the far west, this sword is ready to burn down all of its owner's enemies.",
+            "grade": 99,
+            "class": 1,
+            "stats": {
+                "atk": 35,
+                "hp": 0,
+                "price": 12000
+            },
+            "sprite": {
+                "sprite_index": 88,
+                "texture_index": 2,
+                "texture_name": "item_2.png",
+                "x": 242,
+                "y": 243,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 89,
+            "name": "Artes's Dagger",
+            "description": "According to legend, the blood of a fire dragon flows in this dagger. Enhanced with the fire dragon's strength, the dagger burns down all enemies in a flash.",
+            "grade": 99,
+            "class": 4,
+            "stats": {
+                "atk": 35,
+                "hp": 0,
+                "price": 12000
+            },
+            "sprite": {
+                "sprite_index": 89,
+                "texture_index": 2,
+                "texture_name": "item_2.png",
+                "x": 162,
+                "y": 242,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 90,
+            "name": "Phoenix's Bow",
+            "description": "This bow is made with the feather of the legendary phoenix. When the target is secured, a flaming arrow is shot and the enemy is silently turned into a handful of ash.",
+            "grade": 99,
+            "class": 3,
+            "stats": {
+                "atk": 35,
+                "hp": 0,
+                "price": 12000
+            },
+            "sprite": {
+                "sprite_index": 90,
+                "texture_index": 2,
+                "texture_name": "item_2.png",
+                "x": 403,
+                "y": 243,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 91,
+            "name": "Fire Staff",
+            "description": "This staff is made from the shooting stars. With the exception of its owner, everything in its surrounding will melt from its hot energy.",
+            "grade": 99,
+            "class": 2,
+            "stats": {
+                "atk": 35,
+                "hp": 0,
+                "price": 12000
+            },
+            "sprite": {
+                "sprite_index": 91,
+                "texture_index": 2,
+                "texture_name": "item_2.png",
+                "x": 323,
+                "y": 243,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 92,
+            "name": "Angel's Headband",
+            "description": "Baby angels used heavenly flowers to create this headband. Revel in this pure blessing.",
+            "grade": 99,
+            "class": 0,
+            "stats": {
+                "atk": 0,
+                "hp": 850,
+                "price": 12000
+            },
+            "sprite": {
+                "sprite_index": 92,
+                "texture_index": 2,
+                "texture_name": "item_2.png",
+                "x": 3,
+                "y": 322,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 93,
+            "name": "Lover's Ring",
+            "description": "This is a flower ring given to a lover heading off to war. It will protect you so that you may make it home safely.",
+            "grade": 99,
+            "class": 0,
+            "stats": {
+                "atk": 0,
+                "hp": 700,
+                "price": 12000
+            },
+            "sprite": {
+                "sprite_index": 93,
+                "texture_index": 2,
+                "texture_name": "item_2.png",
+                "x": 83,
+                "y": 322,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 94,
+            "name": "Lover's Dagger",
+            "description": "This is a dagger made from mystical flowers that grow deep in the Forest of the Elves. It destroys enemies with its fatal beauty.",
+            "grade": 99,
+            "class": 4,
+            "stats": {
+                "atk": 27,
+                "hp": 0,
+                "price": 12000
+            },
+            "sprite": {
+                "sprite_index": 94,
+                "texture_index": 2,
+                "texture_name": "item_2.png",
+                "x": 162,
+                "y": 323,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 95,
+            "name": "Flower Sword",
+            "description": "The flower may have bloomed on the battlefield, but when gripped by a warrior, it turns into the strongest and most fragrant sword of them all.",
+            "grade": 99,
+            "class": 1,
+            "stats": {
+                "atk": 27,
+                "hp": 0,
+                "price": 12000
+            },
+            "sprite": {
+                "sprite_index": 95,
+                "texture_index": 2,
+                "texture_name": "item_2.png",
+                "x": 242,
+                "y": 322,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 96,
+            "name": "Purity Orb",
+            "description": "This orb was used by the devils, but was stolen and purified by angels with the holy flower power.",
+            "grade": 99,
+            "class": 2,
+            "stats": {
+                "atk": 27,
+                "hp": 0,
+                "price": 12000
+            },
+            "sprite": {
+                "sprite_index": 96,
+                "texture_index": 2,
+                "texture_name": "item_2.png",
+                "x": 322,
+                "y": 322,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 97,
+            "name": "Elf's Bow",
+            "description": "This is a legendary weapon that was passed down by the Elves from generation to generation. The bow may have a sweet fragrance, but its power is fierce.",
+            "grade": 99,
+            "class": 3,
+            "stats": {
+                "atk": 27,
+                "hp": 0,
+                "price": 12000
+            },
+            "sprite": {
+                "sprite_index": 97,
+                "texture_index": 2,
+                "texture_name": "item_2.png",
+                "x": 403,
+                "y": 322,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 98,
+            "name": "Sunglasses",
+            "description": "Use when you are facing a goblin that blasts solar flares or just when you are going on vacation!",
+            "grade": 99,
+            "class": 0,
+            "stats": {
+                "atk": 0,
+                "hp": 500,
+                "price": 12000
+            },
+            "sprite": {
+                "sprite_index": 98,
+                "texture_index": 2,
+                "texture_name": "item_2.png",
+                "x": 243,
+                "y": 163,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 99,
+            "name": "Thunderbow",
+            "description": "Do you want a taste of this electrifying arrow?",
+            "grade": 99,
+            "class": 3,
+            "stats": {
+                "atk": 30,
+                "hp": 0,
+                "price": 12000
+            },
+            "sprite": {
+                "sprite_index": 99,
+                "texture_index": 2,
+                "texture_name": "item_2.png",
+                "x": 403,
+                "y": 402,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 100,
+            "name": "Staff of Thunder",
+            "description": "Do you want this staff? Be careful. The white-hot thunderbolt can hit you.",
+            "grade": 99,
+            "class": 2,
+            "stats": {
+                "atk": 30,
+                "hp": 0,
+                "price": 12000
+            },
+            "sprite": {
+                "sprite_index": 100,
+                "texture_index": 2,
+                "texture_name": "item_2.png",
+                "x": 322,
+                "y": 401,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 101,
+            "name": "Thunder Scythe",
+            "description": "All wanted to possess this item, but none were able to withstand the power of the thunderbolt. Do you think you have what it takes?",
+            "grade": 99,
+            "class": 1,
+            "stats": {
+                "atk": 30,
+                "hp": 0,
+                "price": 12000
+            },
+            "sprite": {
+                "sprite_index": 101,
+                "texture_index": 2,
+                "texture_name": "item_2.png",
+                "x": 243,
+                "y": 401,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 102,
+            "name": "Thunder Dagger",
+            "description": "In exchange his heart, the owner of this dagger will be as quick as a thunderbolt.",
+            "grade": 99,
+            "class": 4,
+            "stats": {
+                "atk": 30,
+                "hp": 0,
+                "price": 12000
+            },
+            "sprite": {
+                "sprite_index": 102,
+                "texture_index": 2,
+                "texture_name": "item_2.png",
+                "x": 163,
+                "y": 401,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 103,
+            "name": "Thunder Necklace",
+            "description": "Relax, this thunderbolt will only protect you.",
+            "grade": 99,
+            "class": 0,
+            "stats": {
+                "atk": 0,
+                "hp": 800,
+                "price": 12000
+            },
+            "sprite": {
+                "sprite_index": 103,
+                "texture_index": 2,
+                "texture_name": "item_2.png",
+                "x": 3,
+                "y": 401,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 104,
+            "name": "Thunder Bracelet",
+            "description": "The old blacksmith braved the danger to create this bracelet infused with the power of thunder.",
+            "grade": 99,
+            "class": 0,
+            "stats": {
+                "atk": 0,
+                "hp": 700,
+                "price": 12000
+            },
+            "sprite": {
+                "sprite_index": 104,
+                "texture_index": 2,
+                "texture_name": "item_2.png",
+                "x": 83,
+                "y": 402,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 105,
+            "name": "Pestle",
+            "description": "Don't just use this for making rice cakes! There isn't a pestle that is as light and strong as this one!",
+            "grade": 99,
+            "class": 0,
+            "stats": {
+                "atk": 27,
+                "hp": 0,
+                "price": 12000
+            },
+            "sprite": {
+                "sprite_index": 105,
+                "texture_index": 2,
+                "texture_name": "item_2.png",
+                "x": 323,
+                "y": 163,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 106,
+            "name": "Santa's Whip",
+            "description": "This whip was used on reindeers. If you have any reindeer that want to become one of Santa's reindeers, you might want to think twice.",
+            "grade": 99,
+            "class": 0,
+            "stats": {
+                "atk": 30,
+                "hp": 0,
+                "price": 12000
+            },
+            "sprite": {
+                "sprite_index": 106,
+                "texture_index": 3,
+                "texture_name": "item_3.png",
+                "x": 163,
+                "y": 3,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 107,
+            "name": "Santa's Boots",
+            "description": "These boots were stolen while Santa was sleeping.",
+            "grade": 99,
+            "class": 0,
+            "stats": {
+                "atk": 0,
+                "hp": 600,
+                "price": 12000
+            },
+            "sprite": {
+                "sprite_index": 107,
+                "texture_index": 3,
+                "texture_name": "item_3.png",
+                "x": 83,
+                "y": 3,
+                "w": 73,
+                "h": 73
+            }
+        },
+        {
+            "item_id": 108,
+            "name": "Santa's Gloves",
+            "description": "These gloves were made especially thick for Santa who has to travel all over the world on a cold winter's night.",
+            "grade": 99,
+            "class": 0,
+            "stats": {
+                "atk": 0,
+                "hp": 500,
+                "price": 12000
+            },
+            "sprite": {
+                "sprite_index": 108,
+                "texture_index": 3,
+                "texture_name": "item_3.png",
+                "x": 3,
+                "y": 3,
+                "w": 73,
+                "h": 73
+            }
+        }
+    ],
+    "extra_sprites": [
+        {
+            "sprite_index": 0,
+            "texture_index": 0,
+            "texture_name": "item_0.png",
+            "x": 3,
+            "y": 323,
+            "w": 73,
+            "h": 73
+        },
+        {
+            "sprite_index": 109,
+            "texture_index": 3,
+            "texture_name": "item_3.png",
+            "x": 3,
+            "y": 79,
+            "w": 73,
+            "h": 73
+        },
+        {
+            "sprite_index": 110,
+            "texture_index": 3,
+            "texture_name": "item_3.png",
+            "x": 82,
+            "y": 78,
+            "w": 73,
+            "h": 73
+        },
+        {
+            "sprite_index": 111,
+            "texture_index": 3,
+            "texture_name": "item_3.png",
+            "x": 162,
+            "y": 79,
+            "w": 73,
+            "h": 73
+        },
+        {
+            "sprite_index": 112,
+            "texture_index": 3,
+            "texture_name": "item_3.png",
+            "x": 243,
+            "y": 78,
+            "w": 73,
+            "h": 73
+        },
+        {
+            "sprite_index": 113,
+            "texture_index": 3,
+            "texture_name": "item_3.png",
+            "x": 323,
+            "y": 79,
+            "w": 73,
+            "h": 73
+        },
+        {
+            "sprite_index": 114,
+            "texture_index": 3,
+            "texture_name": "item_3.png",
+            "x": 403,
+            "y": 79,
+            "w": 73,
+            "h": 73
+        },
+        {
+            "sprite_index": 115,
+            "texture_index": 3,
+            "texture_name": "item_3.png",
+            "x": 83,
+            "y": 155,
+            "w": 73,
+            "h": 73
+        },
+        {
+            "sprite_index": 116,
+            "texture_index": 3,
+            "texture_name": "item_3.png",
+            "x": 3,
+            "y": 155,
+            "w": 73,
+            "h": 73
+        },
+        {
+            "sprite_index": 117,
+            "texture_index": 3,
+            "texture_name": "item_3.png",
+            "x": 242,
+            "y": 155,
+            "w": 73,
+            "h": 73
+        },
+        {
+            "sprite_index": 118,
+            "texture_index": 3,
+            "texture_name": "item_3.png",
+            "x": 323,
+            "y": 155,
+            "w": 73,
+            "h": 73
+        },
+        {
+            "sprite_index": 119,
+            "texture_index": 3,
+            "texture_name": "item_3.png",
+            "x": 162,
+            "y": 155,
+            "w": 73,
+            "h": 73
+        },
+        {
+            "sprite_index": 120,
+            "texture_index": 3,
+            "texture_name": "item_3.png",
+            "x": 402,
+            "y": 155,
+            "w": 73,
+            "h": 73
+        },
+        {
+            "sprite_index": 121,
+            "texture_index": 3,
+            "texture_name": "item_3.png",
+            "x": 243,
+            "y": 3,
+            "w": 73,
+            "h": 73
+        },
+        {
+            "sprite_index": 122,
+            "texture_index": 3,
+            "texture_name": "item_3.png",
+            "x": 403,
+            "y": 2,
+            "w": 73,
+            "h": 73
+        },
+        {
+            "sprite_index": 123,
+            "texture_index": 3,
+            "texture_name": "item_3.png",
+            "x": 322,
+            "y": 2,
+            "w": 73,
+            "h": 73
+        },
+        {
+            "sprite_index": 124,
+            "texture_index": 3,
+            "texture_name": "item_3.png",
+            "x": 162,
+            "y": 232,
+            "w": 73,
+            "h": 73
+        },
+        {
+            "sprite_index": 125,
+            "texture_index": 3,
+            "texture_name": "item_3.png",
+            "x": 242,
+            "y": 232,
+            "w": 73,
+            "h": 73
+        },
+        {
+            "sprite_index": 126,
+            "texture_index": 3,
+            "texture_name": "item_3.png",
+            "x": 3,
+            "y": 232,
+            "w": 73,
+            "h": 73
+        },
+        {
+            "sprite_index": 127,
+            "texture_index": 3,
+            "texture_name": "item_3.png",
+            "x": 82,
+            "y": 232,
+            "w": 73,
+            "h": 73
+        },
+        {
+            "sprite_index": 128,
+            "texture_index": 3,
+            "texture_name": "item_3.png",
+            "x": 322,
+            "y": 231,
+            "w": 73,
+            "h": 73
+        },
+        {
+            "sprite_index": 129,
+            "texture_index": 3,
+            "texture_name": "item_3.png",
+            "x": 402,
+            "y": 231,
+            "w": 73,
+            "h": 73
+        },
+        {
+            "sprite_index": 130,
+            "texture_index": 3,
+            "texture_name": "item_3.png",
+            "x": 163,
+            "y": 311,
+            "w": 73,
+            "h": 73
+        },
+        {
+            "sprite_index": 131,
+            "texture_index": 3,
+            "texture_name": "item_3.png",
+            "x": 3,
+            "y": 311,
+            "w": 73,
+            "h": 73
+        },
+        {
+            "sprite_index": 132,
+            "texture_index": 3,
+            "texture_name": "item_3.png",
+            "x": 242,
+            "y": 312,
+            "w": 73,
+            "h": 73
+        },
+        {
+            "sprite_index": 133,
+            "texture_index": 3,
+            "texture_name": "item_3.png",
+            "x": 82,
+            "y": 312,
+            "w": 73,
+            "h": 73
+        }
+    ],
+    "texture_metadata": {
+        "version_code": 101,
+        "texture_count": 4,
+        "entry_count": 134,
+        "textures": [
+            "item_0.png",
+            "item_1.png",
+            "item_2.png",
+            "item_3.png"
+        ]
+    }
+}

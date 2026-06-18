@@ -1,0 +1,1248 @@
+[gd_scene format=3 uid="uid://c7xi6u6eiqgbr"]
+
+[ext_resource type="Script" uid="uid://csde4mg86sb2l" path="res://scripts/battle_scene.gd" id="1_kujcv"]
+[ext_resource type="Texture2D" uid="uid://dsm1kpn5yoewk" path="res://ref/sprites/battle_bg do not use.jpg" id="2_26tb0"]
+[ext_resource type="Texture2D" uid="uid://bfpxh03qxsjvm" path="res://ref/sprites/puzzle_bg_2.png" id="3_s1r1k"]
+[ext_resource type="Texture2D" uid="uid://bap3dfyc5dmyt" path="res://ref/assets/medium/puzzle.png" id="4_k4tq5"]
+[ext_resource type="Texture2D" uid="uid://26ug0qxggpss" path="res://ref/assets/medium/card.png" id="5_b7pv7"]
+[ext_resource type="Texture2D" uid="uid://b2yf3g3clyle1" path="res://ref/sprites/unit_017.png" id="6_tk5nh"]
+[ext_resource type="Texture2D" uid="uid://dcpsg4c3p0pl5" path="res://ref/sprites/unit_001.png" id="7_kbmhb"]
+[ext_resource type="Texture2D" uid="uid://bp62j2g434ebq" path="res://ref/sprites/unit_013.png" id="8_mkkyh"]
+[ext_resource type="Texture2D" uid="uid://k6ib6d6iyqad" path="res://ref/sprites/unit_037.png" id="9_dporb"]
+[ext_resource type="Texture2D" uid="uid://6wtx3mregdc3" path="res://ref/assets/medium/unit.png" id="10_rfxbq"]
+[ext_resource type="Texture2D" uid="uid://dnfely64w326e" path="res://ref/sprites/monster_001.png" id="11_jul5s"]
+[ext_resource type="Texture2D" uid="uid://lnuhkc012aps" path="res://ref/sprites/monster_002.png" id="12_o68do"]
+[ext_resource type="Texture2D" uid="uid://ddli5nbd0oyot" path="res://ref/assets/medium/light_1.png" id="13_i8p2d"]
+[ext_resource type="Texture2D" uid="uid://bno88qf3vokc8" path="res://ref/sprites/skilleffect_10.png" id="14_6f1h0"]
+[ext_resource type="Texture2D" uid="uid://bssyd8c2vkxbm" path="res://ref/Rainbow.png" id="15_dhcej"]
+[ext_resource type="Texture2D" uid="uid://bs0smv0i6l576" path="res://ref/sprites/block.png" id="16_vsy4y"]
+[ext_resource type="Texture2D" uid="uid://r48myp57wud3" path="res://Spritebrokenup/skilleffect8/1.png" id="17_om4tu"]
+[ext_resource type="Texture2D" uid="uid://bwrm67qcb1mmy" path="res://Spritebrokenup/skilleffect8/2.png" id="18_3cnro"]
+[ext_resource type="Texture2D" uid="uid://bemaejya716d5" path="res://Spritebrokenup/skilleffect8/3.png" id="19_5sdpn"]
+[ext_resource type="Texture2D" uid="uid://x15hceupjko4" path="res://Spritebrokenup/skilleffect8/4.png" id="20_uqf5h"]
+[ext_resource type="Texture2D" uid="uid://dvvxhg21vikho" path="res://Spritebrokenup/skilleffect8/5.png" id="21_loxw3"]
+[ext_resource type="Texture2D" uid="uid://c5h031562u7aj" path="res://Spritebrokenup/skilleffect8/6.png" id="22_2aqrb"]
+[ext_resource type="Texture2D" uid="uid://df8xyr8nssgs2" path="res://Spritebrokenup/skilleffect8/7.png" id="23_tsh3r"]
+[ext_resource type="Texture2D" uid="uid://cgouw5o6emkcb" path="res://Spritebrokenup/skilleffect8/8.png" id="24_nfpun"]
+[ext_resource type="Texture2D" uid="uid://b7b7xootij3bk" path="res://Spritebrokenup/skilleffect8/9.png" id="25_lxuax"]
+[ext_resource type="Texture2D" uid="uid://dn71tglyo8yew" path="res://Spritebrokenup/skilleffect8/10.png" id="26_dhems"]
+[ext_resource type="AudioStream" uid="uid://b7p135ohjfyws" path="res://ref/sfx/block_tap.mp3" id="27_gc17s"]
+[ext_resource type="AudioStream" uid="uid://cr5tkg3r45fbp" path="res://ref/sfx/battle_bgm.mp3" id="28_ncaqx"]
+[ext_resource type="AudioStream" uid="uid://dvlvb1j4ogwpm" path="res://ref/sfx/sword_sk.mp3" id="29_4r2wx"]
+[ext_resource type="AudioStream" uid="uid://c3ys5dmuikxyo" path="res://ref/sfx/ui_victory.mp3" id="30_xuf8w"]
+[ext_resource type="AudioStream" uid="uid://cnsfjbmkmcdo5" path="res://ref/sfx/bomb_sk.mp3" id="31_djb5m"]
+[ext_resource type="AudioStream" uid="uid://y32sam8qjgdp" path="res://ref/sfx/bow_sk.mp3" id="32_6hyl7"]
+[ext_resource type="Texture2D" uid="uid://dqmgqjn3r5lqr" path="res://ref/assets/main_bg.jpg" id="33_fuws4"]
+[ext_resource type="Texture2D" uid="uid://c4iqxlvui8rdt" path="res://ref/assets/medium/reward.png" id="34_u31xs"]
+[ext_resource type="Texture2D" uid="uid://mi4y8804e0sq" path="res://ref/assets/medium/join.png" id="35_67hql"]
+[ext_resource type="Texture2D" uid="uid://esng8xwpi2pv" path="res://ref/assets/medium/effect.png" id="36_qglm0"]
+[ext_resource type="Texture2D" uid="uid://br2j2uovktgqj" path="res://ref/assets/medium/locallabel_en.png" id="37_fi4cc"]
+[ext_resource type="Texture2D" uid="uid://di3na6gmub1m2" path="res://ref/sprites/card_013.jpg" id="38_40scj"]
+[ext_resource type="Texture2D" uid="uid://b16f2kc45n4xi" path="res://ref/sprites/card_frame_hero_magic_l.png" id="39_purva"]
+[ext_resource type="Texture2D" uid="uid://d3tcpftmc357i" path="res://ref/sprites/card_frame_hero_archer_l.png" id="40_p2pty"]
+[ext_resource type="Texture2D" uid="uid://di7ud0oea6ebm" path="res://ref/sprites/card_frame_hero_sword_l.png" id="41_lj56g"]
+[ext_resource type="Texture2D" uid="uid://6dv8enuh3d53" path="res://ref/sprites/card_frame_hero_thief_l.png" id="42_odfe6"]
+[ext_resource type="Texture2D" uid="uid://dwp3f3s3u0jl2" path="res://Spritebrokenup/Card effect/9.png" id="43_6m710"]
+[ext_resource type="Texture2D" uid="uid://c38brvppqv48a" path="res://Spritebrokenup/Card effect/3 (1).png" id="44_i25va"]
+[ext_resource type="Texture2D" uid="uid://clgckr6in1p5h" path="res://Spritebrokenup/Card effect/1 (1).png" id="45_e31ur"]
+[ext_resource type="Texture2D" uid="uid://baaauo44qwcg2" path="res://Spritebrokenup/Card effect/4 (1).png" id="46_n5cvm"]
+[ext_resource type="Texture2D" uid="uid://dslmypbh4y6iw" path="res://Spritebrokenup/Card effect/6 (1).png" id="47_u4ftm"]
+[ext_resource type="Texture2D" uid="uid://csxm0a1odl1dl" path="res://Spritebrokenup/Card effect/8.png" id="48_8miqc"]
+[ext_resource type="Texture2D" uid="uid://cu4a81dg0b20r" path="res://Spritebrokenup/Card effect/7.png" id="49_lcwln"]
+[ext_resource type="Texture2D" uid="uid://bwg57elamoc72" path="res://Spritebrokenup/Card effect/10.png" id="50_cgn5q"]
+[ext_resource type="Texture2D" uid="uid://bbb13skm6uym1" path="res://ref/assets/medium/result.png" id="51_457u4"]
+[ext_resource type="Texture2D" uid="uid://dpwsb2wsyjo38" path="res://ref/assets/medium/number_1.png" id="52_cgea1"]
+[ext_resource type="Texture2D" uid="uid://d3c8i6hbcyaqj" path="res://ref/assets/medium/number_8.png" id="53_qx7nj"]
+[ext_resource type="Texture2D" uid="uid://c2i45f1qj34u2" path="res://ref/assets/medium/magic_ui_0.png" id="55_jl4m0"]
+[ext_resource type="Texture2D" uid="uid://r8a1ebk8tyx3" path="res://ref/assets/medium/reward menu.png" id="56_bjhqc"]
+[ext_resource type="Texture2D" uid="uid://cvp6wey0r5iqv" path="res://ref/assets/medium/commonlabel.png" id="58_ufxlm"]
+[ext_resource type="Texture2D" uid="uid://67nhmakmmpoo" path="res://ref/assets/medium/number_3.png" id="59_2bn1f"]
+[ext_resource type="Script" uid="uid://b2176r611udsx" path="res://scripts/puzzle_parallax.gd" id="puzzle_parallax_script"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_2bn1f"]
+load_path = "res://.godot/imported/fx_fire_0.png-4018ae9996c545c8755fb566514a0975.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5fybd"]
+resource_name = "FxFire0 AtlasTexture"
+atlas = SubResource("CompressedTexture2D_2bn1f")
+region = Rect2(4, 0, 640, 166)
+filter_clip = true
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_smvrr"]
+load_path = "res://.godot/imported/fx_fire_0.png-4018ae9996c545c8755fb566514a0975.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0u83h"]
+resource_name = "FxFire0 AtlasTexture"
+atlas = SubResource("CompressedTexture2D_smvrr")
+region = Rect2(4, 173, 640, 169)
+filter_clip = true
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_s3vwq"]
+load_path = "res://.godot/imported/fx_fire_0.png-4018ae9996c545c8755fb566514a0975.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0ydlv"]
+resource_name = "FxFire0 AtlasTexture"
+atlas = SubResource("CompressedTexture2D_s3vwq")
+region = Rect2(4, 371, 640, 151)
+filter_clip = true
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_pk4sk"]
+load_path = "res://.godot/imported/fx_fire_0.png-4018ae9996c545c8755fb566514a0975.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_o6nbb"]
+resource_name = "FxFire0 AtlasTexture"
+atlas = SubResource("CompressedTexture2D_pk4sk")
+region = Rect2(4, 526, 640, 157)
+filter_clip = true
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_nnf64"]
+load_path = "res://.godot/imported/fx_fire_0.png-4018ae9996c545c8755fb566514a0975.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4ef20"]
+resource_name = "FxFire0 AtlasTexture"
+atlas = SubResource("CompressedTexture2D_nnf64")
+region = Rect2(4, 683, 640, 155)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4iaqj"]
+resource_name = "FxFire0 AtlasTexture"
+atlas = SubResource("CompressedTexture2D_nnf64")
+region = Rect2(4, 838, 640, 168)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wj8kd"]
+atlas = ExtResource("4_k4tq5")
+region = Rect2(2, 4, 640, 545)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r612u"]
+atlas = ExtResource("5_b7pv7")
+region = Rect2(781, 652, 87, 87)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_eljho"]
+atlas = ExtResource("10_rfxbq")
+region = Rect2(40, 327, 33, 124)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q31se"]
+atlas = ExtResource("10_rfxbq")
+region = Rect2(3, 327, 33, 124)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_unf8q"]
+atlas = ExtResource("10_rfxbq")
+region = Rect2(463, 194, 33, 124)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ggkre"]
+atlas = ExtResource("10_rfxbq")
+region = Rect2(146, 423, 124, 33)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5okxb"]
+atlas = ExtResource("10_rfxbq")
+region = Rect2(498, 458, 10, 98)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nfjd6"]
+atlas = ExtResource("10_rfxbq")
+region = Rect2(281, 390, 8, 125)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_oq83r"]
+atlas = ExtResource("10_rfxbq")
+region = Rect2(281, 390, 8, 125)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_p0tan"]
+load_path = "res://.godot/imported/unit.png-14662add2be3475e68fad19a5a5c11e5.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0fk0n"]
+atlas = SubResource("CompressedTexture2D_p0tan")
+region = Rect2(281, 390, 8, 125)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2aop0"]
+atlas = ExtResource("10_rfxbq")
+region = Rect2(76, 419, 23, 581)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ekalr"]
+atlas = ExtResource("10_rfxbq")
+region = Rect2(53, 458, 15, 543)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sa6mt"]
+atlas = ExtResource("4_k4tq5")
+region = Rect2(2, 1268, 122, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i0amh"]
+atlas = ExtResource("16_vsy4y")
+region = Rect2(792, 579, 62, 62)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_23g2x"]
+atlas = ExtResource("16_vsy4y")
+region = Rect2(223, 830, 62, 62)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_5fybd"]
+load_path = "res://.godot/imported/block.png-4206a0d2eda06921cf5292c643d158ad.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_smvrr"]
+atlas = SubResource("CompressedTexture2D_5fybd")
+region = Rect2(223, 830, 62, 62)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jneao"]
+atlas = SubResource("CompressedTexture2D_5fybd")
+region = Rect2(791, 650, 63, 63)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fx1dw"]
+atlas = ExtResource("14_6f1h0")
+region = Rect2(25, 597, 388, 388)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bg738"]
+atlas = ExtResource("5_b7pv7")
+region = Rect2(581, 648, 87, 87)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_reqto"]
+atlas = ExtResource("5_b7pv7")
+region = Rect2(692, 650, 87, 87)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yehbw"]
+atlas = ExtResource("5_b7pv7")
+region = Rect2(870, 679, 87, 87)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u3vvv"]
+atlas = ExtResource("16_vsy4y")
+region = Rect2(882, 194, 106, 106)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hlo3n"]
+atlas = ExtResource("16_vsy4y")
+region = Rect2(751, 370, 106, 106)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c088m"]
+atlas = ExtResource("16_vsy4y")
+region = Rect2(4, 434, 106, 106)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vkm48"]
+atlas = ExtResource("16_vsy4y")
+region = Rect2(756, 259, 106, 107)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kuglx"]
+atlas = ExtResource("16_vsy4y")
+region = Rect2(124, 354, 106, 106)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7lfwp"]
+atlas = ExtResource("16_vsy4y")
+region = Rect2(98, 754, 78, 58)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q1nj6"]
+atlas = ExtResource("16_vsy4y")
+region = Rect2(691, 582, 91, 70)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wnpu6"]
+atlas = ExtResource("16_vsy4y")
+region = Rect2(6, 743, 85, 66)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fxtjb"]
+atlas = ExtResource("16_vsy4y")
+region = Rect2(236, 755, 67, 69)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ky373"]
+atlas = ExtResource("16_vsy4y")
+region = Rect2(648, 922, 74, 77)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_i0amh"]
+load_path = "res://.godot/imported/block.png-4206a0d2eda06921cf5292c643d158ad.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hxo7s"]
+atlas = SubResource("CompressedTexture2D_i0amh")
+region = Rect2(732, 922, 74, 77)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pacne"]
+atlas = ExtResource("16_vsy4y")
+region = Rect2(958, 761, 64, 81)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ohmei"]
+atlas = ExtResource("16_vsy4y")
+region = Rect2(584, 536, 95, 80)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_ufxlm"]
+load_path = "res://.godot/imported/block.png-4206a0d2eda06921cf5292c643d158ad.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u4bi5"]
+atlas = SubResource("CompressedTexture2D_ufxlm")
+region = Rect2(673, 661, 90, 74)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fbgux"]
+atlas = ExtResource("16_vsy4y")
+region = Rect2(812, 900, 76, 84)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5qs4g"]
+atlas = ExtResource("16_vsy4y")
+region = Rect2(477, 442, 96, 89)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ipecw"]
+atlas = ExtResource("16_vsy4y")
+region = Rect2(111, 573, 92, 84)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lees7"]
+atlas = ExtResource("16_vsy4y")
+region = Rect2(477, 442, 96, 89)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_e80ej"]
+atlas = ExtResource("16_vsy4y")
+region = Rect2(159, 899, 75, 77)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_t13wt"]
+atlas = ExtResource("16_vsy4y")
+region = Rect2(866, 656, 85, 85)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7rigv"]
+atlas = ExtResource("16_vsy4y")
+region = Rect2(425, 716, 81, 81)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fig28"]
+atlas = ExtResource("16_vsy4y")
+region = Rect2(557, 896, 85, 78)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jtcnv"]
+atlas = ExtResource("16_vsy4y")
+region = Rect2(865, 488, 94, 83)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fwi3u"]
+atlas = ExtResource("16_vsy4y")
+region = Rect2(724, 487, 94, 83)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_1memg"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("17_om4tu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_3cnro")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_5sdpn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_uqf5h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_loxw3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_2aqrb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_tsh3r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_nfpun")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_lxuax")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_dhems")
+}],
+"loop": true,
+"name": &"default",
+"speed": 25.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pdg74"]
+resource_name = "Reward AtlasTexture"
+atlas = ExtResource("34_u31xs")
+region = Rect2(593, 2, 320, 480)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w3wg7"]
+resource_name = "Reward AtlasTexture"
+atlas = ExtResource("34_u31xs")
+region = Rect2(2, 517, 320, 480)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_51njp"]
+atlas = ExtResource("4_k4tq5")
+region = Rect2(868, 892, 82, 640)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1ontl"]
+atlas = ExtResource("35_67hql")
+region = Rect2(21, 338, 285, 399)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8j3vk"]
+resource_name = "Effect AtlasTexture"
+atlas = ExtResource("36_qglm0")
+region = Rect2(331, 540, 640, 104)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vycbm"]
+resource_name = "Effect AtlasTexture"
+atlas = ExtResource("36_qglm0")
+region = Rect2(331, 646, 640, 56)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_j61v2"]
+resource_name = "LocallabelEn AtlasTexture"
+atlas = ExtResource("37_fi4cc")
+region = Rect2(4, 656, 142, 29)
+filter_clip = true
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_j61v2"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("43_6m710")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44_i25va")
+}, {
+"duration": 1.0,
+"texture": ExtResource("45_e31ur")
+}, {
+"duration": 1.0,
+"texture": ExtResource("46_n5cvm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("47_u4ftm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("48_8miqc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("49_lcwln")
+}, {
+"duration": 1.0,
+"texture": ExtResource("50_cgn5q")
+}],
+"loop": true,
+"name": &"default",
+"speed": 13.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_juj4q"]
+resource_name = "Effect AtlasTexture"
+atlas = ExtResource("36_qglm0")
+region = Rect2(8, 393, 315, 412)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hwk7e"]
+atlas = ExtResource("51_457u4")
+region = Rect2(2, 492, 151, 485)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4kb5v"]
+resource_name = "LocallabelEn AtlasTexture"
+atlas = ExtResource("37_fi4cc")
+region = Rect2(550, 597, 128, 42)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ufxlm"]
+atlas = ExtResource("51_457u4")
+region = Rect2(155, 492, 139, 485)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2bn1f"]
+resource_name = "LocallabelEn AtlasTexture"
+atlas = ExtResource("37_fi4cc")
+region = Rect2(369, 320, 211, 37)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yw1q1"]
+atlas = ExtResource("51_457u4")
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_td414"]
+resource_name = "Reward AtlasTexture"
+atlas = ExtResource("34_u31xs")
+region = Rect2(0, 0, 1024, 1024)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_djbth"]
+atlas = ExtResource("4_k4tq5")
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rhvhc"]
+resource_name = "LocallabelEn AtlasTexture"
+atlas = ExtResource("37_fi4cc")
+region = Rect2(0, 0, 1024, 1024)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wp3nw"]
+atlas = ExtResource("35_67hql")
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_vycbm"]
+load_path = "res://.godot/imported/effect_ex.png-88a2f03a07a5d64acf0ee188e6ad2829.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_26tb0"]
+atlas = ExtResource("3_s1r1k")
+region = Rect2(0, 0, 642, 304)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_k4tq5"]
+atlas = ExtResource("3_s1r1k")
+region = Rect2(0, 306, 642, 178)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_s1r1k"]
+atlas = ExtResource("3_s1r1k")
+region = Rect2(0, 486, 642, 178)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_b7pv7"]
+atlas = ExtResource("3_s1r1k")
+region = Rect2(0, 666, 642, 178)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p0tan"]
+resource_name = "Commonlabel AtlasTexture"
+atlas = ExtResource("58_ufxlm")
+region = Rect2(121, 295, 56, 205)
+filter_clip = true
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_pdg74"]
+load_path = "res://.godot/imported/unit.png-14662add2be3475e68fad19a5a5c11e5.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_s3vwq"]
+atlas = SubResource("CompressedTexture2D_pdg74")
+region = Rect2(462, 2, 44, 44)
+
+[node name="Battlescene" type="Node2D" unique_id=449083841]
+script = ExtResource("1_kujcv")
+
+[node name="FxFire boss frame 1" type="Sprite2D" parent="." unique_id=1341737440]
+position = Vector2(321, 617)
+texture = SubResource("AtlasTexture_5fybd")
+
+[node name="FxFire f 2" type="Sprite2D" parent="FxFire boss frame 1" unique_id=259517721]
+texture = SubResource("AtlasTexture_0u83h")
+
+[node name="FxFire f 3" type="Sprite2D" parent="FxFire boss frame 1" unique_id=870108790]
+texture = SubResource("AtlasTexture_0ydlv")
+
+[node name="FxFire f 4" type="Sprite2D" parent="FxFire boss frame 1" unique_id=890483780]
+texture = SubResource("AtlasTexture_o6nbb")
+
+[node name="FxFire f 5" type="Sprite2D" parent="FxFire boss frame 1" unique_id=1023177406]
+texture = SubResource("AtlasTexture_4ef20")
+
+[node name="FxFire f 6" type="Sprite2D" parent="FxFire boss frame 1" unique_id=413363176]
+texture = SubResource("AtlasTexture_4iaqj")
+
+[node name="World" type="Node2D" parent="." unique_id=928011534]
+z_index = -900
+z_as_relative = false
+
+[node name="BattleBg" type="Sprite2D" parent="World" unique_id=579622937]
+visible = false
+position = Vector2(320, 574)
+texture = ExtResource("2_26tb0")
+
+[node name="Board" type="Node2D" parent="." unique_id=1905809692]
+z_as_relative = false
+
+[node name="battle Grid background" type="Sprite2D" parent="Board" unique_id=1904141788]
+position = Vector2(320, 867.00006)
+scale = Vector2(0.99960506, 0.999605)
+texture = SubResource("AtlasTexture_wj8kd")
+
+[node name="PLaceholder battle tiles" type="Sprite2D" parent="Board" unique_id=1492099578]
+visible = false
+position = Vector2(59, 681)
+texture = SubResource("AtlasTexture_r612u")
+
+[node name="Card2" type="Sprite2D" parent="Board/PLaceholder battle tiles" unique_id=1953336445]
+position = Vector2(0, 102)
+texture = SubResource("AtlasTexture_r612u")
+
+[node name="Card3" type="Sprite2D" parent="Board/PLaceholder battle tiles" unique_id=1660173266]
+position = Vector2(0.5, 201.5)
+texture = SubResource("AtlasTexture_r612u")
+
+[node name="Card4" type="Sprite2D" parent="Board/PLaceholder battle tiles" unique_id=1909812656]
+position = Vector2(0.5, 303.5)
+texture = SubResource("AtlasTexture_r612u")
+
+[node name="Card21" type="Sprite2D" parent="Board/PLaceholder battle tiles" unique_id=387987099]
+position = Vector2(87.5, 51.5)
+texture = SubResource("AtlasTexture_r612u")
+
+[node name="Card22" type="Sprite2D" parent="Board/PLaceholder battle tiles" unique_id=1320771224]
+position = Vector2(87.5, 153.5)
+texture = SubResource("AtlasTexture_r612u")
+
+[node name="Card23" type="Sprite2D" parent="Board/PLaceholder battle tiles" unique_id=584676202]
+position = Vector2(88, 253)
+texture = SubResource("AtlasTexture_r612u")
+
+[node name="Card24" type="Sprite2D" parent="Board/PLaceholder battle tiles" unique_id=532882166]
+position = Vector2(88, 355)
+texture = SubResource("AtlasTexture_r612u")
+
+[node name="Card25" type="Sprite2D" parent="Board/PLaceholder battle tiles" unique_id=1275444124]
+position = Vector2(261.5, 51.5)
+texture = SubResource("AtlasTexture_r612u")
+
+[node name="Card26" type="Sprite2D" parent="Board/PLaceholder battle tiles" unique_id=1496880514]
+position = Vector2(261.5, 153.5)
+texture = SubResource("AtlasTexture_r612u")
+
+[node name="Card27" type="Sprite2D" parent="Board/PLaceholder battle tiles" unique_id=1295412130]
+position = Vector2(262, 253)
+texture = SubResource("AtlasTexture_r612u")
+
+[node name="Card28" type="Sprite2D" parent="Board/PLaceholder battle tiles" unique_id=825015237]
+position = Vector2(262, 355)
+texture = SubResource("AtlasTexture_r612u")
+
+[node name="Card29" type="Sprite2D" parent="Board/PLaceholder battle tiles" unique_id=173714422]
+position = Vector2(435.5, 51.5)
+texture = SubResource("AtlasTexture_r612u")
+
+[node name="Card30" type="Sprite2D" parent="Board/PLaceholder battle tiles" unique_id=1979381944]
+position = Vector2(435.5, 153.5)
+texture = SubResource("AtlasTexture_r612u")
+
+[node name="Card31" type="Sprite2D" parent="Board/PLaceholder battle tiles" unique_id=2020142337]
+position = Vector2(436, 253)
+texture = SubResource("AtlasTexture_r612u")
+
+[node name="Card32" type="Sprite2D" parent="Board/PLaceholder battle tiles" unique_id=154733709]
+position = Vector2(436, 355)
+texture = SubResource("AtlasTexture_r612u")
+
+[node name="Card5" type="Sprite2D" parent="Board/PLaceholder battle tiles" unique_id=283069582]
+position = Vector2(1, 404)
+texture = SubResource("AtlasTexture_r612u")
+
+[node name="Card6" type="Sprite2D" parent="Board/PLaceholder battle tiles" unique_id=1866708568]
+position = Vector2(173.5, 0.5)
+texture = SubResource("AtlasTexture_r612u")
+
+[node name="Card7" type="Sprite2D" parent="Board/PLaceholder battle tiles" unique_id=945284257]
+position = Vector2(173.5, 102.5)
+texture = SubResource("AtlasTexture_r612u")
+
+[node name="Card8" type="Sprite2D" parent="Board/PLaceholder battle tiles" unique_id=1707229460]
+position = Vector2(174, 202)
+texture = SubResource("AtlasTexture_r612u")
+
+[node name="Card9" type="Sprite2D" parent="Board/PLaceholder battle tiles" unique_id=1668004092]
+position = Vector2(174, 304)
+texture = SubResource("AtlasTexture_r612u")
+
+[node name="Card10" type="Sprite2D" parent="Board/PLaceholder battle tiles" unique_id=801441329]
+position = Vector2(174.5, 404.5)
+texture = SubResource("AtlasTexture_r612u")
+
+[node name="Card11" type="Sprite2D" parent="Board/PLaceholder battle tiles" unique_id=131714737]
+position = Vector2(348.5, 0.5)
+texture = SubResource("AtlasTexture_r612u")
+
+[node name="Card12" type="Sprite2D" parent="Board/PLaceholder battle tiles" unique_id=1823721454]
+position = Vector2(348.5, 102.5)
+texture = SubResource("AtlasTexture_r612u")
+
+[node name="Card13" type="Sprite2D" parent="Board/PLaceholder battle tiles" unique_id=1738566971]
+position = Vector2(349, 202)
+texture = SubResource("AtlasTexture_r612u")
+
+[node name="Card14" type="Sprite2D" parent="Board/PLaceholder battle tiles" unique_id=69457330]
+position = Vector2(349, 304)
+texture = SubResource("AtlasTexture_r612u")
+
+[node name="Card15" type="Sprite2D" parent="Board/PLaceholder battle tiles" unique_id=246665482]
+position = Vector2(349.5, 404.5)
+texture = SubResource("AtlasTexture_r612u")
+
+[node name="Card16" type="Sprite2D" parent="Board/PLaceholder battle tiles" unique_id=134477347]
+position = Vector2(522, 1)
+texture = SubResource("AtlasTexture_r612u")
+
+[node name="Card17" type="Sprite2D" parent="Board/PLaceholder battle tiles" unique_id=72463756]
+position = Vector2(522, 103)
+texture = SubResource("AtlasTexture_r612u")
+
+[node name="Card18" type="Sprite2D" parent="Board/PLaceholder battle tiles" unique_id=70848917]
+position = Vector2(522.5, 202.5)
+texture = SubResource("AtlasTexture_r612u")
+
+[node name="Card19" type="Sprite2D" parent="Board/PLaceholder battle tiles" unique_id=1388045736]
+position = Vector2(522.5, 304.5)
+texture = SubResource("AtlasTexture_r612u")
+
+[node name="Card20" type="Sprite2D" parent="Board/PLaceholder battle tiles" unique_id=353863411]
+position = Vector2(523, 405)
+texture = SubResource("AtlasTexture_r612u")
+
+[node name="Party" type="Node2D" parent="." unique_id=64313830]
+z_index = 100
+z_as_relative = false
+
+[node name="Unit017 party archer" type="Sprite2D" parent="Party" unique_id=72080505]
+z_index = 1
+position = Vector2(199.42, 363)
+scale = Vector2(1.0256509, 1.0233445)
+texture = ExtResource("6_tk5nh")
+
+[node name="Unit001 party warrior" type="Sprite2D" parent="Party" unique_id=1110847800]
+z_index = 1
+position = Vector2(65, 282)
+rotation = -0.00892687
+scale = Vector2(1.0256509, 1.0233446)
+texture = ExtResource("7_kbmhb")
+
+[node name="Unit013 party mage" type="Sprite2D" parent="Party" unique_id=526164708]
+z_index = 1
+position = Vector2(81, 474)
+scale = Vector2(1.025652, 1.0233458)
+texture = ExtResource("8_mkkyh")
+
+[node name="Unit037 party rogue" type="Sprite2D" parent="Party" unique_id=167838337]
+z_index = 1
+position = Vector2(202, 534)
+scale = Vector2(1.025652, 1.0233458)
+texture = ExtResource("9_dporb")
+
+[node name="Greenpartymember ground ring" type="Sprite2D" parent="Party" unique_id=1975061260]
+position = Vector2(195, 420.99997)
+rotation = -1.5707964
+scale = Vector2(0.8048186, 0.8048186)
+texture = SubResource("AtlasTexture_eljho")
+
+[node name="yellowpartymember ground ring" type="Sprite2D" parent="Party" unique_id=2025322146]
+position = Vector2(201.99997, 587)
+rotation = -1.5707964
+scale = Vector2(0.8048186, 0.8048186)
+texture = SubResource("AtlasTexture_q31se")
+
+[node name="redpartymember ground ring" type="Sprite2D" parent="Party" unique_id=1930898068]
+position = Vector2(76, 336)
+rotation = -1.5707964
+scale = Vector2(0.8048186, 0.8048186)
+texture = SubResource("AtlasTexture_unf8q")
+
+[node name="bluepartymember ground ring" type="Sprite2D" parent="Party" unique_id=134271336]
+position = Vector2(77.99997, 527.99994)
+scale = Vector2(0.8048186, 0.8048186)
+texture = SubResource("AtlasTexture_ggkre")
+
+[node name="Enemies" type="Node2D" parent="." unique_id=1703968385]
+z_index = 110
+z_as_relative = false
+
+[node name="UI_enemyHPbsr" type="Sprite2D" parent="Enemies" unique_id=1443541601]
+position = Vector2(433, 342)
+rotation = 1.5707964
+texture = SubResource("AtlasTexture_5okxb")
+flip_h = true
+
+[node name="UI_enemyHP moving bar goes down fromm right to left" type="Sprite2D" parent="Enemies" unique_id=1373719720]
+position = Vector2(432.9892, 342.01523)
+rotation = 1.5707964
+scale = Vector2(0.7518302, 0.7541783)
+texture = SubResource("AtlasTexture_nfjd6")
+flip_h = true
+
+[node name="UI_enemyHPbsr2" type="Sprite2D" parent="Enemies" unique_id=2021822649]
+position = Vector2(562, 305)
+rotation = 1.5707964
+texture = SubResource("AtlasTexture_5okxb")
+flip_h = true
+
+[node name="UI_enemyHP moving bar goes down fromm right to left2" type="Sprite2D" parent="Enemies" unique_id=1539008432]
+position = Vector2(562.0518, 304.94382)
+rotation = 1.5707964
+scale = Vector2(0.7611269, 0.7550909)
+texture = SubResource("AtlasTexture_oq83r")
+flip_h = true
+
+[node name="UI_enemyHPbsr3" type="Sprite2D" parent="Enemies" unique_id=1063687143]
+position = Vector2(552, 431)
+rotation = 1.5707964
+texture = SubResource("AtlasTexture_5okxb")
+flip_h = true
+
+[node name="UI_enemyHP moving bar goes down fromm right to left3" type="Sprite2D" parent="Enemies" unique_id=2075608480]
+position = Vector2(551.96674, 431.0516)
+rotation = 1.5707964
+scale = Vector2(0.8310516, 0.75701135)
+texture = SubResource("AtlasTexture_0fk0n")
+flip_h = true
+
+[node name="Monster001" type="Sprite2D" parent="Enemies" unique_id=97624640]
+position = Vector2(426.74417, 390.39774)
+scale = Vector2(0.8243441, 0.82886106)
+texture = ExtResource("11_jul5s")
+
+[node name="Monster002" type="Sprite2D" parent="Enemies" unique_id=629512937]
+position = Vector2(555.74414, 347.3977)
+scale = Vector2(0.8243441, 0.82886106)
+texture = ExtResource("12_o68do")
+
+[node name="Monster003" type="Sprite2D" parent="Enemies" unique_id=1834109278]
+position = Vector2(548, 472.99994)
+scale = Vector2(0.8243441, 0.82886106)
+texture = ExtResource("12_o68do")
+
+[node name="UI" type="Node2D" parent="." unique_id=125389584]
+z_index = 200
+z_as_relative = false
+
+[node name="UI_partyhealthbar" type="Sprite2D" parent="UI" unique_id=1479411338]
+position = Vector2(298.5169, 11.500012)
+rotation = 1.5707964
+texture = SubResource("AtlasTexture_2aop0")
+
+[node name="UI_partyhealth this part is the bar that moves from taking dmg or healing" type="Sprite2D" parent="UI" unique_id=447139795]
+position = Vector2(298.5169, 11.500012)
+rotation = 1.5707964
+texture = SubResource("AtlasTexture_ekalr")
+
+[node name="UI_smalllockedchestICON this chest is places under the party health bar when they unlock a chest" type="Sprite2D" parent="UI" unique_id=1545819801]
+position = Vector2(-161.4831, 47.500015)
+scale = Vector2(0.25437552, 0.25437552)
+texture = SubResource("AtlasTexture_sa6mt")
+
+[node name="Effects" type="Node2D" parent="." unique_id=877950176]
+z_index = 120
+z_as_relative = false
+
+[node name="orb light" type="Sprite2D" parent="Effects" unique_id=913067184]
+position = Vector2(-127.00003, 1080)
+scale = Vector2(1.7160192, 1.7160192)
+texture = ExtResource("13_i8p2d")
+
+[node name="yellow unit orb" type="Sprite2D" parent="Effects/orb light" unique_id=223678504]
+position = Vector2(-29.137188, -1.9073486e-06)
+rotation = -1.5707964
+scale = Vector2(0.420925, 0.42092496)
+texture = SubResource("AtlasTexture_i0amh")
+
+[node name="green unit orb" type="Sprite2D" parent="Effects/orb light" unique_id=431805003]
+position = Vector2(-61.770855, -1.9073485e-06)
+rotation = -1.5707964
+scale = Vector2(0.420925, 0.42092496)
+texture = SubResource("AtlasTexture_23g2x")
+
+[node name="blue unit orb" type="Sprite2D" parent="Effects/orb light" unique_id=555947232]
+position = Vector2(-95.57001, -1.9073484e-06)
+rotation = -1.5707964
+scale = Vector2(0.420925, 0.42092496)
+texture = SubResource("AtlasTexture_smvrr")
+
+[node name="red unit orb" type="Sprite2D" parent="Effects/orb light" unique_id=1049692776]
+position = Vector2(-127.038185, -1.9073483e-06)
+rotation = -1.5707964
+scale = Vector2(0.420925, 0.42092496)
+texture = SubResource("AtlasTexture_jneao")
+
+[node name="SwordTile effect" type="Sprite2D" parent="Effects" unique_id=1270463341]
+position = Vector2(-776, 1324.0001)
+rotation = 0.24417712
+scale = Vector2(1.3402061, 1.3402061)
+texture = SubResource("AtlasTexture_fx1dw")
+
+[node name="Templates" type="Node2D" parent="." unique_id=1866537304]
+
+[node name="Blue mage tile" type="Sprite2D" parent="Templates" unique_id=798591585]
+position = Vector2(-134, 689)
+texture = SubResource("AtlasTexture_r612u")
+
+[node name="Rainbow tile" type="Sprite2D" parent="Templates" unique_id=627167390]
+position = Vector2(-268, 689)
+texture = ExtResource("15_dhcej")
+
+[node name="Green Arrow tile" type="Sprite2D" parent="Templates" unique_id=93454057]
+position = Vector2(-398, 689)
+texture = SubResource("AtlasTexture_bg738")
+
+[node name="yellow dagger tile" type="Sprite2D" parent="Templates" unique_id=1629868246]
+position = Vector2(-514, 689)
+texture = SubResource("AtlasTexture_reqto")
+
+[node name="Red warrior Tile" type="Sprite2D" parent="Templates" unique_id=1676782509]
+position = Vector2(-639, 689)
+texture = SubResource("AtlasTexture_yehbw")
+
+[node name="Red warrior Tile outline glow" type="Sprite2D" parent="Templates" unique_id=1432559782]
+position = Vector2(-639, 571)
+texture = SubResource("AtlasTexture_u3vvv")
+
+[node name="Yellow dagger OUTlineglow" type="Sprite2D" parent="Templates" unique_id=1009396581]
+position = Vector2(-513, 573)
+texture = SubResource("AtlasTexture_hlo3n")
+
+[node name="Green arrow tile outline glow" type="Sprite2D" parent="Templates" unique_id=1231734325]
+position = Vector2(-392, 573)
+texture = SubResource("AtlasTexture_c088m")
+
+[node name="blue mage tile outline glow" type="Sprite2D" parent="Templates" unique_id=121280857]
+position = Vector2(-136, 573)
+texture = SubResource("AtlasTexture_vkm48")
+
+[node name="special block tile outline glow" type="Sprite2D" parent="Templates" unique_id=189185374]
+position = Vector2(-266, 572)
+texture = SubResource("AtlasTexture_kuglx")
+
+[node name="ST special tile sword" type="Sprite2D" parent="Templates" unique_id=1829255926]
+position = Vector2(-640.00006, 791.00006)
+scale = Vector2(0.8536207, 0.8536207)
+texture = SubResource("AtlasTexture_7lfwp")
+
+[node name="ST special tile sword activate" type="Sprite2D" parent="Templates" unique_id=1132460866]
+position = Vector2(-732.00006, 791.00006)
+scale = Vector2(0.8536207, 0.8536207)
+texture = SubResource("AtlasTexture_q1nj6")
+
+[node name="ST special tile sword selected" type="Sprite2D" parent="Templates" unique_id=1996240253]
+position = Vector2(-812, 791.00006)
+scale = Vector2(0.8536207, 0.8536207)
+texture = SubResource("AtlasTexture_wnpu6")
+
+[node name="ST special tile double sword" type="Sprite2D" parent="Templates" unique_id=506771780]
+position = Vector2(-640, 864.00006)
+rotation = 1.5707964
+scale = Vector2(0.8536207, 0.8536207)
+texture = SubResource("AtlasTexture_fxtjb")
+
+[node name="ST special tile double sword activated" type="Sprite2D" parent="Templates" unique_id=1301111273]
+position = Vector2(-727.00006, 865.00006)
+rotation = 1.5707964
+scale = Vector2(0.8536207, 0.8536207)
+texture = SubResource("AtlasTexture_ky373")
+
+[node name="ST special tile double sword Selected" type="Sprite2D" parent="Templates" unique_id=665327617]
+position = Vector2(-803.00006, 866.00006)
+rotation = 1.5707964
+scale = Vector2(0.8536207, 0.8536207)
+texture = SubResource("AtlasTexture_hxo7s")
+
+[node name="ST special tile Bomb" type="Sprite2D" parent="Templates" unique_id=1019244563]
+position = Vector2(-517, 791)
+scale = Vector2(0.82484365, 0.82484365)
+texture = SubResource("AtlasTexture_pacne")
+
+[node name="ST special tile Bomb activated" type="Sprite2D" parent="Templates" unique_id=1754563336]
+position = Vector2(-519, 877.99994)
+rotation = -1.5707964
+scale = Vector2(0.82484365, 0.82484365)
+texture = SubResource("AtlasTexture_ohmei")
+
+[node name="ST special tile Bomb selected" type="Sprite2D" parent="Templates" unique_id=1075623570]
+position = Vector2(-519, 962)
+rotation = -1.5707964
+scale = Vector2(0.82484365, 0.82484365)
+texture = SubResource("AtlasTexture_u4bi5")
+
+[node name="ST special tile Potion" type="Sprite2D" parent="Templates" unique_id=1659061938]
+position = Vector2(-396.99997, 791)
+scale = Vector2(0.7711838, 0.7711837)
+texture = SubResource("AtlasTexture_fbgux")
+
+[node name="ST special tile Potion activated" type="Sprite2D" parent="Templates" unique_id=991277234]
+position = Vector2(-395.99997, 878)
+rotation = -1.5707964
+scale = Vector2(0.7711838, 0.7711837)
+texture = SubResource("AtlasTexture_5qs4g")
+
+[node name="ST special tile Potion selected" type="Sprite2D" parent="Templates" unique_id=737961455]
+position = Vector2(-395.99997, 878)
+rotation = -1.5707964
+scale = Vector2(0.7711838, 0.7711837)
+texture = SubResource("AtlasTexture_ipecw")
+
+[node name="ST special tile Potion activated2" type="Sprite2D" parent="Templates" unique_id=1774308207]
+position = Vector2(-396.00003, 962)
+rotation = -1.5707964
+scale = Vector2(0.7711838, 0.7711837)
+texture = SubResource("AtlasTexture_lees7")
+
+[node name="ST special tile BOW" type="Sprite2D" parent="Templates" unique_id=148884180]
+position = Vector2(-266, 787)
+scale = Vector2(0.8804171, 0.880417)
+texture = SubResource("AtlasTexture_e80ej")
+
+[node name="ST special tile BOW acivated" type="Sprite2D" parent="Templates" unique_id=785187209]
+position = Vector2(-177, 791)
+scale = Vector2(0.8804171, 0.880417)
+texture = SubResource("AtlasTexture_t13wt")
+
+[node name="ST special tile BOW selected" type="Sprite2D" parent="Templates" unique_id=1613342993]
+position = Vector2(-89.99999, 790.99994)
+rotation = -1.5707964
+scale = Vector2(0.8804171, 0.880417)
+texture = SubResource("AtlasTexture_7rigv")
+
+[node name="ST special tile 12shot BOW" type="Sprite2D" parent="Templates" unique_id=1256321963]
+position = Vector2(-265, 878)
+scale = Vector2(0.8804171, 0.880417)
+texture = SubResource("AtlasTexture_fig28")
+
+[node name="ST special tile 12shot BOWa acivated" type="Sprite2D" parent="Templates" unique_id=974657198]
+position = Vector2(-177, 878)
+scale = Vector2(0.8804171, 0.880417)
+texture = SubResource("AtlasTexture_jtcnv")
+
+[node name="ST special tile 12shot BOWa seleceted" type="Sprite2D" parent="Templates" unique_id=423519522]
+position = Vector2(-99.99999, 878)
+scale = Vector2(0.8804171, 0.880417)
+texture = SubResource("AtlasTexture_fwi3u")
+
+[node name="animatedeffect when a tile is broken this animation plays over each party member that was powered up by their respective colors breaking_" type="AnimatedSprite2D" parent="Templates" unique_id=256129248]
+position = Vector2(-90, 135)
+sprite_frames = SubResource("SpriteFrames_1memg")
+frame = 8
+frame_progress = 0.66538256
+
+[node name="sound effects" type="Node2D" parent="." unique_id=1490599534]
+
+[node name="BlockTap this is the sound made when pressing on a tile and every connection made after_" type="AudioStreamPlayer" parent="sound effects" unique_id=1878376709]
+stream = ExtResource("27_gc17s")
+
+[node name="BattleBgm this plays at the bigging of the combat and doesnt stop tell winning all stages_" type="AudioStreamPlayer" parent="sound effects" unique_id=592592028]
+stream = ExtResource("28_ncaqx")
+
+[node name="SwordSk goes off when the SWORD tile goes off" type="AudioStreamPlayer" parent="sound effects" unique_id=1476006554]
+stream = ExtResource("29_4r2wx")
+
+[node name="UiVictory plays at the end when combat is won" type="AudioStreamPlayer" parent="sound effects" unique_id=1996436347]
+stream = ExtResource("30_xuf8w")
+
+[node name="BombSk goes off when bomb tile goes off_" type="AudioStreamPlayer" parent="sound effects" unique_id=133541630]
+stream = ExtResource("31_djb5m")
+
+[node name="BowSk goes off when bow goes off" type="AudioStreamPlayer" parent="sound effects" unique_id=1288825732]
+stream = ExtResource("32_6hyl7")
+
+[node name="WIP" type="Node2D" parent="." unique_id=1537408252]
+visible = false
+z_index = 200
+z_as_relative = false
+
+[node name="Win_loss background" type="Sprite2D" parent="WIP" unique_id=756967965]
+z_index = -1
+position = Vector2(1732, 555)
+texture = ExtResource("33_fuws4")
+
+[node name="Lightning stirke that places behind ui but above bg_ right as the card  highlight plays" type="Sprite2D" parent="WIP" unique_id=29215216]
+position = Vector2(1789.25, 402.375)
+scale = Vector2(1.6890626, 1.7526042)
+texture = SubResource("AtlasTexture_pdg74")
+flip_h = true
+
+[node name="Reward3" type="Sprite2D" parent="WIP" unique_id=872678785]
+position = Vector2(1652, 356)
+scale = Vector2(1.559375, 1.559375)
+texture = SubResource("AtlasTexture_w3wg7")
+flip_h = true
+
+[node name="Puzzle3" type="Sprite2D" parent="WIP" unique_id=1156290957]
+position = Vector2(1740.634, 71)
+rotation = -1.5707964
+scale = Vector2(2.3521953, 1.1407319)
+texture = SubResource("AtlasTexture_51njp")
+
+[node name="Bg_dark transprent background" type="Sprite2D" parent="WIP" unique_id=1648027641]
+z_index = -1
+position = Vector2(1734.0625, 563.3875)
+scale = Vector2(2.490789, 3.0156014)
+texture = SubResource("AtlasTexture_1ontl")
+
+[node name="Bottom text background" type="Sprite2D" parent="WIP" unique_id=1309414844]
+position = Vector2(1731, 985)
+scale = Vector2(1.1180804, 1.1579542)
+texture = SubResource("AtlasTexture_8j3vk")
+
+[node name="ui background taptoskip" type="Sprite2D" parent="WIP" unique_id=1709801303]
+position = Vector2(1732, 1104)
+scale = Vector2(1.0406251, 1.3543689)
+texture = SubResource("AtlasTexture_vycbm")
+
+[node name="UI_button To skip" type="Sprite2D" parent="WIP/ui background taptoskip" unique_id=2031178473]
+position = Vector2(-8.648605, -8.121851)
+scale = Vector2(0.96096087, 0.7383512)
+texture = SubResource("AtlasTexture_j61v2")
+
+[node name="EXcard and card frames" type="Sprite2D" parent="WIP" unique_id=1933946194]
+position = Vector2(1723, 541)
+texture = ExtResource("38_40scj")
+
+[node name="CardFrameHeroMagicL" type="Sprite2D" parent="WIP/EXcard and card frames" unique_id=1439341939]
+position = Vector2(3.250021, 5)
+scale = Vector2(0.7908654, 0.7644229)
+texture = ExtResource("39_purva")
+
+[node name="CardFrameHeroArcherL" type="Sprite2D" parent="WIP/EXcard and card frames" unique_id=475900638]
+position = Vector2(-595.208, -1326.2319)
+scale = Vector2(0.791, 0.764)
+texture = ExtResource("40_p2pty")
+
+[node name="CardFrameHeroSwordL" type="Sprite2D" parent="WIP/EXcard and card frames" unique_id=2128301320]
+position = Vector2(621.79193, -1307.2319)
+scale = Vector2(0.791, 0.764)
+texture = ExtResource("41_lj56g")
+
+[node name="CardFrameHeroThiefL" type="Sprite2D" parent="WIP/EXcard and card frames" unique_id=119741613]
+position = Vector2(55.792038, -1955.2319)
+scale = Vector2(0.791, 0.764)
+texture = ExtResource("42_odfe6")
+
+[node name="Animated gleam, over card, i want this to fit over the card_ then after playing once, stops_" type="AnimatedSprite2D" parent="WIP/EXcard and card frames" unique_id=1793291964]
+position = Vector2(1.9999864, 5.9999857)
+scale = Vector2(5.425285, 7.116279)
+sprite_frames = SubResource("SpriteFrames_j61v2")
+
+[node name="WHITE card effect, start small and gets larer tell its the same size of the card_ RN its card size" type="Sprite2D" parent="WIP" unique_id=137317540]
+position = Vector2(1726.5, 554)
+scale = Vector2(1.6920632, 1.6359222)
+texture = SubResource("AtlasTexture_juj4q")
+
+[node name="TOP VIctory banner" type="Sprite2D" parent="WIP" unique_id=1029561]
+position = Vector2(1721, 74)
+rotation = -1.5707964
+texture = SubResource("AtlasTexture_hwk7e")
+
+[node name="WIn word over banner" type="Sprite2D" parent="WIP/TOP VIctory banner" unique_id=1076237046]
+position = Vector2(-14, -1)
+rotation = 1.5707964
+texture = SubResource("AtlasTexture_4kb5v")
+
+[node name="TOP dfeat banner" type="Sprite2D" parent="WIP" unique_id=1796392615]
+position = Vector2(1729, -153)
+rotation = -1.5707964
+texture = SubResource("AtlasTexture_ufxlm")
+
+[node name="Defeat word over banner" type="Sprite2D" parent="WIP/TOP dfeat banner" unique_id=1989890957]
+position = Vector2(-17, -2)
+rotation = 1.5707964
+texture = SubResource("AtlasTexture_2bn1f")
+
+[node name="refrence not dont rouch, only used for me to match ui all turn off" type="Node" parent="." unique_id=626361349]
+
+[node name="Number1" type="Sprite2D" parent="refrence not dont rouch, only used for me to match ui all turn off" unique_id=1539521568]
+visible = false
+position = Vector2(1385, -668)
+texture = ExtResource("52_cgea1")
+
+[node name="Number8" type="Sprite2D" parent="refrence not dont rouch, only used for me to match ui all turn off" unique_id=686126947]
+visible = false
+position = Vector2(1415, -542)
+texture = ExtResource("53_qx7nj")
+
+[node name="Block" type="Sprite2D" parent="refrence not dont rouch, only used for me to match ui all turn off" unique_id=1184980203]
+visible = false
+position = Vector2(-1530, -665)
+texture = ExtResource("16_vsy4y")
+
+[node name="Screenshot20260409160356" type="Sprite2D" parent="refrence not dont rouch, only used for me to match ui all turn off" unique_id=1593151440]
+position = Vector2(-1731, 627)
+
+[node name="Result" type="Sprite2D" parent="refrence not dont rouch, only used for me to match ui all turn off" unique_id=433911954]
+visible = false
+position = Vector2(722, 1959)
+texture = SubResource("AtlasTexture_yw1q1")
+
+[node name="Reward" type="Sprite2D" parent="refrence not dont rouch, only used for me to match ui all turn off" unique_id=1324863397]
+visible = false
+position = Vector2(-523, 1746)
+texture = SubResource("AtlasTexture_td414")
+
+[node name="Puzzle2" type="Sprite2D" parent="refrence not dont rouch, only used for me to match ui all turn off" unique_id=1364275477]
+visible = false
+position = Vector2(3644, 300)
+texture = SubResource("AtlasTexture_djbth")
+
+[node name="LocallabelEn" type="Sprite2D" parent="refrence not dont rouch, only used for me to match ui all turn off" unique_id=903483755]
+visible = false
+position = Vector2(2235, 2398)
+texture = SubResource("AtlasTexture_rhvhc")
+
+[node name="Join" type="Sprite2D" parent="refrence not dont rouch, only used for me to match ui all turn off" unique_id=83986572]
+visible = false
+position = Vector2(4303, 2163)
+texture = SubResource("AtlasTexture_wp3nw")
+
+[node name="MagicUi0" type="Sprite2D" parent="refrence not dont rouch, only used for me to match ui all turn off" unique_id=835553419]
+visible = false
+position = Vector2(2600, -768)
+texture = ExtResource("55_jl4m0")
+
+[node name="EffectEx" type="Sprite2D" parent="refrence not dont rouch, only used for me to match ui all turn off" unique_id=949916831]
+visible = false
+position = Vector2(2568, 361)
+texture = SubResource("CompressedTexture2D_vycbm")
+
+[node name="RewardMenu" type="Sprite2D" parent="refrence not dont rouch, only used for me to match ui all turn off" unique_id=34863781]
+visible = false
+position = Vector2(1011, 541)
+scale = Vector2(0.59865475, 0.5957163)
+texture = ExtResource("56_bjhqc")
+
+[node name="PuzzleParallaxManager" type="Node2D" parent="." unique_id=379085644]
+z_index = -1000
+z_as_relative = false
+position = Vector2(1328, 6)
+rotation = 1.5707964
+scale = Vector2(1, -1.0399995)
+script = ExtResource("puzzle_parallax_script")
+bg_texture = ExtResource("3_s1r1k")
+repeat_overlap = 14.785
+auto_slice_textures = false
+
+[node name="LayerGround sprites_partymembers are standing on this" type="Parallax2D" parent="PuzzleParallaxManager" unique_id=589927294]
+scroll_offset = Vector2(-413.08124, 72.65773)
+repeat_size = Vector2(0, 627.215)
+repeat_times = 4
+
+[node name="ground" type="Sprite2D" parent="PuzzleParallaxManager/LayerGround sprites_partymembers are standing on this" unique_id=2147451689]
+position = Vector2(828.0812, -394.6577)
+rotation = -1.5707964
+scale = Vector2(1, 1.76)
+texture = SubResource("AtlasTexture_26tb0")
+
+[node name="LayerMid" type="Parallax2D" parent="PuzzleParallaxManager" unique_id=1645623533]
+z_index = 3
+scroll_offset = Vector2(-413.08124, 72.65773)
+repeat_size = Vector2(0, 627.215)
+repeat_times = 4
+
+[node name="this layer moves with GROUND layer_ so at the same rate_" type="Sprite2D" parent="PuzzleParallaxManager/LayerMid" unique_id=906340971]
+z_index = 3
+position = Vector2(427.08115, -395.65775)
+rotation = -1.5707964
+scale = Vector2(1, 1.5092133)
+texture = SubResource("AtlasTexture_k4tq5")
+
+[node name="LayerFore" type="Parallax2D" parent="PuzzleParallaxManager" unique_id=1696419053]
+z_index = 3
+scroll_offset = Vector2(-413.08124, 72.65773)
+repeat_size = Vector2(0, 627.215)
+repeat_times = 4
+
+[node name="Sprite2D" type="Sprite2D" parent="PuzzleParallaxManager/LayerFore" unique_id=1891721579]
+z_index = 2
+position = Vector2(368.08118, -393.65775)
+rotation = -1.5707964
+scale = Vector2(1, 1.76)
+texture = SubResource("AtlasTexture_s1r1k")
+
+[node name="LayerFar" type="Parallax2D" parent="PuzzleParallaxManager" unique_id=1141431521]
+z_index = 2
+scroll_offset = Vector2(-413.08124, 72.65773)
+repeat_size = Vector2(0, 627.215)
+repeat_times = 4
+
+[node name="Sprite2D" type="Sprite2D" parent="PuzzleParallaxManager/LayerFar" unique_id=891701609]
+position = Vector2(293.08118, -393.65775)
+rotation = -1.5707964
+scale = Vector2(1, 1.76)
+texture = SubResource("AtlasTexture_b7pv7")
+
+[node name="adminwinbattle" type="Button" parent="." unique_id=727910581]
+z_index = 350
+z_as_relative = false
+offset_left = 424.0
+offset_top = -262.0
+offset_right = 633.8773
+offset_bottom = -164.93707
+text = "WIN combat"
+
+[node name="Combat Combo number" type="Sprite2D" parent="." unique_id=1990218223]
+z_index = 500
+z_as_relative = false
+position = Vector2(244, 753)
+rotation = -1.5707964
+texture = SubResource("AtlasTexture_p0tan")
+
+[node name="number" type="Sprite2D" parent="Combat Combo number" unique_id=437045027]
+position = Vector2(-1.0000153, 384)
+rotation = 1.5707964
+texture = ExtResource("59_2bn1f")
+
+[node name="top right battle pause button" type="Sprite2D" parent="." unique_id=1719398930]
+position = Vector2(615.99994, 18)
+scale = Vector2(0.8048186, 0.8048186)
+texture = SubResource("AtlasTexture_s3vwq")

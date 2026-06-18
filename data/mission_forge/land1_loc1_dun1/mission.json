@@ -1,0 +1,12 @@
+{
+	"mission_id": "land1_loc1_dun1",
+	"mission_overrides": {
+		"background_path": "res://ref/sprites/puzzle_bg_3.png",
+		"battle_music_path": "",
+		"boss_music_path": "",
+		"mission_description": "Normal Forest is the opening frontier of Brikeaz. Drive the first corrupted beasts out and secure the road ahead.",
+		"mission_name": "Windy Forest",
+		"recommended_party_power": 160
+	},
+	"schema_version": 3
+}

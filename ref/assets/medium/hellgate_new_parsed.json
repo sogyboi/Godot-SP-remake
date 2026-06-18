@@ -1,0 +1,493 @@
+{
+    "metadata": {
+        "source_file": "hellgate_new.plist",
+        "source_path": "C:\\Users\\kylep\\Documents\\godot-spirit-stone-remake\\ref\\assets\\medium\\hellgate_new.plist",
+        "texture_name": "hellgate_new.png",
+        "format": 2,
+        "pixel_format": null,
+        "size": "{1024,1024}",
+        "sprite_count": 16
+    },
+    "sprites": [
+        {
+            "sprite_name": "hellgate_box_a_down.png",
+            "source_texture": "hellgate_new.png",
+            "texture_name": "hellgate_new.png",
+            "x": 496,
+            "y": 465,
+            "w": 162,
+            "h": 110,
+            "rect": {
+                "x": 496,
+                "y": 465,
+                "w": 162,
+                "h": 110
+            },
+            "offset": {
+                "x": 1,
+                "y": -24
+            },
+            "original_size": {
+                "w": 172,
+                "h": 164
+            },
+            "source_color_rect": {
+                "x": 6,
+                "y": 51,
+                "w": 162,
+                "h": 110
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "hellgate_box_a_down_white.png",
+            "source_texture": "hellgate_new.png",
+            "texture_name": "hellgate_new.png",
+            "x": 332,
+            "y": 407,
+            "w": 162,
+            "h": 110,
+            "rect": {
+                "x": 332,
+                "y": 407,
+                "w": 162,
+                "h": 110
+            },
+            "offset": {
+                "x": 1,
+                "y": -24
+            },
+            "original_size": {
+                "w": 172,
+                "h": 164
+            },
+            "source_color_rect": {
+                "x": 6,
+                "y": 51,
+                "w": 162,
+                "h": 110
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "hellgate_box_a_up.png",
+            "source_texture": "hellgate_new.png",
+            "texture_name": "hellgate_new.png",
+            "x": 639,
+            "y": 404,
+            "w": 166,
+            "h": 104,
+            "rect": {
+                "x": 639,
+                "y": 404,
+                "w": 166,
+                "h": 104
+            },
+            "offset": {
+                "x": 0,
+                "y": 24
+            },
+            "original_size": {
+                "w": 172,
+                "h": 164
+            },
+            "source_color_rect": {
+                "x": 3,
+                "y": 6,
+                "w": 166,
+                "h": 104
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "hellgate_box_a_up_white.png",
+            "source_texture": "hellgate_new.png",
+            "texture_name": "hellgate_new.png",
+            "x": 357,
+            "y": 301,
+            "w": 166,
+            "h": 104,
+            "rect": {
+                "x": 357,
+                "y": 301,
+                "w": 166,
+                "h": 104
+            },
+            "offset": {
+                "x": 0,
+                "y": 24
+            },
+            "original_size": {
+                "w": 172,
+                "h": 164
+            },
+            "source_color_rect": {
+                "x": 3,
+                "y": 6,
+                "w": 166,
+                "h": 104
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "hellgate_box_b_down.png",
+            "source_texture": "hellgate_new.png",
+            "texture_name": "hellgate_new.png",
+            "x": 2,
+            "y": 318,
+            "w": 164,
+            "h": 110,
+            "rect": {
+                "x": 2,
+                "y": 318,
+                "w": 164,
+                "h": 110
+            },
+            "offset": {
+                "x": 1,
+                "y": -23
+            },
+            "original_size": {
+                "w": 172,
+                "h": 164
+            },
+            "source_color_rect": {
+                "x": 5,
+                "y": 50,
+                "w": 164,
+                "h": 110
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "hellgate_box_b_up.png",
+            "source_texture": "hellgate_new.png",
+            "texture_name": "hellgate_new.png",
+            "x": 918,
+            "y": 272,
+            "w": 166,
+            "h": 104,
+            "rect": {
+                "x": 918,
+                "y": 272,
+                "w": 166,
+                "h": 104
+            },
+            "offset": {
+                "x": 0,
+                "y": 24
+            },
+            "original_size": {
+                "w": 172,
+                "h": 164
+            },
+            "source_color_rect": {
+                "x": 3,
+                "y": 6,
+                "w": 166,
+                "h": 104
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "hellgate_box_c_down.png",
+            "source_texture": "hellgate_new.png",
+            "texture_name": "hellgate_new.png",
+            "x": 905,
+            "y": 440,
+            "w": 162,
+            "h": 112,
+            "rect": {
+                "x": 905,
+                "y": 440,
+                "w": 162,
+                "h": 112
+            },
+            "offset": {
+                "x": 1,
+                "y": -22
+            },
+            "original_size": {
+                "w": 172,
+                "h": 164
+            },
+            "source_color_rect": {
+                "x": 6,
+                "y": 48,
+                "w": 162,
+                "h": 112
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "hellgate_box_c_down_white.png",
+            "source_texture": "hellgate_new.png",
+            "texture_name": "hellgate_new.png",
+            "x": 525,
+            "y": 301,
+            "w": 162,
+            "h": 112,
+            "rect": {
+                "x": 525,
+                "y": 301,
+                "w": 162,
+                "h": 112
+            },
+            "offset": {
+                "x": 1,
+                "y": -22
+            },
+            "original_size": {
+                "w": 172,
+                "h": 164
+            },
+            "source_color_rect": {
+                "x": 6,
+                "y": 48,
+                "w": 162,
+                "h": 112
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "hellgate_box_c_up.png",
+            "source_texture": "hellgate_new.png",
+            "texture_name": "hellgate_new.png",
+            "x": 770,
+            "y": 566,
+            "w": 160,
+            "h": 96,
+            "rect": {
+                "x": 770,
+                "y": 566,
+                "w": 160,
+                "h": 96
+            },
+            "offset": {
+                "x": 0,
+                "y": 28
+            },
+            "original_size": {
+                "w": 172,
+                "h": 164
+            },
+            "source_color_rect": {
+                "x": 6,
+                "y": 6,
+                "w": 160,
+                "h": 96
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "hellgate_box_c_up_white.png",
+            "source_texture": "hellgate_new.png",
+            "texture_name": "hellgate_new.png",
+            "x": 608,
+            "y": 510,
+            "w": 160,
+            "h": 96,
+            "rect": {
+                "x": 608,
+                "y": 510,
+                "w": 160,
+                "h": 96
+            },
+            "offset": {
+                "x": 0,
+                "y": 28
+            },
+            "original_size": {
+                "w": 172,
+                "h": 164
+            },
+            "source_color_rect": {
+                "x": 6,
+                "y": 6,
+                "w": 160,
+                "h": 96
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "hellgate_box_d_down.png",
+            "source_texture": "hellgate_new.png",
+            "texture_name": "hellgate_new.png",
+            "x": 168,
+            "y": 318,
+            "w": 162,
+            "h": 110,
+            "rect": {
+                "x": 168,
+                "y": 318,
+                "w": 162,
+                "h": 110
+            },
+            "offset": {
+                "x": 1,
+                "y": -23
+            },
+            "original_size": {
+                "w": 172,
+                "h": 164
+            },
+            "source_color_rect": {
+                "x": 6,
+                "y": 50,
+                "w": 162,
+                "h": 110
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "hellgate_box_d_up.png",
+            "source_texture": "hellgate_new.png",
+            "texture_name": "hellgate_new.png",
+            "x": 807,
+            "y": 404,
+            "w": 160,
+            "h": 96,
+            "rect": {
+                "x": 807,
+                "y": 404,
+                "w": 160,
+                "h": 96
+            },
+            "offset": {
+                "x": 0,
+                "y": 27
+            },
+            "original_size": {
+                "w": 172,
+                "h": 164
+            },
+            "source_color_rect": {
+                "x": 6,
+                "y": 7,
+                "w": 160,
+                "h": 96
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "hellgate_new_effect1.png",
+            "source_texture": "hellgate_new.png",
+            "texture_name": "hellgate_new.png",
+            "x": 671,
+            "y": 272,
+            "w": 245,
+            "h": 130,
+            "rect": {
+                "x": 671,
+                "y": 272,
+                "w": 245,
+                "h": 130
+            },
+            "offset": {
+                "x": 0,
+                "y": 2
+            },
+            "original_size": {
+                "w": 245,
+                "h": 164
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 15,
+                "w": 245,
+                "h": 130
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "hellgate_new_effect2.png",
+            "source_texture": "hellgate_new.png",
+            "texture_name": "hellgate_new.png",
+            "x": 2,
+            "y": 2,
+            "w": 353,
+            "h": 314,
+            "rect": {
+                "x": 2,
+                "y": 2,
+                "w": 353,
+                "h": 314
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 353,
+                "h": 314
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 353,
+                "h": 314
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "hellgate_new_effect3.png",
+            "source_texture": "hellgate_new.png",
+            "texture_name": "hellgate_new.png",
+            "x": 671,
+            "y": 2,
+            "w": 268,
+            "h": 268,
+            "rect": {
+                "x": 671,
+                "y": 2,
+                "w": 268,
+                "h": 268
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 268,
+                "h": 268
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 268,
+                "h": 268
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "hellgate_uibox.png",
+            "source_texture": "hellgate_new.png",
+            "texture_name": "hellgate_new.png",
+            "x": 357,
+            "y": 2,
+            "w": 312,
+            "h": 297,
+            "rect": {
+                "x": 357,
+                "y": 2,
+                "w": 312,
+                "h": 297
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 312,
+                "h": 297
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 312,
+                "h": 297
+            },
+            "rotated": false
+        }
+    ]
+}

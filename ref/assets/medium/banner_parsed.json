@@ -1,0 +1,973 @@
+{
+    "metadata": {
+        "source_file": "banner.plist",
+        "source_path": "C:\\Users\\kylep\\Documents\\godot-spirit-stone-remake\\ref\\assets\\medium\\banner.plist",
+        "texture_name": "banner.png",
+        "format": 2,
+        "pixel_format": null,
+        "size": "{1024,1024}",
+        "sprite_count": 32
+    },
+    "sprites": [
+        {
+            "sprite_name": "banner_box.png",
+            "source_texture": "banner.png",
+            "texture_name": "banner.png",
+            "x": 156,
+            "y": 365,
+            "w": 590,
+            "h": 151,
+            "rect": {
+                "x": 156,
+                "y": 365,
+                "w": 590,
+                "h": 151
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 590,
+                "h": 155
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 2,
+                "w": 590,
+                "h": 151
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "banner_box1.png",
+            "source_texture": "banner.png",
+            "texture_name": "banner.png",
+            "x": 156,
+            "y": 518,
+            "w": 590,
+            "h": 102,
+            "rect": {
+                "x": 156,
+                "y": 518,
+                "w": 590,
+                "h": 102
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 590,
+                "h": 106
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 2,
+                "w": 590,
+                "h": 102
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "banner_box2.png",
+            "source_texture": "banner.png",
+            "texture_name": "banner.png",
+            "x": 280,
+            "y": 803,
+            "w": 590,
+            "h": 199,
+            "rect": {
+                "x": 280,
+                "y": 803,
+                "w": 590,
+                "h": 199
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 590,
+                "h": 203
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 2,
+                "w": 590,
+                "h": 199
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "banner_check.png",
+            "source_texture": "banner.png",
+            "texture_name": "banner.png",
+            "x": 904,
+            "y": 989,
+            "w": 35,
+            "h": 22,
+            "rect": {
+                "x": 904,
+                "y": 989,
+                "w": 35,
+                "h": 22
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 35,
+                "h": 22
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 35,
+                "h": 22
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "banner_checkbox.png",
+            "source_texture": "banner.png",
+            "texture_name": "banner.png",
+            "x": 280,
+            "y": 1004,
+            "w": 15,
+            "h": 14,
+            "rect": {
+                "x": 280,
+                "y": 1004,
+                "w": 15,
+                "h": 14
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 15,
+                "h": 14
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 15,
+                "h": 14
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "banner_checkbox_big.png",
+            "source_texture": "banner.png",
+            "texture_name": "banner.png",
+            "x": 872,
+            "y": 989,
+            "w": 30,
+            "h": 30,
+            "rect": {
+                "x": 872,
+                "y": 989,
+                "w": 30,
+                "h": 30
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 60,
+                "h": 60
+            },
+            "source_color_rect": {
+                "x": 15,
+                "y": 15,
+                "w": 30,
+                "h": 30
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "banner_img_0.png",
+            "source_texture": "banner.png",
+            "texture_name": "banner.png",
+            "x": 2,
+            "y": 803,
+            "w": 208,
+            "h": 108,
+            "rect": {
+                "x": 2,
+                "y": 803,
+                "w": 208,
+                "h": 108
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 208,
+                "h": 108
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 208,
+                "h": 108
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "banner_img_1.png",
+            "source_texture": "banner.png",
+            "texture_name": "banner.png",
+            "x": 2,
+            "y": 195,
+            "w": 207,
+            "h": 108,
+            "rect": {
+                "x": 2,
+                "y": 195,
+                "w": 207,
+                "h": 108
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 207,
+                "h": 108
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 207,
+                "h": 108
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "banner_img_2.png",
+            "source_texture": "banner.png",
+            "texture_name": "banner.png",
+            "x": 639,
+            "y": 224,
+            "w": 139,
+            "h": 184,
+            "rect": {
+                "x": 639,
+                "y": 224,
+                "w": 139,
+                "h": 184
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 139,
+                "h": 184
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 139,
+                "h": 184
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "banner_img_3.png",
+            "source_texture": "banner.png",
+            "texture_name": "banner.png",
+            "x": 2,
+            "y": 761,
+            "w": 40,
+            "h": 21,
+            "rect": {
+                "x": 2,
+                "y": 761,
+                "w": 40,
+                "h": 21
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 40,
+                "h": 21
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 40,
+                "h": 21
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "banner_img_4.png",
+            "source_texture": "banner.png",
+            "texture_name": "banner.png",
+            "x": 941,
+            "y": 989,
+            "w": 42,
+            "h": 21,
+            "rect": {
+                "x": 941,
+                "y": 989,
+                "w": 42,
+                "h": 21
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 42,
+                "h": 21
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 42,
+                "h": 21
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "banner_img_5.png",
+            "source_texture": "banner.png",
+            "texture_name": "banner.png",
+            "x": 112,
+            "y": 803,
+            "w": 204,
+            "h": 166,
+            "rect": {
+                "x": 112,
+                "y": 803,
+                "w": 204,
+                "h": 166
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 204,
+                "h": 166
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 204,
+                "h": 166
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "banner_img_6.png",
+            "source_texture": "banner.png",
+            "texture_name": "banner.png",
+            "x": 872,
+            "y": 803,
+            "w": 139,
+            "h": 184,
+            "rect": {
+                "x": 872,
+                "y": 803,
+                "w": 139,
+                "h": 184
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 139,
+                "h": 184
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 139,
+                "h": 184
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "banner_img_7.png",
+            "source_texture": "banner.png",
+            "texture_name": "banner.png",
+            "x": 748,
+            "y": 459,
+            "w": 138,
+            "h": 184,
+            "rect": {
+                "x": 748,
+                "y": 459,
+                "w": 138,
+                "h": 184
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 138,
+                "h": 184
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 138,
+                "h": 184
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "banner_img_8.png",
+            "source_texture": "banner.png",
+            "texture_name": "banner.png",
+            "x": 872,
+            "y": 282,
+            "w": 74,
+            "h": 74,
+            "rect": {
+                "x": 872,
+                "y": 282,
+                "w": 74,
+                "h": 74
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 74,
+                "h": 74
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 74,
+                "h": 74
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "banner_top_bar.png",
+            "source_texture": "banner.png",
+            "texture_name": "banner.png",
+            "x": 953,
+            "y": 202,
+            "w": 599,
+            "h": 64,
+            "rect": {
+                "x": 953,
+                "y": 202,
+                "w": 599,
+                "h": 64
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 599,
+                "h": 64
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 599,
+                "h": 64
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "banner_winningstreak.png",
+            "source_texture": "banner.png",
+            "texture_name": "banner.png",
+            "x": 644,
+            "y": 59,
+            "w": 307,
+            "h": 105,
+            "rect": {
+                "x": 644,
+                "y": 59,
+                "w": 307,
+                "h": 105
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 307,
+                "h": 105
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 307,
+                "h": 105
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "keyicon.png",
+            "source_texture": "banner.png",
+            "texture_name": "banner.png",
+            "x": 25,
+            "y": 761,
+            "w": 36,
+            "h": 38,
+            "rect": {
+                "x": 25,
+                "y": 761,
+                "w": 36,
+                "h": 38
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 36,
+                "h": 38
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 36,
+                "h": 38
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "start_banner_0.png",
+            "source_texture": "banner.png",
+            "texture_name": "banner.png",
+            "x": 2,
+            "y": 2,
+            "w": 640,
+            "h": 191,
+            "rect": {
+                "x": 2,
+                "y": 2,
+                "w": 640,
+                "h": 191
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 640,
+                "h": 191
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 640,
+                "h": 191
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "start_banner_1.png",
+            "source_texture": "banner.png",
+            "texture_name": "banner.png",
+            "x": 2,
+            "y": 592,
+            "w": 100,
+            "h": 133,
+            "rect": {
+                "x": 2,
+                "y": 592,
+                "w": 100,
+                "h": 133
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 100,
+                "h": 133
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 100,
+                "h": 133
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "start_banner_10.png",
+            "source_texture": "banner.png",
+            "texture_name": "banner.png",
+            "x": 112,
+            "y": 195,
+            "w": 525,
+            "h": 140,
+            "rect": {
+                "x": 112,
+                "y": 195,
+                "w": 525,
+                "h": 140
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 525,
+                "h": 140
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 525,
+                "h": 140
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "start_banner_11.png",
+            "source_texture": "banner.png",
+            "texture_name": "banner.png",
+            "x": 156,
+            "y": 622,
+            "w": 80,
+            "h": 114,
+            "rect": {
+                "x": 156,
+                "y": 622,
+                "w": 80,
+                "h": 114
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 80,
+                "h": 114
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 80,
+                "h": 114
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "start_banner_12.png",
+            "source_texture": "banner.png",
+            "texture_name": "banner.png",
+            "x": 644,
+            "y": 2,
+            "w": 369,
+            "h": 55,
+            "rect": {
+                "x": 644,
+                "y": 2,
+                "w": 369,
+                "h": 55
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 369,
+                "h": 55
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 369,
+                "h": 55
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "start_banner_13.png",
+            "source_texture": "banner.png",
+            "texture_name": "banner.png",
+            "x": 825,
+            "y": 358,
+            "w": 114,
+            "h": 99,
+            "rect": {
+                "x": 825,
+                "y": 358,
+                "w": 114,
+                "h": 99
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 114,
+                "h": 99
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 114,
+                "h": 99
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "start_banner_2.png",
+            "source_texture": "banner.png",
+            "texture_name": "banner.png",
+            "x": 25,
+            "y": 404,
+            "w": 89,
+            "h": 84,
+            "rect": {
+                "x": 25,
+                "y": 404,
+                "w": 89,
+                "h": 84
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 89,
+                "h": 84
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 89,
+                "h": 84
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "start_banner_3.png",
+            "source_texture": "banner.png",
+            "texture_name": "banner.png",
+            "x": 2,
+            "y": 495,
+            "w": 102,
+            "h": 95,
+            "rect": {
+                "x": 2,
+                "y": 495,
+                "w": 102,
+                "h": 95
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 102,
+                "h": 95
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 102,
+                "h": 95
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "start_banner_5.png",
+            "source_texture": "banner.png",
+            "texture_name": "banner.png",
+            "x": 872,
+            "y": 226,
+            "w": 75,
+            "h": 54,
+            "rect": {
+                "x": 872,
+                "y": 226,
+                "w": 75,
+                "h": 54
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 75,
+                "h": 54
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 75,
+                "h": 54
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "start_banner_6.png",
+            "source_texture": "banner.png",
+            "texture_name": "banner.png",
+            "x": 953,
+            "y": 59,
+            "w": 69,
+            "h": 68,
+            "rect": {
+                "x": 953,
+                "y": 59,
+                "w": 69,
+                "h": 68
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 69,
+                "h": 68
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 69,
+                "h": 68
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "start_banner_7.png",
+            "source_texture": "banner.png",
+            "texture_name": "banner.png",
+            "x": 894,
+            "y": 166,
+            "w": 58,
+            "h": 57,
+            "rect": {
+                "x": 894,
+                "y": 166,
+                "w": 58,
+                "h": 57
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 58,
+                "h": 57
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 58,
+                "h": 57
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "start_banner_8.png",
+            "source_texture": "banner.png",
+            "texture_name": "banner.png",
+            "x": 953,
+            "y": 129,
+            "w": 71,
+            "h": 67,
+            "rect": {
+                "x": 953,
+                "y": 129,
+                "w": 71,
+                "h": 67
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 71,
+                "h": 67
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 71,
+                "h": 67
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "start_banner_9.png",
+            "source_texture": "banner.png",
+            "texture_name": "banner.png",
+            "x": 112,
+            "y": 358,
+            "w": 401,
+            "h": 42,
+            "rect": {
+                "x": 112,
+                "y": 358,
+                "w": 401,
+                "h": 42
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 401,
+                "h": 42
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 401,
+                "h": 42
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "start_banner_hellgate.png",
+            "source_texture": "banner.png",
+            "texture_name": "banner.png",
+            "x": 644,
+            "y": 166,
+            "w": 248,
+            "h": 56,
+            "rect": {
+                "x": 644,
+                "y": 166,
+                "w": 248,
+                "h": 56
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 248,
+                "h": 56
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 248,
+                "h": 56
+            },
+            "rotated": false
+        }
+    ]
+}

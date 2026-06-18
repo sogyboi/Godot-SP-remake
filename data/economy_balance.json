@@ -1,0 +1,1646 @@
+{
+  "account_progression": {
+    "stamina_caps_by_level": {
+      "source": "provisional_og_ida_levelup_stamina_ui",
+      "note": "OG IDA confirms level-up displays quest and battle stamina max increases, but the exact server table has not been recovered yet. Replace this local curve when exact OG values are found.",
+      "level_up_fill_delta": true,
+      "level_up_restore_to_new_caps": true,
+      "base_level": 1,
+      "base": {
+        "quest": 30,
+        "battle": 5,
+        "hell": 5
+      },
+      "growth": {
+        "quest": {
+          "amount": 1,
+          "every_levels": 1,
+          "starts_after_level": 1
+        },
+        "battle": {
+          "amount": 1,
+          "every_levels": 10,
+          "starts_after_level": 1
+        },
+        "hell": {
+          "amount": 0,
+          "every_levels": 1,
+          "starts_after_level": 1
+        }
+      },
+      "caps": {
+        "quest": 999,
+        "battle": 99,
+        "hell": 5
+      }
+    }
+  },
+  "gems": {
+    "daily_target": 30,
+    "weekly_target": 80,
+    "daily_reset_hour": 0,
+    "weekly_reset_iso_weekday": 1,
+    "weekly_reset_hour": 0,
+    "notes": "Full offline routine target is one 11-pull every active week before one-time story bonuses.",
+    "sources": [
+      {
+        "id": "quest_first_clear",
+        "label": "Quest First Clear",
+        "category": "one_time_story",
+        "status": "live",
+        "gems": 0,
+        "note": "Quest-specific values come from the quest reward table."
+      },
+      {
+        "id": "quest_perfect_clear",
+        "label": "Quest Perfect Clear",
+        "category": "one_time_mastery",
+        "status": "live",
+        "gems": 0,
+        "note": "Quest-specific values come from the quest reward table."
+      },
+      {
+        "id": "shop_daily_bonus",
+        "label": "Check-in Daily Reward",
+        "category": "daily",
+        "status": "live",
+        "gems": 10,
+        "note": "Offline stand-in for the attendance-style daily premium claim."
+      },
+      {
+        "id": "daily_mission_total",
+        "label": "Daily Mission",
+        "category": "daily",
+        "status": "live",
+        "gems": 10,
+        "note": "Paid out through the live daily mission board."
+      },
+      {
+        "id": "battle_daily_participation",
+        "label": "Daily Ranking Reward",
+        "category": "daily",
+        "status": "live",
+        "gems": 5,
+        "note": "Daily battle participation reward for the offline ladder."
+      },
+      {
+        "id": "hellgate_daily_participation",
+        "label": "Participation Reward",
+        "category": "daily",
+        "status": "live",
+        "gems": 5,
+        "note": "Daily Hellgate participation reward."
+      },
+      {
+        "id": "battle_weekly_rank",
+        "label": "Weekly Ranking Reward",
+        "category": "weekly",
+        "status": "live",
+        "gems": 25,
+        "note": "Weekly ladder reward based on offline battle placement."
+      },
+      {
+        "id": "weekly_mission_total",
+        "label": "Weekly Mission",
+        "category": "weekly",
+        "status": "live",
+        "gems": 15,
+        "note": "Paid out through the live weekly mission board."
+      },
+      {
+        "id": "guild_weekly_reward",
+        "label": "Guild Battle Rewards",
+        "category": "weekly",
+        "status": "live",
+        "gems": 20,
+        "note": "Weekly guild-war payout in the offline guild shell."
+      },
+      {
+        "id": "guild_damage_weekly_reward",
+        "label": "Guild Battle Damage Rewards",
+        "category": "weekly",
+        "status": "planned",
+        "gems": 15,
+        "note": "Damage-based guild-war payout for larger guild states."
+      },
+      {
+        "id": "hellgate_weekly_reward",
+        "label": "Hellgate Rewards",
+        "category": "weekly",
+        "status": "live",
+        "gems": 20,
+        "note": "Weekly Hellgate ranking or result payout."
+      },
+      {
+        "id": "facebook_connect",
+        "label": "Facebook Connect",
+        "category": "disabled",
+        "status": "disabled",
+        "gems": 0,
+        "note": "Disabled for the offline build."
+      },
+      {
+        "id": "shop_direct_purchase",
+        "label": "Direct Gem Purchase",
+        "category": "disabled",
+        "status": "disabled",
+        "gems": 0,
+        "note": "Direct gem purchases stay disabled in the offline build."
+      },
+      {
+        "id": "random_box_gem_drop",
+        "label": "Random Box Gem Drop",
+        "category": "disabled",
+        "status": "disabled",
+        "gems": 0,
+        "note": "Random boxes should not leak premium currency."
+      }
+    ],
+    "quest_rewards": {
+      "default": {
+        "first_clear": {
+          "type": "gold",
+          "label": "Gold",
+          "base": 180,
+          "location_multiplier": 28,
+          "dungeon_multiplier": 20,
+          "best_fit": true
+        },
+        "perfect_clear": {
+          "type": "wine",
+          "label": "Wine",
+          "base": 1,
+          "best_fit": true
+        }
+      },
+      "land1": {
+        "first_clear": {
+          "type": "gem",
+          "label": "Gem",
+          "base": 2,
+          "location_step_interval": 4,
+          "location_step_amount": 1,
+          "late_dungeon_bonus_location": 10,
+          "late_dungeon_bonus": 1,
+          "best_fit": true
+        },
+        "perfect_clear": {
+          "type": "wine",
+          "label": "Wine",
+          "base": 1,
+          "late_location_threshold": 9,
+          "late_location_bonus": 1,
+          "best_fit": true
+        }
+      },
+      "land2": {
+        "first_clear": {
+          "type": "gem",
+          "label": "Gem",
+          "base": 4,
+          "location_step_interval": 5,
+          "location_step_amount": 1,
+          "late_dungeon_bonus_location": 8,
+          "late_dungeon_bonus": 1,
+          "best_fit": true
+        },
+        "perfect_clear": {
+          "type": "gem",
+          "label": "Gem",
+          "base": 2,
+          "location_step_interval": 6,
+          "location_step_amount": 1,
+          "late_dungeon_bonus_location": 9,
+          "late_dungeon_bonus": 1,
+          "best_fit": true
+        }
+      },
+      "land3": {
+        "first_clear": {
+          "type": "gem",
+          "label": "Gem",
+          "base": 6,
+          "location_step_interval": 3,
+          "location_step_amount": 1,
+          "late_dungeon_bonus_location": 3,
+          "late_dungeon_bonus": 1,
+          "best_fit": true
+        },
+        "perfect_clear": {
+          "type": "gem",
+          "label": "Gem",
+          "base": 4,
+          "location_step_interval": 3,
+          "location_step_amount": 1,
+          "late_dungeon_bonus_location": 3,
+          "late_dungeon_bonus": 1,
+          "best_fit": true
+        }
+      }
+    }
+  },
+  "daily_mission": {
+    "title": "DAILY MISSION",
+    "claim_all_label": "GET ALL REWARD",
+    "missions": [
+      {
+        "id": "quest_battle",
+        "number": 1,
+        "template": "Play %d Quest Battle(s)",
+        "event_key": "quest_battle_clear",
+        "target": 3,
+        "required_level": 1,
+        "reward_rows": [
+          {
+            "grant_kind": "profile_counter",
+            "profile_key": "gems",
+            "amount": 2,
+            "label": "Gem",
+            "source": "daily_mission"
+          }
+        ]
+      },
+      {
+        "id": "daily_dungeon_clear",
+        "number": 2,
+        "template": "Clear Daily Dungeon %d time(s)",
+        "event_key": "daily_dungeon_clear",
+        "target": 2,
+        "required_level": 1,
+        "reward_rows": [
+          {
+            "grant_kind": "profile_counter",
+            "profile_key": "daily_key",
+            "amount": 1,
+            "label": "Daily Key",
+            "source": "daily_mission"
+          }
+        ]
+      },
+      {
+        "id": "enchant_card",
+        "number": 6,
+        "template": "Enchant Your Cards x%d",
+        "event_key": "enchant_card",
+        "target": 1,
+        "required_level": 1,
+        "reward_rows": [
+          {
+            "grant_kind": "profile_counter",
+            "profile_key": "gems",
+            "amount": 1,
+            "label": "Gem",
+            "source": "daily_mission"
+          }
+        ]
+      },
+      {
+        "id": "evolve_card",
+        "number": 5,
+        "template": "Evolve Your Cards x%d",
+        "event_key": "evolve_card",
+        "target": 1,
+        "required_level": 1,
+        "reward_rows": [
+          {
+            "grant_kind": "profile_counter",
+            "profile_key": "gems",
+            "amount": 1,
+            "label": "Gem",
+            "source": "daily_mission"
+          }
+        ]
+      },
+      {
+        "id": "devil_castle",
+        "number": 9,
+        "template": "Enter Devil's Castle %d time(s)",
+        "event_key": "devil_castle_enter",
+        "target": 1,
+        "required_level": 3,
+        "reward_rows": [
+          {
+            "grant_kind": "profile_counter",
+            "profile_key": "gems",
+            "amount": 1,
+            "label": "Gem",
+            "source": "daily_mission"
+          }
+        ]
+      },
+      {
+        "id": "hellgate_battle",
+        "number": 3,
+        "template": "Play %d Hellgate Battle(s)",
+        "event_key": "hellgate_clear",
+        "target": 1,
+        "required_level": 5,
+        "reward_rows": [
+          {
+            "grant_kind": "profile_counter",
+            "profile_key": "gems",
+            "amount": 1,
+            "label": "Gem",
+            "source": "daily_mission"
+          }
+        ]
+      },
+      {
+        "id": "battle_win",
+        "number": 4,
+        "template": "Earn %d Battle Win(s)",
+        "event_key": "battle_mode_win",
+        "target": 1,
+        "required_level": 10,
+        "reward_rows": [
+          {
+            "grant_kind": "profile_counter",
+            "profile_key": "gems",
+            "amount": 2,
+            "label": "Gem",
+            "source": "daily_mission"
+          }
+        ]
+      }
+    ],
+    "complete_all": {
+      "number": 9999,
+      "template": "Complete all missions for Day %d",
+      "reward_rows": [
+        {
+          "grant_kind": "profile_counter",
+          "profile_key": "gems",
+          "amount": 2,
+          "label": "Gem",
+          "source": "daily_mission_complete"
+        }
+      ]
+    }
+  },
+  "weekly_mission": {
+    "title": "WEEKLY MISSION",
+    "claim_all_label": "GET ALL REWARD",
+    "missions": [
+      {
+        "id": "weekly_quest_battle",
+        "number": 1,
+        "template": "Play %d Quest Battle(s)",
+        "event_key": "quest_battle_clear",
+        "target": 15,
+        "required_level": 1,
+        "reward_rows": [
+          {
+            "grant_kind": "profile_counter",
+            "profile_key": "gems",
+            "amount": 2,
+            "label": "Gem",
+            "source": "weekly_mission"
+          }
+        ]
+      },
+      {
+        "id": "weekly_summon_card",
+        "number": 2,
+        "template": "Summon %d Card(s)",
+        "event_key": "summon_card",
+        "target": 5,
+        "required_level": 1,
+        "reward_rows": [
+          {
+            "grant_kind": "profile_counter",
+            "profile_key": "gems",
+            "amount": 2,
+            "label": "Gem",
+            "source": "weekly_mission"
+          }
+        ]
+      },
+      {
+        "id": "weekly_battle_win",
+        "number": 3,
+        "template": "Earn %d Battle Win(s)",
+        "event_key": "battle_mode_win",
+        "target": 5,
+        "required_level": 8,
+        "reward_rows": [
+          {
+            "grant_kind": "profile_counter",
+            "profile_key": "gems",
+            "amount": 2,
+            "label": "Gem",
+            "source": "weekly_mission"
+          }
+        ]
+      },
+      {
+        "id": "weekly_hellgate",
+        "number": 4,
+        "template": "Clear Hellgate %d time(s)",
+        "event_key": "hellgate_clear",
+        "target": 3,
+        "required_level": 5,
+        "reward_rows": [
+          {
+            "grant_kind": "profile_counter",
+            "profile_key": "gems",
+            "amount": 2,
+            "label": "Gem",
+            "source": "weekly_mission"
+          }
+        ]
+      },
+      {
+        "id": "weekly_daily_dungeon",
+        "number": 7,
+        "template": "Clear Daily Dungeon %d time(s)",
+        "event_key": "daily_dungeon_clear",
+        "target": 10,
+        "required_level": 1,
+        "reward_rows": [
+          {
+            "grant_kind": "profile_counter",
+            "profile_key": "daily_key",
+            "amount": 2,
+            "label": "Daily Key",
+            "source": "weekly_mission"
+          }
+        ]
+      },
+      {
+        "id": "weekly_enchant",
+        "number": 5,
+        "template": "Enchant Your Cards x%d",
+        "event_key": "enchant_card",
+        "target": 4,
+        "required_level": 1,
+        "reward_rows": [
+          {
+            "grant_kind": "profile_counter",
+            "profile_key": "gems",
+            "amount": 2,
+            "label": "Gem",
+            "source": "weekly_mission"
+          }
+        ]
+      },
+      {
+        "id": "weekly_evolve",
+        "number": 6,
+        "template": "Evolve Your Cards x%d",
+        "event_key": "evolve_card",
+        "target": 2,
+        "required_level": 1,
+        "reward_rows": [
+          {
+            "grant_kind": "profile_counter",
+            "profile_key": "gems",
+            "amount": 2,
+            "label": "Gem",
+            "source": "weekly_mission"
+          }
+        ]
+      }
+    ],
+    "complete_all": {
+      "number": 9999,
+      "template": "Complete all weekly missions",
+      "reward_rows": [
+        {
+          "grant_kind": "profile_counter",
+          "profile_key": "gems",
+          "amount": 3,
+          "label": "Gem",
+          "source": "weekly_mission_complete"
+        }
+      ]
+    }
+  },
+  "daily_dungeon": {
+    "title": "DAILY DUNGEON",
+    "reset_hint": "Daily Keys refresh at reset. Route mastery never resets.",
+    "boost_reward_multiplier": 1.25,
+    "boost_mastery_multiplier": 2,
+    "mastery_xp_per_level": 100,
+    "routes": [
+      {
+        "id": "easy_gold",
+        "title": "Gold Vein",
+        "short_title": "EASY",
+        "subtitle": "Stable gold route",
+        "frame": "daily_easy_box.png",
+        "accent": "gold",
+        "background_path": "res://ref/sprites/puzzle_bg_1.png",
+        "base_exp": 110,
+        "base_gold": 1800,
+        "tier_exp_step": 20,
+        "tier_gold_step": 260,
+        "enemy_health_base": 96,
+        "enemy_health_step": 28,
+        "enemy_damage_base": 14,
+        "enemy_damage_step": 3,
+        "enemy_sprites": ["monster_001.png", "monster_010.png", "monster_018.png"],
+        "reward_rows": [
+          {
+            "grant_kind": "profile_counter",
+            "profile_key": "gold",
+            "amount": 650,
+            "label": "Route Gold",
+            "source": "daily_dungeon"
+          }
+        ],
+        "boost_reward_rows": [
+          {
+            "grant_kind": "profile_counter",
+            "profile_key": "gold",
+            "amount": 1400,
+            "label": "Boost Gold",
+            "source": "daily_dungeon_boost"
+          }
+        ],
+        "reward_slots": ["base_gold", "boost_gold", "perfect_gold"],
+        "mastery_perk": "Gold payouts improve with mastery"
+      },
+      {
+        "id": "normal_material",
+        "title": "Forge Path",
+        "short_title": "NORMAL",
+        "subtitle": "Materials and equipment route",
+        "frame": "daily_normal_box.png",
+        "accent": "green",
+        "background_path": "res://ref/sprites/puzzle_bg_12.png",
+        "base_exp": 150,
+        "base_gold": 2100,
+        "tier_exp_step": 24,
+        "tier_gold_step": 220,
+        "enemy_health_base": 118,
+        "enemy_health_step": 36,
+        "enemy_damage_base": 17,
+        "enemy_damage_step": 4,
+        "enemy_sprites": ["monster_021.png", "monster_030.png", "monster_038.png"],
+        "reward_rows": [
+          {
+            "grant_kind": "profile_counter",
+            "profile_key": "item_ticket",
+            "amount": 1,
+            "label": "Item Ticket",
+            "source": "daily_dungeon"
+          }
+        ],
+        "boost_reward_rows": [
+          {
+            "grant_kind": "random_equipment",
+            "amount": 1,
+            "label": "Boost Equipment",
+            "source": "daily_dungeon_boost"
+          }
+        ],
+        "reward_slots": ["item_ticket", "boost_equipment", "perfect_material"],
+        "mastery_perk": "Forge rewards improve with mastery"
+      },
+      {
+        "id": "expert_exp",
+        "title": "Moon Ascent",
+        "short_title": "EXPERT",
+        "subtitle": "Player and card growth route",
+        "frame": "daily_expert_box.png",
+        "accent": "blue",
+        "background_path": "res://ref/sprites/puzzle_bg_20.png",
+        "base_exp": 240,
+        "base_gold": 2300,
+        "tier_exp_step": 44,
+        "tier_gold_step": 180,
+        "enemy_health_base": 152,
+        "enemy_health_step": 46,
+        "enemy_damage_base": 22,
+        "enemy_damage_step": 5,
+        "enemy_sprites": ["monster_052.png", "monster_055.png", "monster_060.png"],
+        "reward_rows": [
+          {
+            "grant_kind": "profile_counter",
+            "profile_key": "random_box",
+            "amount": 1,
+            "label": "Random Box",
+            "source": "daily_dungeon"
+          }
+        ],
+        "boost_reward_rows": [
+          {
+            "grant_kind": "profile_counter",
+            "profile_key": "super_random_box",
+            "amount": 1,
+            "label": "Boost Super Box",
+            "source": "daily_dungeon_boost"
+          }
+        ],
+        "reward_slots": ["random_box", "boost_super_box", "perfect_exp"],
+        "mastery_perk": "Growth rewards improve with mastery"
+      },
+      {
+        "id": "chaos_mixed",
+        "title": "Chaos Spiral",
+        "short_title": "CHAOS",
+        "subtitle": "Hard mixed reward route",
+        "frame": "daily_chaos_box.png",
+        "accent": "red",
+        "background_path": "res://ref/sprites/puzzle_bg_32.png",
+        "base_exp": 300,
+        "base_gold": 3200,
+        "tier_exp_step": 52,
+        "tier_gold_step": 300,
+        "enemy_health_base": 190,
+        "enemy_health_step": 58,
+        "enemy_damage_base": 28,
+        "enemy_damage_step": 6,
+        "enemy_sprites": ["monster_068.png", "monster_072.png", "boss_ill_004.png"],
+        "reward_rows": [
+          {
+            "grant_kind": "profile_counter",
+            "profile_key": "battle_coin",
+            "amount": 34,
+            "label": "Battle Coin",
+            "source": "daily_dungeon"
+          }
+        ],
+        "boost_reward_rows": [
+          {
+            "grant_kind": "profile_counter",
+            "profile_key": "battle_coin",
+            "amount": 90,
+            "label": "Boost Coin",
+            "source": "daily_dungeon_boost"
+          },
+          {
+            "grant_kind": "profile_counter",
+            "profile_key": "random_box",
+            "amount": 1,
+            "label": "Random Box",
+            "source": "daily_dungeon_boost"
+          }
+        ],
+        "reward_slots": ["battle_coin", "boost_box", "chaos_tier"],
+        "mastery_perk": "Chaos chests improve with mastery"
+      }
+    ]
+  },
+  "achievement": {
+    "title": "ACHIEVEMENTS",
+    "claim_all_label": "CLAIM ALL",
+    "timer_text": "PERMANENT PROGRESS - NO RESET",
+    "hint_text": "Earn legacy titles and claim every reward you unlock.",
+    "entries": [
+      {
+        "id": "ach_guardian_continent",
+        "number": 1,
+        "title": "Guardian of the Continent",
+        "description": "Win %d Quest Battle(s) across Story mode.",
+        "template": "Win %d Quest Battle(s)",
+        "event_key": "quest_battle_clear",
+        "target": 20,
+        "required_level": 1,
+        "reward_rows": [
+          {
+            "grant_kind": "profile_counter",
+            "profile_key": "gold",
+            "amount": 10000,
+            "label": "Gold",
+            "source": "achievement"
+          },
+          {
+            "grant_kind": "profile_counter",
+            "profile_key": "gems",
+            "amount": 3,
+            "label": "Gem",
+            "source": "achievement"
+          }
+        ]
+      },
+      {
+        "id": "ach_gladiator_dreams",
+        "number": 2,
+        "title": "Gladiator of Dreams",
+        "description": "Earn %d Battle Win(s) in the arena.",
+        "template": "Earn %d Battle Win(s)",
+        "event_key": "battle_mode_win",
+        "target": 20,
+        "required_level": 8,
+        "reward_rows": [
+          {
+            "grant_kind": "profile_counter",
+            "profile_key": "battle_coin",
+            "amount": 120,
+            "label": "Battle Coin",
+            "source": "achievement"
+          },
+          {
+            "grant_kind": "profile_counter",
+            "profile_key": "gems",
+            "amount": 5,
+            "label": "Gem",
+            "source": "achievement"
+          }
+        ]
+      },
+      {
+        "id": "ach_ruler_hell",
+        "number": 3,
+        "title": "Ruler of Hell",
+        "description": "Clear Hellgate %d time(s).",
+        "template": "Clear Hellgate %d time(s)",
+        "event_key": "hellgate_clear",
+        "target": 12,
+        "required_level": 5,
+        "reward_rows": [
+          {
+            "grant_kind": "profile_counter",
+            "profile_key": "hell_wine",
+            "amount": 1,
+            "label": "Hell Wine",
+            "source": "achievement"
+          },
+          {
+            "grant_kind": "profile_counter",
+            "profile_key": "gems",
+            "amount": 10,
+            "label": "Gem",
+            "source": "achievement"
+          }
+        ]
+      },
+      {
+        "id": "ach_legendary_summoner",
+        "number": 4,
+        "title": "Legendary Summoner",
+        "description": "Summon %d card(s) from the remake pack banners.",
+        "template": "Summon %d Card(s)",
+        "event_key": "summon_card",
+        "target": 20,
+        "required_level": 1,
+        "reward_rows": [
+          {
+            "grant_kind": "profile_counter",
+            "profile_key": "gold",
+            "amount": 15000,
+            "label": "Gold",
+            "source": "achievement"
+          },
+          {
+            "grant_kind": "profile_counter",
+            "profile_key": "gems",
+            "amount": 8,
+            "label": "Gem",
+            "source": "achievement"
+          }
+        ]
+      },
+      {
+        "id": "ach_daily_delver",
+        "number": 7,
+        "title": "Daily Delver",
+        "description": "Clear Daily Dungeon %d time(s).",
+        "template": "Clear Daily Dungeon %d time(s)",
+        "event_key": "daily_dungeon_clear",
+        "target": 25,
+        "required_level": 1,
+        "reward_rows": [
+          {
+            "grant_kind": "profile_counter",
+            "profile_key": "daily_key",
+            "amount": 3,
+            "label": "Daily Key",
+            "source": "achievement"
+          },
+          {
+            "grant_kind": "profile_counter",
+            "profile_key": "gold",
+            "amount": 18000,
+            "label": "Gold",
+            "source": "achievement"
+          }
+        ]
+      },
+      {
+        "id": "ach_route_master",
+        "number": 8,
+        "title": "Route Master",
+        "description": "Earn %d Daily Dungeon Mastery XP.",
+        "template": "Earn %d Daily Dungeon Mastery XP",
+        "event_key": "daily_dungeon_mastery_xp",
+        "target": 500,
+        "required_level": 1,
+        "reward_rows": [
+          {
+            "grant_kind": "profile_counter",
+            "profile_key": "daily_key",
+            "amount": 3,
+            "label": "Daily Key",
+            "source": "achievement"
+          },
+          {
+            "grant_kind": "profile_counter",
+            "profile_key": "random_box",
+            "amount": 2,
+            "label": "Random Box",
+            "source": "achievement"
+          },
+          {
+            "grant_kind": "profile_counter",
+            "profile_key": "gold",
+            "amount": 25000,
+            "label": "Gold",
+            "source": "achievement"
+          }
+        ]
+      },
+      {
+        "id": "ach_chaos_spiral",
+        "number": 9,
+        "title": "Chaos Spiral",
+        "description": "Clear Chaos Daily Dungeon %d time(s).",
+        "template": "Clear Chaos Daily Dungeon %d time(s)",
+        "event_key": "daily_dungeon_chaos_clear",
+        "target": 10,
+        "required_level": 1,
+        "reward_rows": [
+          {
+            "grant_kind": "profile_counter",
+            "profile_key": "battle_coin",
+            "amount": 220,
+            "label": "Battle Coin",
+            "source": "achievement"
+          },
+          {
+            "grant_kind": "profile_counter",
+            "profile_key": "gems",
+            "amount": 4,
+            "label": "Gem",
+            "source": "achievement"
+          }
+        ]
+      },
+      {
+        "id": "ach_master_trainer",
+        "number": 5,
+        "title": "Master Trainer",
+        "description": "Enchant your cards %d time(s).",
+        "template": "Enchant Your Cards x%d",
+        "event_key": "enchant_card",
+        "target": 12,
+        "required_level": 1,
+        "reward_rows": [
+          {
+            "grant_kind": "profile_counter",
+            "profile_key": "daily_key",
+            "amount": 1,
+            "label": "Daily Key",
+            "source": "achievement"
+          },
+          {
+            "grant_kind": "profile_counter",
+            "profile_key": "gold",
+            "amount": 8000,
+            "label": "Gold",
+            "source": "achievement"
+          }
+        ]
+      },
+      {
+        "id": "ach_powerful_alchemist",
+        "number": 6,
+        "title": "Powerful Alchemist",
+        "description": "Evolve your cards %d time(s).",
+        "template": "Evolve Your Cards x%d",
+        "event_key": "evolve_card",
+        "target": 5,
+        "required_level": 1,
+        "reward_rows": [
+          {
+            "grant_kind": "profile_counter",
+            "profile_key": "attendance_tickets",
+            "amount": 2,
+            "label": "Attendance Ticket",
+            "source": "achievement"
+          },
+          {
+            "grant_kind": "profile_counter",
+            "profile_key": "gems",
+            "amount": 12,
+            "label": "Gem",
+            "source": "achievement"
+          }
+        ]
+      }
+    ]
+  },
+  "attendance": {
+    "title": "CHECK-IN DAILY REWARD",
+    "claim_label": "CHECK-IN",
+    "claimed_label": "CLAIMED",
+    "days": [
+      {
+        "day": 1,
+        "label": "DAY 1",
+        "reward_rows": [
+          {
+            "grant_kind": "profile_counter",
+            "profile_key": "gems",
+            "amount": 5,
+            "label": "Gem",
+            "source": "attendance"
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "label": "DAY 2",
+        "reward_rows": [
+          {
+            "grant_kind": "profile_counter",
+            "profile_key": "gems",
+            "amount": 10,
+            "label": "Gem",
+            "source": "attendance"
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "label": "DAY 3",
+        "reward_rows": [
+          {
+            "grant_kind": "profile_counter",
+            "profile_key": "gems",
+            "amount": 5,
+            "label": "Gem",
+            "source": "attendance"
+          },
+          {
+            "grant_kind": "profile_counter",
+            "profile_key": "battle_wine",
+            "amount": 1,
+            "label": "Battle Wine",
+            "source": "attendance"
+          }
+        ]
+      },
+      {
+        "day": 4,
+        "label": "DAY 4",
+        "reward_rows": [
+          {
+            "grant_kind": "profile_counter",
+            "profile_key": "gems",
+            "amount": 10,
+            "label": "Gem",
+            "source": "attendance"
+          }
+        ]
+      },
+      {
+        "day": 5,
+        "label": "DAY 5",
+        "reward_rows": [
+          {
+            "grant_kind": "profile_counter",
+            "profile_key": "gems",
+            "amount": 10,
+            "label": "Gem",
+            "source": "attendance"
+          },
+          {
+            "grant_kind": "profile_counter",
+            "profile_key": "gold_ticket",
+            "amount": 1,
+            "label": "Gold Ticket",
+            "source": "attendance"
+          }
+        ]
+      },
+      {
+        "day": 6,
+        "label": "DAY 6",
+        "reward_rows": [
+          {
+            "grant_kind": "profile_counter",
+            "profile_key": "gems",
+            "amount": 10,
+            "label": "Gem",
+            "source": "attendance"
+          }
+        ]
+      },
+      {
+        "day": 7,
+        "label": "DAY 7",
+        "reward_rows": [
+          {
+            "grant_kind": "profile_counter",
+            "profile_key": "gems",
+            "amount": 20,
+            "label": "Gem",
+            "source": "attendance"
+          },
+          {
+            "grant_kind": "profile_counter",
+            "profile_key": "attendance_tickets",
+            "amount": 10,
+            "label": "Attendance Ticket",
+            "source": "attendance"
+          }
+        ]
+      }
+    ]
+  },
+  "battle_mode": {
+    "daily_reward": {
+      "title": "Daily Ranking Reward",
+      "requirement": "Play 1 Battle match",
+      "reward_rows": [
+        {
+          "grant_kind": "profile_counter",
+          "profile_key": "gems",
+          "amount": 4,
+          "label": "Gem",
+          "source": "battle_daily_reward"
+        },
+        {
+          "grant_kind": "profile_counter",
+          "profile_key": "battle_coin",
+          "amount": 90,
+          "label": "Battle Coin",
+          "source": "battle_daily_reward"
+        },
+        {
+          "grant_kind": "profile_counter",
+          "profile_key": "battle_wine",
+          "amount": 1,
+          "label": "Battle Wine",
+          "source": "battle_daily_reward"
+        }
+      ]
+    },
+    "weekly_reward": {
+      "title": "Weekly Ranking Reward",
+      "tiers": [
+        {
+          "id": "top_100",
+          "label": "TOP 100",
+          "min_score": 1700,
+          "reward_rows": [
+            {
+              "grant_kind": "profile_counter",
+              "profile_key": "gems",
+              "amount": 28,
+              "label": "Gem",
+              "source": "battle_weekly_reward"
+            },
+            {
+              "grant_kind": "profile_counter",
+              "profile_key": "battle_coin",
+              "amount": 650,
+              "label": "Battle Coin",
+              "source": "battle_weekly_reward"
+            },
+            {
+              "grant_kind": "profile_counter",
+              "profile_key": "gold",
+              "amount": 30000,
+              "label": "Gold",
+              "source": "battle_weekly_reward"
+            }
+          ]
+        },
+        {
+          "id": "top_1000",
+          "label": "TOP 1000",
+          "min_score": 900,
+          "reward_rows": [
+            {
+              "grant_kind": "profile_counter",
+              "profile_key": "gems",
+              "amount": 16,
+              "label": "Gem",
+              "source": "battle_weekly_reward"
+            },
+            {
+              "grant_kind": "profile_counter",
+              "profile_key": "battle_coin",
+              "amount": 320,
+              "label": "Battle Coin",
+              "source": "battle_weekly_reward"
+            },
+            {
+              "grant_kind": "profile_counter",
+              "profile_key": "gold",
+              "amount": 14000,
+              "label": "Gold",
+              "source": "battle_weekly_reward"
+            }
+          ]
+        },
+        {
+          "id": "participant",
+          "label": "PARTICIPANT",
+          "min_score": 1,
+          "reward_rows": [
+            {
+              "grant_kind": "profile_counter",
+              "profile_key": "gems",
+              "amount": 8,
+              "label": "Gem",
+              "source": "battle_weekly_reward"
+            },
+            {
+              "grant_kind": "profile_counter",
+              "profile_key": "battle_coin",
+              "amount": 160,
+              "label": "Battle Coin",
+              "source": "battle_weekly_reward"
+            },
+            {
+              "grant_kind": "profile_counter",
+              "profile_key": "gold",
+              "amount": 6000,
+              "label": "Gold",
+              "source": "battle_weekly_reward"
+            }
+          ]
+        }
+      ],
+      "leaderboard_seed_rows": [
+        {
+          "rank": "#1",
+          "name": "VIOLET KING",
+          "score": 1840
+        },
+        {
+          "rank": "#2",
+          "name": "CRIMSON ARC",
+          "score": 1765
+        },
+        {
+          "rank": "#3",
+          "name": "SPIRIT HAWK",
+          "score": 1692
+        }
+      ]
+    }
+  },
+  "hellgate": {
+    "daily_reward": {
+      "title": "Participation Reward",
+      "requirement": "Clear 1 Hellgate battle",
+      "reward_rows": [
+        {
+          "grant_kind": "profile_counter",
+          "profile_key": "gems",
+          "amount": 5,
+          "label": "Gem",
+          "source": "hellgate_daily_reward"
+        },
+        {
+          "grant_kind": "profile_counter",
+          "profile_key": "battle_coin",
+          "amount": 120,
+          "label": "Battle Coin",
+          "source": "hellgate_daily_reward"
+        }
+      ]
+    },
+    "weekly_chests": [
+      {
+        "index": 0,
+        "title": "Tier A Chest",
+        "threshold": 1,
+        "icon_frame_set": "item_icon",
+        "icon_frame_name": "rewardicon_randombox.png",
+        "reward_rows": [
+          {
+            "grant_kind": "profile_counter",
+            "profile_key": "gems",
+            "amount": 20,
+            "label": "Gem",
+            "source": "hellgate_weekly_reward"
+          },
+          {
+            "grant_kind": "profile_counter",
+            "profile_key": "gold",
+            "amount": 12000,
+            "label": "Gold",
+            "source": "hellgate_weekly_reward"
+          }
+        ]
+      },
+      {
+        "index": 1,
+        "title": "Tier B Chest",
+        "threshold": 3,
+        "icon_frame_set": "item_icon",
+        "icon_frame_name": "rewardicon_ticket_gold.png",
+        "reward_rows": [
+          {
+            "grant_kind": "profile_counter",
+            "profile_key": "gems",
+            "amount": 20,
+            "label": "Gem",
+            "source": "hellgate_weekly_reward"
+          },
+          {
+            "grant_kind": "profile_counter",
+            "profile_key": "gold_ticket",
+            "amount": 1,
+            "label": "Gold Ticket",
+            "source": "hellgate_weekly_reward"
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "title": "Tier C Chest",
+        "threshold": 6,
+        "icon_frame_set": "item_icon",
+        "icon_frame_name": "rewardicon_ticket_equip.png",
+        "reward_rows": [
+          {
+            "grant_kind": "profile_counter",
+            "profile_key": "gems",
+            "amount": 20,
+            "label": "Gem",
+            "source": "hellgate_weekly_reward"
+          },
+          {
+            "grant_kind": "profile_counter",
+            "profile_key": "item_ticket",
+            "amount": 1,
+            "label": "Item Ticket",
+            "source": "hellgate_weekly_reward"
+          },
+          {
+            "grant_kind": "profile_counter",
+            "profile_key": "hell_wine",
+            "amount": 1,
+            "label": "Hell Wine",
+            "source": "hellgate_weekly_reward"
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "title": "Tier S Chest",
+        "threshold": 9,
+        "icon_frame_set": "item_icon",
+        "icon_frame_name": "rewardicon_ticket_platinum.png",
+        "reward_rows": [
+          {
+            "grant_kind": "profile_counter",
+            "profile_key": "gems",
+            "amount": 20,
+            "label": "Gem",
+            "source": "hellgate_weekly_reward"
+          },
+          {
+            "grant_kind": "profile_counter",
+            "profile_key": "platinum_ticket",
+            "amount": 1,
+            "label": "Platinum Ticket",
+            "source": "hellgate_weekly_reward"
+          },
+          {
+            "grant_kind": "profile_counter",
+            "profile_key": "hell_wine",
+            "amount": 1,
+            "label": "Hell Wine",
+            "source": "hellgate_weekly_reward"
+          }
+        ]
+      }
+    ]
+  },
+  "random_box": {
+    "boxes": {
+      "random_box": [
+        {
+          "weight": 32,
+          "reward_rows": [
+            {
+              "grant_kind": "profile_counter",
+              "profile_key": "gold",
+              "amount": 18000,
+              "label": "Gold",
+              "source": "random_box"
+            }
+          ]
+        },
+        {
+          "weight": 18,
+          "reward_rows": [
+            {
+              "grant_kind": "profile_counter",
+              "profile_key": "battle_coin",
+              "amount": 120,
+              "label": "Battle Coin",
+              "source": "random_box"
+            }
+          ]
+        },
+        {
+          "weight": 14,
+          "reward_rows": [
+            {
+              "grant_kind": "profile_counter",
+              "profile_key": "attendance_tickets",
+              "amount": 10,
+              "label": "Attendance Ticket",
+              "source": "random_box"
+            }
+          ]
+        },
+        {
+          "weight": 12,
+          "reward_rows": [
+            {
+              "grant_kind": "profile_counter",
+              "profile_key": "daily_key",
+              "amount": 1,
+              "label": "Daily Key",
+              "source": "random_box"
+            }
+          ]
+        },
+        {
+          "weight": 12,
+          "reward_rows": [
+            {
+              "grant_kind": "profile_counter",
+              "profile_key": "wine",
+              "amount": 1,
+              "label": "Wine",
+              "source": "random_box"
+            }
+          ]
+        },
+        {
+          "weight": 12,
+          "reward_rows": [
+            {
+              "grant_kind": "profile_counter",
+              "profile_key": "item_ticket",
+              "amount": 1,
+              "label": "Item Ticket",
+              "source": "random_box"
+            }
+          ]
+        },
+        {
+          "weight": 8,
+          "reward_rows": [
+            {
+              "grant_kind": "profile_counter",
+              "profile_key": "stamina_potion",
+              "amount": 1,
+              "label": "Stamina Potion",
+              "source": "random_box"
+            }
+          ]
+        },
+        {
+          "weight": 6,
+          "reward_rows": [
+            {
+              "grant_kind": "profile_counter",
+              "profile_key": "heart",
+              "amount": 1,
+              "label": "Heart",
+              "source": "random_box"
+            }
+          ]
+        },
+        {
+          "weight": 5,
+          "reward_rows": [
+            {
+              "grant_kind": "profile_counter",
+              "profile_key": "mix_stone_green",
+              "amount": 1,
+              "label": "Mix Stone Green",
+              "source": "random_box"
+            }
+          ]
+        },
+        {
+          "weight": 4,
+          "reward_rows": [
+            {
+              "grant_kind": "profile_counter",
+              "profile_key": "item_emergency_portion",
+              "amount": 1,
+              "label": "Emergency Portion",
+              "source": "random_box"
+            }
+          ]
+        }
+      ],
+      "super_random_box": [
+        {
+          "weight": 28,
+          "reward_rows": [
+            {
+              "grant_kind": "profile_counter",
+              "profile_key": "gold_ticket",
+              "amount": 1,
+              "label": "Gold Ticket",
+              "source": "super_random_box"
+            }
+          ]
+        },
+        {
+          "weight": 24,
+          "reward_rows": [
+            {
+              "grant_kind": "profile_counter",
+              "profile_key": "item_ticket",
+              "amount": 2,
+              "label": "Item Ticket",
+              "source": "super_random_box"
+            }
+          ]
+        },
+        {
+          "weight": 14,
+          "reward_rows": [
+            {
+              "grant_kind": "profile_counter",
+              "profile_key": "platinum_ticket",
+              "amount": 1,
+              "label": "Platinum Ticket",
+              "source": "super_random_box"
+            }
+          ]
+        },
+        {
+          "weight": 14,
+          "reward_rows": [
+            {
+              "grant_kind": "profile_counter",
+              "profile_key": "hell_wine",
+              "amount": 1,
+              "label": "Hell Wine",
+              "source": "super_random_box"
+            }
+          ]
+        },
+        {
+          "weight": 10,
+          "reward_rows": [
+            {
+              "grant_kind": "profile_counter",
+              "profile_key": "battle_coin",
+              "amount": 280,
+              "label": "Battle Coin",
+              "source": "super_random_box"
+            }
+          ]
+        },
+        {
+          "weight": 8,
+          "reward_rows": [
+            {
+              "grant_kind": "profile_counter",
+              "profile_key": "silver_ticket",
+              "amount": 1,
+              "label": "Silver Ticket",
+              "source": "super_random_box"
+            }
+          ]
+        },
+        {
+          "weight": 7,
+          "reward_rows": [
+            {
+              "grant_kind": "profile_counter",
+              "profile_key": "devil_ticket",
+              "amount": 1,
+              "label": "Devil Ticket",
+              "source": "super_random_box"
+            }
+          ]
+        },
+        {
+          "weight": 5,
+          "reward_rows": [
+            {
+              "grant_kind": "profile_counter",
+              "profile_key": "ranking_envelope",
+              "amount": 1,
+              "label": "Ranking Envelope",
+              "source": "super_random_box"
+            }
+          ]
+        },
+        {
+          "weight": 4,
+          "reward_rows": [
+            {
+              "grant_kind": "profile_counter",
+              "profile_key": "item_increase_turn",
+              "amount": 1,
+              "label": "Increase Turn",
+              "source": "super_random_box"
+            },
+            {
+              "grant_kind": "profile_counter",
+              "profile_key": "item_skill_block",
+              "amount": 1,
+              "label": "Skill Block",
+              "source": "super_random_box"
+            }
+          ]
+        },
+        {
+          "weight": 10,
+          "reward_rows": [
+            {
+              "grant_kind": "random_equipment",
+              "class_id": 0,
+              "min_grade": 3,
+              "max_grade": 5,
+              "amount": 1,
+              "label": "Equipment",
+              "source": "super_random_box"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "attendance_exchange": {
+    "offers": [
+      {
+        "cost": 10,
+        "title": "MY INFO",
+        "description": "Exchange 10 Tickets for 1 Equipment Ticket",
+        "preview_label": "Item Ticket x1",
+        "reward_rows": [
+          {
+            "grant_kind": "profile_counter",
+            "profile_key": "item_ticket",
+            "amount": 1,
+            "label": "Item Ticket",
+            "source": "attendance_exchange"
+          }
+        ]
+      },
+      {
+        "cost": 30,
+        "title": "MY INFO",
+        "description": "Exchange 30 Tickets for 1 Gold Ticket",
+        "preview_label": "Gold Ticket x1",
+        "reward_rows": [
+          {
+            "grant_kind": "profile_counter",
+            "profile_key": "gold_ticket",
+            "amount": 1,
+            "label": "Gold Ticket",
+            "source": "attendance_exchange"
+          }
+        ]
+      },
+      {
+        "cost": 50,
+        "title": "MY INFO",
+        "description": "Exchange 50 Tickets for 1 Platinum Ticket",
+        "preview_label": "Platinum Ticket x1",
+        "reward_rows": [
+          {
+            "grant_kind": "profile_counter",
+            "profile_key": "platinum_ticket",
+            "amount": 1,
+            "label": "Platinum Ticket",
+            "source": "attendance_exchange"
+          }
+        ]
+      },
+      {
+        "cost": 70,
+        "title": "MY INFO",
+        "description": "Exchange 70 Tickets for 1 Platinum Ticket and 1 Gold Ticket",
+        "preview_label": "Platinum Ticket x1 / Gold Ticket x1",
+        "reward_rows": [
+          {
+            "grant_kind": "profile_counter",
+            "profile_key": "platinum_ticket",
+            "amount": 1,
+            "label": "Platinum Ticket",
+            "source": "attendance_exchange"
+          },
+          {
+            "grant_kind": "profile_counter",
+            "profile_key": "gold_ticket",
+            "amount": 1,
+            "label": "Gold Ticket",
+            "source": "attendance_exchange"
+          }
+        ]
+      }
+    ]
+  }
+}

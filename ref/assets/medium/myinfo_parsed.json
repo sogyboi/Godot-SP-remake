@@ -1,0 +1,583 @@
+{
+    "metadata": {
+        "source_file": "myinfo.plist",
+        "source_path": "C:\\Users\\kylep\\Documents\\godot-spirit-stone-remake\\ref\\assets\\medium\\myinfo.plist",
+        "texture_name": "myinfo.png",
+        "format": 2,
+        "pixel_format": null,
+        "size": "{256,1024}",
+        "sprite_count": 19
+    },
+    "sprites": [
+        {
+            "sprite_name": "icon_myinfo_wine.png",
+            "source_texture": "myinfo.png",
+            "texture_name": "myinfo.png",
+            "x": 171,
+            "y": 2,
+            "w": 60,
+            "h": 79,
+            "rect": {
+                "x": 171,
+                "y": 2,
+                "w": 60,
+                "h": 79
+            },
+            "offset": {
+                "x": 0,
+                "y": 2
+            },
+            "original_size": {
+                "w": 60,
+                "h": 83
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 60,
+                "h": 79
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "icon_small_battlecoin.png",
+            "source_texture": "myinfo.png",
+            "texture_name": "myinfo.png",
+            "x": 2,
+            "y": 711,
+            "w": 40,
+            "h": 39,
+            "rect": {
+                "x": 2,
+                "y": 711,
+                "w": 40,
+                "h": 39
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 42,
+                "h": 43
+            },
+            "source_color_rect": {
+                "x": 1,
+                "y": 2,
+                "w": 40,
+                "h": 39
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "icon_small_battlewine.png",
+            "source_texture": "myinfo.png",
+            "texture_name": "myinfo.png",
+            "x": 99,
+            "y": 675,
+            "w": 33,
+            "h": 43,
+            "rect": {
+                "x": 99,
+                "y": 675,
+                "w": 33,
+                "h": 43
+            },
+            "offset": {
+                "x": 0,
+                "y": 1
+            },
+            "original_size": {
+                "w": 33,
+                "h": 45
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 33,
+                "h": 43
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "icon_small_card.png",
+            "source_texture": "myinfo.png",
+            "texture_name": "myinfo.png",
+            "x": 189,
+            "y": 655,
+            "w": 34,
+            "h": 40,
+            "rect": {
+                "x": 189,
+                "y": 655,
+                "w": 34,
+                "h": 40
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 34,
+                "h": 40
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 34,
+                "h": 40
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "icon_small_coin.png",
+            "source_texture": "myinfo.png",
+            "texture_name": "myinfo.png",
+            "x": 54,
+            "y": 633,
+            "w": 42,
+            "h": 43,
+            "rect": {
+                "x": 54,
+                "y": 633,
+                "w": 42,
+                "h": 43
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 42,
+                "h": 43
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 42,
+                "h": 43
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "icon_small_equip.png",
+            "source_texture": "myinfo.png",
+            "texture_name": "myinfo.png",
+            "x": 2,
+            "y": 679,
+            "w": 30,
+            "h": 42,
+            "rect": {
+                "x": 2,
+                "y": 679,
+                "w": 30,
+                "h": 42
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 30,
+                "h": 42
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 30,
+                "h": 42
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "icon_small_friend.png",
+            "source_texture": "myinfo.png",
+            "texture_name": "myinfo.png",
+            "x": 47,
+            "y": 677,
+            "w": 38,
+            "h": 42,
+            "rect": {
+                "x": 47,
+                "y": 677,
+                "w": 38,
+                "h": 42
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 38,
+                "h": 42
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 38,
+                "h": 42
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "icon_small_gacha.png",
+            "source_texture": "myinfo.png",
+            "texture_name": "myinfo.png",
+            "x": 2,
+            "y": 593,
+            "w": 50,
+            "h": 45,
+            "rect": {
+                "x": 2,
+                "y": 593,
+                "w": 50,
+                "h": 45
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 52,
+                "h": 45
+            },
+            "source_color_rect": {
+                "x": 1,
+                "y": 0,
+                "w": 50,
+                "h": 45
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "icon_small_gem.png",
+            "source_texture": "myinfo.png",
+            "texture_name": "myinfo.png",
+            "x": 2,
+            "y": 640,
+            "w": 37,
+            "h": 43,
+            "rect": {
+                "x": 2,
+                "y": 640,
+                "w": 37,
+                "h": 43
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 37,
+                "h": 43
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 37,
+                "h": 43
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "icon_small_hellwine.png",
+            "source_texture": "myinfo.png",
+            "texture_name": "myinfo.png",
+            "x": 144,
+            "y": 655,
+            "w": 33,
+            "h": 43,
+            "rect": {
+                "x": 144,
+                "y": 655,
+                "w": 33,
+                "h": 43
+            },
+            "offset": {
+                "x": 0,
+                "y": 1
+            },
+            "original_size": {
+                "w": 33,
+                "h": 45
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 33,
+                "h": 43
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "icon_small_protecter.png",
+            "source_texture": "myinfo.png",
+            "texture_name": "myinfo.png",
+            "x": 103,
+            "y": 593,
+            "w": 46,
+            "h": 45,
+            "rect": {
+                "x": 103,
+                "y": 593,
+                "w": 46,
+                "h": 45
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 46,
+                "h": 45
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 46,
+                "h": 45
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "icon_small_stone.png",
+            "source_texture": "myinfo.png",
+            "texture_name": "myinfo.png",
+            "x": 54,
+            "y": 593,
+            "w": 47,
+            "h": 38,
+            "rect": {
+                "x": 54,
+                "y": 593,
+                "w": 47,
+                "h": 38
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 47,
+                "h": 38
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 47,
+                "h": 38
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "icon_small_syntheticstone_blue.png",
+            "source_texture": "myinfo.png",
+            "texture_name": "myinfo.png",
+            "x": 180,
+            "y": 691,
+            "w": 31,
+            "h": 34,
+            "rect": {
+                "x": 180,
+                "y": 691,
+                "w": 31,
+                "h": 34
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 33,
+                "h": 36
+            },
+            "source_color_rect": {
+                "x": 1,
+                "y": 1,
+                "w": 31,
+                "h": 34
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "icon_small_syntheticstone_green.png",
+            "source_texture": "myinfo.png",
+            "texture_name": "myinfo.png",
+            "x": 91,
+            "y": 710,
+            "w": 33,
+            "h": 34,
+            "rect": {
+                "x": 91,
+                "y": 710,
+                "w": 33,
+                "h": 34
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 33,
+                "h": 36
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 1,
+                "w": 33,
+                "h": 34
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "icon_small_syntheticstone_red.png",
+            "source_texture": "myinfo.png",
+            "texture_name": "myinfo.png",
+            "x": 44,
+            "y": 717,
+            "w": 31,
+            "h": 34,
+            "rect": {
+                "x": 44,
+                "y": 717,
+                "w": 31,
+                "h": 34
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 33,
+                "h": 36
+            },
+            "source_color_rect": {
+                "x": 1,
+                "y": 1,
+                "w": 31,
+                "h": 34
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "icon_small_syntheticstone_yellow.png",
+            "source_texture": "myinfo.png",
+            "texture_name": "myinfo.png",
+            "x": 144,
+            "y": 690,
+            "w": 33,
+            "h": 34,
+            "rect": {
+                "x": 144,
+                "y": 690,
+                "w": 33,
+                "h": 34
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 33,
+                "h": 36
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 1,
+                "w": 33,
+                "h": 34
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "icon_small_wine.png",
+            "source_texture": "myinfo.png",
+            "texture_name": "myinfo.png",
+            "x": 99,
+            "y": 640,
+            "w": 33,
+            "h": 43,
+            "rect": {
+                "x": 99,
+                "y": 640,
+                "w": 33,
+                "h": 43
+            },
+            "offset": {
+                "x": 0,
+                "y": 1
+            },
+            "original_size": {
+                "w": 33,
+                "h": 45
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 33,
+                "h": 43
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "myinfo_box.png",
+            "source_texture": "myinfo.png",
+            "texture_name": "myinfo.png",
+            "x": 2,
+            "y": 2,
+            "w": 589,
+            "h": 167,
+            "rect": {
+                "x": 2,
+                "y": 2,
+                "w": 589,
+                "h": 167
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 595,
+                "h": 171
+            },
+            "source_color_rect": {
+                "x": 3,
+                "y": 2,
+                "w": 589,
+                "h": 167
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "myinfo_resource_box.png",
+            "source_texture": "myinfo.png",
+            "texture_name": "myinfo.png",
+            "x": 171,
+            "y": 64,
+            "w": 589,
+            "h": 57,
+            "rect": {
+                "x": 171,
+                "y": 64,
+                "w": 589,
+                "h": 57
+            },
+            "offset": {
+                "x": 0,
+                "y": 1
+            },
+            "original_size": {
+                "w": 593,
+                "h": 61
+            },
+            "source_color_rect": {
+                "x": 2,
+                "y": 1,
+                "w": 589,
+                "h": 57
+            },
+            "rotated": true
+        }
+    ]
+}

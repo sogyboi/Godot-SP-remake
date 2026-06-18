@@ -1,0 +1,1033 @@
+{
+    "metadata": {
+        "source_file": "item_icon.plist",
+        "source_path": "C:\\Users\\kylep\\Documents\\godot-spirit-stone-remake\\ref\\assets\\medium\\item_icon.plist",
+        "texture_name": "item_icon.png",
+        "format": 2,
+        "pixel_format": null,
+        "size": "{512,1024}",
+        "sprite_count": 34
+    },
+    "sprites": [
+        {
+            "sprite_name": "rewardicon_attendanceticket.png",
+            "source_texture": "item_icon.png",
+            "texture_name": "item_icon.png",
+            "x": 2,
+            "y": 521,
+            "w": 129,
+            "h": 126,
+            "rect": {
+                "x": 2,
+                "y": 521,
+                "w": 129,
+                "h": 126
+            },
+            "offset": {
+                "x": -1,
+                "y": 0
+            },
+            "original_size": {
+                "w": 131,
+                "h": 126
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 129,
+                "h": 126
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "rewardicon_battlecoin.png",
+            "source_texture": "item_icon.png",
+            "texture_name": "item_icon.png",
+            "x": 395,
+            "y": 559,
+            "w": 109,
+            "h": 110,
+            "rect": {
+                "x": 395,
+                "y": 559,
+                "w": 109,
+                "h": 110
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 109,
+                "h": 110
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 109,
+                "h": 110
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "rewardicon_battlewine.png",
+            "source_texture": "item_icon.png",
+            "texture_name": "item_icon.png",
+            "x": 318,
+            "y": 2,
+            "w": 156,
+            "h": 144,
+            "rect": {
+                "x": 318,
+                "y": 2,
+                "w": 156,
+                "h": 144
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 156,
+                "h": 144
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 156,
+                "h": 144
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "rewardicon_battlewine_shop.png",
+            "source_texture": "item_icon.png",
+            "texture_name": "item_icon.png",
+            "x": 2,
+            "y": 649,
+            "w": 124,
+            "h": 125,
+            "rect": {
+                "x": 2,
+                "y": 649,
+                "w": 124,
+                "h": 125
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 124,
+                "h": 125
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 124,
+                "h": 125
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "rewardicon_emblem_0.png",
+            "source_texture": "item_icon.png",
+            "texture_name": "item_icon.png",
+            "x": 2,
+            "y": 877,
+            "w": 98,
+            "h": 99,
+            "rect": {
+                "x": 2,
+                "y": 877,
+                "w": 98,
+                "h": 99
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 98,
+                "h": 99
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 98,
+                "h": 99
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "rewardicon_emblem_1.png",
+            "source_texture": "item_icon.png",
+            "texture_name": "item_icon.png",
+            "x": 255,
+            "y": 777,
+            "w": 98,
+            "h": 99,
+            "rect": {
+                "x": 255,
+                "y": 777,
+                "w": 98,
+                "h": 99
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 98,
+                "h": 99
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 98,
+                "h": 99
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "rewardicon_emblem_2.png",
+            "source_texture": "item_icon.png",
+            "texture_name": "item_icon.png",
+            "x": 2,
+            "y": 775,
+            "w": 98,
+            "h": 99,
+            "rect": {
+                "x": 2,
+                "y": 775,
+                "w": 98,
+                "h": 99
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 98,
+                "h": 99
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 98,
+                "h": 99
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "rewardicon_emblem_3.png",
+            "source_texture": "item_icon.png",
+            "texture_name": "item_icon.png",
+            "x": 407,
+            "y": 348,
+            "w": 98,
+            "h": 99,
+            "rect": {
+                "x": 407,
+                "y": 348,
+                "w": 98,
+                "h": 99
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 98,
+                "h": 99
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 98,
+                "h": 99
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "rewardicon_emblem_4.png",
+            "source_texture": "item_icon.png",
+            "texture_name": "item_icon.png",
+            "x": 411,
+            "y": 248,
+            "w": 98,
+            "h": 99,
+            "rect": {
+                "x": 411,
+                "y": 248,
+                "w": 98,
+                "h": 99
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 98,
+                "h": 99
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 98,
+                "h": 99
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "rewardicon_emblem_5.png",
+            "source_texture": "item_icon.png",
+            "texture_name": "item_icon.png",
+            "x": 411,
+            "y": 148,
+            "w": 98,
+            "h": 99,
+            "rect": {
+                "x": 411,
+                "y": 148,
+                "w": 98,
+                "h": 99
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 98,
+                "h": 99
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 98,
+                "h": 99
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "rewardicon_gem.png",
+            "source_texture": "item_icon.png",
+            "texture_name": "item_icon.png",
+            "x": 129,
+            "y": 755,
+            "w": 106,
+            "h": 124,
+            "rect": {
+                "x": 129,
+                "y": 755,
+                "w": 106,
+                "h": 124
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 106,
+                "h": 124
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 106,
+                "h": 124
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "rewardicon_gold.png",
+            "source_texture": "item_icon.png",
+            "texture_name": "item_icon.png",
+            "x": 399,
+            "y": 448,
+            "w": 109,
+            "h": 110,
+            "rect": {
+                "x": 399,
+                "y": 448,
+                "w": 109,
+                "h": 110
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 109,
+                "h": 110
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 109,
+                "h": 110
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "rewardicon_heart.png",
+            "source_texture": "item_icon.png",
+            "texture_name": "item_icon.png",
+            "x": 262,
+            "y": 652,
+            "w": 125,
+            "h": 123,
+            "rect": {
+                "x": 262,
+                "y": 652,
+                "w": 125,
+                "h": 123
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 125,
+                "h": 123
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 125,
+                "h": 123
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "rewardicon_hellwine.png",
+            "source_texture": "item_icon.png",
+            "texture_name": "item_icon.png",
+            "x": 160,
+            "y": 2,
+            "w": 156,
+            "h": 144,
+            "rect": {
+                "x": 160,
+                "y": 2,
+                "w": 156,
+                "h": 144
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 156,
+                "h": 144
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 156,
+                "h": 144
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "rewardicon_key_1.png",
+            "source_texture": "item_icon.png",
+            "texture_name": "item_icon.png",
+            "x": 179,
+            "y": 946,
+            "w": 75,
+            "h": 83,
+            "rect": {
+                "x": 179,
+                "y": 946,
+                "w": 75,
+                "h": 83
+            },
+            "offset": {
+                "x": -1,
+                "y": 0
+            },
+            "original_size": {
+                "w": 83,
+                "h": 83
+            },
+            "source_color_rect": {
+                "x": 3,
+                "y": 0,
+                "w": 75,
+                "h": 83
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "rewardicon_key_2.png",
+            "source_texture": "item_icon.png",
+            "texture_name": "item_icon.png",
+            "x": 356,
+            "y": 790,
+            "w": 75,
+            "h": 81,
+            "rect": {
+                "x": 356,
+                "y": 790,
+                "w": 75,
+                "h": 81
+            },
+            "offset": {
+                "x": -1,
+                "y": 0
+            },
+            "original_size": {
+                "w": 83,
+                "h": 83
+            },
+            "source_color_rect": {
+                "x": 3,
+                "y": 1,
+                "w": 75,
+                "h": 81
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "rewardicon_key_3.png",
+            "source_texture": "item_icon.png",
+            "texture_name": "item_icon.png",
+            "x": 179,
+            "y": 863,
+            "w": 73,
+            "h": 81,
+            "rect": {
+                "x": 179,
+                "y": 863,
+                "w": 73,
+                "h": 81
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 83,
+                "h": 83
+            },
+            "source_color_rect": {
+                "x": 5,
+                "y": 1,
+                "w": 73,
+                "h": 81
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "rewardicon_key_4.png",
+            "source_texture": "item_icon.png",
+            "texture_name": "item_icon.png",
+            "x": 341,
+            "y": 877,
+            "w": 75,
+            "h": 81,
+            "rect": {
+                "x": 341,
+                "y": 877,
+                "w": 75,
+                "h": 81
+            },
+            "offset": {
+                "x": -1,
+                "y": 0
+            },
+            "original_size": {
+                "w": 83,
+                "h": 83
+            },
+            "source_color_rect": {
+                "x": 3,
+                "y": 1,
+                "w": 75,
+                "h": 81
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "rewardicon_key_5.png",
+            "source_texture": "item_icon.png",
+            "texture_name": "item_icon.png",
+            "x": 102,
+            "y": 877,
+            "w": 75,
+            "h": 83,
+            "rect": {
+                "x": 102,
+                "y": 877,
+                "w": 75,
+                "h": 83
+            },
+            "offset": {
+                "x": -1,
+                "y": 0
+            },
+            "original_size": {
+                "w": 83,
+                "h": 83
+            },
+            "source_color_rect": {
+                "x": 3,
+                "y": 0,
+                "w": 75,
+                "h": 83
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "rewardicon_key_6.png",
+            "source_texture": "item_icon.png",
+            "texture_name": "item_icon.png",
+            "x": 264,
+            "y": 877,
+            "w": 75,
+            "h": 81,
+            "rect": {
+                "x": 264,
+                "y": 877,
+                "w": 75,
+                "h": 81
+            },
+            "offset": {
+                "x": -1,
+                "y": 0
+            },
+            "original_size": {
+                "w": 83,
+                "h": 83
+            },
+            "source_color_rect": {
+                "x": 3,
+                "y": 1,
+                "w": 75,
+                "h": 81
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "rewardicon_lock.png",
+            "source_texture": "item_icon.png",
+            "texture_name": "item_icon.png",
+            "x": 2,
+            "y": 148,
+            "w": 137,
+            "h": 125,
+            "rect": {
+                "x": 2,
+                "y": 148,
+                "w": 137,
+                "h": 125
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 137,
+                "h": 125
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 137,
+                "h": 125
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "rewardicon_mixstone.png",
+            "source_texture": "item_icon.png",
+            "texture_name": "item_icon.png",
+            "x": 141,
+            "y": 148,
+            "w": 135,
+            "h": 118,
+            "rect": {
+                "x": 141,
+                "y": 148,
+                "w": 135,
+                "h": 118
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 135,
+                "h": 124
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 3,
+                "w": 135,
+                "h": 118
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "rewardicon_randombox.png",
+            "source_texture": "item_icon.png",
+            "texture_name": "item_icon.png",
+            "x": 389,
+            "y": 670,
+            "w": 118,
+            "h": 119,
+            "rect": {
+                "x": 389,
+                "y": 670,
+                "w": 118,
+                "h": 119
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 118,
+                "h": 119
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 118,
+                "h": 119
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "rewardicon_superrandombox.png",
+            "source_texture": "item_icon.png",
+            "texture_name": "item_icon.png",
+            "x": 133,
+            "y": 636,
+            "w": 117,
+            "h": 127,
+            "rect": {
+                "x": 133,
+                "y": 636,
+                "w": 117,
+                "h": 127
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 117,
+                "h": 127
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 117,
+                "h": 127
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "rewardicon_ticket_devil.png",
+            "source_texture": "item_icon.png",
+            "texture_name": "item_icon.png",
+            "x": 274,
+            "y": 276,
+            "w": 131,
+            "h": 126,
+            "rect": {
+                "x": 274,
+                "y": 276,
+                "w": 131,
+                "h": 126
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 131,
+                "h": 126
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 131,
+                "h": 126
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "rewardicon_ticket_equip.png",
+            "source_texture": "item_icon.png",
+            "texture_name": "item_icon.png",
+            "x": 2,
+            "y": 275,
+            "w": 131,
+            "h": 124,
+            "rect": {
+                "x": 2,
+                "y": 275,
+                "w": 131,
+                "h": 124
+            },
+            "offset": {
+                "x": 0,
+                "y": 1
+            },
+            "original_size": {
+                "w": 131,
+                "h": 126
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 131,
+                "h": 124
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "rewardicon_ticket_gold.png",
+            "source_texture": "item_icon.png",
+            "texture_name": "item_icon.png",
+            "x": 141,
+            "y": 268,
+            "w": 131,
+            "h": 126,
+            "rect": {
+                "x": 141,
+                "y": 268,
+                "w": 131,
+                "h": 126
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 131,
+                "h": 126
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 131,
+                "h": 126
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "rewardicon_ticket_platinum.png",
+            "source_texture": "item_icon.png",
+            "texture_name": "item_icon.png",
+            "x": 278,
+            "y": 148,
+            "w": 131,
+            "h": 126,
+            "rect": {
+                "x": 278,
+                "y": 148,
+                "w": 131,
+                "h": 126
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 131,
+                "h": 126
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 131,
+                "h": 126
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "rewardicon_wine.png",
+            "source_texture": "item_icon.png",
+            "texture_name": "item_icon.png",
+            "x": 2,
+            "y": 2,
+            "w": 156,
+            "h": 144,
+            "rect": {
+                "x": 2,
+                "y": 2,
+                "w": 156,
+                "h": 144
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 156,
+                "h": 144
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 156,
+                "h": 144
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "syntheticstone_blue.png",
+            "source_texture": "item_icon.png",
+            "texture_name": "item_icon.png",
+            "x": 134,
+            "y": 516,
+            "w": 118,
+            "h": 130,
+            "rect": {
+                "x": 134,
+                "y": 516,
+                "w": 118,
+                "h": 130
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 118,
+                "h": 130
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 118,
+                "h": 130
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "syntheticstone_box.png",
+            "source_texture": "item_icon.png",
+            "texture_name": "item_icon.png",
+            "x": 266,
+            "y": 524,
+            "w": 126,
+            "h": 127,
+            "rect": {
+                "x": 266,
+                "y": 524,
+                "w": 126,
+                "h": 127
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 126,
+                "h": 127
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 126,
+                "h": 127
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "syntheticstone_green.png",
+            "source_texture": "item_icon.png",
+            "texture_name": "item_icon.png",
+            "x": 267,
+            "y": 404,
+            "w": 118,
+            "h": 130,
+            "rect": {
+                "x": 267,
+                "y": 404,
+                "w": 118,
+                "h": 130
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 118,
+                "h": 130
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 118,
+                "h": 130
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "syntheticstone_red.png",
+            "source_texture": "item_icon.png",
+            "texture_name": "item_icon.png",
+            "x": 2,
+            "y": 401,
+            "w": 118,
+            "h": 130,
+            "rect": {
+                "x": 2,
+                "y": 401,
+                "w": 118,
+                "h": 130
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 118,
+                "h": 130
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 118,
+                "h": 130
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "syntheticstone_yellow.png",
+            "source_texture": "item_icon.png",
+            "texture_name": "item_icon.png",
+            "x": 135,
+            "y": 396,
+            "w": 118,
+            "h": 130,
+            "rect": {
+                "x": 135,
+                "y": 396,
+                "w": 118,
+                "h": 130
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 118,
+                "h": 130
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 118,
+                "h": 130
+            },
+            "rotated": true
+        }
+    ]
+}

@@ -1,0 +1,493 @@
+{
+    "metadata": {
+        "source_file": "intro.plist",
+        "source_path": "C:\\Users\\kylep\\Documents\\godot-spirit-stone-remake\\ref\\assets\\medium\\intro.plist",
+        "texture_name": "intro.png",
+        "format": 2,
+        "pixel_format": null,
+        "size": "{1024,1024}",
+        "sprite_count": 16
+    },
+    "sprites": [
+        {
+            "sprite_name": "Privacy Policy.png",
+            "source_texture": "intro.png",
+            "texture_name": "intro.png",
+            "x": 2,
+            "y": 952,
+            "w": 180,
+            "h": 40,
+            "rect": {
+                "x": 2,
+                "y": 952,
+                "w": 180,
+                "h": 40
+            },
+            "offset": {
+                "x": -2,
+                "y": 1
+            },
+            "original_size": {
+                "w": 200,
+                "h": 60
+            },
+            "source_color_rect": {
+                "x": 8,
+                "y": 9,
+                "w": 180,
+                "h": 40
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "bead0.png",
+            "source_texture": "intro.png",
+            "texture_name": "intro.png",
+            "x": 752,
+            "y": 878,
+            "w": 144,
+            "h": 144,
+            "rect": {
+                "x": 752,
+                "y": 878,
+                "w": 144,
+                "h": 144
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 144,
+                "h": 144
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 144,
+                "h": 144
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "bead1.png",
+            "source_texture": "intro.png",
+            "texture_name": "intro.png",
+            "x": 606,
+            "y": 733,
+            "w": 144,
+            "h": 144,
+            "rect": {
+                "x": 606,
+                "y": 733,
+                "w": 144,
+                "h": 144
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 144,
+                "h": 144
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 144,
+                "h": 144
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "bead10.png",
+            "source_texture": "intro.png",
+            "texture_name": "intro.png",
+            "x": 752,
+            "y": 732,
+            "w": 144,
+            "h": 144,
+            "rect": {
+                "x": 752,
+                "y": 732,
+                "w": 144,
+                "h": 144
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 144,
+                "h": 144
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 144,
+                "h": 144
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "bead11.png",
+            "source_texture": "intro.png",
+            "texture_name": "intro.png",
+            "x": 606,
+            "y": 2,
+            "w": 145,
+            "h": 145,
+            "rect": {
+                "x": 606,
+                "y": 2,
+                "w": 145,
+                "h": 145
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 145,
+                "h": 145
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 145,
+                "h": 145
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "bead12.png",
+            "source_texture": "intro.png",
+            "texture_name": "intro.png",
+            "x": 606,
+            "y": 587,
+            "w": 144,
+            "h": 144,
+            "rect": {
+                "x": 606,
+                "y": 587,
+                "w": 144,
+                "h": 144
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 144,
+                "h": 144
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 144,
+                "h": 144
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "bead2.png",
+            "source_texture": "intro.png",
+            "texture_name": "intro.png",
+            "x": 752,
+            "y": 586,
+            "w": 144,
+            "h": 144,
+            "rect": {
+                "x": 752,
+                "y": 586,
+                "w": 144,
+                "h": 144
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 144,
+                "h": 144
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 144,
+                "h": 144
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "bead3.png",
+            "source_texture": "intro.png",
+            "texture_name": "intro.png",
+            "x": 606,
+            "y": 441,
+            "w": 144,
+            "h": 144,
+            "rect": {
+                "x": 606,
+                "y": 441,
+                "w": 144,
+                "h": 144
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 144,
+                "h": 144
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 144,
+                "h": 144
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "bead4.png",
+            "source_texture": "intro.png",
+            "texture_name": "intro.png",
+            "x": 752,
+            "y": 440,
+            "w": 144,
+            "h": 144,
+            "rect": {
+                "x": 752,
+                "y": 440,
+                "w": 144,
+                "h": 144
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 144,
+                "h": 144
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 144,
+                "h": 144
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "bead5.png",
+            "source_texture": "intro.png",
+            "texture_name": "intro.png",
+            "x": 606,
+            "y": 295,
+            "w": 144,
+            "h": 144,
+            "rect": {
+                "x": 606,
+                "y": 295,
+                "w": 144,
+                "h": 144
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 144,
+                "h": 144
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 144,
+                "h": 144
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "bead6.png",
+            "source_texture": "intro.png",
+            "texture_name": "intro.png",
+            "x": 752,
+            "y": 294,
+            "w": 144,
+            "h": 144,
+            "rect": {
+                "x": 752,
+                "y": 294,
+                "w": 144,
+                "h": 144
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 144,
+                "h": 144
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 144,
+                "h": 144
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "bead7.png",
+            "source_texture": "intro.png",
+            "texture_name": "intro.png",
+            "x": 753,
+            "y": 2,
+            "w": 145,
+            "h": 144,
+            "rect": {
+                "x": 753,
+                "y": 2,
+                "w": 145,
+                "h": 144
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 145,
+                "h": 144
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 145,
+                "h": 144
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "bead8.png",
+            "source_texture": "intro.png",
+            "texture_name": "intro.png",
+            "x": 606,
+            "y": 149,
+            "w": 144,
+            "h": 144,
+            "rect": {
+                "x": 606,
+                "y": 149,
+                "w": 144,
+                "h": 144
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 144,
+                "h": 144
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 144,
+                "h": 144
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "bead9.png",
+            "source_texture": "intro.png",
+            "texture_name": "intro.png",
+            "x": 753,
+            "y": 148,
+            "w": 144,
+            "h": 144,
+            "rect": {
+                "x": 753,
+                "y": 148,
+                "w": 144,
+                "h": 144
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 144,
+                "h": 144
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 144,
+                "h": 144
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "title0.png",
+            "source_texture": "intro.png",
+            "texture_name": "intro.png",
+            "x": 2,
+            "y": 477,
+            "w": 602,
+            "h": 473,
+            "rect": {
+                "x": 2,
+                "y": 477,
+                "w": 602,
+                "h": 473
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 602,
+                "h": 473
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 602,
+                "h": 473
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "title1.png",
+            "source_texture": "intro.png",
+            "texture_name": "intro.png",
+            "x": 2,
+            "y": 2,
+            "w": 602,
+            "h": 473,
+            "rect": {
+                "x": 2,
+                "y": 2,
+                "w": 602,
+                "h": 473
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 602,
+                "h": 473
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 602,
+                "h": 473
+            },
+            "rotated": false
+        }
+    ]
+}

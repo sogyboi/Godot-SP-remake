@@ -1,0 +1,463 @@
+{
+    "metadata": {
+        "source_file": "questrenewal.plist",
+        "source_path": "C:\\Users\\kylep\\Documents\\godot-spirit-stone-remake\\ref\\assets\\medium\\questrenewal.plist",
+        "texture_name": "questrenewal.png",
+        "format": 2,
+        "pixel_format": null,
+        "size": "{1024,1024}",
+        "sprite_count": 15
+    },
+    "sprites": [
+        {
+            "sprite_name": "quest_archer_box.png",
+            "source_texture": "questrenewal.png",
+            "texture_name": "questrenewal.png",
+            "x": 2,
+            "y": 727,
+            "w": 586,
+            "h": 122,
+            "rect": {
+                "x": 2,
+                "y": 727,
+                "w": 586,
+                "h": 122
+            },
+            "offset": {
+                "x": 0,
+                "y": 1
+            },
+            "original_size": {
+                "w": 590,
+                "h": 126
+            },
+            "source_color_rect": {
+                "x": 2,
+                "y": 1,
+                "w": 586,
+                "h": 122
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "quest_center_bead.png",
+            "source_texture": "questrenewal.png",
+            "texture_name": "questrenewal.png",
+            "x": 902,
+            "y": 2,
+            "w": 94,
+            "h": 94,
+            "rect": {
+                "x": 902,
+                "y": 2,
+                "w": 94,
+                "h": 94
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 94,
+                "h": 94
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 94,
+                "h": 94
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "quest_center_effect.png",
+            "source_texture": "questrenewal.png",
+            "texture_name": "questrenewal.png",
+            "x": 902,
+            "y": 98,
+            "w": 92,
+            "h": 94,
+            "rect": {
+                "x": 902,
+                "y": 98,
+                "w": 92,
+                "h": 94
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 94,
+                "h": 94
+            },
+            "source_color_rect": {
+                "x": 1,
+                "y": 0,
+                "w": 92,
+                "h": 94
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "quest_clear_check_off.png",
+            "source_texture": "questrenewal.png",
+            "texture_name": "questrenewal.png",
+            "x": 971,
+            "y": 243,
+            "w": 49,
+            "h": 49,
+            "rect": {
+                "x": 971,
+                "y": 243,
+                "w": 49,
+                "h": 49
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 49,
+                "h": 49
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 49,
+                "h": 49
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "quest_clear_check_on.png",
+            "source_texture": "questrenewal.png",
+            "texture_name": "questrenewal.png",
+            "x": 971,
+            "y": 192,
+            "w": 49,
+            "h": 49,
+            "rect": {
+                "x": 971,
+                "y": 192,
+                "w": 49,
+                "h": 49
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 49,
+                "h": 49
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 49,
+                "h": 49
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "quest_dungeon_box_big.png",
+            "source_texture": "questrenewal.png",
+            "texture_name": "questrenewal.png",
+            "x": 2,
+            "y": 2,
+            "w": 589,
+            "h": 274,
+            "rect": {
+                "x": 2,
+                "y": 2,
+                "w": 589,
+                "h": 274
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 589,
+                "h": 274
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 589,
+                "h": 274
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "quest_dungeon_box_small.png",
+            "source_texture": "questrenewal.png",
+            "texture_name": "questrenewal.png",
+            "x": 2,
+            "y": 278,
+            "w": 589,
+            "h": 75,
+            "rect": {
+                "x": 2,
+                "y": 278,
+                "w": 589,
+                "h": 75
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 589,
+                "h": 75
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 589,
+                "h": 75
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "quest_hardmode_box.png",
+            "source_texture": "questrenewal.png",
+            "texture_name": "questrenewal.png",
+            "x": 593,
+            "y": 2,
+            "w": 588,
+            "h": 307,
+            "rect": {
+                "x": 593,
+                "y": 2,
+                "w": 588,
+                "h": 307
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 588,
+                "h": 307
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 588,
+                "h": 307
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "quest_mage_box.png",
+            "source_texture": "questrenewal.png",
+            "texture_name": "questrenewal.png",
+            "x": 2,
+            "y": 603,
+            "w": 586,
+            "h": 122,
+            "rect": {
+                "x": 2,
+                "y": 603,
+                "w": 586,
+                "h": 122
+            },
+            "offset": {
+                "x": 0,
+                "y": 1
+            },
+            "original_size": {
+                "w": 590,
+                "h": 126
+            },
+            "source_color_rect": {
+                "x": 2,
+                "y": 1,
+                "w": 586,
+                "h": 122
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "quest_reward_list_box.png",
+            "source_texture": "questrenewal.png",
+            "texture_name": "questrenewal.png",
+            "x": 971,
+            "y": 294,
+            "w": 581,
+            "h": 42,
+            "rect": {
+                "x": 971,
+                "y": 294,
+                "w": 581,
+                "h": 42
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 581,
+                "h": 42
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 581,
+                "h": 42
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "quest_thief_box.png",
+            "source_texture": "questrenewal.png",
+            "texture_name": "questrenewal.png",
+            "x": 2,
+            "y": 479,
+            "w": 586,
+            "h": 122,
+            "rect": {
+                "x": 2,
+                "y": 479,
+                "w": 586,
+                "h": 122
+            },
+            "offset": {
+                "x": 0,
+                "y": 1
+            },
+            "original_size": {
+                "w": 590,
+                "h": 126
+            },
+            "source_color_rect": {
+                "x": 2,
+                "y": 1,
+                "w": 586,
+                "h": 122
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "quest_up_ui_bg.png",
+            "source_texture": "questrenewal.png",
+            "texture_name": "questrenewal.png",
+            "x": 2,
+            "y": 877,
+            "w": 534,
+            "h": 124,
+            "rect": {
+                "x": 2,
+                "y": 877,
+                "w": 534,
+                "h": 124
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 534,
+                "h": 124
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 534,
+                "h": 124
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "quest_up_ui_bg1.png",
+            "source_texture": "questrenewal.png",
+            "texture_name": "questrenewal.png",
+            "x": 902,
+            "y": 192,
+            "w": 273,
+            "h": 67,
+            "rect": {
+                "x": 902,
+                "y": 192,
+                "w": 273,
+                "h": 67
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 273,
+                "h": 67
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 273,
+                "h": 67
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "quest_up_ui_check.png",
+            "source_texture": "questrenewal.png",
+            "texture_name": "questrenewal.png",
+            "x": 902,
+            "y": 467,
+            "w": 55,
+            "h": 35,
+            "rect": {
+                "x": 902,
+                "y": 467,
+                "w": 55,
+                "h": 35
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 55,
+                "h": 35
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 55,
+                "h": 35
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "quest_warrior_box.png",
+            "source_texture": "questrenewal.png",
+            "texture_name": "questrenewal.png",
+            "x": 2,
+            "y": 355,
+            "w": 586,
+            "h": 122,
+            "rect": {
+                "x": 2,
+                "y": 355,
+                "w": 586,
+                "h": 122
+            },
+            "offset": {
+                "x": 0,
+                "y": 1
+            },
+            "original_size": {
+                "w": 590,
+                "h": 126
+            },
+            "source_color_rect": {
+                "x": 2,
+                "y": 1,
+                "w": 586,
+                "h": 122
+            },
+            "rotated": false
+        }
+    ]
+}

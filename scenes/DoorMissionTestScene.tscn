@@ -1,0 +1,123 @@
+[gd_scene format=3 uid="uid://cg1i5tye0106a"]
+
+[ext_resource type="Script" uid="uid://cbq6ev1n3jgr5" path="res://scripts/door_mission_test_scene.gd" id="1_door_mission"]
+[ext_resource type="Texture2D" uid="uid://dwekdw5edu04a" path="res://ref/assets/medium/quest_opendoor.png" id="2_door"]
+[ext_resource type="Texture2D" uid="uid://mtb6mmieqt7x" path="res://ref/assets/medium/quest_opendoor_column.png" id="3_column"]
+[ext_resource type="Texture2D" uid="uid://cibhiv1wicxxy" path="res://ref/assets/medium/quest_opendoor_effect.png" id="4_effect"]
+[ext_resource type="Texture2D" uid="uid://bpuyvnxxi7t2k" path="res://ref/assets/medium/questrenewal.png" id="5_quest"]
+[ext_resource type="Texture2D" uid="uid://bap3dfyc5dmyt" path="res://ref/assets/medium/puzzle.png" id="6_puzzle"]
+[ext_resource type="Texture2D" uid="uid://26ug0qxggpss" path="res://ref/assets/medium/card.png" id="7_card"]
+[ext_resource type="Texture2D" uid="uid://6wtx3mregdc3" path="res://ref/assets/medium/unit.png" id="8_unit"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_top_bar"]
+atlas = ExtResource("5_quest")
+region = Rect2(2, 251, 534, 124)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_red"]
+atlas = ExtResource("7_card")
+region = Rect2(870, 679, 87, 87)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_blue"]
+atlas = ExtResource("7_card")
+region = Rect2(781, 652, 87, 87)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_green"]
+atlas = ExtResource("7_card")
+region = Rect2(581, 648, 87, 87)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yellow"]
+atlas = ExtResource("7_card")
+region = Rect2(692, 650, 87, 87)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pause"]
+atlas = ExtResource("8_unit")
+region = Rect2(462, 2, 44, 44)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_orb"]
+atlas = ExtResource("5_quest")
+region = Rect2(902, 2, 94, 94)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_grid"]
+atlas = ExtResource("6_puzzle")
+region = Rect2(2, 4, 640, 545)
+
+[node name="DoorMissionTestScene" type="Control" unique_id=2145192360]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_door_mission")
+
+[node name="EditorPreview" type="Node2D" parent="." unique_id=253703087]
+
+[node name="TopHud" type="Node2D" parent="EditorPreview" unique_id=1166796460]
+
+[node name="TopBar" type="Sprite2D" parent="EditorPreview/TopHud" unique_id=221323680]
+position = Vector2(320, 58)
+texture = SubResource("AtlasTexture_top_bar")
+
+[node name="Target0" type="Sprite2D" parent="EditorPreview/TopHud" unique_id=1021561631]
+position = Vector2(185, 47)
+scale = Vector2(0.72, 0.72)
+texture = SubResource("AtlasTexture_red")
+
+[node name="Target1" type="Sprite2D" parent="EditorPreview/TopHud" unique_id=1151571073]
+position = Vector2(273, 47)
+scale = Vector2(0.72, 0.72)
+texture = SubResource("AtlasTexture_blue")
+
+[node name="Target2" type="Sprite2D" parent="EditorPreview/TopHud" unique_id=1678768092]
+position = Vector2(361, 47)
+scale = Vector2(0.72, 0.72)
+texture = SubResource("AtlasTexture_green")
+
+[node name="Target3" type="Sprite2D" parent="EditorPreview/TopHud" unique_id=1780675588]
+position = Vector2(449, 47)
+scale = Vector2(0.72, 0.72)
+texture = SubResource("AtlasTexture_yellow")
+
+[node name="PauseButton" type="Sprite2D" parent="EditorPreview/TopHud" unique_id=283543452]
+position = Vector2(616, 18)
+scale = Vector2(0.804819, 0.804819)
+texture = SubResource("AtlasTexture_pause")
+
+[node name="DoorArt" type="Node2D" parent="EditorPreview" unique_id=1938772232]
+
+[node name="DoorLeft" type="Sprite2D" parent="EditorPreview/DoorArt" unique_id=1478679952]
+position = Vector2(188, 370)
+scale = Vector2(0.83, 0.83)
+texture = ExtResource("2_door")
+
+[node name="DoorRight" type="Sprite2D" parent="EditorPreview/DoorArt" unique_id=252997852]
+position = Vector2(452, 370)
+scale = Vector2(0.83, 0.83)
+texture = ExtResource("2_door")
+flip_h = true
+
+[node name="DoorLeftColumn" type="Sprite2D" parent="EditorPreview/DoorArt" unique_id=1002040963]
+position = Vector2(148, 376)
+scale = Vector2(0.83, 0.83)
+texture = ExtResource("3_column")
+
+[node name="DoorRightColumn" type="Sprite2D" parent="EditorPreview/DoorArt" unique_id=1800680931]
+position = Vector2(492, 376)
+scale = Vector2(0.83, 0.83)
+texture = ExtResource("3_column")
+flip_h = true
+
+[node name="DoorOpenEffect" type="Sprite2D" parent="EditorPreview/DoorArt" unique_id=111227029]
+position = Vector2(320, 370)
+scale = Vector2(0.32, 0.32)
+texture = ExtResource("4_effect")
+
+[node name="DoorOrbCenter" type="Sprite2D" parent="EditorPreview/DoorArt" unique_id=1146308474]
+position = Vector2(320, 402)
+texture = SubResource("AtlasTexture_orb")
+
+[node name="Board" type="Node2D" parent="EditorPreview" unique_id=257153782]
+
+[node name="BoardGridCenter" type="Sprite2D" parent="EditorPreview/Board" unique_id=1169708926]
+position = Vector2(320, 867)
+texture = SubResource("AtlasTexture_grid")

@@ -1,0 +1,828 @@
+[gd_scene format=3 uid="uid://b2uxx5rouj48s"]
+
+[ext_resource type="Texture2D" uid="uid://26ug0qxggpss" path="res://ref/assets/medium/card.png" id="1_h0d4m"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yj2yn"]
+atlas = ExtResource("1_h0d4m")
+region = Rect2(319, 746, 31, 32)
+filter_clip = true
+
+[node name="CardInfoPopup" type="Control" unique_id=1481268742]
+custom_minimum_size = Vector2(640, 1136)
+layout_mode = 3
+anchors_preset = 0
+offset_right = 640.0
+offset_bottom = 1136.0
+mouse_filter = 1
+
+[node name="Dim" type="ColorRect" parent="." unique_id=1772747359]
+layout_mode = 0
+offset_right = 640.0
+offset_bottom = 1136.0
+mouse_filter = 1
+color = Color(0.02, 0.03, 0.06, 0.82)
+
+[node name="Panel" type="TextureRect" parent="." unique_id=775182280]
+custom_minimum_size = Vector2(560, 896)
+layout_mode = 0
+offset_left = 40.0
+offset_top = 120.0
+offset_right = 600.0
+offset_bottom = 1016.0
+metadata/frame_set = "common"
+metadata/frame_name = "box_glass1.png"
+
+[node name="HeaderBar" type="TextureRect" parent="." unique_id=1522278420]
+custom_minimum_size = Vector2(500, 56)
+layout_mode = 0
+offset_left = 70.0
+offset_top = 144.0
+offset_right = 570.0
+offset_bottom = 200.0
+metadata/frame_set = "common"
+metadata/frame_name = "topic_sub.png"
+
+[node name="Title" type="Label" parent="." unique_id=2000556415]
+custom_minimum_size = Vector2(420, 32)
+layout_mode = 0
+offset_left = 108.0
+offset_top = 156.0
+offset_right = 528.0
+offset_bottom = 188.0
+theme_override_colors/font_color = Color(0.97, 0.96, 0.92, 1)
+theme_override_font_sizes/font_size = 28
+text = "CARD"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="CloseButton" type="TextureButton" parent="." unique_id=162100735]
+custom_minimum_size = Vector2(100, 52)
+layout_mode = 0
+offset_left = 462.0
+offset_top = 146.0
+offset_right = 562.0
+offset_bottom = 198.0
+
+[node name="Panel" type="TextureRect" parent="CloseButton" unique_id=585048061]
+custom_minimum_size = Vector2(100, 52)
+layout_mode = 0
+offset_right = 100.0
+offset_bottom = 52.0
+metadata/frame_set = "common"
+metadata/frame_name = "button_back.png"
+
+[node name="Text" type="Label" parent="CloseButton" unique_id=79840901]
+visible = false
+custom_minimum_size = Vector2(100, 28)
+layout_mode = 0
+offset_top = 12.0
+offset_right = 100.0
+offset_bottom = 40.0
+theme_override_colors/font_color = Color(0.97, 0.96, 0.92, 1)
+theme_override_font_sizes/font_size = 14
+text = "CLOSE"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="CardDisplay" type="Control" parent="." unique_id=2078272340]
+custom_minimum_size = Vector2(220, 338)
+anchors_preset = 0
+offset_left = 64.0
+offset_top = 238.0
+offset_right = 284.0
+offset_bottom = 576.0
+mouse_filter = 2
+
+[node name="CardBack" type="TextureRect" parent="CardDisplay" unique_id=1247213806]
+custom_minimum_size = Vector2(192, 248)
+layout_mode = 0
+offset_left = 14.0
+offset_right = 206.0
+offset_bottom = 248.0
+metadata/raw_path = "res://ref/sprites/card_back.png"
+
+[node name="CardFrame" type="TextureRect" parent="CardDisplay" unique_id=1287374656]
+custom_minimum_size = Vector2(192, 248)
+layout_mode = 0
+offset_left = 6.0
+offset_top = -12.0
+offset_right = 214.0
+offset_bottom = 254.0
+metadata/frame_set = "card"
+metadata/frame_name = "card_frame_troop_face.png"
+
+[node name="GradeBadge" type="TextureRect" parent="CardDisplay" unique_id=1173922793]
+custom_minimum_size = Vector2(84, 28)
+layout_mode = 0
+offset_left = 6.0
+offset_top = 6.0
+offset_right = 90.0
+offset_bottom = 34.0
+scale = Vector2(0.48694152, 0.8940178)
+metadata/frame_set = "card"
+metadata/frame_name = "grade_n_big.png"
+
+[node name="EvolveBadge" type="TextureRect" parent="CardDisplay" unique_id=862338120]
+custom_minimum_size = Vector2(46, 46)
+layout_mode = 0
+offset_left = 164.0
+offset_top = -12.0
+offset_right = 210.0
+offset_bottom = 34.0
+metadata/frame_set = "mainpage"
+metadata/frame_name = "card_icon_evolve.png"
+
+[node name="StarRow" type="Control" parent="CardDisplay" unique_id=1091149023]
+custom_minimum_size = Vector2(108, 18)
+anchors_preset = 0
+offset_left = 58.0
+offset_top = 254.0
+offset_right = 166.0
+offset_bottom = 272.0
+mouse_filter = 2
+
+[node name="actual star" type="Sprite2D" parent="CardDisplay/StarRow" unique_id=1850141514]
+visible = false
+scale = Vector2(0.6, 0.6)
+texture = SubResource("AtlasTexture_yj2yn")
+
+[node name="Star1" type="TextureRect" parent="CardDisplay/StarRow" unique_id=1847946086]
+visible = false
+custom_minimum_size = Vector2(18, 18)
+layout_mode = 0
+offset_right = 18.0
+offset_bottom = 18.0
+metadata/frame_set = "effect"
+metadata/frame_name = "enhance_star.png"
+
+[node name="Star2" type="TextureRect" parent="CardDisplay/StarRow" unique_id=608111186]
+visible = false
+custom_minimum_size = Vector2(18, 18)
+layout_mode = 0
+offset_left = 22.0
+offset_right = 40.0
+offset_bottom = 18.0
+metadata/frame_set = "effect"
+metadata/frame_name = "enhance_star.png"
+
+[node name="Star3" type="TextureRect" parent="CardDisplay/StarRow" unique_id=687159863]
+visible = false
+custom_minimum_size = Vector2(18, 18)
+layout_mode = 0
+offset_left = 44.0
+offset_right = 62.0
+offset_bottom = 18.0
+metadata/frame_set = "effect"
+metadata/frame_name = "enhance_star.png"
+
+[node name="Star4" type="TextureRect" parent="CardDisplay/StarRow" unique_id=132904985]
+visible = false
+custom_minimum_size = Vector2(18, 18)
+layout_mode = 0
+offset_left = 66.0
+offset_right = 84.0
+offset_bottom = 18.0
+metadata/frame_set = "effect"
+metadata/frame_name = "enhance_star.png"
+
+[node name="Star5" type="TextureRect" parent="CardDisplay/StarRow" unique_id=752314999]
+visible = false
+custom_minimum_size = Vector2(18, 18)
+layout_mode = 0
+offset_left = 88.0
+offset_right = 106.0
+offset_bottom = 18.0
+metadata/frame_set = "effect"
+metadata/frame_name = "enhance_star.png"
+
+[node name="LevelArt" type="TextureRect" parent="CardDisplay" unique_id=103901919]
+custom_minimum_size = Vector2(28, 18)
+layout_mode = 0
+offset_left = 54.0
+offset_top = 286.0
+offset_right = 82.0
+offset_bottom = 304.0
+metadata/frame_set = "locallabel_en"
+metadata/frame_name = "lv_mi.png"
+
+[node name="LevelValue" type="Label" parent="CardDisplay" unique_id=662744818]
+custom_minimum_size = Vector2(64, 24)
+layout_mode = 0
+offset_left = 86.0
+offset_top = 282.0
+offset_right = 150.0
+offset_bottom = 306.0
+theme_override_colors/font_color = Color(0.97, 0.96, 0.92, 1)
+theme_override_font_sizes/font_size = 18
+text = "1"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="NameLabel" type="Label" parent="." unique_id=1371331100]
+custom_minimum_size = Vector2(256, 34)
+layout_mode = 0
+offset_left = 304.0
+offset_top = 230.0
+offset_right = 560.0
+offset_bottom = 264.0
+theme_override_colors/font_color = Color(0.99, 0.98, 0.94, 1)
+theme_override_font_sizes/font_size = 24
+text = "CARD NAME"
+vertical_alignment = 1
+
+[node name="RoleArt" type="TextureRect" parent="." unique_id=2143213075]
+custom_minimum_size = Vector2(140, 32)
+layout_mode = 0
+offset_left = 304.0
+offset_top = 270.0
+offset_right = 444.0
+offset_bottom = 302.0
+metadata/frame_set = "locallabel_en"
+metadata/frame_name = "class_text_warrior.png"
+
+[node name="RoleLabel" type="Label" parent="." unique_id=305738198]
+custom_minimum_size = Vector2(120, 24)
+layout_mode = 0
+offset_left = 446.0
+offset_top = 274.0
+offset_right = 566.0
+offset_bottom = 298.0
+theme_override_colors/font_color = Color(0.86, 0.91, 0.98, 1)
+theme_override_font_sizes/font_size = 16
+text = "WARRIOR"
+vertical_alignment = 1
+
+[node name="DescriptionLabel" type="Label" parent="." unique_id=421408559]
+custom_minimum_size = Vector2(250, 108)
+layout_mode = 0
+offset_left = 304.0
+offset_top = 314.0
+offset_right = 554.0
+offset_bottom = 422.0
+theme_override_colors/font_color = Color(0.9, 0.89, 0.85, 1)
+theme_override_font_sizes/font_size = 15
+text = "Card description"
+autowrap_mode = 3
+
+[node name="ExpGauge" type="Control" parent="." unique_id=100122254]
+clip_contents = true
+custom_minimum_size = Vector2(232, 18)
+anchors_preset = 0
+offset_left = 304.0
+offset_top = 438.0
+offset_right = 536.0
+offset_bottom = 456.0
+
+[node name="Bg" type="TextureRect" parent="ExpGauge" unique_id=373446604]
+custom_minimum_size = Vector2(232, 18)
+layout_mode = 0
+offset_right = 232.0
+offset_bottom = 18.0
+metadata/frame_set = "card"
+metadata/frame_name = "exp_bar_bg.png"
+
+[node name="Fill" type="TextureRect" parent="ExpGauge" unique_id=19852327]
+custom_minimum_size = Vector2(232, 18)
+layout_mode = 0
+offset_right = 232.0
+offset_bottom = 18.0
+metadata/frame_set = "card"
+metadata/frame_name = "exp_bar.png"
+
+[node name="LevelSummary" type="Label" parent="." unique_id=39418014]
+custom_minimum_size = Vector2(248, 24)
+layout_mode = 0
+offset_left = 304.0
+offset_top = 462.0
+offset_right = 552.0
+offset_bottom = 486.0
+theme_override_colors/font_color = Color(0.9, 0.89, 0.85, 1)
+theme_override_font_sizes/font_size = 15
+text = "EXP 0 / 0"
+
+[node name="StatLabels" type="Control" parent="." unique_id=1299350262]
+custom_minimum_size = Vector2(264, 128)
+anchors_preset = 0
+offset_left = 300.0
+offset_top = 500.0
+offset_right = 564.0
+offset_bottom = 628.0
+mouse_filter = 2
+
+[node name="AtkTitle" type="Label" parent="StatLabels" unique_id=1923817033]
+custom_minimum_size = Vector2(54, 24)
+layout_mode = 0
+offset_right = 54.0
+offset_bottom = 24.0
+theme_override_colors/font_color = Color(0.97, 0.96, 0.92, 1)
+theme_override_font_sizes/font_size = 16
+text = "ATK"
+
+[node name="AtkValue" type="Label" parent="StatLabels" unique_id=582614111]
+custom_minimum_size = Vector2(112, 24)
+layout_mode = 0
+offset_left = 66.0
+offset_right = 178.0
+offset_bottom = 24.0
+theme_override_colors/font_color = Color(0.99, 0.89, 0.68, 1)
+theme_override_font_sizes/font_size = 16
+text = "0"
+
+[node name="HpTitle" type="Label" parent="StatLabels" unique_id=1984200683]
+custom_minimum_size = Vector2(54, 24)
+layout_mode = 0
+offset_top = 30.0
+offset_right = 54.0
+offset_bottom = 54.0
+theme_override_colors/font_color = Color(0.97, 0.96, 0.92, 1)
+theme_override_font_sizes/font_size = 16
+text = "HP"
+
+[node name="HpValue" type="Label" parent="StatLabels" unique_id=773271631]
+custom_minimum_size = Vector2(112, 24)
+layout_mode = 0
+offset_left = 66.0
+offset_top = 30.0
+offset_right = 178.0
+offset_bottom = 54.0
+theme_override_colors/font_color = Color(0.76, 0.98, 0.83, 1)
+theme_override_font_sizes/font_size = 16
+text = "0"
+
+[node name="CostTitle" type="Label" parent="StatLabels" unique_id=1686637053]
+custom_minimum_size = Vector2(54, 24)
+layout_mode = 0
+offset_top = 60.0
+offset_right = 54.0
+offset_bottom = 84.0
+theme_override_colors/font_color = Color(0.97, 0.96, 0.92, 1)
+theme_override_font_sizes/font_size = 16
+text = "COST"
+
+[node name="CostValue" type="Label" parent="StatLabels" unique_id=2040671777]
+custom_minimum_size = Vector2(112, 24)
+layout_mode = 0
+offset_left = 66.0
+offset_top = 60.0
+offset_right = 178.0
+offset_bottom = 84.0
+theme_override_colors/font_color = Color(0.87, 0.9, 0.99, 1)
+theme_override_font_sizes/font_size = 16
+text = "0"
+
+[node name="SkillTitle" type="Label" parent="StatLabels" unique_id=1257990068]
+custom_minimum_size = Vector2(54, 24)
+layout_mode = 0
+offset_top = 90.0
+offset_right = 54.0
+offset_bottom = 114.0
+theme_override_colors/font_color = Color(0.97, 0.96, 0.92, 1)
+theme_override_font_sizes/font_size = 16
+text = "SKILL"
+
+[node name="SkillValue" type="Label" parent="StatLabels" unique_id=496019376]
+custom_minimum_size = Vector2(180, 24)
+layout_mode = 0
+offset_left = 66.0
+offset_top = 90.0
+offset_right = 246.0
+offset_bottom = 114.0
+theme_override_colors/font_color = Color(0.95, 0.87, 0.99, 1)
+theme_override_font_sizes/font_size = 15
+text = "STRIKE"
+
+[node name="EvolveTitle" type="Label" parent="." unique_id=1491336459]
+custom_minimum_size = Vector2(72, 24)
+layout_mode = 0
+offset_left = 68.0
+offset_top = 594.0
+offset_right = 140.0
+offset_bottom = 618.0
+theme_override_colors/font_color = Color(0.97, 0.96, 0.92, 1)
+theme_override_font_sizes/font_size = 16
+text = "EVOLVE"
+
+[node name="EvolveValue" type="Label" parent="." unique_id=386090496]
+custom_minimum_size = Vector2(220, 24)
+layout_mode = 0
+offset_left = 150.0
+offset_top = 594.0
+offset_right = 370.0
+offset_bottom = 618.0
+theme_override_colors/font_color = Color(0.9, 0.89, 0.85, 1)
+theme_override_font_sizes/font_size = 15
+text = "No evolution"
+
+[node name="CardChibiHost" type="Control" parent="."]
+custom_minimum_size = Vector2(172, 160)
+layout_mode = 0
+offset_left = 402.0
+offset_top = 452.0
+offset_right = 574.0
+offset_bottom = 612.0
+mouse_filter = 2
+clip_contents = true
+
+[node name="ChibiSprite" type="Sprite2D" parent="CardChibiHost"]
+position = Vector2(86, 80)
+
+[node name="SellButton" type="TextureButton" parent="." unique_id=268340108]
+custom_minimum_size = Vector2(110, 52)
+layout_mode = 0
+offset_left = 62.0
+offset_top = 638.0
+offset_right = 172.0
+offset_bottom = 690.0
+
+[node name="Panel" type="TextureRect" parent="SellButton" unique_id=1169719526]
+custom_minimum_size = Vector2(110, 52)
+layout_mode = 0
+offset_right = 110.0
+offset_bottom = 52.0
+metadata/frame_set = "common"
+metadata/frame_name = "button_red.png"
+
+[node name="Text" type="Label" parent="SellButton" unique_id=1145805733]
+custom_minimum_size = Vector2(110, 28)
+layout_mode = 0
+offset_top = 12.0
+offset_right = 110.0
+offset_bottom = 40.0
+theme_override_colors/font_color = Color(0.98, 0.97, 0.94, 1)
+theme_override_font_sizes/font_size = 16
+text = "SELL"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="LeaderButton" type="TextureButton" parent="." unique_id=1914203350]
+custom_minimum_size = Vector2(110, 52)
+layout_mode = 0
+offset_left = 184.0
+offset_top = 638.0
+offset_right = 294.0
+offset_bottom = 690.0
+
+[node name="Panel" type="TextureRect" parent="LeaderButton" unique_id=1346685915]
+custom_minimum_size = Vector2(110, 52)
+layout_mode = 0
+offset_right = 110.0
+offset_bottom = 52.0
+metadata/frame_set = "common"
+metadata/frame_name = "button_blue.png"
+
+[node name="Text" type="Label" parent="LeaderButton" unique_id=517574908]
+custom_minimum_size = Vector2(110, 28)
+layout_mode = 0
+offset_top = 12.0
+offset_right = 110.0
+offset_bottom = 40.0
+theme_override_colors/font_color = Color(0.98, 0.97, 0.94, 1)
+theme_override_font_sizes/font_size = 16
+text = "LEADER"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="FusionButton" type="TextureButton" parent="." unique_id=764035276]
+custom_minimum_size = Vector2(110, 52)
+layout_mode = 0
+offset_left = 306.0
+offset_top = 638.0
+offset_right = 416.0
+offset_bottom = 690.0
+
+[node name="Panel" type="TextureRect" parent="FusionButton" unique_id=230816590]
+custom_minimum_size = Vector2(110, 52)
+layout_mode = 0
+offset_right = 110.0
+offset_bottom = 52.0
+metadata/frame_set = "common"
+metadata/frame_name = "button_blue.png"
+
+[node name="Text" type="Label" parent="FusionButton" unique_id=1187855131]
+custom_minimum_size = Vector2(110, 28)
+layout_mode = 0
+offset_top = 12.0
+offset_right = 110.0
+offset_bottom = 40.0
+theme_override_colors/font_color = Color(0.98, 0.97, 0.94, 1)
+theme_override_font_sizes/font_size = 16
+text = "FUSION"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="EquipmentTitle" type="Label" parent="." unique_id=2073458032]
+custom_minimum_size = Vector2(240, 28)
+layout_mode = 0
+offset_left = 66.0
+offset_top = 706.0
+offset_right = 306.0
+offset_bottom = 734.0
+theme_override_colors/font_color = Color(0.97, 0.96, 0.92, 1)
+theme_override_font_sizes/font_size = 20
+text = "EQUIPMENT"
+
+[node name="EquipmentHint" type="Label" parent="." unique_id=494816566]
+custom_minimum_size = Vector2(248, 20)
+layout_mode = 0
+offset_left = 286.0
+offset_top = 706.0
+offset_right = 534.0
+offset_bottom = 726.0
+theme_override_colors/font_color = Color(0.78, 0.81, 0.86, 1)
+theme_override_font_sizes/font_size = 13
+text = "2 ITEM SLOTS"
+horizontal_alignment = 2
+
+[node name="EquipSlot0" type="TextureButton" parent="." unique_id=1381958979]
+custom_minimum_size = Vector2(244, 116)
+layout_mode = 0
+offset_left = 66.0
+offset_top = 764.0
+offset_right = 310.0
+offset_bottom = 880.0
+
+[node name="Panel" type="ColorRect" parent="EquipSlot0" unique_id=702915254]
+layout_mode = 0
+offset_left = 10.0
+offset_right = 244.0
+offset_bottom = 116.0
+mouse_filter = 2
+color = Color(0.16, 0.11, 0.09, 0.82)
+
+[node name="SlotLabel" type="Label" parent="EquipSlot0" unique_id=550361607]
+custom_minimum_size = Vector2(200, 22)
+layout_mode = 0
+offset_left = 18.0
+offset_top = 10.0
+offset_right = 218.0
+offset_bottom = 32.0
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.97, 0.96, 0.92, 1)
+theme_override_font_sizes/font_size = 15
+text = "SLOT 1"
+
+[node name="Icon" type="TextureRect" parent="EquipSlot0" unique_id=575904942]
+custom_minimum_size = Vector2(58, 58)
+layout_mode = 0
+offset_left = 18.0
+offset_top = 36.0
+offset_right = 76.0
+offset_bottom = 94.0
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+metadata/frame_set = "mainpage"
+metadata/frame_name = "card_icon_weapon.png"
+
+[node name="NameLabel" type="Label" parent="EquipSlot0" unique_id=1405689506]
+custom_minimum_size = Vector2(140, 22)
+layout_mode = 0
+offset_left = 88.0
+offset_top = 38.0
+offset_right = 228.0
+offset_bottom = 60.0
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.99, 0.98, 0.94, 1)
+theme_override_font_sizes/font_size = 15
+text = "EMPTY"
+
+[node name="BonusLabel" type="Label" parent="EquipSlot0" unique_id=194191310]
+custom_minimum_size = Vector2(140, 22)
+layout_mode = 0
+offset_left = 88.0
+offset_top = 62.0
+offset_right = 228.0
+offset_bottom = 84.0
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.9, 0.89, 0.85, 1)
+theme_override_font_sizes/font_size = 13
+text = "Tap to equip"
+
+[node name="NoteLabel" type="Label" parent="EquipSlot0" unique_id=1276449234]
+custom_minimum_size = Vector2(140, 20)
+layout_mode = 0
+offset_left = 88.0
+offset_top = 84.0
+offset_right = 228.0
+offset_bottom = 104.0
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.85, 0.9, 1, 1)
+theme_override_font_sizes/font_size = 12
+
+[node name="EquipSlot1" type="TextureButton" parent="." unique_id=1352178026]
+custom_minimum_size = Vector2(244, 116)
+layout_mode = 0
+offset_left = 336.0
+offset_top = 764.0
+offset_right = 580.0
+offset_bottom = 880.0
+
+[node name="Panel" type="ColorRect" parent="EquipSlot1" unique_id=1232939819]
+layout_mode = 0
+offset_left = 10.0
+offset_right = 244.0
+offset_bottom = 116.0
+mouse_filter = 2
+color = Color(0.16, 0.11, 0.09, 0.82)
+
+[node name="SlotLabel" type="Label" parent="EquipSlot1" unique_id=644019654]
+custom_minimum_size = Vector2(200, 22)
+layout_mode = 0
+offset_left = 18.0
+offset_top = 10.0
+offset_right = 218.0
+offset_bottom = 32.0
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.97, 0.96, 0.92, 1)
+theme_override_font_sizes/font_size = 15
+text = "SLOT 2"
+
+[node name="Icon" type="TextureRect" parent="EquipSlot1" unique_id=1822564511]
+custom_minimum_size = Vector2(58, 58)
+layout_mode = 0
+offset_left = 18.0
+offset_top = 36.0
+offset_right = 76.0
+offset_bottom = 94.0
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+metadata/frame_set = "mainpage"
+metadata/frame_name = "card_icon_set.png"
+
+[node name="NameLabel" type="Label" parent="EquipSlot1" unique_id=1808028110]
+custom_minimum_size = Vector2(140, 22)
+layout_mode = 0
+offset_left = 88.0
+offset_top = 38.0
+offset_right = 228.0
+offset_bottom = 60.0
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.99, 0.98, 0.94, 1)
+theme_override_font_sizes/font_size = 15
+text = "EMPTY"
+
+[node name="BonusLabel" type="Label" parent="EquipSlot1" unique_id=1654177181]
+custom_minimum_size = Vector2(140, 22)
+layout_mode = 0
+offset_left = 88.0
+offset_top = 62.0
+offset_right = 228.0
+offset_bottom = 84.0
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.9, 0.89, 0.85, 1)
+theme_override_font_sizes/font_size = 13
+text = "Tap to equip"
+
+[node name="NoteLabel" type="Label" parent="EquipSlot1" unique_id=1059253943]
+custom_minimum_size = Vector2(140, 20)
+layout_mode = 0
+offset_left = 88.0
+offset_top = 84.0
+offset_right = 228.0
+offset_bottom = 104.0
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.85, 0.9, 1, 1)
+theme_override_font_sizes/font_size = 12
+
+[node name="PickerShade" type="ColorRect" parent="." unique_id=524865551]
+visible = false
+layout_mode = 0
+offset_left = 40.0
+offset_top = 120.0
+offset_right = 600.0
+offset_bottom = 1016.0
+mouse_filter = 1
+color = Color(0.01, 0.01, 0.01, 0.76)
+
+[node name="PickerPanel" type="Control" parent="." unique_id=1350992650]
+visible = false
+custom_minimum_size = Vector2(520, 388)
+anchors_preset = 0
+offset_left = 60.0
+offset_top = 608.0
+offset_right = 580.0
+offset_bottom = 996.0
+mouse_filter = 1
+
+[node name="BodyShade" type="ColorRect" parent="PickerPanel" unique_id=1971346104]
+layout_mode = 0
+offset_right = 520.0
+offset_bottom = 388.0
+mouse_filter = 2
+color = Color(0.025, 0.018, 0.014, 0.94)
+
+[node name="Panel" type="TextureRect" parent="PickerPanel" unique_id=1716783072]
+custom_minimum_size = Vector2(520, 388)
+layout_mode = 0
+offset_right = 520.0
+offset_bottom = 388.0
+metadata/frame_set = "common"
+metadata/frame_name = "box_glass1.png"
+
+[node name="Title" type="Label" parent="PickerPanel" unique_id=480943906]
+custom_minimum_size = Vector2(240, 24)
+layout_mode = 0
+offset_left = 18.0
+offset_top = 12.0
+offset_right = 258.0
+offset_bottom = 36.0
+theme_override_colors/font_color = Color(0.97, 0.96, 0.92, 1)
+theme_override_font_sizes/font_size = 18
+text = "SELECT EQUIPMENT"
+
+[node name="HintLabel" type="Label" parent="PickerPanel" unique_id=1648311881]
+custom_minimum_size = Vector2(468, 18)
+layout_mode = 0
+offset_left = 26.0
+offset_top = 44.0
+offset_right = 494.0
+offset_bottom = 64.0
+theme_override_colors/font_color = Color(0.78, 0.81, 0.86, 1)
+theme_override_font_sizes/font_size = 12
+text = "Owned inventory only. Equipped items are shown but locked."
+horizontal_alignment = 1
+
+[node name="EmptyLabel" type="Label" parent="PickerPanel" unique_id=1042947954]
+visible = false
+custom_minimum_size = Vector2(468, 24)
+layout_mode = 0
+offset_left = 20.0
+offset_top = 156.0
+offset_right = 488.0
+offset_bottom = 180.0
+theme_override_colors/font_color = Color(0.82, 0.84, 0.89, 1)
+theme_override_font_sizes/font_size = 14
+text = "No owned equipment available."
+horizontal_alignment = 1
+
+[node name="Scroll" type="ScrollContainer" parent="PickerPanel" unique_id=109440081]
+custom_minimum_size = Vector2(468, 240)
+layout_mode = 0
+offset_left = 26.0
+offset_top = 86.0
+offset_right = 494.0
+offset_bottom = 326.0
+horizontal_scroll_mode = 0
+
+[node name="Items" type="GridContainer" parent="PickerPanel/Scroll" unique_id=518626630]
+custom_minimum_size = Vector2(452, 0)
+layout_mode = 2
+columns = 1
+theme_override_constants/separation = 12
+
+[node name="UnequipButton" type="TextureButton" parent="PickerPanel" unique_id=393545837]
+custom_minimum_size = Vector2(136, 48)
+layout_mode = 0
+offset_left = 26.0
+offset_top = 334.0
+offset_right = 162.0
+offset_bottom = 382.0
+
+[node name="Panel" type="TextureRect" parent="PickerPanel/UnequipButton" unique_id=16007902]
+custom_minimum_size = Vector2(136, 48)
+layout_mode = 0
+offset_right = 136.0
+offset_bottom = 48.0
+metadata/frame_set = "common"
+metadata/frame_name = "button_red.png"
+
+[node name="Text" type="Label" parent="PickerPanel/UnequipButton" unique_id=1344713177]
+custom_minimum_size = Vector2(136, 28)
+layout_mode = 0
+offset_top = 10.0
+offset_right = 136.0
+offset_bottom = 38.0
+theme_override_colors/font_color = Color(0.98, 0.97, 0.94, 1)
+theme_override_font_sizes/font_size = 14
+text = "UNEQUIP"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ClosePickerButton" type="TextureButton" parent="PickerPanel" unique_id=801641463]
+custom_minimum_size = Vector2(112, 48)
+layout_mode = 0
+offset_left = 382.0
+offset_top = 334.0
+offset_right = 494.0
+offset_bottom = 382.0
+
+[node name="Panel" type="TextureRect" parent="PickerPanel/ClosePickerButton" unique_id=2097877751]
+custom_minimum_size = Vector2(112, 48)
+layout_mode = 0
+offset_right = 112.0
+offset_bottom = 48.0
+metadata/frame_set = "common"
+metadata/frame_name = "button_back.png"
+
+[node name="Text" type="Label" parent="PickerPanel/ClosePickerButton" unique_id=1769643273]
+custom_minimum_size = Vector2(112, 28)
+layout_mode = 0
+offset_top = 10.0
+offset_right = 112.0
+offset_bottom = 38.0
+theme_override_colors/font_color = Color(0.98, 0.97, 0.94, 1)
+theme_override_font_sizes/font_size = 14
+text = "DONE"
+horizontal_alignment = 1
+vertical_alignment = 1

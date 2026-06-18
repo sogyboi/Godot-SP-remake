@@ -1,0 +1,403 @@
+{
+    "metadata": {
+        "source_file": "result.plist",
+        "source_path": "C:\\Users\\kylep\\Documents\\godot-spirit-stone-remake\\ref\\assets\\medium\\result.plist",
+        "texture_name": "result.png",
+        "format": 2,
+        "pixel_format": null,
+        "size": "{1024,1024}",
+        "sprite_count": 13
+    },
+    "sprites": [
+        {
+            "sprite_name": "effectcoin0.png",
+            "source_texture": "result.png",
+            "texture_name": "result.png",
+            "x": 910,
+            "y": 52,
+            "w": 51,
+            "h": 52,
+            "rect": {
+                "x": 910,
+                "y": 52,
+                "w": 51,
+                "h": 52
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 51,
+                "h": 52
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 51,
+                "h": 52
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "effectcoin1.png",
+            "source_texture": "result.png",
+            "texture_name": "result.png",
+            "x": 967,
+            "y": 2,
+            "w": 48,
+            "h": 55,
+            "rect": {
+                "x": 967,
+                "y": 2,
+                "w": 48,
+                "h": 55
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 48,
+                "h": 55
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 48,
+                "h": 55
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "effectcoin2.png",
+            "source_texture": "result.png",
+            "texture_name": "result.png",
+            "x": 61,
+            "y": 984,
+            "w": 37,
+            "h": 56,
+            "rect": {
+                "x": 61,
+                "y": 984,
+                "w": 37,
+                "h": 56
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 37,
+                "h": 56
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 37,
+                "h": 56
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "effectcoin3.png",
+            "source_texture": "result.png",
+            "texture_name": "result.png",
+            "x": 119,
+            "y": 984,
+            "w": 16,
+            "h": 56,
+            "rect": {
+                "x": 119,
+                "y": 984,
+                "w": 16,
+                "h": 56
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 16,
+                "h": 56
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 16,
+                "h": 56
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "effectcoin4.png",
+            "source_texture": "result.png",
+            "texture_name": "result.png",
+            "x": 2,
+            "y": 984,
+            "w": 37,
+            "h": 57,
+            "rect": {
+                "x": 2,
+                "y": 984,
+                "w": 37,
+                "h": 57
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 37,
+                "h": 57
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 37,
+                "h": 57
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "effectcoin5.png",
+            "source_texture": "result.png",
+            "texture_name": "result.png",
+            "x": 910,
+            "y": 2,
+            "w": 48,
+            "h": 55,
+            "rect": {
+                "x": 910,
+                "y": 2,
+                "w": 48,
+                "h": 55
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 48,
+                "h": 55
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 48,
+                "h": 55
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "effectimg_10.png",
+            "source_texture": "result.png",
+            "texture_name": "result.png",
+            "x": 2,
+            "y": 2,
+            "w": 531,
+            "h": 486,
+            "rect": {
+                "x": 2,
+                "y": 2,
+                "w": 531,
+                "h": 486
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 531,
+                "h": 486
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 531,
+                "h": 486
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "effectimg_6.png",
+            "source_texture": "result.png",
+            "texture_name": "result.png",
+            "x": 296,
+            "y": 754,
+            "w": 195,
+            "h": 186,
+            "rect": {
+                "x": 296,
+                "y": 754,
+                "w": 195,
+                "h": 186
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 195,
+                "h": 186
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 195,
+                "h": 186
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "effectimg_7.png",
+            "source_texture": "result.png",
+            "texture_name": "result.png",
+            "x": 535,
+            "y": 157,
+            "w": 351,
+            "h": 331,
+            "rect": {
+                "x": 535,
+                "y": 157,
+                "w": 351,
+                "h": 331
+            },
+            "offset": {
+                "x": 1,
+                "y": -1
+            },
+            "original_size": {
+                "w": 353,
+                "h": 333
+            },
+            "source_color_rect": {
+                "x": 2,
+                "y": 2,
+                "w": 351,
+                "h": 331
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "effectimg_8.png",
+            "source_texture": "result.png",
+            "texture_name": "result.png",
+            "x": 2,
+            "y": 490,
+            "w": 492,
+            "h": 151,
+            "rect": {
+                "x": 2,
+                "y": 490,
+                "w": 492,
+                "h": 151
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 492,
+                "h": 151
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 492,
+                "h": 151
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "effectimg_9.png",
+            "source_texture": "result.png",
+            "texture_name": "result.png",
+            "x": 155,
+            "y": 490,
+            "w": 492,
+            "h": 139,
+            "rect": {
+                "x": 155,
+                "y": 490,
+                "w": 492,
+                "h": 139
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 492,
+                "h": 139
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 492,
+                "h": 139
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "item_stat_box.png",
+            "source_texture": "result.png",
+            "texture_name": "result.png",
+            "x": 535,
+            "y": 2,
+            "w": 373,
+            "h": 153,
+            "rect": {
+                "x": 535,
+                "y": 2,
+                "w": 373,
+                "h": 153
+            },
+            "offset": {
+                "x": -1,
+                "y": 0
+            },
+            "original_size": {
+                "w": 375,
+                "h": 157
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 2,
+                "w": 373,
+                "h": 153
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "moneybag.png",
+            "source_texture": "result.png",
+            "texture_name": "result.png",
+            "x": 296,
+            "y": 490,
+            "w": 262,
+            "h": 148,
+            "rect": {
+                "x": 296,
+                "y": 490,
+                "w": 262,
+                "h": 148
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 262,
+                "h": 148
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 262,
+                "h": 148
+            },
+            "rotated": true
+        }
+    ]
+}

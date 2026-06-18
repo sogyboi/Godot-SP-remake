@@ -1,0 +1,135 @@
+name: Release Build
+
+on:
+  workflow_dispatch:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+env:
+  GODOT_VERSION: "4.6.2"
+  GODOT_STATUS: "stable"
+
+jobs:
+  export:
+    name: Export ${{ matrix.platform }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - platform: Android
+            output: build/android/spirit-stone-remake-debug.apk
+            artifact: SpiritStone-android.apk
+          - platform: Windows Desktop
+            output: build/windows/portable/SpiritStoneRemake.exe
+            artifact: SpiritStone-windows
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Cache Godot import data
+        uses: actions/cache@v4
+        with:
+          path: .godot
+          key: godot-${{ runner.os }}-${{ env.GODOT_VERSION }}-${{ hashFiles('project.godot', 'export_presets.cfg', '**/*.gd', '**/*.tscn', '**/*.tres') }}
+          restore-keys: |
+            godot-${{ runner.os }}-${{ env.GODOT_VERSION }}-
+
+      - name: Export with Godot
+        uses: firebelley/godot-export@v6.0.0
+        with:
+          godot_executable_download_url: https://github.com/godotengine/godot/releases/download/${{ env.GODOT_VERSION }}-${{ env.GODOT_STATUS }}/Godot_v${{ env.GODOT_VERSION }}-${{ env.GODOT_STATUS }}_linux.x86_64.zip
+          godot_export_templates_download_url: https://github.com/godotengine/godot/releases/download/${{ env.GODOT_VERSION }}-${{ env.GODOT_STATUS }}/Godot_v${{ env.GODOT_VERSION }}-${{ env.GODOT_STATUS }}_export_templates.tpz
+          relative_project_path: .
+          export_preset_name: ${{ matrix.platform }}
+          archive_output: false
+
+      - name: Prepare artifact
+        shell: bash
+        run: |
+          VERSION_TAG="${GITHUB_REF_NAME:-manual-${GITHUB_RUN_NUMBER}}"
+          VERSION="${VERSION_TAG#v}"
+          if [ "$VERSION" = "$VERSION_TAG" ] && [[ "$VERSION_TAG" != v* ]]; then
+            VERSION="manual-${GITHUB_RUN_NUMBER}"
+          fi
+          mkdir -p release
+          if [ "${{ matrix.platform }}" = "Windows Desktop" ]; then
+            cp build/windows/portable/SpiritStoneRemake.exe release/
+            cp build/windows/portable/SpiritStoneRemake.pck release/
+            (cd release && zip -9 -r "SpiritStone-windows-v${VERSION}.zip" SpiritStoneRemake.exe SpiritStoneRemake.pck)
+          else
+            cp "${{ matrix.output }}" "release/SpiritStone-android-v${VERSION}.apk"
+          fi
+
+      - name: Upload workflow artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.artifact }}
+          path: release/*
+          if-no-files-found: ignore
+
+  release:
+    name: Publish GitHub Release
+    needs: export
+    runs-on: ubuntu-latest
+    if: startsWith(github.ref, 'refs/tags/v')
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Download artifacts
+        uses: actions/download-artifact@v4
+        with:
+          path: artifacts
+
+      - name: Build checksums and manifest
+        shell: bash
+        run: |
+          find artifacts -maxdepth 3 -type f -print0 | xargs -0 sha256sum > SHA256SUMS.txt
+          VERSION_TAG="${GITHUB_REF_NAME}"
+          VERSION="${VERSION_TAG#v}"
+          VERSION_CODE="$(grep -m1 '^version/code=' export_presets.cfg | cut -d= -f2 | tr -d '\r')"
+          ANDROID_FILE="$(find artifacts -type f -name 'SpiritStone-android-*.apk' -printf '%f\n' | head -n 1)"
+          WINDOWS_FILE="$(find artifacts -type f -name 'SpiritStone-windows-*.zip' -printf '%f\n' | head -n 1)"
+          ANDROID_SHA="$(find artifacts -type f -name "$ANDROID_FILE" -exec sha256sum {} \; | awk '{print $1}' | head -n 1)"
+          WINDOWS_SHA="$(find artifacts -type f -name "$WINDOWS_FILE" -exec sha256sum {} \; | awk '{print $1}' | head -n 1)"
+          RELEASE_PAGE_URL="https://github.com/${GITHUB_REPOSITORY}/releases/tag/${VERSION_TAG}"
+          DOWNLOAD_BASE="https://github.com/${GITHUB_REPOSITORY}/releases/download/${VERSION_TAG}"
+          cat > release_manifest.json <<EOF
+          {
+            "schema": 1,
+            "latest_version": "${VERSION}",
+            "latest_version_code": ${VERSION_CODE:-0},
+            "required": false,
+            "release_page_url": "${RELEASE_PAGE_URL}",
+            "notes": [
+              "See the release notes on GitHub for the full changelog."
+            ],
+            "platforms": {
+              "android": {
+                "artifact": "${ANDROID_FILE}",
+                "url": "${DOWNLOAD_BASE}/${ANDROID_FILE}",
+                "sha256": "${ANDROID_SHA}"
+              },
+              "windows": {
+                "artifact": "${WINDOWS_FILE}",
+                "url": "${DOWNLOAD_BASE}/${WINDOWS_FILE}",
+                "sha256": "${WINDOWS_SHA}"
+              }
+            }
+          }
+          EOF
+
+      - name: Publish release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            artifacts/**/*
+            SHA256SUMS.txt
+            release_manifest.json

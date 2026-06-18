@@ -1,0 +1,93 @@
+[gd_scene format=3 uid="uid://c3gp6017l08gu"]
+
+[ext_resource type="Texture2D" uid="uid://bs0smv0i6l576" path="res://ref/sprites/block.png" id="2_2lppc"]
+[ext_resource type="AudioStream" uid="uid://lj7a14o57y57" path="res://ref/sfx/sb_hammer_on.mp3" id="2_ivg4a"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gqmsv"]
+resource_name = "Block AtlasTexture"
+atlas = ExtResource("2_2lppc")
+region = Rect2(339, 557, 99, 90)
+filter_clip = true
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_lpak3"]
+load_path = "res://.godot/imported/block.png-4206a0d2eda06921cf5292c643d158ad.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wbg2f"]
+resource_name = "Block AtlasTexture"
+atlas = SubResource("CompressedTexture2D_lpak3")
+region = Rect2(222, 566, 96, 90)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cx58x"]
+resource_name = "Block AtlasTexture"
+atlas = SubResource("CompressedTexture2D_lpak3")
+region = Rect2(891, 923, 75, 83)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5g03g"]
+resource_name = "hammer AtlasTexture"
+atlas = ExtResource("2_2lppc")
+region = Rect2(3, 897, 83, 77)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ivg4a"]
+resource_name = "hammer AtlasTexture"
+atlas = ExtResource("2_2lppc")
+region = Rect2(771, 720, 83, 88)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2lppc"]
+resource_name = "TNT AtlasTexture"
+atlas = ExtResource("2_2lppc")
+region = Rect2(965, 491, 53, 81)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lpak3"]
+resource_name = "TNT AtlasTexture"
+atlas = ExtResource("2_2lppc")
+region = Rect2(861, 753, 91, 65)
+filter_clip = true
+
+[node name="Block type" type="Node2D" unique_id=820638504]
+
+[node name="upgraded health bottle2" type="Node2D" parent="." unique_id=82596407]
+visible = false
+position = Vector2(-751, -156)
+
+[node name="upgraded health bottle highlighted" type="Sprite2D" parent="upgraded health bottle2" unique_id=40805732]
+position = Vector2(795, 205)
+rotation = -1.5707964
+texture = SubResource("AtlasTexture_gqmsv")
+
+[node name="upgraded health bottle  activated" type="Sprite2D" parent="upgraded health bottle2" unique_id=465163099]
+position = Vector2(795, 205)
+rotation = -1.5707964
+texture = SubResource("AtlasTexture_wbg2f")
+
+[node name="upgraded health bottle" type="Sprite2D" parent="upgraded health bottle2" unique_id=115851443]
+position = Vector2(795, 205)
+texture = SubResource("AtlasTexture_cx58x")
+
+[node name="Hammer block" type="Node2D" parent="." unique_id=1273451769]
+position = Vector2(44, 49)
+
+[node name="hammer" type="Sprite2D" parent="Hammer block" unique_id=1904721103]
+position = Vector2(0, 339)
+texture = SubResource("AtlasTexture_5g03g")
+
+[node name="hammer Selected" type="Sprite2D" parent="Hammer block" unique_id=1514170274]
+position = Vector2(0, 339)
+rotation = -1.5707964
+texture = SubResource("AtlasTexture_ivg4a")
+
+[node name="SbHammerOn" type="AudioStreamPlayer" parent="Hammer block" unique_id=987802283]
+stream = ExtResource("2_ivg4a")
+
+[node name="Dynamite" type="Sprite2D" parent="." unique_id=906851430]
+position = Vector2(29, 529)
+texture = SubResource("AtlasTexture_2lppc")
+
+[node name="Dynamite activated" type="Sprite2D" parent="." unique_id=352135177]
+position = Vector2(29, 529)
+rotation = -1.5707964
+texture = SubResource("AtlasTexture_lpak3")

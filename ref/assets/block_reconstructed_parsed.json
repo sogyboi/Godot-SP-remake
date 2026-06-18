@@ -1,0 +1,2285 @@
+{
+  "metadata": {
+    "reconstruction": "block atlas name map from SDT rect section + SDT name-map section",
+    "sources": [
+      "block.sdt",
+      "fx_block.sdt"
+    ],
+    "notes": [
+      "The first SDT section contains rects.",
+      "The second SDT section maps runtime sprite names to those rects and offsets.",
+      "Advanced core names block_sword_power.png / block_potion_power.png / block_bomb_power.png / block_arrow_power.png are not directly named in the recovered SDT map yet.",
+      "Those four power-core names are mapped as likely entries by elimination because block.sdt leaves exactly four unused block_1.png rects after all confirmed core names are assigned."
+    ]
+  },
+  "block_sdt": {
+    "version_code": 101,
+    "texture_count": 4,
+    "rect_count": 35,
+    "map_count": 29,
+    "extra_count": 5,
+    "zero": 0,
+    "textures": [
+      "block_0.png",
+      "fx_block_1.png",
+      "block_2.png",
+      "block_1.png"
+    ],
+    "remainder_bytes": 226
+  },
+  "fx_block_sdt": {
+    "version_code": 101,
+    "texture_count": 8,
+    "rect_count": 85,
+    "map_count": 59,
+    "extra_count": 9,
+    "zero": 0,
+    "textures": [
+      "fx_block_0.png",
+      "fx_attack_2.png",
+      "fx_block_1.png",
+      "block_1.png",
+      "block_0.png",
+      "block_2.png",
+      "fx_attack_6.png",
+      "fx_attack_7.png"
+    ],
+    "remainder_bytes": 1516
+  },
+  "sprites": [
+    {
+      "sprite_name": "block_anchor1.png",
+      "source_sdt": "block.sdt",
+      "source_texture": "block_0.png",
+      "texture_index": 0,
+      "sprite_index": 15,
+      "frame": 0,
+      "rect": {
+        "x": 192,
+        "y": 144,
+        "w": 45,
+        "h": 46
+      },
+      "offset": {
+        "x": -22,
+        "y": -22
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_anchor2.png",
+      "source_sdt": "block.sdt",
+      "source_texture": "block_0.png",
+      "texture_index": 0,
+      "sprite_index": 14,
+      "frame": 0,
+      "rect": {
+        "x": 192,
+        "y": 97,
+        "w": 45,
+        "h": 46
+      },
+      "offset": {
+        "x": -22,
+        "y": -22
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_arrow.png",
+      "source_sdt": "block.sdt",
+      "source_texture": "block_0.png",
+      "texture_index": 0,
+      "sprite_index": 9,
+      "frame": 0,
+      "rect": {
+        "x": 154,
+        "y": 61,
+        "w": 27,
+        "h": 28
+      },
+      "offset": {
+        "x": -16,
+        "y": -5
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_arrow_actived.png",
+      "source_sdt": "fx_block.sdt",
+      "source_texture": "fx_block_0.png",
+      "texture_index": 0,
+      "sprite_index": 13,
+      "frame": 0,
+      "rect": {
+        "x": 136,
+        "y": 125,
+        "w": 17,
+        "h": 27
+      },
+      "offset": {
+        "x": -7,
+        "y": -12
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_arrow_power.png",
+      "source_sdt": "block.sdt",
+      "source_texture": "block_1.png",
+      "texture_index": 3,
+      "sprite_index": 34,
+      "frame": 0,
+      "rect": {
+        "x": 183,
+        "y": 122,
+        "w": 58,
+        "h": 51
+      },
+      "offset": null,
+      "rotated": false,
+      "confidence": "likely_by_elimination_from_unmapped_block_1_rects"
+    },
+    {
+      "sprite_name": "block_arrow_power_actived.png",
+      "source_sdt": "fx_block.sdt",
+      "source_texture": "fx_block_0.png",
+      "texture_index": 0,
+      "sprite_index": 12,
+      "frame": 0,
+      "rect": {
+        "x": 110,
+        "y": 125,
+        "w": 17,
+        "h": 27
+      },
+      "offset": {
+        "x": -8,
+        "y": -12
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_blackhole.png",
+      "source_sdt": "fx_block.sdt",
+      "source_texture": "fx_attack_2.png",
+      "texture_index": 1,
+      "sprite_index": 25,
+      "frame": 0,
+      "rect": {
+        "x": 126,
+        "y": 8,
+        "w": 116,
+        "h": 122
+      },
+      "offset": {
+        "x": -64,
+        "y": -59
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_blackhole_lightning_%d.png",
+      "source_sdt": "fx_block.sdt",
+      "source_texture": "fx_attack_2.png",
+      "texture_index": 1,
+      "sprite_index": 26,
+      "frame": 0,
+      "rect": {
+        "x": 253,
+        "y": 8,
+        "w": 117,
+        "h": 115
+      },
+      "offset": {
+        "x": -62,
+        "y": -55
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_blackhole_lightning_0.png",
+      "source_sdt": "block.sdt",
+      "source_texture": "block_2.png",
+      "texture_index": 2,
+      "sprite_index": 19,
+      "frame": 0,
+      "rect": {
+        "x": 41,
+        "y": 6,
+        "w": 35,
+        "h": 36
+      },
+      "offset": {
+        "x": -16,
+        "y": -16
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_blue.png",
+      "source_sdt": "block.sdt",
+      "source_texture": "block_0.png",
+      "texture_index": 0,
+      "sprite_index": 1,
+      "frame": 0,
+      "rect": {
+        "x": 51,
+        "y": 4,
+        "w": 45,
+        "h": 45
+      },
+      "offset": {
+        "x": -22,
+        "y": -22
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_bomb.png",
+      "source_sdt": "block.sdt",
+      "source_texture": "block_0.png",
+      "texture_index": 0,
+      "sprite_index": 7,
+      "frame": 0,
+      "rect": {
+        "x": 97,
+        "y": 52,
+        "w": 45,
+        "h": 45
+      },
+      "offset": {
+        "x": -19,
+        "y": -25
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_bomb_actived.png",
+      "source_sdt": "fx_block.sdt",
+      "source_texture": "fx_block_0.png",
+      "texture_index": 0,
+      "sprite_index": 9,
+      "frame": 0,
+      "rect": {
+        "x": 169,
+        "y": 86,
+        "w": 32,
+        "h": 32
+      },
+      "offset": {
+        "x": -15,
+        "y": -15
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_bomb_power.png",
+      "source_sdt": "block.sdt",
+      "source_texture": "block_1.png",
+      "texture_index": 3,
+      "sprite_index": 33,
+      "frame": 0,
+      "rect": {
+        "x": 61,
+        "y": 122,
+        "w": 58,
+        "h": 51
+      },
+      "offset": null,
+      "rotated": false,
+      "confidence": "likely_by_elimination_from_unmapped_block_1_rects"
+    },
+    {
+      "sprite_name": "block_bomb_power_actived.png",
+      "source_sdt": "fx_block.sdt",
+      "source_texture": "fx_block_0.png",
+      "texture_index": 0,
+      "sprite_index": 8,
+      "frame": 0,
+      "rect": {
+        "x": 130,
+        "y": 88,
+        "w": 28,
+        "h": 28
+      },
+      "offset": {
+        "x": -13,
+        "y": -14
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_bone%d.png",
+      "source_sdt": "fx_block.sdt",
+      "source_texture": "fx_attack_6.png",
+      "texture_index": 6,
+      "sprite_index": 80,
+      "frame": 0,
+      "rect": {
+        "x": 278,
+        "y": 6,
+        "w": 218,
+        "h": 228
+      },
+      "offset": {
+        "x": -108,
+        "y": -93
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_bone0.png",
+      "source_sdt": "fx_block.sdt",
+      "source_texture": "fx_attack_6.png",
+      "texture_index": 6,
+      "sprite_index": 79,
+      "frame": 0,
+      "rect": {
+        "x": 23,
+        "y": 15,
+        "w": 151,
+        "h": 155
+      },
+      "offset": {
+        "x": -72,
+        "y": -64
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_bone4.png",
+      "source_sdt": "fx_block.sdt",
+      "source_texture": "fx_block_1.png",
+      "texture_index": 2,
+      "sprite_index": 53,
+      "frame": 0,
+      "rect": {
+        "x": 243,
+        "y": 229,
+        "w": 73,
+        "h": 73
+      },
+      "offset": {
+        "x": -38,
+        "y": -41
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_brush.png",
+      "source_sdt": "block.sdt",
+      "source_texture": "block_2.png",
+      "texture_index": 2,
+      "sprite_index": 25,
+      "frame": 0,
+      "rect": {
+        "x": 44,
+        "y": 53,
+        "w": 28,
+        "h": 31
+      },
+      "offset": {
+        "x": -15,
+        "y": -15
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_bubble.png",
+      "source_sdt": "block.sdt",
+      "source_texture": "block_2.png",
+      "texture_index": 2,
+      "sprite_index": 23,
+      "frame": 0,
+      "rect": {
+        "x": 203,
+        "y": 13,
+        "w": 26,
+        "h": 22
+      },
+      "offset": {
+        "x": -8,
+        "y": -21
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_canon_%d.png",
+      "source_sdt": "fx_block.sdt",
+      "source_texture": "fx_block_1.png",
+      "texture_index": 2,
+      "sprite_index": 43,
+      "frame": 0,
+      "rect": {
+        "x": 120,
+        "y": 77,
+        "w": 50,
+        "h": 48
+      },
+      "offset": {
+        "x": -25,
+        "y": -26
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_canon_base.png",
+      "source_sdt": "block.sdt",
+      "source_texture": "block_0.png",
+      "texture_index": 0,
+      "sprite_index": 13,
+      "frame": 0,
+      "rect": {
+        "x": 145,
+        "y": 97,
+        "w": 45,
+        "h": 46
+      },
+      "offset": {
+        "x": -22,
+        "y": -22
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_change%d.png",
+      "source_sdt": "fx_block.sdt",
+      "source_texture": "fx_block_1.png",
+      "texture_index": 2,
+      "sprite_index": 51,
+      "frame": 0,
+      "rect": {
+        "x": 243,
+        "y": 78,
+        "w": 72,
+        "h": 69
+      },
+      "offset": {
+        "x": -38,
+        "y": -37
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_change0.png",
+      "source_sdt": "fx_block.sdt",
+      "source_texture": "fx_block_1.png",
+      "texture_index": 2,
+      "sprite_index": 52,
+      "frame": 0,
+      "rect": {
+        "x": 243,
+        "y": 152,
+        "w": 72,
+        "h": 72
+      },
+      "offset": {
+        "x": -38,
+        "y": -40
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_change_eye.png",
+      "source_sdt": "fx_block.sdt",
+      "source_texture": "fx_block_1.png",
+      "texture_index": 2,
+      "sprite_index": 46,
+      "frame": 0,
+      "rect": {
+        "x": 176,
+        "y": 3,
+        "w": 61,
+        "h": 57
+      },
+      "offset": {
+        "x": -32,
+        "y": -30
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_change_eyeball.png",
+      "source_sdt": "fx_block.sdt",
+      "source_texture": "fx_block_1.png",
+      "texture_index": 2,
+      "sprite_index": 47,
+      "frame": 0,
+      "rect": {
+        "x": 173,
+        "y": 77,
+        "w": 61,
+        "h": 57
+      },
+      "offset": {
+        "x": -32,
+        "y": -30
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_devil0.png",
+      "source_sdt": "block.sdt",
+      "source_texture": "block_0.png",
+      "texture_index": 0,
+      "sprite_index": 17,
+      "frame": 0,
+      "rect": {
+        "x": 13,
+        "y": 115,
+        "w": 21,
+        "h": 14
+      },
+      "offset": {
+        "x": -10,
+        "y": -32
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_devil1.png",
+      "source_sdt": "fx_block.sdt",
+      "source_texture": "fx_block_0.png",
+      "texture_index": 0,
+      "sprite_index": 22,
+      "frame": 0,
+      "rect": {
+        "x": 59,
+        "y": 82,
+        "w": 25,
+        "h": 21
+      },
+      "offset": {
+        "x": -12,
+        "y": 2
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_devil_eff%d.png",
+      "source_sdt": "fx_block.sdt",
+      "source_texture": "fx_attack_2.png",
+      "texture_index": 1,
+      "sprite_index": 24,
+      "frame": 0,
+      "rect": {
+        "x": 6,
+        "y": 6,
+        "w": 112,
+        "h": 118
+      },
+      "offset": {
+        "x": -57,
+        "y": -56
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_devil_eff0.png",
+      "source_sdt": "fx_block.sdt",
+      "source_texture": "fx_block_0.png",
+      "texture_index": 0,
+      "sprite_index": 23,
+      "frame": 0,
+      "rect": {
+        "x": 94,
+        "y": 83,
+        "w": 20,
+        "h": 15
+      },
+      "offset": {
+        "x": -7,
+        "y": 3
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_devilholywater.png",
+      "source_sdt": "block.sdt",
+      "source_texture": "block_2.png",
+      "texture_index": 2,
+      "sprite_index": 20,
+      "frame": 0,
+      "rect": {
+        "x": 84,
+        "y": 8,
+        "w": 35,
+        "h": 29
+      },
+      "offset": {
+        "x": -13,
+        "y": -22
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_door_ani0.png",
+      "source_sdt": "fx_block.sdt",
+      "source_texture": "fx_block_1.png",
+      "texture_index": 2,
+      "sprite_index": 44,
+      "frame": 0,
+      "rect": {
+        "x": 120,
+        "y": 152,
+        "w": 50,
+        "h": 48
+      },
+      "offset": {
+        "x": -25,
+        "y": -26
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_fa_b.png",
+      "source_sdt": "block.sdt",
+      "source_texture": "block_2.png",
+      "texture_index": 2,
+      "sprite_index": 28,
+      "frame": 0,
+      "rect": {
+        "x": 161,
+        "y": 44,
+        "w": 37,
+        "h": 39
+      },
+      "offset": {
+        "x": -19,
+        "y": -19
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_fa_b_hit0.png",
+      "source_sdt": "fx_block.sdt",
+      "source_texture": "fx_block_1.png",
+      "texture_index": 2,
+      "sprite_index": 38,
+      "frame": 0,
+      "rect": {
+        "x": 77,
+        "y": 3,
+        "w": 41,
+        "h": 41
+      },
+      "offset": {
+        "x": -19,
+        "y": -23
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_fa_b_on.png",
+      "source_sdt": "fx_block.sdt",
+      "source_texture": "fx_block_1.png",
+      "texture_index": 2,
+      "sprite_index": 37,
+      "frame": 0,
+      "rect": {
+        "x": 35,
+        "y": 229,
+        "w": 35,
+        "h": 33
+      },
+      "offset": {
+        "x": -17,
+        "y": -17
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_fa_g.png",
+      "source_sdt": "block.sdt",
+      "source_texture": "block_2.png",
+      "texture_index": 2,
+      "sprite_index": 29,
+      "frame": 0,
+      "rect": {
+        "x": 208,
+        "y": 49,
+        "w": 28,
+        "h": 27
+      },
+      "offset": {
+        "x": -12,
+        "y": -18
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_fa_g_hit0.png",
+      "source_sdt": "fx_block.sdt",
+      "source_texture": "fx_block_1.png",
+      "texture_index": 2,
+      "sprite_index": 40,
+      "frame": 0,
+      "rect": {
+        "x": 76,
+        "y": 152,
+        "w": 41,
+        "h": 41
+      },
+      "offset": {
+        "x": -19,
+        "y": -23
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_fa_g_on.png",
+      "source_sdt": "fx_block.sdt",
+      "source_texture": "fx_block_1.png",
+      "texture_index": 2,
+      "sprite_index": 39,
+      "frame": 0,
+      "rect": {
+        "x": 77,
+        "y": 77,
+        "w": 41,
+        "h": 41
+      },
+      "offset": {
+        "x": -19,
+        "y": -23
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_fa_hit.png",
+      "source_sdt": "fx_block.sdt",
+      "source_texture": "fx_block_1.png",
+      "texture_index": 2,
+      "sprite_index": 35,
+      "frame": 0,
+      "rect": {
+        "x": 37,
+        "y": 77,
+        "w": 35,
+        "h": 33
+      },
+      "offset": {
+        "x": -17,
+        "y": -17
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_fa_r.png",
+      "source_sdt": "block.sdt",
+      "source_texture": "block_2.png",
+      "texture_index": 2,
+      "sprite_index": 27,
+      "frame": 0,
+      "rect": {
+        "x": 122,
+        "y": 45,
+        "w": 20,
+        "h": 37
+      },
+      "offset": {
+        "x": -19,
+        "y": -17
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_fa_r_hit0.png",
+      "source_sdt": "fx_block.sdt",
+      "source_texture": "fx_block_1.png",
+      "texture_index": 2,
+      "sprite_index": 36,
+      "frame": 0,
+      "rect": {
+        "x": 36,
+        "y": 152,
+        "w": 35,
+        "h": 33
+      },
+      "offset": {
+        "x": -17,
+        "y": -17
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_fa_r_on.png",
+      "source_sdt": "fx_block.sdt",
+      "source_texture": "fx_block_1.png",
+      "texture_index": 2,
+      "sprite_index": 34,
+      "frame": 0,
+      "rect": {
+        "x": 37,
+        "y": 3,
+        "w": 35,
+        "h": 33
+      },
+      "offset": {
+        "x": -17,
+        "y": -17
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_fa_y.png",
+      "source_sdt": "block.sdt",
+      "source_texture": "block_0.png",
+      "texture_index": 0,
+      "sprite_index": 11,
+      "frame": 0,
+      "rect": {
+        "x": 192,
+        "y": 50,
+        "w": 45,
+        "h": 46
+      },
+      "offset": {
+        "x": -22,
+        "y": -22
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_fa_y_hit0.png",
+      "source_sdt": "fx_block.sdt",
+      "source_texture": "fx_block_1.png",
+      "texture_index": 2,
+      "sprite_index": 42,
+      "frame": 0,
+      "rect": {
+        "x": 122,
+        "y": 4,
+        "w": 50,
+        "h": 48
+      },
+      "offset": {
+        "x": -25,
+        "y": -26
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_fa_y_on.png",
+      "source_sdt": "fx_block.sdt",
+      "source_texture": "fx_block_1.png",
+      "texture_index": 2,
+      "sprite_index": 41,
+      "frame": 0,
+      "rect": {
+        "x": 73,
+        "y": 229,
+        "w": 41,
+        "h": 41
+      },
+      "offset": {
+        "x": -19,
+        "y": -23
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_ghost.png",
+      "source_sdt": "block.sdt",
+      "source_texture": "block_0.png",
+      "texture_index": 0,
+      "sprite_index": 16,
+      "frame": 0,
+      "rect": {
+        "x": 192,
+        "y": 191,
+        "w": 45,
+        "h": 46
+      },
+      "offset": {
+        "x": -22,
+        "y": -22
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_glow_arrow_power.png",
+      "source_sdt": "fx_block.sdt",
+      "source_texture": "fx_block_0.png",
+      "texture_index": 0,
+      "sprite_index": 14,
+      "frame": 0,
+      "rect": {
+        "x": 162,
+        "y": 123,
+        "w": 19,
+        "h": 31
+      },
+      "offset": {
+        "x": -8,
+        "y": -13
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_glow_bomb.png",
+      "source_sdt": "fx_block.sdt",
+      "source_texture": "fx_block_0.png",
+      "texture_index": 0,
+      "sprite_index": 11,
+      "frame": 0,
+      "rect": {
+        "x": 62,
+        "y": 123,
+        "w": 35,
+        "h": 36
+      },
+      "offset": {
+        "x": -17,
+        "y": -18
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_glow_bomb_power.png",
+      "source_sdt": "fx_block.sdt",
+      "source_texture": "fx_block_0.png",
+      "texture_index": 0,
+      "sprite_index": 10,
+      "frame": 0,
+      "rect": {
+        "x": 211,
+        "y": 85,
+        "w": 35,
+        "h": 34
+      },
+      "offset": {
+        "x": -17,
+        "y": -17
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_glow_bow.png",
+      "source_sdt": "fx_block.sdt",
+      "source_texture": "fx_block_0.png",
+      "texture_index": 0,
+      "sprite_index": 15,
+      "frame": 0,
+      "rect": {
+        "x": 190,
+        "y": 121,
+        "w": 21,
+        "h": 35
+      },
+      "offset": {
+        "x": -9,
+        "y": -14
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_glow_brush.png",
+      "source_sdt": "fx_block.sdt",
+      "source_texture": "fx_block_1.png",
+      "texture_index": 2,
+      "sprite_index": 33,
+      "frame": 0,
+      "rect": {
+        "x": 5,
+        "y": 229,
+        "w": 27,
+        "h": 27
+      },
+      "offset": {
+        "x": -13,
+        "y": -13
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_glow_hammer.png",
+      "source_sdt": "fx_block.sdt",
+      "source_texture": "fx_attack_2.png",
+      "texture_index": 1,
+      "sprite_index": 28,
+      "frame": 0,
+      "rect": {
+        "x": 4,
+        "y": 139,
+        "w": 117,
+        "h": 107
+      },
+      "offset": {
+        "x": -59,
+        "y": -51
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_glow_ignition.png",
+      "source_sdt": "fx_block.sdt",
+      "source_texture": "fx_block_1.png",
+      "texture_index": 2,
+      "sprite_index": 32,
+      "frame": 0,
+      "rect": {
+        "x": 6,
+        "y": 152,
+        "w": 27,
+        "h": 27
+      },
+      "offset": {
+        "x": -13,
+        "y": -13
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_glow_potion.png",
+      "source_sdt": "fx_block.sdt",
+      "source_texture": "fx_block_0.png",
+      "texture_index": 0,
+      "sprite_index": 7,
+      "frame": 0,
+      "rect": {
+        "x": 224,
+        "y": 47,
+        "w": 25,
+        "h": 23
+      },
+      "offset": {
+        "x": -12,
+        "y": -12
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_glow_potion_power.png",
+      "source_sdt": "fx_block.sdt",
+      "source_texture": "fx_block_0.png",
+      "texture_index": 0,
+      "sprite_index": 6,
+      "frame": 0,
+      "rect": {
+        "x": 114,
+        "y": 9,
+        "w": 22,
+        "h": 18
+      },
+      "offset": {
+        "x": -10,
+        "y": -8
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_glow_sword.png",
+      "source_sdt": "fx_block.sdt",
+      "source_texture": "fx_block_0.png",
+      "texture_index": 0,
+      "sprite_index": 3,
+      "frame": 0,
+      "rect": {
+        "x": 2,
+        "y": 41,
+        "w": 32,
+        "h": 33
+      },
+      "offset": {
+        "x": -16,
+        "y": -17
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_glow_sword_power.png",
+      "source_sdt": "fx_block.sdt",
+      "source_texture": "fx_block_0.png",
+      "texture_index": 0,
+      "sprite_index": 2,
+      "frame": 0,
+      "rect": {
+        "x": 222,
+        "y": 3,
+        "w": 27,
+        "h": 27
+      },
+      "offset": {
+        "x": -13,
+        "y": -14
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_green.png",
+      "source_sdt": "block.sdt",
+      "source_texture": "block_0.png",
+      "texture_index": 0,
+      "sprite_index": 3,
+      "frame": 0,
+      "rect": {
+        "x": 98,
+        "y": 4,
+        "w": 45,
+        "h": 45
+      },
+      "offset": {
+        "x": -22,
+        "y": -22
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_hammer.png",
+      "source_sdt": "block.sdt",
+      "source_texture": "block_2.png",
+      "texture_index": 2,
+      "sprite_index": 21,
+      "frame": 0,
+      "rect": {
+        "x": 128,
+        "y": 8,
+        "w": 16,
+        "h": 19
+      },
+      "offset": {
+        "x": -20,
+        "y": 3
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_holywater.png",
+      "source_sdt": "block.sdt",
+      "source_texture": "block_0.png",
+      "texture_index": 0,
+      "sprite_index": 8,
+      "frame": 0,
+      "rect": {
+        "x": 48,
+        "y": 106,
+        "w": 45,
+        "h": 45
+      },
+      "offset": {
+        "x": -17,
+        "y": -21
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_ignition%d.png",
+      "source_sdt": "fx_block.sdt",
+      "source_texture": "fx_block_1.png",
+      "texture_index": 2,
+      "sprite_index": 30,
+      "frame": 0,
+      "rect": {
+        "x": 7,
+        "y": 3,
+        "w": 27,
+        "h": 27
+      },
+      "offset": {
+        "x": -13,
+        "y": -13
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_ignition0.png",
+      "source_sdt": "block.sdt",
+      "source_texture": "block_2.png",
+      "texture_index": 2,
+      "sprite_index": 24,
+      "frame": 0,
+      "rect": {
+        "x": 12,
+        "y": 53,
+        "w": 14,
+        "h": 23
+      },
+      "offset": {
+        "x": -15,
+        "y": -2
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_ignition_actived.png",
+      "source_sdt": "fx_block.sdt",
+      "source_texture": "fx_block_1.png",
+      "texture_index": 2,
+      "sprite_index": 31,
+      "frame": 0,
+      "rect": {
+        "x": 6,
+        "y": 77,
+        "w": 27,
+        "h": 27
+      },
+      "offset": {
+        "x": -13,
+        "y": -13
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_ivy.png",
+      "source_sdt": "fx_block.sdt",
+      "source_texture": "fx_attack_6.png",
+      "texture_index": 6,
+      "sprite_index": 81,
+      "frame": 0,
+      "rect": {
+        "x": 3,
+        "y": 197,
+        "w": 281,
+        "h": 292
+      },
+      "offset": {
+        "x": -138,
+        "y": -124
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_ivy_ani%d.png",
+      "source_sdt": "fx_block.sdt",
+      "source_texture": "fx_attack_7.png",
+      "texture_index": 7,
+      "sprite_index": 83,
+      "frame": 0,
+      "rect": {
+        "x": 298,
+        "y": 56,
+        "w": 201,
+        "h": 198
+      },
+      "offset": {
+        "x": -102,
+        "y": -95
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_ivy_ani0.png",
+      "source_sdt": "fx_block.sdt",
+      "source_texture": "fx_attack_7.png",
+      "texture_index": 7,
+      "sprite_index": 82,
+      "frame": 0,
+      "rect": {
+        "x": 5,
+        "y": 3,
+        "w": 281,
+        "h": 311
+      },
+      "offset": {
+        "x": -128,
+        "y": -154
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_move.png",
+      "source_sdt": "fx_block.sdt",
+      "source_texture": "fx_block_1.png",
+      "texture_index": 2,
+      "sprite_index": 48,
+      "frame": 0,
+      "rect": {
+        "x": 174,
+        "y": 152,
+        "w": 62,
+        "h": 59
+      },
+      "offset": {
+        "x": -32,
+        "y": -32
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_move_off.png",
+      "source_sdt": "fx_block.sdt",
+      "source_texture": "fx_block_1.png",
+      "texture_index": 2,
+      "sprite_index": 49,
+      "frame": 0,
+      "rect": {
+        "x": 173,
+        "y": 229,
+        "w": 61,
+        "h": 60
+      },
+      "offset": {
+        "x": -32,
+        "y": -33
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_move_on.png",
+      "source_sdt": "fx_block.sdt",
+      "source_texture": "fx_block_1.png",
+      "texture_index": 2,
+      "sprite_index": 50,
+      "frame": 0,
+      "rect": {
+        "x": 243,
+        "y": 4,
+        "w": 74,
+        "h": 68
+      },
+      "offset": {
+        "x": -38,
+        "y": -36
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_num_%d.png",
+      "source_sdt": "fx_block.sdt",
+      "source_texture": "fx_attack_2.png",
+      "texture_index": 1,
+      "sprite_index": 27,
+      "frame": 0,
+      "rect": {
+        "x": 382,
+        "y": 10,
+        "w": 118,
+        "h": 110
+      },
+      "offset": {
+        "x": -62,
+        "y": -51
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_potion.png",
+      "source_sdt": "block.sdt",
+      "source_texture": "block_0.png",
+      "texture_index": 0,
+      "sprite_index": 6,
+      "frame": 0,
+      "rect": {
+        "x": 48,
+        "y": 55,
+        "w": 45,
+        "h": 45
+      },
+      "offset": {
+        "x": -21,
+        "y": -23
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_potion_actived.png",
+      "source_sdt": "fx_block.sdt",
+      "source_texture": "fx_block_0.png",
+      "texture_index": 0,
+      "sprite_index": 5,
+      "frame": 0,
+      "rect": {
+        "x": 75,
+        "y": 39,
+        "w": 36,
+        "h": 37
+      },
+      "offset": {
+        "x": -18,
+        "y": -19
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_potion_power.png",
+      "source_sdt": "block.sdt",
+      "source_texture": "block_1.png",
+      "texture_index": 3,
+      "sprite_index": 32,
+      "frame": 0,
+      "rect": {
+        "x": 0,
+        "y": 122,
+        "w": 58,
+        "h": 51
+      },
+      "offset": null,
+      "rotated": false,
+      "confidence": "likely_by_elimination_from_unmapped_block_1_rects"
+    },
+    {
+      "sprite_name": "block_potion_power_actived.png",
+      "source_sdt": "fx_block.sdt",
+      "source_texture": "fx_block_0.png",
+      "texture_index": 0,
+      "sprite_index": 4,
+      "frame": 0,
+      "rect": {
+        "x": 37,
+        "y": 40,
+        "w": 34,
+        "h": 35
+      },
+      "offset": {
+        "x": -16,
+        "y": -18
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_rainbow.png",
+      "source_sdt": "block.sdt",
+      "source_texture": "block_0.png",
+      "texture_index": 0,
+      "sprite_index": 4,
+      "frame": 0,
+      "rect": {
+        "x": 192,
+        "y": 4,
+        "w": 45,
+        "h": 45
+      },
+      "offset": {
+        "x": -22,
+        "y": -22
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_random_1.png",
+      "source_sdt": "fx_block.sdt",
+      "source_texture": "fx_block_1.png",
+      "texture_index": 2,
+      "sprite_index": 45,
+      "frame": 0,
+      "rect": {
+        "x": 118,
+        "y": 229,
+        "w": 50,
+        "h": 48
+      },
+      "offset": {
+        "x": -25,
+        "y": -26
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_red.png",
+      "source_sdt": "block.sdt",
+      "source_texture": "block_0.png",
+      "texture_index": 0,
+      "sprite_index": 0,
+      "frame": 0,
+      "rect": {
+        "x": 4,
+        "y": 4,
+        "w": 45,
+        "h": 45
+      },
+      "offset": {
+        "x": -22,
+        "y": -22
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_ring_blue.png",
+      "source_sdt": "fx_block.sdt",
+      "source_texture": "fx_block_0.png",
+      "texture_index": 0,
+      "sprite_index": 20,
+      "frame": 0,
+      "rect": {
+        "x": 170,
+        "y": 36,
+        "w": 46,
+        "h": 44
+      },
+      "offset": {
+        "x": -22,
+        "y": -28
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_ring_green.png",
+      "source_sdt": "fx_block.sdt",
+      "source_texture": "fx_block_0.png",
+      "texture_index": 0,
+      "sprite_index": 17,
+      "frame": 0,
+      "rect": {
+        "x": 41,
+        "y": 9,
+        "w": 26,
+        "h": 25
+      },
+      "offset": {
+        "x": -12,
+        "y": -14
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_ring_rainbow.png",
+      "source_sdt": "fx_block.sdt",
+      "source_texture": "fx_block_0.png",
+      "texture_index": 0,
+      "sprite_index": 21,
+      "frame": 0,
+      "rect": {
+        "x": 3,
+        "y": 82,
+        "w": 51,
+        "h": 50
+      },
+      "offset": {
+        "x": -26,
+        "y": -30
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_ring_red.png",
+      "source_sdt": "fx_block.sdt",
+      "source_texture": "fx_block_0.png",
+      "texture_index": 0,
+      "sprite_index": 16,
+      "frame": 0,
+      "rect": {
+        "x": 7,
+        "y": 17,
+        "w": 21,
+        "h": 12
+      },
+      "offset": {
+        "x": -12,
+        "y": -5
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_ring_yellow.png",
+      "source_sdt": "fx_block.sdt",
+      "source_texture": "fx_block_0.png",
+      "texture_index": 0,
+      "sprite_index": 18,
+      "frame": 0,
+      "rect": {
+        "x": 73,
+        "y": 0,
+        "w": 34,
+        "h": 35
+      },
+      "offset": {
+        "x": -16,
+        "y": -21
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_skull.png",
+      "source_sdt": "block.sdt",
+      "source_texture": "block_2.png",
+      "texture_index": 2,
+      "sprite_index": 22,
+      "frame": 0,
+      "rect": {
+        "x": 164,
+        "y": 10,
+        "w": 22,
+        "h": 23
+      },
+      "offset": {
+        "x": -11,
+        "y": -9
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_skull_eff.png",
+      "source_sdt": "fx_block.sdt",
+      "source_texture": "fx_attack_2.png",
+      "texture_index": 1,
+      "sprite_index": 29,
+      "frame": 0,
+      "rect": {
+        "x": 139,
+        "y": 138,
+        "w": 109,
+        "h": 98
+      },
+      "offset": {
+        "x": -55,
+        "y": -46
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_smog.png",
+      "source_sdt": "block.sdt",
+      "source_texture": "block_0.png",
+      "texture_index": 0,
+      "sprite_index": 12,
+      "frame": 0,
+      "rect": {
+        "x": 98,
+        "y": 97,
+        "w": 45,
+        "h": 46
+      },
+      "offset": {
+        "x": -22,
+        "y": -22
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_sword.png",
+      "source_sdt": "block.sdt",
+      "source_texture": "block_0.png",
+      "texture_index": 0,
+      "sprite_index": 5,
+      "frame": 0,
+      "rect": {
+        "x": 1,
+        "y": 54,
+        "w": 45,
+        "h": 45
+      },
+      "offset": {
+        "x": -16,
+        "y": -25
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_sword_actived.png",
+      "source_sdt": "fx_block.sdt",
+      "source_texture": "fx_block_0.png",
+      "texture_index": 0,
+      "sprite_index": 1,
+      "frame": 0,
+      "rect": {
+        "x": 187,
+        "y": 6,
+        "w": 22,
+        "h": 22
+      },
+      "offset": {
+        "x": -10,
+        "y": -11
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_sword_power.png",
+      "source_sdt": "block.sdt",
+      "source_texture": "block_1.png",
+      "texture_index": 3,
+      "sprite_index": 31,
+      "frame": 0,
+      "rect": {
+        "x": 122,
+        "y": 122,
+        "w": 58,
+        "h": 51
+      },
+      "offset": null,
+      "rotated": false,
+      "confidence": "likely_by_elimination_from_unmapped_block_1_rects"
+    },
+    {
+      "sprite_name": "block_sword_power_actived.png",
+      "source_sdt": "fx_block.sdt",
+      "source_texture": "fx_block_0.png",
+      "texture_index": 0,
+      "sprite_index": 0,
+      "frame": 0,
+      "rect": {
+        "x": 155,
+        "y": 10,
+        "w": 16,
+        "h": 16
+      },
+      "offset": {
+        "x": -7,
+        "y": -8
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_wood.png",
+      "source_sdt": "block.sdt",
+      "source_texture": "block_2.png",
+      "texture_index": 2,
+      "sprite_index": 26,
+      "frame": 0,
+      "rect": {
+        "x": 91,
+        "y": 51,
+        "w": 17,
+        "h": 27
+      },
+      "offset": {
+        "x": -2,
+        "y": -20
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_x.png",
+      "source_sdt": "block.sdt",
+      "source_texture": "block_2.png",
+      "texture_index": 2,
+      "sprite_index": 18,
+      "frame": 0,
+      "rect": {
+        "x": 5,
+        "y": 6,
+        "w": 31,
+        "h": 32
+      },
+      "offset": {
+        "x": -21,
+        "y": -10
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "block_yellow.png",
+      "source_sdt": "block.sdt",
+      "source_texture": "block_0.png",
+      "texture_index": 0,
+      "sprite_index": 2,
+      "frame": 0,
+      "rect": {
+        "x": 145,
+        "y": 4,
+        "w": 45,
+        "h": 45
+      },
+      "offset": {
+        "x": -22,
+        "y": -22
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    {
+      "sprite_name": "lock_block_0.png",
+      "source_sdt": "fx_block.sdt",
+      "source_texture": "fx_attack_7.png",
+      "texture_index": 7,
+      "sprite_index": 84,
+      "frame": 0,
+      "rect": {
+        "x": 286,
+        "y": 297,
+        "w": 201,
+        "h": 198
+      },
+      "offset": {
+        "x": -100,
+        "y": -101
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    }
+  ],
+  "unused_block_rects": [
+    {
+      "sprite_index": 10,
+      "texture_index": 0,
+      "texture_name": "block_0.png",
+      "x": 123,
+      "y": 189,
+      "w": 62,
+      "h": 60
+    },
+    {
+      "sprite_index": 30,
+      "texture_index": 0,
+      "texture_name": "block_0.png",
+      "x": 98,
+      "y": 145,
+      "w": 44,
+      "h": 34
+    },
+    {
+      "sprite_index": 31,
+      "texture_index": 3,
+      "texture_name": "block_1.png",
+      "x": 122,
+      "y": 122,
+      "w": 58,
+      "h": 51
+    },
+    {
+      "sprite_index": 32,
+      "texture_index": 3,
+      "texture_name": "block_1.png",
+      "x": 0,
+      "y": 122,
+      "w": 58,
+      "h": 51
+    },
+    {
+      "sprite_index": 33,
+      "texture_index": 3,
+      "texture_name": "block_1.png",
+      "x": 61,
+      "y": 122,
+      "w": 58,
+      "h": 51
+    },
+    {
+      "sprite_index": 34,
+      "texture_index": 3,
+      "texture_name": "block_1.png",
+      "x": 183,
+      "y": 122,
+      "w": 58,
+      "h": 51
+    }
+  ],
+  "likely_advanced_core_names": [
+    "block_sword_power.png",
+    "block_potion_power.png",
+    "block_bomb_power.png",
+    "block_arrow_power.png"
+  ],
+  "likely_advanced_core_candidates": [
+    {
+      "sprite_index": 31,
+      "texture_index": 3,
+      "texture_name": "block_1.png",
+      "x": 122,
+      "y": 122,
+      "w": 58,
+      "h": 51
+    },
+    {
+      "sprite_index": 32,
+      "texture_index": 3,
+      "texture_name": "block_1.png",
+      "x": 0,
+      "y": 122,
+      "w": 58,
+      "h": 51
+    },
+    {
+      "sprite_index": 33,
+      "texture_index": 3,
+      "texture_name": "block_1.png",
+      "x": 61,
+      "y": 122,
+      "w": 58,
+      "h": 51
+    },
+    {
+      "sprite_index": 34,
+      "texture_index": 3,
+      "texture_name": "block_1.png",
+      "x": 183,
+      "y": 122,
+      "w": 58,
+      "h": 51
+    }
+  ],
+  "likely_advanced_core_sprites": [
+    {
+      "sprite_name": "block_sword_power.png",
+      "source_sdt": "block.sdt",
+      "source_texture": "block_1.png",
+      "texture_index": 3,
+      "sprite_index": 31,
+      "frame": 0,
+      "rect": {
+        "x": 122,
+        "y": 122,
+        "w": 58,
+        "h": 51
+      },
+      "offset": null,
+      "rotated": false,
+      "confidence": "likely_by_elimination_from_unmapped_block_1_rects"
+    },
+    {
+      "sprite_name": "block_potion_power.png",
+      "source_sdt": "block.sdt",
+      "source_texture": "block_1.png",
+      "texture_index": 3,
+      "sprite_index": 32,
+      "frame": 0,
+      "rect": {
+        "x": 0,
+        "y": 122,
+        "w": 58,
+        "h": 51
+      },
+      "offset": null,
+      "rotated": false,
+      "confidence": "likely_by_elimination_from_unmapped_block_1_rects"
+    },
+    {
+      "sprite_name": "block_bomb_power.png",
+      "source_sdt": "block.sdt",
+      "source_texture": "block_1.png",
+      "texture_index": 3,
+      "sprite_index": 33,
+      "frame": 0,
+      "rect": {
+        "x": 61,
+        "y": 122,
+        "w": 58,
+        "h": 51
+      },
+      "offset": null,
+      "rotated": false,
+      "confidence": "likely_by_elimination_from_unmapped_block_1_rects"
+    },
+    {
+      "sprite_name": "block_arrow_power.png",
+      "source_sdt": "block.sdt",
+      "source_texture": "block_1.png",
+      "texture_index": 3,
+      "sprite_index": 34,
+      "frame": 0,
+      "rect": {
+        "x": 183,
+        "y": 122,
+        "w": 58,
+        "h": 51
+      },
+      "offset": null,
+      "rotated": false,
+      "confidence": "likely_by_elimination_from_unmapped_block_1_rects"
+    }
+  ],
+  "key_frames": {
+    "block_bomb.png": {
+      "sprite_name": "block_bomb.png",
+      "source_sdt": "block.sdt",
+      "source_texture": "block_0.png",
+      "texture_index": 0,
+      "sprite_index": 7,
+      "frame": 0,
+      "rect": {
+        "x": 97,
+        "y": 52,
+        "w": 45,
+        "h": 45
+      },
+      "offset": {
+        "x": -19,
+        "y": -25
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    "block_arrow.png": {
+      "sprite_name": "block_arrow.png",
+      "source_sdt": "block.sdt",
+      "source_texture": "block_0.png",
+      "texture_index": 0,
+      "sprite_index": 9,
+      "frame": 0,
+      "rect": {
+        "x": 154,
+        "y": 61,
+        "w": 27,
+        "h": 28
+      },
+      "offset": {
+        "x": -16,
+        "y": -5
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    "block_bomb_power.png": {
+      "sprite_name": "block_bomb_power.png",
+      "source_sdt": "block.sdt",
+      "source_texture": "block_1.png",
+      "texture_index": 3,
+      "sprite_index": 33,
+      "frame": 0,
+      "rect": {
+        "x": 61,
+        "y": 122,
+        "w": 58,
+        "h": 51
+      },
+      "offset": null,
+      "rotated": false,
+      "confidence": "likely_by_elimination_from_unmapped_block_1_rects"
+    },
+    "block_arrow_power.png": {
+      "sprite_name": "block_arrow_power.png",
+      "source_sdt": "block.sdt",
+      "source_texture": "block_1.png",
+      "texture_index": 3,
+      "sprite_index": 34,
+      "frame": 0,
+      "rect": {
+        "x": 183,
+        "y": 122,
+        "w": 58,
+        "h": 51
+      },
+      "offset": null,
+      "rotated": false,
+      "confidence": "likely_by_elimination_from_unmapped_block_1_rects"
+    },
+    "block_bomb_actived.png": {
+      "sprite_name": "block_bomb_actived.png",
+      "source_sdt": "fx_block.sdt",
+      "source_texture": "fx_block_0.png",
+      "texture_index": 0,
+      "sprite_index": 9,
+      "frame": 0,
+      "rect": {
+        "x": 169,
+        "y": 86,
+        "w": 32,
+        "h": 32
+      },
+      "offset": {
+        "x": -15,
+        "y": -15
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    "block_arrow_actived.png": {
+      "sprite_name": "block_arrow_actived.png",
+      "source_sdt": "fx_block.sdt",
+      "source_texture": "fx_block_0.png",
+      "texture_index": 0,
+      "sprite_index": 13,
+      "frame": 0,
+      "rect": {
+        "x": 136,
+        "y": 125,
+        "w": 17,
+        "h": 27
+      },
+      "offset": {
+        "x": -7,
+        "y": -12
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    "block_glow_bomb.png": {
+      "sprite_name": "block_glow_bomb.png",
+      "source_sdt": "fx_block.sdt",
+      "source_texture": "fx_block_0.png",
+      "texture_index": 0,
+      "sprite_index": 11,
+      "frame": 0,
+      "rect": {
+        "x": 62,
+        "y": 123,
+        "w": 35,
+        "h": 36
+      },
+      "offset": {
+        "x": -17,
+        "y": -18
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    "block_glow_bow.png": {
+      "sprite_name": "block_glow_bow.png",
+      "source_sdt": "fx_block.sdt",
+      "source_texture": "fx_block_0.png",
+      "texture_index": 0,
+      "sprite_index": 15,
+      "frame": 0,
+      "rect": {
+        "x": 190,
+        "y": 121,
+        "w": 21,
+        "h": 35
+      },
+      "offset": {
+        "x": -9,
+        "y": -14
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    "block_bomb_power_actived.png": {
+      "sprite_name": "block_bomb_power_actived.png",
+      "source_sdt": "fx_block.sdt",
+      "source_texture": "fx_block_0.png",
+      "texture_index": 0,
+      "sprite_index": 8,
+      "frame": 0,
+      "rect": {
+        "x": 130,
+        "y": 88,
+        "w": 28,
+        "h": 28
+      },
+      "offset": {
+        "x": -13,
+        "y": -14
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    "block_arrow_power_actived.png": {
+      "sprite_name": "block_arrow_power_actived.png",
+      "source_sdt": "fx_block.sdt",
+      "source_texture": "fx_block_0.png",
+      "texture_index": 0,
+      "sprite_index": 12,
+      "frame": 0,
+      "rect": {
+        "x": 110,
+        "y": 125,
+        "w": 17,
+        "h": 27
+      },
+      "offset": {
+        "x": -8,
+        "y": -12
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    "block_glow_bomb_power.png": {
+      "sprite_name": "block_glow_bomb_power.png",
+      "source_sdt": "fx_block.sdt",
+      "source_texture": "fx_block_0.png",
+      "texture_index": 0,
+      "sprite_index": 10,
+      "frame": 0,
+      "rect": {
+        "x": 211,
+        "y": 85,
+        "w": 35,
+        "h": 34
+      },
+      "offset": {
+        "x": -17,
+        "y": -17
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    },
+    "block_glow_arrow_power.png": {
+      "sprite_name": "block_glow_arrow_power.png",
+      "source_sdt": "fx_block.sdt",
+      "source_texture": "fx_block_0.png",
+      "texture_index": 0,
+      "sprite_index": 14,
+      "frame": 0,
+      "rect": {
+        "x": 162,
+        "y": 123,
+        "w": 19,
+        "h": 31
+      },
+      "offset": {
+        "x": -8,
+        "y": -13
+      },
+      "rotated": false,
+      "confidence": "confirmed_from_sdt_name_map"
+    }
+  }
+}

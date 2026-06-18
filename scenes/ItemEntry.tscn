@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://l8a23u0l5o6h"]
+
+[ext_resource type="Script" uid="uid://d1gmmtxoa0emb" path="res://scripts/item_entry.gd" id="1_script"]
+
+[node name="ItemEntry" type="Button" unique_id=1430791885]
+custom_minimum_size = Vector2(250, 80)
+offset_right = 250.0
+offset_bottom = 80.0
+script = ExtResource("1_script")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=467920797]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_constants/separation = 10
+
+[node name="IconRect" type="TextureRect" parent="HBoxContainer" unique_id=1943345642]
+custom_minimum_size = Vector2(73, 73)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="VBoxContainer" type="VBoxContainer" parent="HBoxContainer" unique_id=1908655972]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 2
+alignment = 1
+
+[node name="NameLabel" type="Label" parent="HBoxContainer/VBoxContainer" unique_id=1609035689]
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "Loading Item..."
+
+[node name="StatsLabel" type="Label" parent="HBoxContainer/VBoxContainer" unique_id=1824179161]
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "Stats will appear here"

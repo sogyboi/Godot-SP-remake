@@ -1,0 +1,32 @@
+{
+	"favorite_assets": [],
+	"recent_assets": [
+		{
+			"asset_key": "res://ref/sprites/puzzle_bg_3.png",
+			"asset_type": "background",
+			"favorite": false,
+			"label": "puzzle_bg_3.png",
+			"last_used_unix": 1776951439,
+			"metadata": {
+
+			},
+			"mission_id": "land1_loc1_dun1",
+			"resource_path": "res://ref/sprites/puzzle_bg_3.png",
+			"stage_number": 1
+		},
+		{
+			"asset_key": "res://ref/sprites/puzzle_bg_1.png",
+			"asset_type": "background",
+			"favorite": false,
+			"label": "puzzle_bg_1.png",
+			"last_used_unix": 1776951408,
+			"metadata": {
+
+			},
+			"mission_id": "land1_loc1_dun1",
+			"resource_path": "res://ref/sprites/puzzle_bg_1.png",
+			"stage_number": 1
+		}
+	],
+	"schema_version": 2
+}

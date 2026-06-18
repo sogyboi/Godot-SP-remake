@@ -1,0 +1,81 @@
+{
+	"scenes": {
+		"res://scenes/CardInfoPopup.tscn": {
+			"CloseButton/Panel": {
+				"action": "",
+				"anchors": [
+					0.0,
+					0.0,
+					0.0,
+					0.0
+				],
+				"class": "TextureRect",
+				"custom_minimum_size": [
+					100.0,
+					52.0
+				],
+				"mouse_filter": 2.0,
+				"node_name": "Panel",
+				"node_path": "CloseButton/Panel",
+				"position": [
+					8.0,
+					6.0
+				],
+				"runtime_generated": false,
+				"scale": [
+					1.0,
+					1.0
+				],
+				"scene_owned": true,
+				"scene_path": "res://scenes/CardInfoPopup.tscn",
+				"size": [
+					100.0,
+					52.0
+				],
+				"updated_unix": 1779603211.0,
+				"z_index": 0.0
+			}
+		},
+		"res://scenes/EvolveMenuScreen.tscn": {
+			"PickerPanel/Window/CloseButton": {
+				"action": "ui:evolve_picker_close",
+				"anchors": [
+					0.0,
+					0.0,
+					0.0,
+					0.0
+				],
+				"class": "TextureButton",
+				"custom_minimum_size": [
+					82.0,
+					44.0
+				],
+				"mouse_filter": 0,
+				"node_name": "CloseButton",
+				"node_path": "PickerPanel/Window/CloseButton",
+				"position": [
+					396.0,
+					19.0
+				],
+				"runtime_generated": false,
+				"scale": [
+					1.0,
+					1.0
+				],
+				"scene_owned": true,
+				"scene_path": "res://scenes/EvolveMenuScreen.tscn",
+				"size": [
+					150.0,
+					72.0
+				],
+				"updated_unix": 1779686338,
+				"z_index": 0
+			}
+		},
+		"res://scenes/MainMenuIDAReconstruction.tscn": {
+
+		}
+	},
+	"updated_unix": 1779686342,
+	"version": 1
+}

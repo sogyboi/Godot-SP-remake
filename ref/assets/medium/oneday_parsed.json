@@ -1,0 +1,253 @@
+{
+    "metadata": {
+        "source_file": "oneday.plist",
+        "source_path": "C:\\Users\\kylep\\Documents\\godot-spirit-stone-remake\\ref\\assets\\medium\\oneday.plist",
+        "texture_name": "oneday.png",
+        "format": 2,
+        "pixel_format": null,
+        "size": "{1024,1024}",
+        "sprite_count": 8
+    },
+    "sprites": [
+        {
+            "sprite_name": "goldpack_card.png",
+            "source_texture": "oneday.png",
+            "texture_name": "oneday.png",
+            "x": 420,
+            "y": 106,
+            "w": 132,
+            "h": 183,
+            "rect": {
+                "x": 420,
+                "y": 106,
+                "w": 132,
+                "h": 183
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 132,
+                "h": 183
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 132,
+                "h": 183
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "oneday_bar.png",
+            "source_texture": "oneday.png",
+            "texture_name": "oneday.png",
+            "x": 2,
+            "y": 44,
+            "w": 460,
+            "h": 60,
+            "rect": {
+                "x": 2,
+                "y": 44,
+                "w": 460,
+                "h": 60
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 460,
+                "h": 60
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 460,
+                "h": 60
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "oneday_box_back.png",
+            "source_texture": "oneday.png",
+            "texture_name": "oneday.png",
+            "x": 2,
+            "y": 2,
+            "w": 588,
+            "h": 24,
+            "rect": {
+                "x": 2,
+                "y": 2,
+                "w": 588,
+                "h": 24
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 588,
+                "h": 24
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 588,
+                "h": 24
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "oneday_box_in.png",
+            "source_texture": "oneday.png",
+            "texture_name": "oneday.png",
+            "x": 2,
+            "y": 28,
+            "w": 580,
+            "h": 14,
+            "rect": {
+                "x": 2,
+                "y": 28,
+                "w": 580,
+                "h": 14
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 580,
+                "h": 14
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 580,
+                "h": 14
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "onedayimg_1.png",
+            "source_texture": "oneday.png",
+            "texture_name": "oneday.png",
+            "x": 350,
+            "y": 291,
+            "w": 324,
+            "h": 234,
+            "rect": {
+                "x": 350,
+                "y": 291,
+                "w": 324,
+                "h": 234
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 324,
+                "h": 234
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 324,
+                "h": 234
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "onedayimg_2.png",
+            "source_texture": "oneday.png",
+            "texture_name": "oneday.png",
+            "x": 2,
+            "y": 106,
+            "w": 416,
+            "h": 180,
+            "rect": {
+                "x": 2,
+                "y": 106,
+                "w": 416,
+                "h": 180
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 416,
+                "h": 180
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 416,
+                "h": 180
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "onedayimg_bgeffect.png",
+            "source_texture": "oneday.png",
+            "texture_name": "oneday.png",
+            "x": 592,
+            "y": 2,
+            "w": 398,
+            "h": 420,
+            "rect": {
+                "x": 592,
+                "y": 2,
+                "w": 398,
+                "h": 420
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 398,
+                "h": 420
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 398,
+                "h": 420
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "popuimg_bgeffect.png",
+            "source_texture": "oneday.png",
+            "texture_name": "oneday.png",
+            "x": 2,
+            "y": 288,
+            "w": 277,
+            "h": 346,
+            "rect": {
+                "x": 2,
+                "y": 288,
+                "w": 277,
+                "h": 346
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 277,
+                "h": 346
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 277,
+                "h": 346
+            },
+            "rotated": true
+        }
+    ]
+}

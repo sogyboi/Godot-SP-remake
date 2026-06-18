@@ -1,0 +1,488 @@
+{
+  "schema_version": 1,
+  "catalog_id": "world_boss_raid_longevity_fixture_v1",
+  "source_label": "fixture_reconstruction",
+  "truth_boundary": {
+    "status": "fixture/reconstruction",
+    "note": "IDA confirms client screens, endpoint families, parser model names, payload field names, and ScenePuzzle gameMode branches. Exact live seasons, rotations, HP, rewards, rank rows, raid keys, and friend helper inventories remain fixture data until backed by IDA payload captures, proxy/cache JSON, or timestamped screenshots.",
+    "required_backing": [
+      "IDA payload struct or parser evidence",
+      "proxy/cache/server JSON capture",
+      "timestamped gameplay screenshot",
+      "manual QA note linked to the captured account state"
+    ]
+  },
+  "modes": {
+    "worldboss": {
+      "mode": "worldboss",
+      "source_label": "fixture_reconstruction",
+      "title": "WORLD BOSS",
+      "native_title": "WORLDBOSS",
+      "status": {
+        "label": "APPEAR",
+        "display_label": "APPEAR",
+        "state_code_hint": 17,
+        "state_code_label": "WB/RAID_ACTIVE"
+      },
+      "season": {
+        "season_id": "fixture_worldboss_season_041",
+        "label": "Ancient World Boss",
+        "cadence": "server seasonal event with local daily attack reset",
+        "source": "fixture_reconstruction"
+      },
+      "event": {
+        "event_id": "fixture_worldboss_ancient_hellboss",
+        "label": "Ancient Hellboss Appears",
+        "entry_endpoint_hint": "/tmxhswmm11/tmxhsworldboss/worldboss_getlist",
+        "result_endpoint_hint": "/tmxhswmm11/tmxhsworldboss/worldboss_getresult"
+      },
+      "rotation": {
+        "rotation_id": "fixture_wb_rotation_041_seq_41",
+        "boss_id": 100,
+        "boss_name": "Ancient World Boss",
+        "boss_level": 99,
+        "boss_grade": "SPECIAL",
+        "seq": 41,
+        "game_mode": 3,
+        "mode_tag": "world_boss",
+        "current_hp": 741250,
+        "max_hp": 1000000,
+        "join_players": 8124,
+        "battle_hp": 19000,
+        "battle_damage": 6000
+      },
+      "hp": {
+        "current": 741250,
+        "max": 1000000,
+        "last_known_source": "fixture_reconstruction"
+      },
+      "reward_previews": {
+        "preview_rows": [
+          {
+            "id": "wb_damage_top_10",
+            "rank_band": "1-10",
+            "label": "Top Damage Reward",
+            "items": [
+              {"kind": "gold", "amount": 7000},
+              {"kind": "gem", "amount": 25},
+              {"kind": "card_pack", "amount": 1, "label": "Hell Boss Reward"}
+            ],
+            "source": "fixture_reconstruction"
+          },
+          {
+            "id": "wb_participation",
+            "rank_band": "Participation",
+            "label": "Attack Reward",
+            "items": [
+              {"kind": "gold", "amount": 1200},
+              {"kind": "count_reward_progress", "amount": 1, "label": "WorldBoss Count"}
+            ],
+            "source": "fixture_reconstruction"
+          }
+        ],
+        "count_reward_rows": [
+          {
+            "threshold": 10,
+            "label": "WorldBoss Count Reward",
+            "items": [
+              {"kind": "gem", "amount": 5},
+              {"kind": "summon_ticket", "amount": 1}
+            ]
+          }
+        ]
+      },
+      "reward_tiers": [
+        {
+          "id": "wb_rank_1",
+          "label": "WorldBoss Rank 1",
+          "rank_min": 1,
+          "rank_max": 1,
+          "items": [
+            {"kind": "gem", "amount": 300},
+            {"kind": "random_card", "amount": 1, "label": "SR Card", "rarities": ["SR"]}
+          ]
+        },
+        {
+          "id": "wb_rank_2_3",
+          "label": "WorldBoss Rank 2-3",
+          "rank_min": 2,
+          "rank_max": 3,
+          "items": [
+            {"kind": "gem", "amount": 250},
+            {"kind": "random_card", "amount": 1, "label": "SR Card", "rarities": ["SR"]}
+          ]
+        },
+        {
+          "id": "wb_damage_100k",
+          "label": "WorldBoss Damage Reward",
+          "min_damage": 100000,
+          "items": [
+            {"kind": "gem", "amount": 75},
+            {"kind": "gold", "amount": 12000}
+          ]
+        },
+        {
+          "id": "wb_participation",
+          "label": "WorldBoss Participation",
+          "min_damage": 1,
+          "items": [
+            {"kind": "gold", "amount": 2500},
+            {"kind": "count_reward_progress", "amount": 1, "label": "WorldBoss Count"}
+          ]
+        }
+      ],
+      "ranking_fallback_rows": [
+        {"rank": 1, "name": "Scarlet-7", "damage": 982410, "block": 612, "source": "fallback_fixture"},
+        {"rank": 42, "name": "Player", "damage": 184320, "block": 351, "source": "local_fixture"},
+        {"rank": 43, "name": "MoonLoop", "damage": 183900, "block": 344, "source": "fallback_fixture"}
+      ],
+      "result_history_sample_rows": [
+        {"result_id": "wb_result_sample_01", "label": "Last Attack", "damage": 184320, "block": 351, "rank_delta": 3, "outcome": "submitted"},
+        {"result_id": "wb_result_sample_00", "label": "Previous Attack", "damage": 129800, "block": 287, "rank_delta": -1, "outcome": "submitted"}
+      ],
+      "reset": {
+        "cadence": "daily attack count refresh; server owns seasonal boss rollover",
+        "local_reset_hour": 5,
+        "attempts_per_reset": 1,
+        "failure_policy": {
+          "missing_payload": "show fixture row, hide claim affordances, keep truth-boundary warning visible",
+          "stale_rotation": "keep last cached fixture and mark source stale until a new payload capture exists",
+          "commit_failure": "preserve pending attempt id and allow retry-safe result submission"
+        }
+      },
+      "friend_helper_refresh": {
+        "applies": false,
+        "refresh_cadence": "not used by worldboss",
+        "metadata_source": "fixture_reconstruction"
+      },
+      "atlas_frame_hints": [
+        {
+          "atlas": "hellboss",
+          "image": "res://ref/assets/medium/hellboss.png",
+          "frames": "res://ref/assets/medium/hellboss_parsed.json",
+          "sprites": ["hell_boss_bg.png", "hellbosshpbox0.png", "hellbosshpbox1.png", "boss_clear_mini_bg.png"],
+          "usage": "worldboss lobby background, HP shell, mini result preview"
+        },
+        {
+          "atlas": "puzzle",
+          "image": "res://ref/assets/medium/puzzle.png",
+          "frames": "res://ref/assets/medium/puzzle_parsed.json",
+          "sprites": ["hellboss_rank_damage.png", "hellboss_rank_block.png"],
+          "usage": "damage and block ranking labels"
+        }
+      ]
+    },
+    "raid": {
+      "mode": "raid",
+      "source_label": "fixture_reconstruction",
+      "title": "RAID",
+      "native_title": "RAID",
+      "status": {
+        "label": "OPEN",
+        "display_label": "OPEN",
+        "state_code_hint": 17,
+        "state_code_label": "WB/RAID_ACTIVE"
+      },
+      "season": {
+        "season_id": "fixture_raid_week_012",
+        "label": "Infernal Raid Week",
+        "cadence": "raid list refresh with daily attempts",
+        "source": "fixture_reconstruction"
+      },
+      "event": {
+        "event_id": "fixture_raid_infernal_006",
+        "label": "Infernal Raid Boss",
+        "entry_endpoint_hint": "/tmxhswmm11/tmxhsraid/raid_getlist",
+        "result_endpoint_hint": "/tmxhswmm11/tmxhsraid/raid_getresultlist"
+      },
+      "rotation": {
+        "rotation_id": "fixture_raid_rotation_012_seq_12",
+        "boss_id": 6,
+        "boss_name": "Infernal Raid Boss",
+        "boss_level": 64,
+        "boss_grade": "GRADE 3",
+        "seq": 12,
+        "game_mode": 1,
+        "mode_tag": "raid",
+        "raid_key": "sample_raid_key_006",
+        "current_hp": 128300,
+        "max_hp": 180000,
+        "join_players": 18,
+        "battle_hp": 4700,
+        "battle_damage": 2100
+      },
+      "hp": {
+        "current": 128300,
+        "max": 180000,
+        "last_known_source": "fixture_reconstruction"
+      },
+      "reward_previews": {
+        "preview_rows": [
+          {
+            "id": "raid_clear_box",
+            "rank_band": "Clear",
+            "label": "Raid Clear Reward",
+            "items": [
+              {"kind": "gold", "amount": 3200},
+              {"kind": "raid_medal", "amount": 8}
+            ],
+            "source": "fixture_reconstruction"
+          },
+          {
+            "id": "raid_first_attack",
+            "rank_band": "First Attack",
+            "label": "Discovery Reward",
+            "items": [
+              {"kind": "exp", "amount": 1},
+              {"kind": "gold", "amount": 600}
+            ],
+            "source": "fixture_reconstruction"
+          }
+        ],
+        "count_reward_rows": [
+          {
+            "threshold": 5,
+            "label": "Raid Participation Reward",
+            "items": [
+              {"kind": "raid_medal", "amount": 15}
+            ]
+          }
+        ]
+      },
+      "reward_tiers": [
+        {
+          "id": "raid_rank_1",
+          "label": "Raid Rank 1",
+          "rank_min": 1,
+          "rank_max": 1,
+          "items": [
+            {"kind": "raid_medal", "amount": 30},
+            {"kind": "gem", "amount": 80}
+          ]
+        },
+        {
+          "id": "raid_rank_2_3",
+          "label": "Raid Rank 2-3",
+          "rank_min": 2,
+          "rank_max": 3,
+          "items": [
+            {"kind": "raid_medal", "amount": 24},
+            {"kind": "gem", "amount": 50}
+          ]
+        },
+        {
+          "id": "raid_clear_damage",
+          "label": "Raid Damage Reward",
+          "min_damage": 5000,
+          "items": [
+            {"kind": "raid_medal", "amount": 15},
+            {"kind": "gold", "amount": 5000}
+          ]
+        },
+        {
+          "id": "raid_participation",
+          "label": "Raid Participation",
+          "min_damage": 1,
+          "items": [
+            {"kind": "raid_medal", "amount": 8},
+            {"kind": "gold", "amount": 1200}
+          ]
+        }
+      ],
+      "ranking_fallback_rows": [
+        {"rank": 1, "name": "AshNova", "damage": 94120, "clear_count": 4, "source": "fallback_fixture"},
+        {"rank": 8, "name": "Player", "damage": 61420, "clear_count": 1, "source": "local_fixture"},
+        {"rank": 9, "name": "Briar99", "damage": 60810, "clear_count": 1, "source": "fallback_fixture"}
+      ],
+      "result_history_sample_rows": [
+        {"result_id": "raid_result_sample_01", "label": "Raid Turnover", "damage": 61420, "outcome": "damage_logged", "raid_key": "sample_raid_key_006"},
+        {"result_id": "raid_result_sample_00", "label": "First Attack", "damage": 33800, "outcome": "first_attack_end", "raid_key": "sample_raid_key_006"}
+      ],
+      "reset": {
+        "cadence": "daily attack count refresh; raid key and boss list remain server-owned",
+        "local_reset_hour": 5,
+        "attempts_per_reset": 2,
+        "failure_policy": {
+          "missing_payload": "show fixture row, require a captured raid_key before production submission",
+          "stale_rotation": "do not invent a new raid_key; hold the previous fixture as reconstruction-only",
+          "commit_failure": "keep damage row local and retry only with the same raid_key/seq pair"
+        }
+      },
+      "friend_helper_refresh": {
+        "applies": false,
+        "refresh_cadence": "raid list refresh is boss-list based, not friend-helper based",
+        "metadata_source": "fixture_reconstruction"
+      },
+      "atlas_frame_hints": [
+        {
+          "atlas": "hellgate",
+          "image": "res://ref/assets/medium/hellgate.png",
+          "frames": "res://ref/assets/medium/hellgate_parsed.json",
+          "sprites": ["hell_monster_bg.png", "hell_time.png", "hell_time_end.png"],
+          "usage": "raid boss stage frame and timer labels"
+        },
+        {
+          "atlas": "result",
+          "image": "res://ref/assets/medium/result.png",
+          "frames": "res://ref/assets/medium/result_parsed.json",
+          "sprites": ["item_stat_box.png", "moneybag.png"],
+          "usage": "raid reward preview rows"
+        }
+      ]
+    },
+    "bossraid": {
+      "mode": "bossraid",
+      "source_label": "fixture_reconstruction",
+      "title": "BOSS RAID",
+      "native_title": "FRIEND CHAMPION",
+      "status": {
+        "label": "FRIEND SELECT",
+        "display_label": "FRIEND SELECT",
+        "state_code_hint": 16,
+        "state_code_label": "ACTIVE_PIPE"
+      },
+      "season": {
+        "season_id": "fixture_bossraid_friend_rotation_007",
+        "label": "Friend Champion Rotation",
+        "cadence": "friend helper list plus match-count refresh",
+        "source": "fixture_reconstruction"
+      },
+      "event": {
+        "event_id": "fixture_bossraid_friend_006",
+        "label": "Friend Champion Raid",
+        "entry_endpoint_hint": "TCG::SceneBossRaid::onEnter -> HttpRequest::Friends::getList",
+        "result_endpoint_hint": "TCG::SceneBossRaid::cbGoRaid -> HttpRequest::QuestNew::attack"
+      },
+      "rotation": {
+        "rotation_id": "fixture_bossraid_rotation_007_seq_7",
+        "boss_id": 6,
+        "boss_name": "Friend Champion Raid",
+        "boss_level": 58,
+        "boss_grade": "HELPER",
+        "seq": 7,
+        "game_mode": 7,
+        "mode_tag": "boss_raid",
+        "friend_code": "FR-1003",
+        "current_hp": 92300,
+        "max_hp": 130000,
+        "join_players": 4,
+        "battle_hp": 4300,
+        "battle_damage": 2100,
+        "match_count_reset": 6
+      },
+      "hp": {
+        "current": 92300,
+        "max": 130000,
+        "last_known_source": "fixture_reconstruction"
+      },
+      "reward_previews": {
+        "preview_rows": [
+          {
+            "id": "bossraid_helper_clear",
+            "rank_band": "Helper Clear",
+            "label": "Friend Raid Reward",
+            "items": [
+              {"kind": "gold", "amount": 2400},
+              {"kind": "friend_point", "amount": 20}
+            ],
+            "source": "fixture_reconstruction"
+          },
+          {
+            "id": "bossraid_match_chain",
+            "rank_band": "Match Chain",
+            "label": "BossRaid Chain Reward",
+            "items": [
+              {"kind": "helper_refresh_token", "amount": 1}
+            ],
+            "source": "fixture_reconstruction"
+          }
+        ],
+        "count_reward_rows": [
+          {
+            "threshold": 6,
+            "label": "Friend Helper Match Reset",
+            "items": [
+              {"kind": "friend_point", "amount": 30},
+              {"kind": "gold", "amount": 1200}
+            ]
+          }
+        ]
+      },
+      "reward_tiers": [
+        {
+          "id": "bossraid_helper_clear",
+          "label": "BossRaid Helper Clear",
+          "requires_boss_defeated": true,
+          "items": [
+            {"kind": "friend_point", "amount": 35},
+            {"kind": "gold", "amount": 3600}
+          ]
+        },
+        {
+          "id": "bossraid_damage",
+          "label": "BossRaid Damage Reward",
+          "min_damage": 5000,
+          "items": [
+            {"kind": "friend_point", "amount": 24},
+            {"kind": "gold", "amount": 2400}
+          ]
+        },
+        {
+          "id": "bossraid_participation",
+          "label": "BossRaid Participation",
+          "min_damage": 1,
+          "items": [
+            {"kind": "friend_point", "amount": 12},
+            {"kind": "gold", "amount": 900}
+          ]
+        }
+      ],
+      "ranking_fallback_rows": [
+        {"rank": 1, "name": "Friend FR-1001", "damage": 77200, "helper": "Aster", "source": "fallback_fixture"},
+        {"rank": 3, "name": "Player", "damage": 38400, "helper": "FR-1003", "source": "local_fixture"},
+        {"rank": 4, "name": "Friend FR-1004", "damage": 36110, "helper": "Rune", "source": "fallback_fixture"}
+      ],
+      "result_history_sample_rows": [
+        {"result_id": "bossraid_result_sample_01", "label": "Friend Raid", "damage": 38400, "outcome": "helper_match", "friend_code": "FR-1003"},
+        {"result_id": "bossraid_result_sample_00", "label": "Previous Helper", "damage": 27120, "outcome": "helper_match", "friend_code": "FR-1002"}
+      ],
+      "reset": {
+        "cadence": "daily attack count refresh plus helper match_count_reset of 6",
+        "local_reset_hour": 5,
+        "attempts_per_reset": 1,
+        "failure_policy": {
+          "missing_payload": "disable launch until a selected friend/helper row exists; show fixture helper list only as reconstruction",
+          "stale_rotation": "refresh friend list before launch and keep stale helpers visually marked",
+          "commit_failure": "do not decrement helper match count again until the server result is accepted"
+        }
+      },
+      "friend_helper_refresh": {
+        "applies": true,
+        "refresh_cadence": "on BossRaid open, manual friend refresh, and after helper match_count_reset reaches zero",
+        "metadata_source": "fixture_reconstruction",
+        "friend_list_endpoint_hint": "HttpRequest::Friends::getList",
+        "helper_selection_source": "TCG::SceneBossRaid::showFriendList/cbSelectFriend",
+        "sample_helper_rows": [
+          {"friend_code": "FR-1003", "name": "Aster", "helper_unit": "Hell Boss Unit 006", "match_count": 6, "last_refresh": "fixture"},
+          {"friend_code": "FR-1004", "name": "Rune", "helper_unit": "Raid Boss 006", "match_count": 4, "last_refresh": "fixture"}
+        ]
+      },
+      "atlas_frame_hints": [
+        {
+          "atlas": "bossraid",
+          "image": "res://ref/assets/medium/bossraid.png",
+          "frames": "res://ref/assets/medium/bossraid_parsed.json",
+          "sprites": ["boss_stat_box.png"],
+          "usage": "BossRaid stat/helper panel"
+        },
+        {
+          "atlas": "bossclear",
+          "image": "res://ref/assets/medium/bossclear.png",
+          "frames": "res://ref/assets/medium/bossclear_parsed.json",
+          "sprites": ["boss_clear_bg.png", "boss_clear_img.png"],
+          "usage": "BossRaid result-history preview"
+        }
+      ]
+    }
+  }
+}

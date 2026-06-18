@@ -1,0 +1,733 @@
+{
+    "metadata": {
+        "source_file": "hellboss.plist",
+        "source_path": "C:\\Users\\kylep\\Documents\\godot-spirit-stone-remake\\ref\\assets\\medium\\hellboss.plist",
+        "texture_name": "hellboss.png",
+        "format": 2,
+        "pixel_format": null,
+        "size": "{1024,1024}",
+        "sprite_count": 24
+    },
+    "sprites": [
+        {
+            "sprite_name": "boss_clear_mini_bg.png",
+            "source_texture": "hellboss.png",
+            "texture_name": "hellboss.png",
+            "x": 2,
+            "y": 804,
+            "w": 314,
+            "h": 197,
+            "rect": {
+                "x": 2,
+                "y": 804,
+                "w": 314,
+                "h": 197
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 314,
+                "h": 197
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 314,
+                "h": 197
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "boss_clear_mini_img.png",
+            "source_texture": "hellboss.png",
+            "texture_name": "hellboss.png",
+            "x": 446,
+            "y": 710,
+            "w": 286,
+            "h": 157,
+            "rect": {
+                "x": 446,
+                "y": 710,
+                "w": 286,
+                "h": 157
+            },
+            "offset": {
+                "x": 0,
+                "y": 2
+            },
+            "original_size": {
+                "w": 314,
+                "h": 197
+            },
+            "source_color_rect": {
+                "x": 14,
+                "y": 18,
+                "w": 286,
+                "h": 157
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "hell_boss_bg.png",
+            "source_texture": "hellboss.png",
+            "texture_name": "hellboss.png",
+            "x": 2,
+            "y": 2,
+            "w": 594,
+            "h": 220,
+            "rect": {
+                "x": 2,
+                "y": 2,
+                "w": 594,
+                "h": 220
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 594,
+                "h": 220
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 594,
+                "h": 220
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "hell_boss_box_back.png",
+            "source_texture": "hellboss.png",
+            "texture_name": "hellboss.png",
+            "x": 784,
+            "y": 2,
+            "w": 608,
+            "h": 24,
+            "rect": {
+                "x": 784,
+                "y": 2,
+                "w": 608,
+                "h": 24
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 608,
+                "h": 24
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 608,
+                "h": 24
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "hell_boss_box_over.png",
+            "source_texture": "hellboss.png",
+            "texture_name": "hellboss.png",
+            "x": 784,
+            "y": 612,
+            "w": 7,
+            "h": 24,
+            "rect": {
+                "x": 784,
+                "y": 612,
+                "w": 7,
+                "h": 24
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 7,
+                "h": 24
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 7,
+                "h": 24
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "hell_boss_box_red.png",
+            "source_texture": "hellboss.png",
+            "texture_name": "hellboss.png",
+            "x": 810,
+            "y": 2,
+            "w": 600,
+            "h": 14,
+            "rect": {
+                "x": 810,
+                "y": 2,
+                "w": 600,
+                "h": 14
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 600,
+                "h": 14
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 600,
+                "h": 14
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "hellboss_ba_special.png",
+            "source_texture": "hellboss.png",
+            "texture_name": "hellboss.png",
+            "x": 598,
+            "y": 598,
+            "w": 119,
+            "h": 109,
+            "rect": {
+                "x": 598,
+                "y": 598,
+                "w": 119,
+                "h": 109
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 119,
+                "h": 109
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 119,
+                "h": 109
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "hellboss_th_special.png",
+            "source_texture": "hellboss.png",
+            "texture_name": "hellboss.png",
+            "x": 716,
+            "y": 926,
+            "w": 100,
+            "h": 92,
+            "rect": {
+                "x": 716,
+                "y": 926,
+                "w": 100,
+                "h": 92
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 100,
+                "h": 92
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 100,
+                "h": 92
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "hellbossbox_1.png",
+            "source_texture": "hellboss.png",
+            "texture_name": "hellboss.png",
+            "x": 2,
+            "y": 628,
+            "w": 594,
+            "h": 80,
+            "rect": {
+                "x": 2,
+                "y": 628,
+                "w": 594,
+                "h": 80
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 594,
+                "h": 80
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 594,
+                "h": 80
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "hellbossbox_2.png",
+            "source_texture": "hellboss.png",
+            "texture_name": "hellboss.png",
+            "x": 2,
+            "y": 426,
+            "w": 594,
+            "h": 200,
+            "rect": {
+                "x": 2,
+                "y": 426,
+                "w": 594,
+                "h": 200
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 594,
+                "h": 200
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 594,
+                "h": 200
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "hellbossbox_3.png",
+            "source_texture": "hellboss.png",
+            "texture_name": "hellboss.png",
+            "x": 826,
+            "y": 2,
+            "w": 388,
+            "h": 80,
+            "rect": {
+                "x": 826,
+                "y": 2,
+                "w": 388,
+                "h": 80
+            },
+            "offset": {
+                "x": 88,
+                "y": 47
+            },
+            "original_size": {
+                "w": 594,
+                "h": 200
+            },
+            "source_color_rect": {
+                "x": 191,
+                "y": 13,
+                "w": 388,
+                "h": 80
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "hellbosshpbox0.png",
+            "source_texture": "hellboss.png",
+            "texture_name": "hellboss.png",
+            "x": 908,
+            "y": 2,
+            "w": 376,
+            "h": 20,
+            "rect": {
+                "x": 908,
+                "y": 2,
+                "w": 376,
+                "h": 20
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 376,
+                "h": 20
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 376,
+                "h": 20
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "hellbosshpbox1.png",
+            "source_texture": "hellboss.png",
+            "texture_name": "hellboss.png",
+            "x": 930,
+            "y": 2,
+            "w": 344,
+            "h": 12,
+            "rect": {
+                "x": 930,
+                "y": 2,
+                "w": 344,
+                "h": 12
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 344,
+                "h": 12
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 344,
+                "h": 12
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "hellgatebox_4.png",
+            "source_texture": "hellboss.png",
+            "texture_name": "hellboss.png",
+            "x": 598,
+            "y": 2,
+            "w": 594,
+            "h": 150,
+            "rect": {
+                "x": 598,
+                "y": 2,
+                "w": 594,
+                "h": 150
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 594,
+                "h": 150
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 594,
+                "h": 150
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "hellgatebox_5.png",
+            "source_texture": "hellboss.png",
+            "texture_name": "hellboss.png",
+            "x": 2,
+            "y": 224,
+            "w": 594,
+            "h": 200,
+            "rect": {
+                "x": 2,
+                "y": 224,
+                "w": 594,
+                "h": 200
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 594,
+                "h": 200
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 594,
+                "h": 200
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "hellmon_free.png",
+            "source_texture": "hellboss.png",
+            "texture_name": "hellboss.png",
+            "x": 719,
+            "y": 644,
+            "w": 74,
+            "h": 63,
+            "rect": {
+                "x": 719,
+                "y": 644,
+                "w": 74,
+                "h": 63
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 74,
+                "h": 63
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 74,
+                "h": 63
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "hellmon_x2.png",
+            "source_texture": "hellboss.png",
+            "texture_name": "hellboss.png",
+            "x": 605,
+            "y": 925,
+            "w": 109,
+            "h": 96,
+            "rect": {
+                "x": 605,
+                "y": 925,
+                "w": 109,
+                "h": 96
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 109,
+                "h": 96
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 109,
+                "h": 96
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "tutorial_fever.png",
+            "source_texture": "hellboss.png",
+            "texture_name": "hellboss.png",
+            "x": 2,
+            "y": 710,
+            "w": 428,
+            "h": 92,
+            "rect": {
+                "x": 2,
+                "y": 710,
+                "w": 428,
+                "h": 92
+            },
+            "offset": {
+                "x": -1,
+                "y": 0
+            },
+            "original_size": {
+                "w": 430,
+                "h": 92
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 428,
+                "h": 92
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "ui_rl.png",
+            "source_texture": "hellboss.png",
+            "texture_name": "hellboss.png",
+            "x": 750,
+            "y": 2,
+            "w": 640,
+            "h": 32,
+            "rect": {
+                "x": 750,
+                "y": 2,
+                "w": 640,
+                "h": 32
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 640,
+                "h": 32
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 640,
+                "h": 32
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "x10_text.png",
+            "source_texture": "hellboss.png",
+            "texture_name": "hellboss.png",
+            "x": 318,
+            "y": 804,
+            "w": 214,
+            "h": 126,
+            "rect": {
+                "x": 318,
+                "y": 804,
+                "w": 214,
+                "h": 126
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 220,
+                "h": 150
+            },
+            "source_color_rect": {
+                "x": 3,
+                "y": 12,
+                "w": 214,
+                "h": 126
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "x2_text.png",
+            "source_texture": "hellboss.png",
+            "texture_name": "hellboss.png",
+            "x": 826,
+            "y": 392,
+            "w": 214,
+            "h": 152,
+            "rect": {
+                "x": 826,
+                "y": 392,
+                "w": 214,
+                "h": 152
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 214,
+                "h": 160
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 4,
+                "w": 214,
+                "h": 152
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "x3_text.png",
+            "source_texture": "hellboss.png",
+            "texture_name": "hellboss.png",
+            "x": 605,
+            "y": 709,
+            "w": 214,
+            "h": 156,
+            "rect": {
+                "x": 605,
+                "y": 709,
+                "w": 214,
+                "h": 156
+            },
+            "offset": {
+                "x": 0,
+                "y": 1
+            },
+            "original_size": {
+                "w": 214,
+                "h": 160
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 1,
+                "w": 214,
+                "h": 156
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "x5_text.png",
+            "source_texture": "hellboss.png",
+            "texture_name": "hellboss.png",
+            "x": 763,
+            "y": 764,
+            "w": 214,
+            "h": 160,
+            "rect": {
+                "x": 763,
+                "y": 764,
+                "w": 214,
+                "h": 160
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 214,
+                "h": 160
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 214,
+                "h": 160
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "x6_text.png",
+            "source_texture": "hellboss.png",
+            "texture_name": "hellboss.png",
+            "x": 810,
+            "y": 608,
+            "w": 212,
+            "h": 154,
+            "rect": {
+                "x": 810,
+                "y": 608,
+                "w": 212,
+                "h": 154
+            },
+            "offset": {
+                "x": -1,
+                "y": -2
+            },
+            "original_size": {
+                "w": 214,
+                "h": 160
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 5,
+                "w": 212,
+                "h": 154
+            },
+            "rotated": false
+        }
+    ]
+}

@@ -1,0 +1,620 @@
+[gd_scene format=3 uid="uid://cqbqf0waosn3s"]
+
+[ext_resource type="Script" uid="uid://pb5dotmfjmoh" path="res://scripts/battle_end_reward_reveal_test.gd" id="1_script"]
+[ext_resource type="Texture2D" uid="uid://dqmgqjn3r5lqr" path="res://ref/assets/main_bg.jpg" id="2_mainbg"]
+[ext_resource type="Texture2D" uid="uid://b271bcme15njh" path="res://ref/sprites/temple_bg.jpg" id="3_temple"]
+[ext_resource type="Texture2D" uid="uid://esng8xwpi2pv" path="res://ref/assets/medium/effect.png" id="4_effect"]
+[ext_resource type="Texture2D" uid="uid://c4iqxlvui8rdt" path="res://ref/assets/medium/reward.png" id="5_reward"]
+[ext_resource type="Texture2D" uid="uid://br2j2uovktgqj" path="res://ref/assets/medium/locallabel_en.png" id="8_label"]
+[ext_resource type="Texture2D" uid="uid://c2i45f1qj34u2" path="res://ref/assets/medium/magic_ui_0.png" id="9_magic"]
+[ext_resource type="Texture2D" uid="uid://di3na6gmub1m2" path="res://ref/sprites/card_013.jpg" id="10_card"]
+[ext_resource type="Texture2D" uid="uid://di7ud0oea6ebm" path="res://ref/sprites/card_frame_hero_sword_l.png" id="11_frame"]
+[ext_resource type="AudioStream" uid="uid://yvn4ofgciw17" path="res://ref/sfx/chest_open.mp3" id="12_chest"]
+[ext_resource type="AudioStream" uid="uid://c3ys5dmuikxyo" path="res://ref/sfx/ui_victory.mp3" id="13_victory"]
+
+[sub_resource type="AtlasTexture" id="SkillEffectUi1"]
+atlas = ExtResource("4_effect")
+region = Rect2(2, 387, 327, 424)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="EffectImg1"]
+atlas = ExtResource("4_effect")
+region = Rect2(331, 414, 640, 124)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="Marble0"]
+atlas = ExtResource("5_reward")
+region = Rect2(844, 875, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="Marble1"]
+atlas = ExtResource("5_reward")
+region = Rect2(844, 745, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="Marble2"]
+atlas = ExtResource("5_reward")
+region = Rect2(714, 784, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="Marble3"]
+atlas = ExtResource("5_reward")
+region = Rect2(584, 801, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="Marble4"]
+atlas = ExtResource("5_reward")
+region = Rect2(454, 801, 128, 128)
+filter_clip = true
+
+[sub_resource type="SpriteFrames" id="MarbleFrames"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("Marble0")
+}, {
+"duration": 1.0,
+"texture": SubResource("Marble1")
+}, {
+"duration": 1.0,
+"texture": SubResource("Marble2")
+}, {
+"duration": 1.0,
+"texture": SubResource("Marble3")
+}, {
+"duration": 1.0,
+"texture": SubResource("Marble4")
+}],
+"loop": true,
+"name": &"default",
+"speed": 30.0
+}]
+
+[sub_resource type="AtlasTexture" id="MarbleLight"]
+atlas = ExtResource("5_reward")
+region = Rect2(324, 773, 128, 128)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="MarbleLight1"]
+atlas = ExtResource("5_reward")
+region = Rect2(593, 484, 172, 172)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="MarbleLight2"]
+atlas = ExtResource("5_reward")
+region = Rect2(915, 179, 71, 279)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="MarblePiece0"]
+atlas = ExtResource("5_reward")
+region = Rect2(552, 241, 39, 36)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="MarblePiece1"]
+atlas = ExtResource("5_reward")
+region = Rect2(552, 188, 39, 51)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="MarblePiece2"]
+atlas = ExtResource("5_reward")
+region = Rect2(550, 279, 41, 57)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="MarblePiece3"]
+atlas = ExtResource("5_reward")
+region = Rect2(900, 662, 37, 35)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="MarblePiece4"]
+atlas = ExtResource("5_reward")
+region = Rect2(902, 612, 48, 52)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="MarblePiece5"]
+atlas = ExtResource("5_reward")
+region = Rect2(902, 570, 53, 40)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="MarblePiece6"]
+atlas = ExtResource("5_reward")
+region = Rect2(481, 623, 61, 48)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="MarblePiece7"]
+atlas = ExtResource("5_reward")
+region = Rect2(915, 460, 70, 55)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="MarblePiece8"]
+atlas = ExtResource("5_reward")
+region = Rect2(956, 638, 41, 38)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="MarblePiece9"]
+atlas = ExtResource("5_reward")
+region = Rect2(484, 188, 53, 66)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="MarblePiece10"]
+atlas = ExtResource("5_reward")
+region = Rect2(546, 610, 49, 43)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="EffectImg4"]
+atlas = ExtResource("4_effect")
+region = Rect2(331, 646, 640, 56)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="TouchToSkip"]
+atlas = ExtResource("8_label")
+region = Rect2(2, 715, 137, 23)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="TouchToSkipOv"]
+atlas = ExtResource("8_label")
+region = Rect2(2, 655, 145, 31)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="LightningA0"]
+atlas = ExtResource("5_reward")
+region = Rect2(2, 188, 320, 480)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="LightningA1"]
+atlas = ExtResource("5_reward")
+region = Rect2(2, 517, 320, 480)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="UltraRare"]
+atlas = ExtResource("8_label")
+region = Rect2(601, 55, 404, 51)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="UltraRareWhite"]
+atlas = ExtResource("8_label")
+region = Rect2(602, 2, 404, 51)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="EffectImg2"]
+atlas = ExtResource("4_effect")
+region = Rect2(331, 762, 633, 56)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AttLabel"]
+atlas = ExtResource("8_label")
+region = Rect2(242, 827, 59, 26)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="HpLabel"]
+atlas = ExtResource("8_label")
+region = Rect2(286, 859, 40, 26)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="ForLabel"]
+atlas = ExtResource("8_label")
+region = Rect2(231, 855, 53, 20)
+filter_clip = true
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_dpqfb"]
+load_path = "res://.godot/imported/card_frame_hero_sword_l.png-8b41e5819a96df3eafa13fd3c9856d4e.ctex"
+
+[node name="BattleEndRewardRevealTest" type="Node2D" unique_id=356294305]
+script = ExtResource("1_script")
+
+[node name="ResultLayer" type="Node2D" parent="." unique_id=1592604361]
+
+[node name="MainBg" type="Sprite2D" parent="ResultLayer" unique_id=1383470756]
+position = Vector2(320, 568)
+texture = ExtResource("2_mainbg")
+
+[node name="DarkOverlay" type="ColorRect" parent="ResultLayer" unique_id=1419382233]
+offset_right = 640.0
+offset_bottom = 1136.0
+color = Color(0, 0, 0, 0.55)
+
+[node name="ResultCardGlow" type="Sprite2D" parent="ResultLayer" unique_id=630306401]
+position = Vector2(320, 547)
+scale = Vector2(1.2232416, 1.1556604)
+texture = SubResource("SkillEffectUi1")
+
+[node name="ResultCardGroup" type="Node2D" parent="ResultLayer" unique_id=1249605868]
+position = Vector2(320, 548)
+scale = Vector2(0.72, 0.72)
+
+[node name="currecnt party leader card art" type="Sprite2D" parent="ResultLayer/ResultCardGroup" unique_id=602232312]
+visible = false
+texture = ExtResource("10_card")
+
+[node name="current party leader card boarder_" type="Sprite2D" parent="ResultLayer/ResultCardGroup" unique_id=301022444]
+visible = false
+position = Vector2(5.2452087e-06, 0)
+scale = Vector2(0.78347564, 0.75)
+texture = ExtResource("11_frame")
+
+[node name="LeaderCardHoverHost" type="Control" parent="ResultLayer/ResultCardGroup" unique_id=1010191586]
+layout_mode = 3
+anchors_preset = 0
+offset_left = -150.0
+offset_top = -195.0
+offset_right = 150.0
+offset_bottom = 195.0
+
+[node name="CardBack" type="TextureRect" parent="ResultLayer/ResultCardGroup/LeaderCardHoverHost" unique_id=1325566611]
+layout_mode = 0
+offset_top = 4.0
+offset_right = 300.0
+offset_bottom = 394.0
+texture = ExtResource("10_card")
+expand_mode = 1
+
+[node name="ResultTopBurstEffectImg1" type="Sprite2D" parent="ResultLayer" unique_id=661496606]
+position = Vector2(320, 80)
+texture = SubResource("EffectImg1")
+
+[node name="ResultInfoPanel" type="ColorRect" parent="ResultLayer" unique_id=1167112175]
+offset_top = 934.0
+offset_right = 640.0
+offset_bottom = 1038.0
+color = Color(0.82, 0.82, 0.78, 0.42)
+
+[node name="ResultInfoText" type="Label" parent="ResultLayer/ResultInfoPanel" unique_id=1475553393]
+layout_mode = 0
+offset_left = 88.0
+offset_top = 12.0
+offset_right = 552.0
+offset_bottom = 90.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 30
+text = "You won the battle.
++1 Exp        1500 GOLD"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="RewardLayer" type="Node2D" parent="." unique_id=345209717]
+visible = false
+
+[node name="IntroOrbSequence" type="Node2D" parent="RewardLayer" unique_id=35628694]
+
+[node name="TempleBg" type="Sprite2D" parent="RewardLayer/IntroOrbSequence" unique_id=1518975555]
+position = Vector2(320, 568)
+texture = ExtResource("3_temple")
+
+[node name="DarkOverlay" type="ColorRect" parent="RewardLayer/IntroOrbSequence" unique_id=947972802]
+offset_right = 640.0
+offset_bottom = 1136.0
+color = Color(0, 0, 0, 0.66)
+
+[node name="EditableAnimationAnchors" type="Node2D" parent="RewardLayer/IntroOrbSequence" unique_id=342297788]
+
+[node name="OrbBurstCenter" type="Marker2D" parent="RewardLayer/IntroOrbSequence/EditableAnimationAnchors" unique_id=1384065599]
+position = Vector2(320, 922)
+
+[node name="MarbleLightEnd" type="Marker2D" parent="RewardLayer/IntroOrbSequence/EditableAnimationAnchors" unique_id=1122857086]
+position = Vector2(320, 802)
+
+[node name="MagicUi0" type="Sprite2D" parent="RewardLayer/IntroOrbSequence" unique_id=1604320968]
+position = Vector2(320, 568)
+texture = ExtResource("9_magic")
+
+[node name="CardDropParticleApprox" type="CPUParticles2D" parent="RewardLayer/IntroOrbSequence" unique_id=1183835023]
+position = Vector2(320, 922)
+amount = 96
+lifetime = 2.8
+emission_shape = 1
+emission_sphere_radius = 18.0
+gravity = Vector2(0, -276)
+initial_velocity_min = 6.0
+initial_velocity_max = 217.0
+scale_amount_min = 1.2
+scale_amount_max = 2.8
+color = Color(1, 0.84, 0.36, 0.8)
+
+[node name="MarbleOrb" type="AnimatedSprite2D" parent="RewardLayer/IntroOrbSequence" unique_id=1500978734]
+position = Vector2(320, 922)
+sprite_frames = SubResource("MarbleFrames")
+
+[node name="MarbleLight" type="Sprite2D" parent="RewardLayer/IntroOrbSequence" unique_id=1310055442]
+visible = false
+position = Vector2(320, 922)
+texture = SubResource("MarbleLight")
+
+[node name="MarbleLight1CallbackFlash" type="Sprite2D" parent="RewardLayer/IntroOrbSequence" unique_id=1349174831]
+visible = false
+position = Vector2(320, 922)
+texture = SubResource("MarbleLight1")
+
+[node name="MarbleLight2A" type="Sprite2D" parent="RewardLayer/IntroOrbSequence" unique_id=369410278]
+visible = false
+position = Vector2(320, 922)
+rotation = 0.523599
+texture = SubResource("MarbleLight2")
+
+[node name="MarbleLight2B" type="Sprite2D" parent="RewardLayer/IntroOrbSequence" unique_id=1918114859]
+visible = false
+position = Vector2(320, 922)
+rotation = -0.610865
+texture = SubResource("MarbleLight2")
+
+[node name="MarblePieces" type="Node2D" parent="RewardLayer/IntroOrbSequence" unique_id=731149099]
+
+[node name="MarblePiece0_offset_-18_16" type="Sprite2D" parent="RewardLayer/IntroOrbSequence/MarblePieces" unique_id=1659905626]
+position = Vector2(284, 890)
+texture = SubResource("MarblePiece0")
+
+[node name="MarblePiece1_offset_-6_18" type="Sprite2D" parent="RewardLayer/IntroOrbSequence/MarblePieces" unique_id=505773086]
+position = Vector2(308, 886)
+texture = SubResource("MarblePiece1")
+
+[node name="MarblePiece2_offset_6_17" type="Sprite2D" parent="RewardLayer/IntroOrbSequence/MarblePieces" unique_id=1355230104]
+position = Vector2(332, 888)
+texture = SubResource("MarblePiece2")
+
+[node name="MarblePiece3_offset_19_15" type="Sprite2D" parent="RewardLayer/IntroOrbSequence/MarblePieces" unique_id=965002212]
+position = Vector2(358, 892)
+texture = SubResource("MarblePiece3")
+
+[node name="MarblePiece4_offset_-20_1" type="Sprite2D" parent="RewardLayer/IntroOrbSequence/MarblePieces" unique_id=564545807]
+position = Vector2(280, 920)
+texture = SubResource("MarblePiece4")
+
+[node name="MarblePiece5_offset_-4_3" type="Sprite2D" parent="RewardLayer/IntroOrbSequence/MarblePieces" unique_id=1110637808]
+position = Vector2(312, 916)
+texture = SubResource("MarblePiece5")
+
+[node name="MarblePiece6_offset_15_-2" type="Sprite2D" parent="RewardLayer/IntroOrbSequence/MarblePieces" unique_id=1836925105]
+position = Vector2(350, 926)
+texture = SubResource("MarblePiece6")
+
+[node name="MarblePiece7_offset_-13_-12" type="Sprite2D" parent="RewardLayer/IntroOrbSequence/MarblePieces" unique_id=2110508424]
+position = Vector2(294, 946)
+texture = SubResource("MarblePiece7")
+
+[node name="MarblePiece8_offset_-11_-21" type="Sprite2D" parent="RewardLayer/IntroOrbSequence/MarblePieces" unique_id=222153673]
+position = Vector2(298, 964)
+texture = SubResource("MarblePiece8")
+
+[node name="MarblePiece9_offset_4_-15" type="Sprite2D" parent="RewardLayer/IntroOrbSequence/MarblePieces" unique_id=554456687]
+position = Vector2(328, 952)
+texture = SubResource("MarblePiece9")
+
+[node name="MarblePiece10_offset_16_-17" type="Sprite2D" parent="RewardLayer/IntroOrbSequence/MarblePieces" unique_id=562643077]
+position = Vector2(352, 956)
+texture = SubResource("MarblePiece10")
+
+[node name="TopBurstEffectImg1" type="Sprite2D" parent="RewardLayer/IntroOrbSequence" unique_id=208801104]
+visible = false
+position = Vector2(320, 80)
+texture = SubResource("EffectImg1")
+
+[node name="RewardTitleLabel" type="Label" parent="RewardLayer/IntroOrbSequence" unique_id=1123180068]
+visible = false
+offset_left = 120.0
+offset_top = 56.0
+offset_right = 520.0
+offset_bottom = 104.0
+theme_override_colors/font_color = Color(1, 0.93, 0.62, 1)
+theme_override_font_sizes/font_size = 30
+text = "GET CARD"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BottomEffectImg4" type="Sprite2D" parent="RewardLayer/IntroOrbSequence" unique_id=1241418367]
+position = Vector2(320, 1106)
+texture = SubResource("EffectImg4")
+
+[node name="TouchToSkip" type="Sprite2D" parent="RewardLayer/IntroOrbSequence" unique_id=292602189]
+position = Vector2(320, 1106)
+texture = SubResource("TouchToSkip")
+
+[node name="TouchToSkipOverlay" type="Sprite2D" parent="RewardLayer/IntroOrbSequence" unique_id=1043779071]
+position = Vector2(320, 1106)
+texture = SubResource("TouchToSkipOv")
+
+[node name="CardOpenSequence" type="Node2D" parent="RewardLayer" unique_id=90249603]
+
+[node name="TempleBg" type="Sprite2D" parent="RewardLayer/CardOpenSequence" unique_id=491888935]
+position = Vector2(320, 568)
+texture = ExtResource("3_temple")
+
+[node name="DarkOverlay" type="ColorRect" parent="RewardLayer/CardOpenSequence" unique_id=273113625]
+offset_right = 640.0
+offset_bottom = 1136.0
+color = Color(0, 0, 0, 0.66)
+
+[node name="EditableAnimationAnchors" type="Node2D" parent="RewardLayer/CardOpenSequence" unique_id=1222569580]
+
+[node name="CardNameSlideStart" type="Marker2D" parent="RewardLayer/CardOpenSequence/EditableAnimationAnchors" unique_id=1258085844]
+position = Vector2(330, 90)
+
+[node name="AtkPanelSlideStart" type="Marker2D" parent="RewardLayer/CardOpenSequence/EditableAnimationAnchors" unique_id=1631133589]
+position = Vector2(810, 888)
+
+[node name="HpForPanelSlideStart" type="Marker2D" parent="RewardLayer/CardOpenSequence/EditableAnimationAnchors" unique_id=1836049733]
+position = Vector2(760, 952)
+
+[node name="LightningA0" type="Sprite2D" parent="RewardLayer/CardOpenSequence" unique_id=1784063236]
+visible = false
+position = Vector2(320, 160)
+texture = SubResource("LightningA0")
+
+[node name="LightningA1" type="Sprite2D" parent="RewardLayer/CardOpenSequence" unique_id=1459132743]
+visible = false
+position = Vector2(320, 160)
+texture = SubResource("LightningA1")
+
+[node name="CardGlowSkilleffectui1" type="Sprite2D" parent="RewardLayer/CardOpenSequence" unique_id=565622882]
+position = Vector2(320, 548)
+scale = Vector2(1.205, 1.205)
+texture = SubResource("SkillEffectUi1")
+
+[node name="RewardCardGroup" type="Node2D" parent="RewardLayer/CardOpenSequence" unique_id=770400477]
+visible = false
+position = Vector2(320, 548)
+scale = Vector2(0.72, 0.72)
+
+[node name="CardArt" type="Sprite2D" parent="RewardLayer/CardOpenSequence/RewardCardGroup" unique_id=979992819]
+visible = false
+texture = ExtResource("10_card")
+
+[node name="CardFrame" type="Sprite2D" parent="RewardLayer/CardOpenSequence/RewardCardGroup" unique_id=2121025498]
+visible = false
+scale = Vector2(0.785, 0.75)
+texture = ExtResource("11_frame")
+
+[node name="RewardCardHoverHost" type="Control" parent="RewardLayer/CardOpenSequence/RewardCardGroup" unique_id=935930243]
+layout_mode = 3
+anchors_preset = 0
+offset_left = -150.0
+offset_top = -195.0
+offset_right = 150.0
+offset_bottom = 195.0
+
+[node name="CardBack" type="TextureRect" parent="RewardLayer/CardOpenSequence/RewardCardGroup/RewardCardHoverHost" unique_id=1650969807]
+layout_mode = 0
+offset_top = 4.0
+offset_right = 300.0
+offset_bottom = 394.0
+texture = ExtResource("10_card")
+expand_mode = 1
+
+[node name="FireworksApprox" type="CPUParticles2D" parent="RewardLayer/CardOpenSequence" unique_id=799123076]
+visible = false
+position = Vector2(320, 368)
+emitting = false
+amount = 90
+lifetime = 1.25
+one_shot = true
+explosiveness = 0.85
+emission_shape = 1
+emission_sphere_radius = 12.0
+gravity = Vector2(0, 42)
+initial_velocity_min = 120.0
+initial_velocity_max = 280.0
+scale_amount_min = 1.2
+scale_amount_max = 3.5
+color = Color(1, 0.78, 0.3, 0.95)
+
+[node name="TopBurstEffectImg1" type="Sprite2D" parent="RewardLayer/CardOpenSequence" unique_id=162524908]
+position = Vector2(320, 80)
+texture = SubResource("EffectImg1")
+
+[node name="TopMarbleLight" type="Sprite2D" parent="RewardLayer/CardOpenSequence" unique_id=129861232]
+visible = false
+position = Vector2(320, 80)
+texture = SubResource("MarbleLight")
+
+[node name="RarityBannerUltraRare" type="Sprite2D" parent="RewardLayer/CardOpenSequence" unique_id=1238565010]
+visible = false
+position = Vector2(320, 60)
+texture = SubResource("UltraRare")
+
+[node name="RarityBannerUltraRareWhiteFlash" type="Sprite2D" parent="RewardLayer/CardOpenSequence" unique_id=530500287]
+visible = false
+position = Vector2(320, 60)
+texture = SubResource("UltraRareWhite")
+
+[node name="CardNameLabel" type="Label" parent="RewardLayer/CardOpenSequence" unique_id=2043287911]
+visible = false
+offset_left = 150.0
+offset_top = 90.0
+offset_right = 490.0
+offset_bottom = 130.0
+theme_override_colors/font_color = Color(1, 0.93, 0.62, 1)
+theme_override_font_sizes/font_size = 24
+text = "Temple Knight"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="AtkPanel" type="Node2D" parent="RewardLayer/CardOpenSequence" unique_id=1806573029]
+visible = false
+position = Vector2(490, 888)
+
+[node name="Panel" type="Sprite2D" parent="RewardLayer/CardOpenSequence/AtkPanel" unique_id=1547937743]
+texture = SubResource("EffectImg2")
+
+[node name="AttLabel" type="Sprite2D" parent="RewardLayer/CardOpenSequence/AtkPanel" unique_id=468340989]
+position = Vector2(-210, 0)
+texture = SubResource("AttLabel")
+
+[node name="AtkValue" type="Label" parent="RewardLayer/CardOpenSequence/AtkPanel" unique_id=833545054]
+offset_left = -126.0
+offset_top = -18.0
+offset_right = 34.0
+offset_bottom = 18.0
+theme_override_colors/font_color = Color(1, 0.93, 0.5, 1)
+theme_override_font_sizes/font_size = 28
+text = "297"
+vertical_alignment = 1
+
+[node name="HpForPanel" type="Node2D" parent="RewardLayer/CardOpenSequence" unique_id=634622777]
+visible = false
+position = Vector2(440, 952)
+
+[node name="Panel" type="Sprite2D" parent="RewardLayer/CardOpenSequence/HpForPanel" unique_id=1943390232]
+texture = SubResource("EffectImg2")
+
+[node name="HpLabel" type="Sprite2D" parent="RewardLayer/CardOpenSequence/HpForPanel" unique_id=367112946]
+position = Vector2(-190, 0)
+texture = SubResource("HpLabel")
+
+[node name="HpValue" type="Label" parent="RewardLayer/CardOpenSequence/HpForPanel" unique_id=493123878]
+offset_left = -126.0
+offset_top = -18.0
+offset_right = 34.0
+offset_bottom = 18.0
+theme_override_colors/font_color = Color(1, 0.93, 0.5, 1)
+theme_override_font_sizes/font_size = 28
+text = "4225"
+vertical_alignment = 1
+
+[node name="ForLabel" type="Sprite2D" parent="RewardLayer/CardOpenSequence/HpForPanel" unique_id=1508920232]
+position = Vector2(52, 0)
+texture = SubResource("ForLabel")
+
+[node name="ForValue" type="Label" parent="RewardLayer/CardOpenSequence/HpForPanel" unique_id=63629818]
+offset_left = 112.0
+offset_top = -18.0
+offset_right = 250.0
+offset_bottom = 18.0
+theme_override_colors/font_color = Color(1, 0.93, 0.5, 1)
+theme_override_font_sizes/font_size = 28
+text = "68"
+vertical_alignment = 1
+
+[node name="BottomEffectImg4" type="Sprite2D" parent="RewardLayer/CardOpenSequence" unique_id=1832772966]
+position = Vector2(320, 1106)
+texture = SubResource("EffectImg4")
+
+[node name="TouchToSkip" type="Sprite2D" parent="RewardLayer/CardOpenSequence" unique_id=1889427759]
+position = Vector2(320, 1106)
+texture = SubResource("TouchToSkip")
+
+[node name="TouchToSkipOverlay" type="Sprite2D" parent="RewardLayer/CardOpenSequence" unique_id=287227204]
+position = Vector2(320, 1106)
+texture = SubResource("TouchToSkipOv")
+
+[node name="PopupChestOpenDecodedGuide_ui11_missing" type="Node2D" parent="." unique_id=401530719]
+visible = false
+
+[node name="MissingUi11Note" type="Label" parent="PopupChestOpenDecodedGuide_ui11_missing" unique_id=657688952]
+offset_left = 30.0
+offset_top = 30.0
+offset_right = 610.0
+offset_bottom = 120.0
+theme_override_colors/font_color = Color(1, 0.82, 0.45, 1)
+theme_override_font_sizes/font_size = 18
+text = "PopupChestOpen IDs 126-135 decode to ui.sdt / ui_11.png rectangles. ui_11.png is not present, so this guide is hidden until the texture is recovered."
+autowrap_mode = 3
+
+[node name="Audio" type="Node" parent="." unique_id=236940249]
+
+[node name="ChestOpen" type="AudioStreamPlayer" parent="Audio" unique_id=912938172]
+stream = ExtResource("12_chest")
+
+[node name="UiVictory" type="AudioStreamPlayer" parent="Audio" unique_id=625363259]
+stream = ExtResource("13_victory")
+
+[node name="CardFrame" type="Sprite2D" parent="." unique_id=1878423049]
+visible = false
+scale = Vector2(0.68, 0.75)
+texture = SubResource("CompressedTexture2D_dpqfb")

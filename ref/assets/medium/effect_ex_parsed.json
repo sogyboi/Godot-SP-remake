@@ -1,0 +1,313 @@
+{
+    "metadata": {
+        "source_file": "effect_ex.plist",
+        "source_path": "C:\\Users\\kylep\\Documents\\godot-spirit-stone-remake\\ref\\assets\\medium\\effect_ex.plist",
+        "texture_name": "effect_ex.png",
+        "format": 2,
+        "pixel_format": null,
+        "size": "{512,512}",
+        "sprite_count": 10
+    },
+    "sprites": [
+        {
+            "sprite_name": "cardeffect0.png",
+            "source_texture": "effect_ex.png",
+            "texture_name": "effect_ex.png",
+            "x": 264,
+            "y": 334,
+            "w": 102,
+            "h": 102,
+            "rect": {
+                "x": 264,
+                "y": 334,
+                "w": 102,
+                "h": 102
+            },
+            "offset": {
+                "x": -27,
+                "y": 52
+            },
+            "original_size": {
+                "w": 156,
+                "h": 206
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 102,
+                "h": 102
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "cardeffect1.png",
+            "source_texture": "effect_ex.png",
+            "texture_name": "effect_ex.png",
+            "x": 354,
+            "y": 2,
+            "w": 154,
+            "h": 178,
+            "rect": {
+                "x": 354,
+                "y": 2,
+                "w": 154,
+                "h": 178
+            },
+            "offset": {
+                "x": 0,
+                "y": 14
+            },
+            "original_size": {
+                "w": 156,
+                "h": 206
+            },
+            "source_color_rect": {
+                "x": 1,
+                "y": 0,
+                "w": 154,
+                "h": 178
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "cardeffect2.png",
+            "source_texture": "effect_ex.png",
+            "texture_name": "effect_ex.png",
+            "x": 158,
+            "y": 158,
+            "w": 150,
+            "h": 166,
+            "rect": {
+                "x": 158,
+                "y": 158,
+                "w": 150,
+                "h": 166
+            },
+            "offset": {
+                "x": -2,
+                "y": 20
+            },
+            "original_size": {
+                "w": 156,
+                "h": 206
+            },
+            "source_color_rect": {
+                "x": 1,
+                "y": 0,
+                "w": 150,
+                "h": 166
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "cardeffect3.png",
+            "source_texture": "effect_ex.png",
+            "texture_name": "effect_ex.png",
+            "x": 158,
+            "y": 2,
+            "w": 154,
+            "h": 194,
+            "rect": {
+                "x": 158,
+                "y": 2,
+                "w": 154,
+                "h": 194
+            },
+            "offset": {
+                "x": 0,
+                "y": 6
+            },
+            "original_size": {
+                "w": 156,
+                "h": 206
+            },
+            "source_color_rect": {
+                "x": 1,
+                "y": 0,
+                "w": 154,
+                "h": 194
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "cardeffect4.png",
+            "source_texture": "effect_ex.png",
+            "texture_name": "effect_ex.png",
+            "x": 2,
+            "y": 2,
+            "w": 154,
+            "h": 204,
+            "rect": {
+                "x": 2,
+                "y": 2,
+                "w": 154,
+                "h": 204
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 156,
+                "h": 206
+            },
+            "source_color_rect": {
+                "x": 1,
+                "y": 1,
+                "w": 154,
+                "h": 204
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "cardeffect5.png",
+            "source_texture": "effect_ex.png",
+            "texture_name": "effect_ex.png",
+            "x": 2,
+            "y": 208,
+            "w": 154,
+            "h": 200,
+            "rect": {
+                "x": 2,
+                "y": 208,
+                "w": 154,
+                "h": 200
+            },
+            "offset": {
+                "x": 0,
+                "y": -2
+            },
+            "original_size": {
+                "w": 156,
+                "h": 206
+            },
+            "source_color_rect": {
+                "x": 1,
+                "y": 5,
+                "w": 154,
+                "h": 200
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "cardeffect6.png",
+            "source_texture": "effect_ex.png",
+            "texture_name": "effect_ex.png",
+            "x": 326,
+            "y": 182,
+            "w": 150,
+            "h": 150,
+            "rect": {
+                "x": 326,
+                "y": 182,
+                "w": 150,
+                "h": 150
+            },
+            "offset": {
+                "x": 2,
+                "y": -27
+            },
+            "original_size": {
+                "w": 156,
+                "h": 206
+            },
+            "source_color_rect": {
+                "x": 5,
+                "y": 55,
+                "w": 150,
+                "h": 150
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "cardeffect7.png",
+            "source_texture": "effect_ex.png",
+            "texture_name": "effect_ex.png",
+            "x": 158,
+            "y": 310,
+            "w": 104,
+            "h": 104,
+            "rect": {
+                "x": 158,
+                "y": 310,
+                "w": 104,
+                "h": 104
+            },
+            "offset": {
+                "x": 25,
+                "y": -50
+            },
+            "original_size": {
+                "w": 156,
+                "h": 206
+            },
+            "source_color_rect": {
+                "x": 51,
+                "y": 101,
+                "w": 104,
+                "h": 104
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "cardeffect8.png",
+            "source_texture": "effect_ex.png",
+            "texture_name": "effect_ex.png",
+            "x": 2,
+            "y": 410,
+            "w": 64,
+            "h": 66,
+            "rect": {
+                "x": 2,
+                "y": 410,
+                "w": 64,
+                "h": 66
+            },
+            "offset": {
+                "x": 45,
+                "y": -69
+            },
+            "original_size": {
+                "w": 156,
+                "h": 206
+            },
+            "source_color_rect": {
+                "x": 91,
+                "y": 139,
+                "w": 64,
+                "h": 66
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "cardeffect9.png",
+            "source_texture": "effect_ex.png",
+            "texture_name": "effect_ex.png",
+            "x": 2,
+            "y": 478,
+            "w": 30,
+            "h": 30,
+            "rect": {
+                "x": 2,
+                "y": 478,
+                "w": 30,
+                "h": 30
+            },
+            "offset": {
+                "x": 62,
+                "y": -87
+            },
+            "original_size": {
+                "w": 156,
+                "h": 206
+            },
+            "source_color_rect": {
+                "x": 125,
+                "y": 175,
+                "w": 30,
+                "h": 30
+            },
+            "rotated": false
+        }
+    ]
+}

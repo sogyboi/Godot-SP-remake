@@ -1,0 +1,433 @@
+{
+    "metadata": {
+        "source_file": "devil.plist",
+        "source_path": "C:\\Users\\kylep\\Documents\\godot-spirit-stone-remake\\ref\\assets\\medium\\devil.plist",
+        "texture_name": "devil.png",
+        "format": 2,
+        "pixel_format": null,
+        "size": "{1024,1024}",
+        "sprite_count": 14
+    },
+    "sprites": [
+        {
+            "sprite_name": "daily_dungeon.png",
+            "source_texture": "devil.png",
+            "texture_name": "devil.png",
+            "x": 593,
+            "y": 381,
+            "w": 287,
+            "h": 81,
+            "rect": {
+                "x": 593,
+                "y": 381,
+                "w": 287,
+                "h": 81
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 287,
+                "h": 81
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 287,
+                "h": 81
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "daily_dungeon_over.png",
+            "source_texture": "devil.png",
+            "texture_name": "devil.png",
+            "x": 593,
+            "y": 298,
+            "w": 287,
+            "h": 81,
+            "rect": {
+                "x": 593,
+                "y": 298,
+                "w": 287,
+                "h": 81
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 287,
+                "h": 81
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 287,
+                "h": 81
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "devil_b.png",
+            "source_texture": "devil.png",
+            "texture_name": "devil.png",
+            "x": 593,
+            "y": 215,
+            "w": 287,
+            "h": 81,
+            "rect": {
+                "x": 593,
+                "y": 215,
+                "w": 287,
+                "h": 81
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 287,
+                "h": 81
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 287,
+                "h": 81
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "devil_b_disable.png",
+            "source_texture": "devil.png",
+            "texture_name": "devil.png",
+            "x": 596,
+            "y": 132,
+            "w": 287,
+            "h": 81,
+            "rect": {
+                "x": 596,
+                "y": 132,
+                "w": 287,
+                "h": 81
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 287,
+                "h": 81
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 287,
+                "h": 81
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "devil_b_over.png",
+            "source_texture": "devil.png",
+            "texture_name": "devil.png",
+            "x": 596,
+            "y": 49,
+            "w": 287,
+            "h": 81,
+            "rect": {
+                "x": 596,
+                "y": 49,
+                "w": 287,
+                "h": 81
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 287,
+                "h": 81
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 287,
+                "h": 81
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "devil_banner.png",
+            "source_texture": "devil.png",
+            "texture_name": "devil.png",
+            "x": 2,
+            "y": 2,
+            "w": 592,
+            "h": 157,
+            "rect": {
+                "x": 2,
+                "y": 2,
+                "w": 592,
+                "h": 157
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 592,
+                "h": 157
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 592,
+                "h": 157
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "devil_envelope.png",
+            "source_texture": "devil.png",
+            "texture_name": "devil.png",
+            "x": 885,
+            "y": 67,
+            "w": 131,
+            "h": 126,
+            "rect": {
+                "x": 885,
+                "y": 67,
+                "w": 131,
+                "h": 126
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 131,
+                "h": 126
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 131,
+                "h": 126
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "devil_img_1.png",
+            "source_texture": "devil.png",
+            "texture_name": "devil.png",
+            "x": 2,
+            "y": 161,
+            "w": 589,
+            "h": 263,
+            "rect": {
+                "x": 2,
+                "y": 161,
+                "w": 589,
+                "h": 263
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 589,
+                "h": 263
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 589,
+                "h": 263
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "devil_stage.png",
+            "source_texture": "devil.png",
+            "texture_name": "devil.png",
+            "x": 885,
+            "y": 195,
+            "w": 442,
+            "h": 92,
+            "rect": {
+                "x": 885,
+                "y": 195,
+                "w": 442,
+                "h": 92
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 492,
+                "h": 188
+            },
+            "source_color_rect": {
+                "x": 25,
+                "y": 48,
+                "w": 442,
+                "h": 92
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "devil_stage_over.png",
+            "source_texture": "devil.png",
+            "texture_name": "devil.png",
+            "x": 2,
+            "y": 464,
+            "w": 492,
+            "h": 162,
+            "rect": {
+                "x": 2,
+                "y": 464,
+                "w": 492,
+                "h": 162
+            },
+            "offset": {
+                "x": 0,
+                "y": 13
+            },
+            "original_size": {
+                "w": 492,
+                "h": 188
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 492,
+                "h": 162
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "devil_warning.png",
+            "source_texture": "devil.png",
+            "texture_name": "devil.png",
+            "x": 596,
+            "y": 2,
+            "w": 366,
+            "h": 45,
+            "rect": {
+                "x": 596,
+                "y": 2,
+                "w": 366,
+                "h": 45
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 366,
+                "h": 45
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 366,
+                "h": 45
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "game_item_box_o.png",
+            "source_texture": "devil.png",
+            "texture_name": "devil.png",
+            "x": 2,
+            "y": 958,
+            "w": 71,
+            "h": 64,
+            "rect": {
+                "x": 2,
+                "y": 958,
+                "w": 71,
+                "h": 64
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 71,
+                "h": 64
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 71,
+                "h": 64
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "game_item_box_x.png",
+            "source_texture": "devil.png",
+            "texture_name": "devil.png",
+            "x": 964,
+            "y": 2,
+            "w": 63,
+            "h": 56,
+            "rect": {
+                "x": 964,
+                "y": 2,
+                "w": 63,
+                "h": 56
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 71,
+                "h": 64
+            },
+            "source_color_rect": {
+                "x": 4,
+                "y": 4,
+                "w": 63,
+                "h": 56
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "tower_icon.png",
+            "source_texture": "devil.png",
+            "texture_name": "devil.png",
+            "x": 979,
+            "y": 195,
+            "w": 25,
+            "h": 32,
+            "rect": {
+                "x": 979,
+                "y": 195,
+                "w": 25,
+                "h": 32
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 25,
+                "h": 32
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 25,
+                "h": 32
+            },
+            "rotated": true
+        }
+    ]
+}

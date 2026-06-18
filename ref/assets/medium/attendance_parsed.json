@@ -1,0 +1,193 @@
+{
+    "metadata": {
+        "source_file": "attendance.plist",
+        "source_path": "C:\\Users\\kylep\\Documents\\godot-spirit-stone-remake\\ref\\assets\\medium\\attendance.plist",
+        "texture_name": "attendance.png",
+        "format": 2,
+        "pixel_format": null,
+        "size": "{512,512}",
+        "sprite_count": 6
+    },
+    "sprites": [
+        {
+            "sprite_name": "attendance_card_back0.png",
+            "source_texture": "attendance.png",
+            "texture_name": "attendance.png",
+            "x": 332,
+            "y": 2,
+            "w": 112,
+            "h": 163,
+            "rect": {
+                "x": 332,
+                "y": 2,
+                "w": 112,
+                "h": 163
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 112,
+                "h": 163
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 112,
+                "h": 163
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "attendance_card_back1.png",
+            "source_texture": "attendance.png",
+            "texture_name": "attendance.png",
+            "x": 167,
+            "y": 381,
+            "w": 112,
+            "h": 163,
+            "rect": {
+                "x": 167,
+                "y": 381,
+                "w": 112,
+                "h": 163
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 112,
+                "h": 163
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 112,
+                "h": 163
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "attendance_card_effect.png",
+            "source_texture": "attendance.png",
+            "texture_name": "attendance.png",
+            "x": 2,
+            "y": 216,
+            "w": 124,
+            "h": 179,
+            "rect": {
+                "x": 2,
+                "y": 216,
+                "w": 124,
+                "h": 179
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 124,
+                "h": 179
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 124,
+                "h": 179
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "attendance_card_effect1.png",
+            "source_texture": "attendance.png",
+            "texture_name": "attendance.png",
+            "x": 2,
+            "y": 2,
+            "w": 212,
+            "h": 212,
+            "rect": {
+                "x": 2,
+                "y": 2,
+                "w": 212,
+                "h": 212
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 212,
+                "h": 212
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 212,
+                "h": 212
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "attendance_card_front0.png",
+            "source_texture": "attendance.png",
+            "texture_name": "attendance.png",
+            "x": 128,
+            "y": 216,
+            "w": 112,
+            "h": 163,
+            "rect": {
+                "x": 128,
+                "y": 216,
+                "w": 112,
+                "h": 163
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 112,
+                "h": 163
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 112,
+                "h": 163
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "attendance_card_front1.png",
+            "source_texture": "attendance.png",
+            "texture_name": "attendance.png",
+            "x": 2,
+            "y": 397,
+            "w": 112,
+            "h": 163,
+            "rect": {
+                "x": 2,
+                "y": 397,
+                "w": 112,
+                "h": 163
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 112,
+                "h": 163
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 112,
+                "h": 163
+            },
+            "rotated": true
+        }
+    ]
+}

@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "catalog_id": "hellboss_encounter_scaling_v1",
+  "truth_boundary": "Authored local scaling for post-mission Hellboss encounters until exact original server rows are captured.",
+  "spawn": {
+    "default_chance": 0.18,
+    "forced_chance": 1.0,
+    "expires_seconds": 86400
+  },
+  "bosses": [
+    {
+      "id": 1,
+      "name": "Hell Sentinel",
+      "texture_path": "res://ref/sprites/hellboss_unit_001.png",
+      "base_hp": 1200,
+      "base_attack": 120,
+      "hp_growth": 0.34,
+      "attack_growth": 0.18,
+      "level_hp_bonus": 90,
+      "level_attack_bonus": 12
+    },
+    {
+      "id": 2,
+      "name": "Crimson Chimera",
+      "texture_path": "res://ref/sprites/hellboss_unit_002.png",
+      "base_hp": 1800,
+      "base_attack": 160,
+      "hp_growth": 0.36,
+      "attack_growth": 0.2,
+      "level_hp_bonus": 120,
+      "level_attack_bonus": 15
+    },
+    {
+      "id": 3,
+      "name": "Abyssal Tyrant",
+      "texture_path": "res://ref/sprites/hellboss_unit_004.png",
+      "base_hp": 2600,
+      "base_attack": 220,
+      "hp_growth": 0.4,
+      "attack_growth": 0.22,
+      "level_hp_bonus": 160,
+      "level_attack_bonus": 18
+    }
+  ],
+  "helper_reward_rows": [
+    {"grant_kind": "profile_counter", "profile_key": "friend_point", "amount": 5, "label": "Friend Point", "source": "hellboss_helper"}
+  ],
+  "owner_reward_rows": [
+    {"grant_kind": "profile_counter", "profile_key": "gold", "amount": 1500, "label": "Gold", "source": "hellboss_owner"},
+    {"grant_kind": "profile_counter", "profile_key": "hell_wine", "amount": 1, "label": "Hell Wine", "source": "hellboss_owner"}
+  ]
+}

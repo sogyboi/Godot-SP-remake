@@ -1,0 +1,3680 @@
+{
+  "schema": "og_card_probability_fields.v1",
+  "source_file": "card.json",
+  "source_sha256": "B670AA6B0CF356369D04E10F32BD8200B74289A10E82A8DCD77987FD9A2CBBCA",
+  "expected_source_sha256": "B670AA6B0CF356369D04E10F32BD8200B74289A10E82A8DCD77987FD9A2CBBCA",
+  "raw_count": 724,
+  "joined_remake_count": 695,
+  "missing_from_remake": [
+    507,
+    508,
+    509,
+    510,
+    511,
+    512,
+    513,
+    514,
+    515,
+    617,
+    618,
+    619,
+    620,
+    621,
+    622,
+    623,
+    624,
+    625,
+    626,
+    627,
+    628,
+    717,
+    718,
+    719,
+    720,
+    721,
+    722,
+    723,
+    724
+  ],
+  "fields": [
+    "og_grade",
+    "og_c_proba",
+    "og_d_proba"
+  ],
+  "ranges": {
+    "og_grade": {
+      "min": 0,
+      "max": 10
+    },
+    "og_c_proba": {
+      "min": 0,
+      "max": 36
+    },
+    "og_d_proba": {
+      "min": 0,
+      "max": 17
+    }
+  },
+  "cards_by_id": {
+    "1": {
+      "og_grade": 1,
+      "og_c_proba": 1,
+      "og_d_proba": 0
+    },
+    "2": {
+      "og_grade": 1,
+      "og_c_proba": 2,
+      "og_d_proba": 0
+    },
+    "3": {
+      "og_grade": 1,
+      "og_c_proba": 3,
+      "og_d_proba": 0
+    },
+    "4": {
+      "og_grade": 1,
+      "og_c_proba": 4,
+      "og_d_proba": 0
+    },
+    "5": {
+      "og_grade": 1,
+      "og_c_proba": 1,
+      "og_d_proba": 0
+    },
+    "6": {
+      "og_grade": 1,
+      "og_c_proba": 2,
+      "og_d_proba": 0
+    },
+    "7": {
+      "og_grade": 1,
+      "og_c_proba": 3,
+      "og_d_proba": 0
+    },
+    "8": {
+      "og_grade": 1,
+      "og_c_proba": 4,
+      "og_d_proba": 0
+    },
+    "9": {
+      "og_grade": 2,
+      "og_c_proba": 1,
+      "og_d_proba": 0
+    },
+    "10": {
+      "og_grade": 2,
+      "og_c_proba": 2,
+      "og_d_proba": 0
+    },
+    "11": {
+      "og_grade": 2,
+      "og_c_proba": 3,
+      "og_d_proba": 0
+    },
+    "12": {
+      "og_grade": 2,
+      "og_c_proba": 4,
+      "og_d_proba": 0
+    },
+    "13": {
+      "og_grade": 1,
+      "og_c_proba": 1,
+      "og_d_proba": 0
+    },
+    "14": {
+      "og_grade": 1,
+      "og_c_proba": 2,
+      "og_d_proba": 0
+    },
+    "15": {
+      "og_grade": 1,
+      "og_c_proba": 3,
+      "og_d_proba": 0
+    },
+    "16": {
+      "og_grade": 1,
+      "og_c_proba": 4,
+      "og_d_proba": 0
+    },
+    "17": {
+      "og_grade": 1,
+      "og_c_proba": 1,
+      "og_d_proba": 0
+    },
+    "18": {
+      "og_grade": 1,
+      "og_c_proba": 2,
+      "og_d_proba": 0
+    },
+    "19": {
+      "og_grade": 1,
+      "og_c_proba": 3,
+      "og_d_proba": 0
+    },
+    "20": {
+      "og_grade": 1,
+      "og_c_proba": 4,
+      "og_d_proba": 0
+    },
+    "21": {
+      "og_grade": 1,
+      "og_c_proba": 1,
+      "og_d_proba": 0
+    },
+    "22": {
+      "og_grade": 1,
+      "og_c_proba": 2,
+      "og_d_proba": 0
+    },
+    "23": {
+      "og_grade": 1,
+      "og_c_proba": 3,
+      "og_d_proba": 0
+    },
+    "24": {
+      "og_grade": 1,
+      "og_c_proba": 4,
+      "og_d_proba": 0
+    },
+    "25": {
+      "og_grade": 2,
+      "og_c_proba": 1,
+      "og_d_proba": 0
+    },
+    "26": {
+      "og_grade": 2,
+      "og_c_proba": 2,
+      "og_d_proba": 0
+    },
+    "27": {
+      "og_grade": 2,
+      "og_c_proba": 3,
+      "og_d_proba": 0
+    },
+    "28": {
+      "og_grade": 2,
+      "og_c_proba": 4,
+      "og_d_proba": 0
+    },
+    "29": {
+      "og_grade": 2,
+      "og_c_proba": 1,
+      "og_d_proba": 0
+    },
+    "30": {
+      "og_grade": 2,
+      "og_c_proba": 2,
+      "og_d_proba": 0
+    },
+    "31": {
+      "og_grade": 2,
+      "og_c_proba": 3,
+      "og_d_proba": 0
+    },
+    "32": {
+      "og_grade": 2,
+      "og_c_proba": 4,
+      "og_d_proba": 0
+    },
+    "33": {
+      "og_grade": 1,
+      "og_c_proba": 1,
+      "og_d_proba": 0
+    },
+    "34": {
+      "og_grade": 1,
+      "og_c_proba": 2,
+      "og_d_proba": 0
+    },
+    "35": {
+      "og_grade": 1,
+      "og_c_proba": 3,
+      "og_d_proba": 0
+    },
+    "36": {
+      "og_grade": 1,
+      "og_c_proba": 4,
+      "og_d_proba": 0
+    },
+    "37": {
+      "og_grade": 1,
+      "og_c_proba": 1,
+      "og_d_proba": 0
+    },
+    "38": {
+      "og_grade": 1,
+      "og_c_proba": 2,
+      "og_d_proba": 0
+    },
+    "39": {
+      "og_grade": 1,
+      "og_c_proba": 3,
+      "og_d_proba": 0
+    },
+    "40": {
+      "og_grade": 1,
+      "og_c_proba": 4,
+      "og_d_proba": 0
+    },
+    "41": {
+      "og_grade": 1,
+      "og_c_proba": 1,
+      "og_d_proba": 0
+    },
+    "42": {
+      "og_grade": 1,
+      "og_c_proba": 2,
+      "og_d_proba": 0
+    },
+    "43": {
+      "og_grade": 1,
+      "og_c_proba": 3,
+      "og_d_proba": 0
+    },
+    "44": {
+      "og_grade": 1,
+      "og_c_proba": 4,
+      "og_d_proba": 0
+    },
+    "45": {
+      "og_grade": 1,
+      "og_c_proba": 1,
+      "og_d_proba": 0
+    },
+    "46": {
+      "og_grade": 1,
+      "og_c_proba": 2,
+      "og_d_proba": 0
+    },
+    "47": {
+      "og_grade": 1,
+      "og_c_proba": 3,
+      "og_d_proba": 0
+    },
+    "48": {
+      "og_grade": 1,
+      "og_c_proba": 4,
+      "og_d_proba": 0
+    },
+    "49": {
+      "og_grade": 1,
+      "og_c_proba": 1,
+      "og_d_proba": 0
+    },
+    "50": {
+      "og_grade": 1,
+      "og_c_proba": 2,
+      "og_d_proba": 0
+    },
+    "51": {
+      "og_grade": 1,
+      "og_c_proba": 3,
+      "og_d_proba": 0
+    },
+    "52": {
+      "og_grade": 1,
+      "og_c_proba": 4,
+      "og_d_proba": 0
+    },
+    "53": {
+      "og_grade": 2,
+      "og_c_proba": 1,
+      "og_d_proba": 0
+    },
+    "54": {
+      "og_grade": 2,
+      "og_c_proba": 2,
+      "og_d_proba": 0
+    },
+    "55": {
+      "og_grade": 2,
+      "og_c_proba": 3,
+      "og_d_proba": 0
+    },
+    "56": {
+      "og_grade": 2,
+      "og_c_proba": 4,
+      "og_d_proba": 0
+    },
+    "57": {
+      "og_grade": 1,
+      "og_c_proba": 1,
+      "og_d_proba": 0
+    },
+    "58": {
+      "og_grade": 1,
+      "og_c_proba": 2,
+      "og_d_proba": 0
+    },
+    "59": {
+      "og_grade": 1,
+      "og_c_proba": 3,
+      "og_d_proba": 0
+    },
+    "60": {
+      "og_grade": 1,
+      "og_c_proba": 4,
+      "og_d_proba": 0
+    },
+    "61": {
+      "og_grade": 2,
+      "og_c_proba": 1,
+      "og_d_proba": 0
+    },
+    "62": {
+      "og_grade": 2,
+      "og_c_proba": 2,
+      "og_d_proba": 0
+    },
+    "63": {
+      "og_grade": 2,
+      "og_c_proba": 3,
+      "og_d_proba": 0
+    },
+    "64": {
+      "og_grade": 2,
+      "og_c_proba": 4,
+      "og_d_proba": 0
+    },
+    "65": {
+      "og_grade": 2,
+      "og_c_proba": 1,
+      "og_d_proba": 0
+    },
+    "66": {
+      "og_grade": 2,
+      "og_c_proba": 2,
+      "og_d_proba": 0
+    },
+    "67": {
+      "og_grade": 2,
+      "og_c_proba": 3,
+      "og_d_proba": 0
+    },
+    "68": {
+      "og_grade": 2,
+      "og_c_proba": 4,
+      "og_d_proba": 0
+    },
+    "69": {
+      "og_grade": 2,
+      "og_c_proba": 1,
+      "og_d_proba": 0
+    },
+    "70": {
+      "og_grade": 2,
+      "og_c_proba": 2,
+      "og_d_proba": 0
+    },
+    "71": {
+      "og_grade": 2,
+      "og_c_proba": 3,
+      "og_d_proba": 0
+    },
+    "72": {
+      "og_grade": 2,
+      "og_c_proba": 4,
+      "og_d_proba": 0
+    },
+    "73": {
+      "og_grade": 1,
+      "og_c_proba": 1,
+      "og_d_proba": 0
+    },
+    "74": {
+      "og_grade": 1,
+      "og_c_proba": 2,
+      "og_d_proba": 0
+    },
+    "75": {
+      "og_grade": 1,
+      "og_c_proba": 3,
+      "og_d_proba": 0
+    },
+    "76": {
+      "og_grade": 1,
+      "og_c_proba": 4,
+      "og_d_proba": 0
+    },
+    "77": {
+      "og_grade": 2,
+      "og_c_proba": 1,
+      "og_d_proba": 0
+    },
+    "78": {
+      "og_grade": 2,
+      "og_c_proba": 2,
+      "og_d_proba": 0
+    },
+    "79": {
+      "og_grade": 2,
+      "og_c_proba": 3,
+      "og_d_proba": 0
+    },
+    "80": {
+      "og_grade": 2,
+      "og_c_proba": 4,
+      "og_d_proba": 0
+    },
+    "81": {
+      "og_grade": 4,
+      "og_c_proba": 5,
+      "og_d_proba": 2
+    },
+    "82": {
+      "og_grade": 4,
+      "og_c_proba": 6,
+      "og_d_proba": 3
+    },
+    "83": {
+      "og_grade": 4,
+      "og_c_proba": 7,
+      "og_d_proba": 0
+    },
+    "84": {
+      "og_grade": 4,
+      "og_c_proba": 8,
+      "og_d_proba": 0
+    },
+    "85": {
+      "og_grade": 4,
+      "og_c_proba": 5,
+      "og_d_proba": 2
+    },
+    "86": {
+      "og_grade": 4,
+      "og_c_proba": 6,
+      "og_d_proba": 3
+    },
+    "87": {
+      "og_grade": 4,
+      "og_c_proba": 7,
+      "og_d_proba": 0
+    },
+    "88": {
+      "og_grade": 4,
+      "og_c_proba": 8,
+      "og_d_proba": 0
+    },
+    "89": {
+      "og_grade": 4,
+      "og_c_proba": 5,
+      "og_d_proba": 2
+    },
+    "90": {
+      "og_grade": 4,
+      "og_c_proba": 6,
+      "og_d_proba": 3
+    },
+    "91": {
+      "og_grade": 4,
+      "og_c_proba": 7,
+      "og_d_proba": 0
+    },
+    "92": {
+      "og_grade": 4,
+      "og_c_proba": 8,
+      "og_d_proba": 0
+    },
+    "93": {
+      "og_grade": 4,
+      "og_c_proba": 5,
+      "og_d_proba": 2
+    },
+    "94": {
+      "og_grade": 4,
+      "og_c_proba": 6,
+      "og_d_proba": 3
+    },
+    "95": {
+      "og_grade": 4,
+      "og_c_proba": 7,
+      "og_d_proba": 0
+    },
+    "96": {
+      "og_grade": 4,
+      "og_c_proba": 8,
+      "og_d_proba": 0
+    },
+    "97": {
+      "og_grade": 4,
+      "og_c_proba": 5,
+      "og_d_proba": 2
+    },
+    "98": {
+      "og_grade": 4,
+      "og_c_proba": 6,
+      "og_d_proba": 3
+    },
+    "99": {
+      "og_grade": 4,
+      "og_c_proba": 7,
+      "og_d_proba": 0
+    },
+    "100": {
+      "og_grade": 4,
+      "og_c_proba": 8,
+      "og_d_proba": 0
+    },
+    "101": {
+      "og_grade": 4,
+      "og_c_proba": 5,
+      "og_d_proba": 2
+    },
+    "102": {
+      "og_grade": 4,
+      "og_c_proba": 6,
+      "og_d_proba": 3
+    },
+    "103": {
+      "og_grade": 4,
+      "og_c_proba": 7,
+      "og_d_proba": 0
+    },
+    "104": {
+      "og_grade": 4,
+      "og_c_proba": 8,
+      "og_d_proba": 0
+    },
+    "105": {
+      "og_grade": 4,
+      "og_c_proba": 5,
+      "og_d_proba": 2
+    },
+    "106": {
+      "og_grade": 4,
+      "og_c_proba": 6,
+      "og_d_proba": 3
+    },
+    "107": {
+      "og_grade": 4,
+      "og_c_proba": 7,
+      "og_d_proba": 0
+    },
+    "108": {
+      "og_grade": 4,
+      "og_c_proba": 8,
+      "og_d_proba": 0
+    },
+    "109": {
+      "og_grade": 4,
+      "og_c_proba": 5,
+      "og_d_proba": 2
+    },
+    "110": {
+      "og_grade": 4,
+      "og_c_proba": 6,
+      "og_d_proba": 3
+    },
+    "111": {
+      "og_grade": 4,
+      "og_c_proba": 7,
+      "og_d_proba": 0
+    },
+    "112": {
+      "og_grade": 4,
+      "og_c_proba": 8,
+      "og_d_proba": 0
+    },
+    "113": {
+      "og_grade": 4,
+      "og_c_proba": 5,
+      "og_d_proba": 2
+    },
+    "114": {
+      "og_grade": 4,
+      "og_c_proba": 6,
+      "og_d_proba": 3
+    },
+    "115": {
+      "og_grade": 4,
+      "og_c_proba": 7,
+      "og_d_proba": 0
+    },
+    "116": {
+      "og_grade": 4,
+      "og_c_proba": 8,
+      "og_d_proba": 0
+    },
+    "117": {
+      "og_grade": 4,
+      "og_c_proba": 5,
+      "og_d_proba": 2
+    },
+    "118": {
+      "og_grade": 4,
+      "og_c_proba": 6,
+      "og_d_proba": 3
+    },
+    "119": {
+      "og_grade": 4,
+      "og_c_proba": 7,
+      "og_d_proba": 0
+    },
+    "120": {
+      "og_grade": 4,
+      "og_c_proba": 8,
+      "og_d_proba": 0
+    },
+    "121": {
+      "og_grade": 4,
+      "og_c_proba": 5,
+      "og_d_proba": 2
+    },
+    "122": {
+      "og_grade": 4,
+      "og_c_proba": 6,
+      "og_d_proba": 3
+    },
+    "123": {
+      "og_grade": 4,
+      "og_c_proba": 7,
+      "og_d_proba": 0
+    },
+    "124": {
+      "og_grade": 4,
+      "og_c_proba": 8,
+      "og_d_proba": 0
+    },
+    "125": {
+      "og_grade": 4,
+      "og_c_proba": 5,
+      "og_d_proba": 2
+    },
+    "126": {
+      "og_grade": 4,
+      "og_c_proba": 6,
+      "og_d_proba": 3
+    },
+    "127": {
+      "og_grade": 4,
+      "og_c_proba": 7,
+      "og_d_proba": 0
+    },
+    "128": {
+      "og_grade": 4,
+      "og_c_proba": 8,
+      "og_d_proba": 0
+    },
+    "129": {
+      "og_grade": 4,
+      "og_c_proba": 5,
+      "og_d_proba": 2
+    },
+    "130": {
+      "og_grade": 4,
+      "og_c_proba": 6,
+      "og_d_proba": 3
+    },
+    "131": {
+      "og_grade": 4,
+      "og_c_proba": 7,
+      "og_d_proba": 0
+    },
+    "132": {
+      "og_grade": 4,
+      "og_c_proba": 8,
+      "og_d_proba": 0
+    },
+    "133": {
+      "og_grade": 4,
+      "og_c_proba": 5,
+      "og_d_proba": 2
+    },
+    "134": {
+      "og_grade": 4,
+      "og_c_proba": 6,
+      "og_d_proba": 3
+    },
+    "135": {
+      "og_grade": 4,
+      "og_c_proba": 7,
+      "og_d_proba": 0
+    },
+    "136": {
+      "og_grade": 4,
+      "og_c_proba": 8,
+      "og_d_proba": 0
+    },
+    "137": {
+      "og_grade": 4,
+      "og_c_proba": 5,
+      "og_d_proba": 2
+    },
+    "138": {
+      "og_grade": 4,
+      "og_c_proba": 6,
+      "og_d_proba": 3
+    },
+    "139": {
+      "og_grade": 4,
+      "og_c_proba": 7,
+      "og_d_proba": 0
+    },
+    "140": {
+      "og_grade": 4,
+      "og_c_proba": 8,
+      "og_d_proba": 0
+    },
+    "141": {
+      "og_grade": 4,
+      "og_c_proba": 5,
+      "og_d_proba": 2
+    },
+    "142": {
+      "og_grade": 4,
+      "og_c_proba": 6,
+      "og_d_proba": 3
+    },
+    "143": {
+      "og_grade": 4,
+      "og_c_proba": 7,
+      "og_d_proba": 0
+    },
+    "144": {
+      "og_grade": 4,
+      "og_c_proba": 8,
+      "og_d_proba": 0
+    },
+    "145": {
+      "og_grade": 4,
+      "og_c_proba": 5,
+      "og_d_proba": 2
+    },
+    "146": {
+      "og_grade": 4,
+      "og_c_proba": 6,
+      "og_d_proba": 3
+    },
+    "147": {
+      "og_grade": 4,
+      "og_c_proba": 7,
+      "og_d_proba": 0
+    },
+    "148": {
+      "og_grade": 4,
+      "og_c_proba": 8,
+      "og_d_proba": 0
+    },
+    "149": {
+      "og_grade": 4,
+      "og_c_proba": 5,
+      "og_d_proba": 2
+    },
+    "150": {
+      "og_grade": 4,
+      "og_c_proba": 6,
+      "og_d_proba": 3
+    },
+    "151": {
+      "og_grade": 4,
+      "og_c_proba": 7,
+      "og_d_proba": 0
+    },
+    "152": {
+      "og_grade": 4,
+      "og_c_proba": 8,
+      "og_d_proba": 0
+    },
+    "153": {
+      "og_grade": 4,
+      "og_c_proba": 5,
+      "og_d_proba": 2
+    },
+    "154": {
+      "og_grade": 4,
+      "og_c_proba": 6,
+      "og_d_proba": 3
+    },
+    "155": {
+      "og_grade": 4,
+      "og_c_proba": 7,
+      "og_d_proba": 0
+    },
+    "156": {
+      "og_grade": 4,
+      "og_c_proba": 8,
+      "og_d_proba": 0
+    },
+    "157": {
+      "og_grade": 4,
+      "og_c_proba": 5,
+      "og_d_proba": 2
+    },
+    "158": {
+      "og_grade": 4,
+      "og_c_proba": 6,
+      "og_d_proba": 3
+    },
+    "159": {
+      "og_grade": 4,
+      "og_c_proba": 7,
+      "og_d_proba": 0
+    },
+    "160": {
+      "og_grade": 4,
+      "og_c_proba": 8,
+      "og_d_proba": 0
+    },
+    "161": {
+      "og_grade": 7,
+      "og_c_proba": 15,
+      "og_d_proba": 10
+    },
+    "162": {
+      "og_grade": 7,
+      "og_c_proba": 18,
+      "og_d_proba": 11
+    },
+    "163": {
+      "og_grade": 7,
+      "og_c_proba": 21,
+      "og_d_proba": 0
+    },
+    "164": {
+      "og_grade": 7,
+      "og_c_proba": 24,
+      "og_d_proba": 0
+    },
+    "165": {
+      "og_grade": 6,
+      "og_c_proba": 14,
+      "og_d_proba": 8
+    },
+    "166": {
+      "og_grade": 6,
+      "og_c_proba": 17,
+      "og_d_proba": 9
+    },
+    "167": {
+      "og_grade": 6,
+      "og_c_proba": 20,
+      "og_d_proba": 0
+    },
+    "168": {
+      "og_grade": 6,
+      "og_c_proba": 23,
+      "og_d_proba": 0
+    },
+    "169": {
+      "og_grade": 6,
+      "og_c_proba": 14,
+      "og_d_proba": 8
+    },
+    "170": {
+      "og_grade": 6,
+      "og_c_proba": 17,
+      "og_d_proba": 9
+    },
+    "171": {
+      "og_grade": 6,
+      "og_c_proba": 20,
+      "og_d_proba": 0
+    },
+    "172": {
+      "og_grade": 6,
+      "og_c_proba": 23,
+      "og_d_proba": 0
+    },
+    "173": {
+      "og_grade": 5,
+      "og_c_proba": 9,
+      "og_d_proba": 4
+    },
+    "174": {
+      "og_grade": 5,
+      "og_c_proba": 10,
+      "og_d_proba": 5
+    },
+    "175": {
+      "og_grade": 5,
+      "og_c_proba": 11,
+      "og_d_proba": 0
+    },
+    "176": {
+      "og_grade": 5,
+      "og_c_proba": 12,
+      "og_d_proba": 0
+    },
+    "177": {
+      "og_grade": 5,
+      "og_c_proba": 13,
+      "og_d_proba": 6
+    },
+    "178": {
+      "og_grade": 5,
+      "og_c_proba": 16,
+      "og_d_proba": 7
+    },
+    "179": {
+      "og_grade": 5,
+      "og_c_proba": 19,
+      "og_d_proba": 0
+    },
+    "180": {
+      "og_grade": 5,
+      "og_c_proba": 22,
+      "og_d_proba": 0
+    },
+    "181": {
+      "og_grade": 5,
+      "og_c_proba": 13,
+      "og_d_proba": 6
+    },
+    "182": {
+      "og_grade": 5,
+      "og_c_proba": 16,
+      "og_d_proba": 7
+    },
+    "183": {
+      "og_grade": 5,
+      "og_c_proba": 19,
+      "og_d_proba": 0
+    },
+    "184": {
+      "og_grade": 5,
+      "og_c_proba": 22,
+      "og_d_proba": 0
+    },
+    "185": {
+      "og_grade": 5,
+      "og_c_proba": 13,
+      "og_d_proba": 6
+    },
+    "186": {
+      "og_grade": 5,
+      "og_c_proba": 16,
+      "og_d_proba": 7
+    },
+    "187": {
+      "og_grade": 5,
+      "og_c_proba": 19,
+      "og_d_proba": 0
+    },
+    "188": {
+      "og_grade": 5,
+      "og_c_proba": 22,
+      "og_d_proba": 0
+    },
+    "189": {
+      "og_grade": 5,
+      "og_c_proba": 13,
+      "og_d_proba": 6
+    },
+    "190": {
+      "og_grade": 5,
+      "og_c_proba": 16,
+      "og_d_proba": 7
+    },
+    "191": {
+      "og_grade": 5,
+      "og_c_proba": 19,
+      "og_d_proba": 0
+    },
+    "192": {
+      "og_grade": 5,
+      "og_c_proba": 22,
+      "og_d_proba": 0
+    },
+    "193": {
+      "og_grade": 5,
+      "og_c_proba": 9,
+      "og_d_proba": 4
+    },
+    "194": {
+      "og_grade": 5,
+      "og_c_proba": 10,
+      "og_d_proba": 5
+    },
+    "195": {
+      "og_grade": 5,
+      "og_c_proba": 11,
+      "og_d_proba": 0
+    },
+    "196": {
+      "og_grade": 5,
+      "og_c_proba": 12,
+      "og_d_proba": 0
+    },
+    "197": {
+      "og_grade": 5,
+      "og_c_proba": 9,
+      "og_d_proba": 4
+    },
+    "198": {
+      "og_grade": 5,
+      "og_c_proba": 10,
+      "og_d_proba": 5
+    },
+    "199": {
+      "og_grade": 5,
+      "og_c_proba": 11,
+      "og_d_proba": 0
+    },
+    "200": {
+      "og_grade": 5,
+      "og_c_proba": 12,
+      "og_d_proba": 0
+    },
+    "201": {
+      "og_grade": 6,
+      "og_c_proba": 14,
+      "og_d_proba": 8
+    },
+    "202": {
+      "og_grade": 6,
+      "og_c_proba": 17,
+      "og_d_proba": 9
+    },
+    "203": {
+      "og_grade": 6,
+      "og_c_proba": 20,
+      "og_d_proba": 0
+    },
+    "204": {
+      "og_grade": 6,
+      "og_c_proba": 23,
+      "og_d_proba": 0
+    },
+    "205": {
+      "og_grade": 6,
+      "og_c_proba": 14,
+      "og_d_proba": 8
+    },
+    "206": {
+      "og_grade": 6,
+      "og_c_proba": 17,
+      "og_d_proba": 9
+    },
+    "207": {
+      "og_grade": 6,
+      "og_c_proba": 20,
+      "og_d_proba": 0
+    },
+    "208": {
+      "og_grade": 6,
+      "og_c_proba": 23,
+      "og_d_proba": 0
+    },
+    "209": {
+      "og_grade": 7,
+      "og_c_proba": 15,
+      "og_d_proba": 10
+    },
+    "210": {
+      "og_grade": 7,
+      "og_c_proba": 18,
+      "og_d_proba": 11
+    },
+    "211": {
+      "og_grade": 7,
+      "og_c_proba": 21,
+      "og_d_proba": 0
+    },
+    "212": {
+      "og_grade": 7,
+      "og_c_proba": 24,
+      "og_d_proba": 0
+    },
+    "213": {
+      "og_grade": 6,
+      "og_c_proba": 14,
+      "og_d_proba": 8
+    },
+    "214": {
+      "og_grade": 6,
+      "og_c_proba": 17,
+      "og_d_proba": 9
+    },
+    "215": {
+      "og_grade": 6,
+      "og_c_proba": 20,
+      "og_d_proba": 0
+    },
+    "216": {
+      "og_grade": 6,
+      "og_c_proba": 23,
+      "og_d_proba": 0
+    },
+    "217": {
+      "og_grade": 5,
+      "og_c_proba": 13,
+      "og_d_proba": 6
+    },
+    "218": {
+      "og_grade": 5,
+      "og_c_proba": 16,
+      "og_d_proba": 7
+    },
+    "219": {
+      "og_grade": 5,
+      "og_c_proba": 19,
+      "og_d_proba": 0
+    },
+    "220": {
+      "og_grade": 5,
+      "og_c_proba": 22,
+      "og_d_proba": 0
+    },
+    "221": {
+      "og_grade": 6,
+      "og_c_proba": 14,
+      "og_d_proba": 8
+    },
+    "222": {
+      "og_grade": 6,
+      "og_c_proba": 17,
+      "og_d_proba": 9
+    },
+    "223": {
+      "og_grade": 6,
+      "og_c_proba": 20,
+      "og_d_proba": 0
+    },
+    "224": {
+      "og_grade": 6,
+      "og_c_proba": 23,
+      "og_d_proba": 0
+    },
+    "225": {
+      "og_grade": 7,
+      "og_c_proba": 14,
+      "og_d_proba": 10
+    },
+    "226": {
+      "og_grade": 7,
+      "og_c_proba": 18,
+      "og_d_proba": 11
+    },
+    "227": {
+      "og_grade": 7,
+      "og_c_proba": 21,
+      "og_d_proba": 0
+    },
+    "228": {
+      "og_grade": 7,
+      "og_c_proba": 24,
+      "og_d_proba": 0
+    },
+    "229": {
+      "og_grade": 5,
+      "og_c_proba": 9,
+      "og_d_proba": 4
+    },
+    "230": {
+      "og_grade": 5,
+      "og_c_proba": 10,
+      "og_d_proba": 5
+    },
+    "231": {
+      "og_grade": 5,
+      "og_c_proba": 11,
+      "og_d_proba": 0
+    },
+    "232": {
+      "og_grade": 5,
+      "og_c_proba": 12,
+      "og_d_proba": 0
+    },
+    "233": {
+      "og_grade": 6,
+      "og_c_proba": 14,
+      "og_d_proba": 8
+    },
+    "234": {
+      "og_grade": 6,
+      "og_c_proba": 17,
+      "og_d_proba": 9
+    },
+    "235": {
+      "og_grade": 6,
+      "og_c_proba": 20,
+      "og_d_proba": 0
+    },
+    "236": {
+      "og_grade": 6,
+      "og_c_proba": 23,
+      "og_d_proba": 0
+    },
+    "237": {
+      "og_grade": 7,
+      "og_c_proba": 15,
+      "og_d_proba": 10
+    },
+    "238": {
+      "og_grade": 7,
+      "og_c_proba": 18,
+      "og_d_proba": 11
+    },
+    "239": {
+      "og_grade": 7,
+      "og_c_proba": 21,
+      "og_d_proba": 0
+    },
+    "240": {
+      "og_grade": 7,
+      "og_c_proba": 24,
+      "og_d_proba": 0
+    },
+    "241": {
+      "og_grade": 6,
+      "og_c_proba": 14,
+      "og_d_proba": 8
+    },
+    "242": {
+      "og_grade": 6,
+      "og_c_proba": 17,
+      "og_d_proba": 9
+    },
+    "243": {
+      "og_grade": 6,
+      "og_c_proba": 20,
+      "og_d_proba": 0
+    },
+    "244": {
+      "og_grade": 6,
+      "og_c_proba": 23,
+      "og_d_proba": 0
+    },
+    "245": {
+      "og_grade": 5,
+      "og_c_proba": 13,
+      "og_d_proba": 6
+    },
+    "246": {
+      "og_grade": 5,
+      "og_c_proba": 16,
+      "og_d_proba": 7
+    },
+    "247": {
+      "og_grade": 5,
+      "og_c_proba": 19,
+      "og_d_proba": 0
+    },
+    "248": {
+      "og_grade": 5,
+      "og_c_proba": 22,
+      "og_d_proba": 0
+    },
+    "249": {
+      "og_grade": 6,
+      "og_c_proba": 14,
+      "og_d_proba": 8
+    },
+    "250": {
+      "og_grade": 6,
+      "og_c_proba": 17,
+      "og_d_proba": 9
+    },
+    "251": {
+      "og_grade": 6,
+      "og_c_proba": 20,
+      "og_d_proba": 0
+    },
+    "252": {
+      "og_grade": 6,
+      "og_c_proba": 23,
+      "og_d_proba": 0
+    },
+    "253": {
+      "og_grade": 5,
+      "og_c_proba": 9,
+      "og_d_proba": 4
+    },
+    "254": {
+      "og_grade": 5,
+      "og_c_proba": 10,
+      "og_d_proba": 5
+    },
+    "255": {
+      "og_grade": 5,
+      "og_c_proba": 11,
+      "og_d_proba": 0
+    },
+    "256": {
+      "og_grade": 5,
+      "og_c_proba": 12,
+      "og_d_proba": 0
+    },
+    "257": {
+      "og_grade": 6,
+      "og_c_proba": 14,
+      "og_d_proba": 8
+    },
+    "258": {
+      "og_grade": 6,
+      "og_c_proba": 17,
+      "og_d_proba": 9
+    },
+    "259": {
+      "og_grade": 6,
+      "og_c_proba": 20,
+      "og_d_proba": 0
+    },
+    "260": {
+      "og_grade": 6,
+      "og_c_proba": 23,
+      "og_d_proba": 0
+    },
+    "261": {
+      "og_grade": 6,
+      "og_c_proba": 14,
+      "og_d_proba": 8
+    },
+    "262": {
+      "og_grade": 6,
+      "og_c_proba": 17,
+      "og_d_proba": 9
+    },
+    "263": {
+      "og_grade": 6,
+      "og_c_proba": 20,
+      "og_d_proba": 0
+    },
+    "264": {
+      "og_grade": 6,
+      "og_c_proba": 23,
+      "og_d_proba": 0
+    },
+    "265": {
+      "og_grade": 1,
+      "og_c_proba": 0,
+      "og_d_proba": 0
+    },
+    "266": {
+      "og_grade": 1,
+      "og_c_proba": 0,
+      "og_d_proba": 0
+    },
+    "267": {
+      "og_grade": 1,
+      "og_c_proba": 0,
+      "og_d_proba": 0
+    },
+    "268": {
+      "og_grade": 1,
+      "og_c_proba": 0,
+      "og_d_proba": 0
+    },
+    "269": {
+      "og_grade": 1,
+      "og_c_proba": 0,
+      "og_d_proba": 0
+    },
+    "270": {
+      "og_grade": 1,
+      "og_c_proba": 0,
+      "og_d_proba": 0
+    },
+    "271": {
+      "og_grade": 1,
+      "og_c_proba": 0,
+      "og_d_proba": 0
+    },
+    "272": {
+      "og_grade": 1,
+      "og_c_proba": 0,
+      "og_d_proba": 0
+    },
+    "273": {
+      "og_grade": 1,
+      "og_c_proba": 1,
+      "og_d_proba": 0
+    },
+    "274": {
+      "og_grade": 1,
+      "og_c_proba": 2,
+      "og_d_proba": 0
+    },
+    "275": {
+      "og_grade": 1,
+      "og_c_proba": 3,
+      "og_d_proba": 0
+    },
+    "276": {
+      "og_grade": 1,
+      "og_c_proba": 4,
+      "og_d_proba": 0
+    },
+    "277": {
+      "og_grade": 1,
+      "og_c_proba": 1,
+      "og_d_proba": 0
+    },
+    "278": {
+      "og_grade": 1,
+      "og_c_proba": 2,
+      "og_d_proba": 0
+    },
+    "279": {
+      "og_grade": 1,
+      "og_c_proba": 3,
+      "og_d_proba": 0
+    },
+    "280": {
+      "og_grade": 1,
+      "og_c_proba": 4,
+      "og_d_proba": 0
+    },
+    "281": {
+      "og_grade": 1,
+      "og_c_proba": 1,
+      "og_d_proba": 0
+    },
+    "282": {
+      "og_grade": 1,
+      "og_c_proba": 2,
+      "og_d_proba": 0
+    },
+    "283": {
+      "og_grade": 1,
+      "og_c_proba": 3,
+      "og_d_proba": 0
+    },
+    "284": {
+      "og_grade": 1,
+      "og_c_proba": 4,
+      "og_d_proba": 0
+    },
+    "285": {
+      "og_grade": 1,
+      "og_c_proba": 1,
+      "og_d_proba": 0
+    },
+    "286": {
+      "og_grade": 1,
+      "og_c_proba": 2,
+      "og_d_proba": 0
+    },
+    "287": {
+      "og_grade": 1,
+      "og_c_proba": 3,
+      "og_d_proba": 0
+    },
+    "288": {
+      "og_grade": 1,
+      "og_c_proba": 4,
+      "og_d_proba": 0
+    },
+    "289": {
+      "og_grade": 1,
+      "og_c_proba": 1,
+      "og_d_proba": 0
+    },
+    "290": {
+      "og_grade": 1,
+      "og_c_proba": 2,
+      "og_d_proba": 0
+    },
+    "291": {
+      "og_grade": 1,
+      "og_c_proba": 3,
+      "og_d_proba": 0
+    },
+    "292": {
+      "og_grade": 1,
+      "og_c_proba": 4,
+      "og_d_proba": 0
+    },
+    "293": {
+      "og_grade": 1,
+      "og_c_proba": 1,
+      "og_d_proba": 0
+    },
+    "294": {
+      "og_grade": 1,
+      "og_c_proba": 2,
+      "og_d_proba": 0
+    },
+    "295": {
+      "og_grade": 1,
+      "og_c_proba": 3,
+      "og_d_proba": 0
+    },
+    "296": {
+      "og_grade": 1,
+      "og_c_proba": 4,
+      "og_d_proba": 0
+    },
+    "297": {
+      "og_grade": 1,
+      "og_c_proba": 1,
+      "og_d_proba": 0
+    },
+    "298": {
+      "og_grade": 1,
+      "og_c_proba": 2,
+      "og_d_proba": 0
+    },
+    "299": {
+      "og_grade": 1,
+      "og_c_proba": 3,
+      "og_d_proba": 0
+    },
+    "300": {
+      "og_grade": 1,
+      "og_c_proba": 4,
+      "og_d_proba": 0
+    },
+    "301": {
+      "og_grade": 1,
+      "og_c_proba": 1,
+      "og_d_proba": 0
+    },
+    "302": {
+      "og_grade": 1,
+      "og_c_proba": 2,
+      "og_d_proba": 0
+    },
+    "303": {
+      "og_grade": 1,
+      "og_c_proba": 3,
+      "og_d_proba": 0
+    },
+    "304": {
+      "og_grade": 1,
+      "og_c_proba": 4,
+      "og_d_proba": 0
+    },
+    "305": {
+      "og_grade": 1,
+      "og_c_proba": 1,
+      "og_d_proba": 0
+    },
+    "306": {
+      "og_grade": 1,
+      "og_c_proba": 2,
+      "og_d_proba": 0
+    },
+    "307": {
+      "og_grade": 1,
+      "og_c_proba": 3,
+      "og_d_proba": 0
+    },
+    "308": {
+      "og_grade": 1,
+      "og_c_proba": 4,
+      "og_d_proba": 0
+    },
+    "309": {
+      "og_grade": 1,
+      "og_c_proba": 1,
+      "og_d_proba": 0
+    },
+    "310": {
+      "og_grade": 1,
+      "og_c_proba": 2,
+      "og_d_proba": 0
+    },
+    "311": {
+      "og_grade": 1,
+      "og_c_proba": 3,
+      "og_d_proba": 0
+    },
+    "312": {
+      "og_grade": 1,
+      "og_c_proba": 4,
+      "og_d_proba": 0
+    },
+    "313": {
+      "og_grade": 5,
+      "og_c_proba": 9,
+      "og_d_proba": 4
+    },
+    "314": {
+      "og_grade": 5,
+      "og_c_proba": 10,
+      "og_d_proba": 5
+    },
+    "315": {
+      "og_grade": 5,
+      "og_c_proba": 11,
+      "og_d_proba": 0
+    },
+    "316": {
+      "og_grade": 5,
+      "og_c_proba": 12,
+      "og_d_proba": 0
+    },
+    "317": {
+      "og_grade": 4,
+      "og_c_proba": 9,
+      "og_d_proba": 2
+    },
+    "318": {
+      "og_grade": 4,
+      "og_c_proba": 0,
+      "og_d_proba": 3
+    },
+    "319": {
+      "og_grade": 4,
+      "og_c_proba": 0,
+      "og_d_proba": 0
+    },
+    "320": {
+      "og_grade": 4,
+      "og_c_proba": 0,
+      "og_d_proba": 0
+    },
+    "321": {
+      "og_grade": 4,
+      "og_c_proba": 9,
+      "og_d_proba": 2
+    },
+    "322": {
+      "og_grade": 4,
+      "og_c_proba": 0,
+      "og_d_proba": 3
+    },
+    "323": {
+      "og_grade": 4,
+      "og_c_proba": 0,
+      "og_d_proba": 0
+    },
+    "324": {
+      "og_grade": 4,
+      "og_c_proba": 0,
+      "og_d_proba": 0
+    },
+    "325": {
+      "og_grade": 5,
+      "og_c_proba": 13,
+      "og_d_proba": 6
+    },
+    "326": {
+      "og_grade": 4,
+      "og_c_proba": 9,
+      "og_d_proba": 2
+    },
+    "327": {
+      "og_grade": 4,
+      "og_c_proba": 9,
+      "og_d_proba": 2
+    },
+    "328": {
+      "og_grade": 7,
+      "og_c_proba": 0,
+      "og_d_proba": 10
+    },
+    "329": {
+      "og_grade": 1,
+      "og_c_proba": 26,
+      "og_d_proba": 0
+    },
+    "330": {
+      "og_grade": 1,
+      "og_c_proba": 27,
+      "og_d_proba": 0
+    },
+    "331": {
+      "og_grade": 1,
+      "og_c_proba": 28,
+      "og_d_proba": 0
+    },
+    "332": {
+      "og_grade": 1,
+      "og_c_proba": 1,
+      "og_d_proba": 0
+    },
+    "333": {
+      "og_grade": 3,
+      "og_c_proba": 25,
+      "og_d_proba": 1
+    },
+    "334": {
+      "og_grade": 2,
+      "og_c_proba": 25,
+      "og_d_proba": 1
+    },
+    "335": {
+      "og_grade": 2,
+      "og_c_proba": 25,
+      "og_d_proba": 1
+    },
+    "336": {
+      "og_grade": 2,
+      "og_c_proba": 25,
+      "og_d_proba": 1
+    },
+    "337": {
+      "og_grade": 3,
+      "og_c_proba": 25,
+      "og_d_proba": 1
+    },
+    "338": {
+      "og_grade": 2,
+      "og_c_proba": 25,
+      "og_d_proba": 1
+    },
+    "339": {
+      "og_grade": 3,
+      "og_c_proba": 25,
+      "og_d_proba": 1
+    },
+    "340": {
+      "og_grade": 2,
+      "og_c_proba": 25,
+      "og_d_proba": 1
+    },
+    "341": {
+      "og_grade": 2,
+      "og_c_proba": 25,
+      "og_d_proba": 1
+    },
+    "342": {
+      "og_grade": 4,
+      "og_c_proba": 9,
+      "og_d_proba": 2
+    },
+    "343": {
+      "og_grade": 5,
+      "og_c_proba": 10,
+      "og_d_proba": 4
+    },
+    "344": {
+      "og_grade": 5,
+      "og_c_proba": 9,
+      "og_d_proba": 4
+    },
+    "345": {
+      "og_grade": 4,
+      "og_c_proba": 9,
+      "og_d_proba": 2
+    },
+    "346": {
+      "og_grade": 4,
+      "og_c_proba": 9,
+      "og_d_proba": 2
+    },
+    "347": {
+      "og_grade": 4,
+      "og_c_proba": 9,
+      "og_d_proba": 2
+    },
+    "348": {
+      "og_grade": 6,
+      "og_c_proba": 14,
+      "og_d_proba": 8
+    },
+    "349": {
+      "og_grade": 6,
+      "og_c_proba": 14,
+      "og_d_proba": 8
+    },
+    "350": {
+      "og_grade": 5,
+      "og_c_proba": 9,
+      "og_d_proba": 4
+    },
+    "351": {
+      "og_grade": 4,
+      "og_c_proba": 9,
+      "og_d_proba": 2
+    },
+    "352": {
+      "og_grade": 4,
+      "og_c_proba": 9,
+      "og_d_proba": 2
+    },
+    "353": {
+      "og_grade": 5,
+      "og_c_proba": 13,
+      "og_d_proba": 6
+    },
+    "354": {
+      "og_grade": 5,
+      "og_c_proba": 9,
+      "og_d_proba": 4
+    },
+    "355": {
+      "og_grade": 4,
+      "og_c_proba": 9,
+      "og_d_proba": 2
+    },
+    "356": {
+      "og_grade": 4,
+      "og_c_proba": 9,
+      "og_d_proba": 2
+    },
+    "357": {
+      "og_grade": 4,
+      "og_c_proba": 9,
+      "og_d_proba": 2
+    },
+    "358": {
+      "og_grade": 5,
+      "og_c_proba": 9,
+      "og_d_proba": 4
+    },
+    "359": {
+      "og_grade": 5,
+      "og_c_proba": 9,
+      "og_d_proba": 4
+    },
+    "360": {
+      "og_grade": 4,
+      "og_c_proba": 9,
+      "og_d_proba": 2
+    },
+    "361": {
+      "og_grade": 4,
+      "og_c_proba": 9,
+      "og_d_proba": 2
+    },
+    "362": {
+      "og_grade": 4,
+      "og_c_proba": 10,
+      "og_d_proba": 3
+    },
+    "363": {
+      "og_grade": 4,
+      "og_c_proba": 10,
+      "og_d_proba": 3
+    },
+    "364": {
+      "og_grade": 4,
+      "og_c_proba": 10,
+      "og_d_proba": 3
+    },
+    "365": {
+      "og_grade": 4,
+      "og_c_proba": 10,
+      "og_d_proba": 3
+    },
+    "366": {
+      "og_grade": 5,
+      "og_c_proba": 10,
+      "og_d_proba": 5
+    },
+    "367": {
+      "og_grade": 6,
+      "og_c_proba": 17,
+      "og_d_proba": 9
+    },
+    "368": {
+      "og_grade": 6,
+      "og_c_proba": 17,
+      "og_d_proba": 9
+    },
+    "369": {
+      "og_grade": 5,
+      "og_c_proba": 10,
+      "og_d_proba": 5
+    },
+    "370": {
+      "og_grade": 5,
+      "og_c_proba": 17,
+      "og_d_proba": 7
+    },
+    "371": {
+      "og_grade": 5,
+      "og_c_proba": 10,
+      "og_d_proba": 5
+    },
+    "372": {
+      "og_grade": 3,
+      "og_c_proba": 25,
+      "og_d_proba": 1
+    },
+    "373": {
+      "og_grade": 3,
+      "og_c_proba": 25,
+      "og_d_proba": 1
+    },
+    "374": {
+      "og_grade": 5,
+      "og_c_proba": 9,
+      "og_d_proba": 4
+    },
+    "375": {
+      "og_grade": 5,
+      "og_c_proba": 9,
+      "og_d_proba": 4
+    },
+    "376": {
+      "og_grade": 6,
+      "og_c_proba": 14,
+      "og_d_proba": 8
+    },
+    "377": {
+      "og_grade": 6,
+      "og_c_proba": 17,
+      "og_d_proba": 9
+    },
+    "378": {
+      "og_grade": 7,
+      "og_c_proba": 15,
+      "og_d_proba": 10
+    },
+    "379": {
+      "og_grade": 7,
+      "og_c_proba": 0,
+      "og_d_proba": 11
+    },
+    "380": {
+      "og_grade": 6,
+      "og_c_proba": 0,
+      "og_d_proba": 8
+    },
+    "381": {
+      "og_grade": 6,
+      "og_c_proba": 0,
+      "og_d_proba": 9
+    },
+    "382": {
+      "og_grade": 6,
+      "og_c_proba": 0,
+      "og_d_proba": 8
+    },
+    "383": {
+      "og_grade": 6,
+      "og_c_proba": 0,
+      "og_d_proba": 8
+    },
+    "384": {
+      "og_grade": 4,
+      "og_c_proba": 0,
+      "og_d_proba": 2
+    },
+    "385": {
+      "og_grade": 6,
+      "og_c_proba": 0,
+      "og_d_proba": 8
+    },
+    "386": {
+      "og_grade": 6,
+      "og_c_proba": 0,
+      "og_d_proba": 8
+    },
+    "387": {
+      "og_grade": 5,
+      "og_c_proba": 0,
+      "og_d_proba": 4
+    },
+    "388": {
+      "og_grade": 0,
+      "og_c_proba": 0,
+      "og_d_proba": 0
+    },
+    "389": {
+      "og_grade": 7,
+      "og_c_proba": 0,
+      "og_d_proba": 10
+    },
+    "390": {
+      "og_grade": 7,
+      "og_c_proba": 0,
+      "og_d_proba": 11
+    },
+    "391": {
+      "og_grade": 7,
+      "og_c_proba": 15,
+      "og_d_proba": 10
+    },
+    "392": {
+      "og_grade": 7,
+      "og_c_proba": 0,
+      "og_d_proba": 11
+    },
+    "393": {
+      "og_grade": 7,
+      "og_c_proba": 0,
+      "og_d_proba": 10
+    },
+    "394": {
+      "og_grade": 7,
+      "og_c_proba": 0,
+      "og_d_proba": 11
+    },
+    "395": {
+      "og_grade": 7,
+      "og_c_proba": 0,
+      "og_d_proba": 10
+    },
+    "396": {
+      "og_grade": 7,
+      "og_c_proba": 0,
+      "og_d_proba": 11
+    },
+    "397": {
+      "og_grade": 7,
+      "og_c_proba": 0,
+      "og_d_proba": 10
+    },
+    "398": {
+      "og_grade": 7,
+      "og_c_proba": 0,
+      "og_d_proba": 11
+    },
+    "399": {
+      "og_grade": 7,
+      "og_c_proba": 0,
+      "og_d_proba": 11
+    },
+    "400": {
+      "og_grade": 8,
+      "og_c_proba": 35,
+      "og_d_proba": 12
+    },
+    "401": {
+      "og_grade": 8,
+      "og_c_proba": 0,
+      "og_d_proba": 13
+    },
+    "402": {
+      "og_grade": 5,
+      "og_c_proba": 0,
+      "og_d_proba": 6
+    },
+    "403": {
+      "og_grade": 5,
+      "og_c_proba": 0,
+      "og_d_proba": 6
+    },
+    "404": {
+      "og_grade": 6,
+      "og_c_proba": 0,
+      "og_d_proba": 8
+    },
+    "405": {
+      "og_grade": 6,
+      "og_c_proba": 0,
+      "og_d_proba": 8
+    },
+    "406": {
+      "og_grade": 6,
+      "og_c_proba": 0,
+      "og_d_proba": 8
+    },
+    "407": {
+      "og_grade": 6,
+      "og_c_proba": 0,
+      "og_d_proba": 8
+    },
+    "408": {
+      "og_grade": 6,
+      "og_c_proba": 0,
+      "og_d_proba": 8
+    },
+    "409": {
+      "og_grade": 6,
+      "og_c_proba": 0,
+      "og_d_proba": 8
+    },
+    "410": {
+      "og_grade": 8,
+      "og_c_proba": 35,
+      "og_d_proba": 12
+    },
+    "411": {
+      "og_grade": 8,
+      "og_c_proba": 0,
+      "og_d_proba": 13
+    },
+    "412": {
+      "og_grade": 8,
+      "og_c_proba": 35,
+      "og_d_proba": 12
+    },
+    "413": {
+      "og_grade": 8,
+      "og_c_proba": 0,
+      "og_d_proba": 13
+    },
+    "414": {
+      "og_grade": 8,
+      "og_c_proba": 35,
+      "og_d_proba": 12
+    },
+    "415": {
+      "og_grade": 8,
+      "og_c_proba": 0,
+      "og_d_proba": 13
+    },
+    "416": {
+      "og_grade": 7,
+      "og_c_proba": 0,
+      "og_d_proba": 10
+    },
+    "417": {
+      "og_grade": 7,
+      "og_c_proba": 0,
+      "og_d_proba": 11
+    },
+    "418": {
+      "og_grade": 0,
+      "og_c_proba": 0,
+      "og_d_proba": 0
+    },
+    "419": {
+      "og_grade": 7,
+      "og_c_proba": 0,
+      "og_d_proba": 10
+    },
+    "420": {
+      "og_grade": 7,
+      "og_c_proba": 0,
+      "og_d_proba": 11
+    },
+    "421": {
+      "og_grade": 7,
+      "og_c_proba": 0,
+      "og_d_proba": 10
+    },
+    "422": {
+      "og_grade": 7,
+      "og_c_proba": 0,
+      "og_d_proba": 11
+    },
+    "423": {
+      "og_grade": 7,
+      "og_c_proba": 15,
+      "og_d_proba": 10
+    },
+    "424": {
+      "og_grade": 7,
+      "og_c_proba": 0,
+      "og_d_proba": 11
+    },
+    "425": {
+      "og_grade": 7,
+      "og_c_proba": 15,
+      "og_d_proba": 10
+    },
+    "426": {
+      "og_grade": 7,
+      "og_c_proba": 0,
+      "og_d_proba": 11
+    },
+    "427": {
+      "og_grade": 7,
+      "og_c_proba": 0,
+      "og_d_proba": 10
+    },
+    "428": {
+      "og_grade": 7,
+      "og_c_proba": 0,
+      "og_d_proba": 11
+    },
+    "429": {
+      "og_grade": 7,
+      "og_c_proba": 15,
+      "og_d_proba": 10
+    },
+    "430": {
+      "og_grade": 7,
+      "og_c_proba": 0,
+      "og_d_proba": 11
+    },
+    "431": {
+      "og_grade": 8,
+      "og_c_proba": 35,
+      "og_d_proba": 12
+    },
+    "432": {
+      "og_grade": 8,
+      "og_c_proba": 0,
+      "og_d_proba": 13
+    },
+    "433": {
+      "og_grade": 8,
+      "og_c_proba": 35,
+      "og_d_proba": 12
+    },
+    "434": {
+      "og_grade": 8,
+      "og_c_proba": 0,
+      "og_d_proba": 13
+    },
+    "435": {
+      "og_grade": 8,
+      "og_c_proba": 35,
+      "og_d_proba": 12
+    },
+    "436": {
+      "og_grade": 8,
+      "og_c_proba": 0,
+      "og_d_proba": 13
+    },
+    "437": {
+      "og_grade": 7,
+      "og_c_proba": 0,
+      "og_d_proba": 10
+    },
+    "438": {
+      "og_grade": 7,
+      "og_c_proba": 0,
+      "og_d_proba": 11
+    },
+    "439": {
+      "og_grade": 8,
+      "og_c_proba": 0,
+      "og_d_proba": 12
+    },
+    "440": {
+      "og_grade": 8,
+      "og_c_proba": 0,
+      "og_d_proba": 13
+    },
+    "441": {
+      "og_grade": 6,
+      "og_c_proba": 0,
+      "og_d_proba": 8
+    },
+    "442": {
+      "og_grade": 6,
+      "og_c_proba": 0,
+      "og_d_proba": 8
+    },
+    "443": {
+      "og_grade": 6,
+      "og_c_proba": 0,
+      "og_d_proba": 8
+    },
+    "444": {
+      "og_grade": 6,
+      "og_c_proba": 0,
+      "og_d_proba": 8
+    },
+    "445": {
+      "og_grade": 5,
+      "og_c_proba": 0,
+      "og_d_proba": 6
+    },
+    "446": {
+      "og_grade": 5,
+      "og_c_proba": 0,
+      "og_d_proba": 6
+    },
+    "447": {
+      "og_grade": 5,
+      "og_c_proba": 0,
+      "og_d_proba": 6
+    },
+    "448": {
+      "og_grade": 5,
+      "og_c_proba": 0,
+      "og_d_proba": 6
+    },
+    "449": {
+      "og_grade": 5,
+      "og_c_proba": 0,
+      "og_d_proba": 6
+    },
+    "450": {
+      "og_grade": 5,
+      "og_c_proba": 0,
+      "og_d_proba": 6
+    },
+    "451": {
+      "og_grade": 5,
+      "og_c_proba": 0,
+      "og_d_proba": 6
+    },
+    "452": {
+      "og_grade": 5,
+      "og_c_proba": 0,
+      "og_d_proba": 6
+    },
+    "453": {
+      "og_grade": 8,
+      "og_c_proba": 35,
+      "og_d_proba": 12
+    },
+    "454": {
+      "og_grade": 8,
+      "og_c_proba": 0,
+      "og_d_proba": 13
+    },
+    "455": {
+      "og_grade": 0,
+      "og_c_proba": 0,
+      "og_d_proba": 0
+    },
+    "456": {
+      "og_grade": 8,
+      "og_c_proba": 35,
+      "og_d_proba": 12
+    },
+    "457": {
+      "og_grade": 8,
+      "og_c_proba": 0,
+      "og_d_proba": 13
+    },
+    "458": {
+      "og_grade": 7,
+      "og_c_proba": 0,
+      "og_d_proba": 10
+    },
+    "459": {
+      "og_grade": 7,
+      "og_c_proba": 0,
+      "og_d_proba": 11
+    },
+    "460": {
+      "og_grade": 8,
+      "og_c_proba": 0,
+      "og_d_proba": 12
+    },
+    "461": {
+      "og_grade": 8,
+      "og_c_proba": 0,
+      "og_d_proba": 13
+    },
+    "462": {
+      "og_grade": 8,
+      "og_c_proba": 35,
+      "og_d_proba": 12
+    },
+    "463": {
+      "og_grade": 8,
+      "og_c_proba": 0,
+      "og_d_proba": 13
+    },
+    "464": {
+      "og_grade": 8,
+      "og_c_proba": 35,
+      "og_d_proba": 12
+    },
+    "465": {
+      "og_grade": 8,
+      "og_c_proba": 0,
+      "og_d_proba": 13
+    },
+    "466": {
+      "og_grade": 8,
+      "og_c_proba": 35,
+      "og_d_proba": 12
+    },
+    "467": {
+      "og_grade": 8,
+      "og_c_proba": 0,
+      "og_d_proba": 13
+    },
+    "468": {
+      "og_grade": 6,
+      "og_c_proba": 0,
+      "og_d_proba": 8
+    },
+    "469": {
+      "og_grade": 6,
+      "og_c_proba": 0,
+      "og_d_proba": 8
+    },
+    "470": {
+      "og_grade": 6,
+      "og_c_proba": 0,
+      "og_d_proba": 8
+    },
+    "471": {
+      "og_grade": 6,
+      "og_c_proba": 0,
+      "og_d_proba": 8
+    },
+    "472": {
+      "og_grade": 8,
+      "og_c_proba": 35,
+      "og_d_proba": 12
+    },
+    "473": {
+      "og_grade": 8,
+      "og_c_proba": 0,
+      "og_d_proba": 13
+    },
+    "474": {
+      "og_grade": 7,
+      "og_c_proba": 0,
+      "og_d_proba": 10
+    },
+    "475": {
+      "og_grade": 7,
+      "og_c_proba": 0,
+      "og_d_proba": 11
+    },
+    "476": {
+      "og_grade": 8,
+      "og_c_proba": 0,
+      "og_d_proba": 12
+    },
+    "477": {
+      "og_grade": 8,
+      "og_c_proba": 0,
+      "og_d_proba": 13
+    },
+    "478": {
+      "og_grade": 7,
+      "og_c_proba": 0,
+      "og_d_proba": 10
+    },
+    "479": {
+      "og_grade": 7,
+      "og_c_proba": 0,
+      "og_d_proba": 11
+    },
+    "480": {
+      "og_grade": 8,
+      "og_c_proba": 35,
+      "og_d_proba": 12
+    },
+    "481": {
+      "og_grade": 8,
+      "og_c_proba": 0,
+      "og_d_proba": 13
+    },
+    "482": {
+      "og_grade": 8,
+      "og_c_proba": 35,
+      "og_d_proba": 12
+    },
+    "483": {
+      "og_grade": 8,
+      "og_c_proba": 0,
+      "og_d_proba": 13
+    },
+    "484": {
+      "og_grade": 8,
+      "og_c_proba": 35,
+      "og_d_proba": 12
+    },
+    "485": {
+      "og_grade": 8,
+      "og_c_proba": 0,
+      "og_d_proba": 13
+    },
+    "486": {
+      "og_grade": 6,
+      "og_c_proba": 0,
+      "og_d_proba": 8
+    },
+    "487": {
+      "og_grade": 6,
+      "og_c_proba": 0,
+      "og_d_proba": 8
+    },
+    "488": {
+      "og_grade": 6,
+      "og_c_proba": 0,
+      "og_d_proba": 8
+    },
+    "489": {
+      "og_grade": 7,
+      "og_c_proba": 0,
+      "og_d_proba": 10
+    },
+    "490": {
+      "og_grade": 0,
+      "og_c_proba": 0,
+      "og_d_proba": 0
+    },
+    "491": {
+      "og_grade": 8,
+      "og_c_proba": 0,
+      "og_d_proba": 12
+    },
+    "492": {
+      "og_grade": 8,
+      "og_c_proba": 0,
+      "og_d_proba": 13
+    },
+    "493": {
+      "og_grade": 7,
+      "og_c_proba": 0,
+      "og_d_proba": 10
+    },
+    "494": {
+      "og_grade": 7,
+      "og_c_proba": 0,
+      "og_d_proba": 11
+    },
+    "495": {
+      "og_grade": 8,
+      "og_c_proba": 35,
+      "og_d_proba": 12
+    },
+    "496": {
+      "og_grade": 8,
+      "og_c_proba": 0,
+      "og_d_proba": 13
+    },
+    "497": {
+      "og_grade": 8,
+      "og_c_proba": 35,
+      "og_d_proba": 12
+    },
+    "498": {
+      "og_grade": 8,
+      "og_c_proba": 0,
+      "og_d_proba": 13
+    },
+    "499": {
+      "og_grade": 8,
+      "og_c_proba": 35,
+      "og_d_proba": 12
+    },
+    "500": {
+      "og_grade": 8,
+      "og_c_proba": 0,
+      "og_d_proba": 13
+    },
+    "501": {
+      "og_grade": 7,
+      "og_c_proba": 0,
+      "og_d_proba": 10
+    },
+    "502": {
+      "og_grade": 7,
+      "og_c_proba": 0,
+      "og_d_proba": 11
+    },
+    "503": {
+      "og_grade": 8,
+      "og_c_proba": 0,
+      "og_d_proba": 12
+    },
+    "504": {
+      "og_grade": 8,
+      "og_c_proba": 0,
+      "og_d_proba": 13
+    },
+    "505": {
+      "og_grade": 8,
+      "og_c_proba": 35,
+      "og_d_proba": 12
+    },
+    "506": {
+      "og_grade": 8,
+      "og_c_proba": 0,
+      "og_d_proba": 13
+    },
+    "507": {
+      "og_grade": 0,
+      "og_c_proba": 0,
+      "og_d_proba": 0
+    },
+    "508": {
+      "og_grade": 0,
+      "og_c_proba": 0,
+      "og_d_proba": 0
+    },
+    "509": {
+      "og_grade": 0,
+      "og_c_proba": 0,
+      "og_d_proba": 0
+    },
+    "510": {
+      "og_grade": 0,
+      "og_c_proba": 0,
+      "og_d_proba": 0
+    },
+    "511": {
+      "og_grade": 0,
+      "og_c_proba": 0,
+      "og_d_proba": 0
+    },
+    "512": {
+      "og_grade": 0,
+      "og_c_proba": 0,
+      "og_d_proba": 0
+    },
+    "513": {
+      "og_grade": 0,
+      "og_c_proba": 0,
+      "og_d_proba": 0
+    },
+    "514": {
+      "og_grade": 0,
+      "og_c_proba": 0,
+      "og_d_proba": 0
+    },
+    "515": {
+      "og_grade": 0,
+      "og_c_proba": 0,
+      "og_d_proba": 0
+    },
+    "516": {
+      "og_grade": 9,
+      "og_c_proba": 36,
+      "og_d_proba": 14
+    },
+    "517": {
+      "og_grade": 9,
+      "og_c_proba": 0,
+      "og_d_proba": 15
+    },
+    "518": {
+      "og_grade": 9,
+      "og_c_proba": 36,
+      "og_d_proba": 14
+    },
+    "519": {
+      "og_grade": 9,
+      "og_c_proba": 0,
+      "og_d_proba": 15
+    },
+    "520": {
+      "og_grade": 9,
+      "og_c_proba": 36,
+      "og_d_proba": 14
+    },
+    "521": {
+      "og_grade": 9,
+      "og_c_proba": 0,
+      "og_d_proba": 15
+    },
+    "522": {
+      "og_grade": 9,
+      "og_c_proba": 36,
+      "og_d_proba": 14
+    },
+    "523": {
+      "og_grade": 9,
+      "og_c_proba": 0,
+      "og_d_proba": 15
+    },
+    "524": {
+      "og_grade": 8,
+      "og_c_proba": 35,
+      "og_d_proba": 12
+    },
+    "525": {
+      "og_grade": 8,
+      "og_c_proba": 0,
+      "og_d_proba": 13
+    },
+    "526": {
+      "og_grade": 8,
+      "og_c_proba": 0,
+      "og_d_proba": 12
+    },
+    "527": {
+      "og_grade": 8,
+      "og_c_proba": 0,
+      "og_d_proba": 13
+    },
+    "528": {
+      "og_grade": 7,
+      "og_c_proba": 0,
+      "og_d_proba": 10
+    },
+    "529": {
+      "og_grade": 7,
+      "og_c_proba": 0,
+      "og_d_proba": 11
+    },
+    "530": {
+      "og_grade": 8,
+      "og_c_proba": 0,
+      "og_d_proba": 12
+    },
+    "531": {
+      "og_grade": 8,
+      "og_c_proba": 0,
+      "og_d_proba": 13
+    },
+    "532": {
+      "og_grade": 8,
+      "og_c_proba": 35,
+      "og_d_proba": 12
+    },
+    "533": {
+      "og_grade": 8,
+      "og_c_proba": 0,
+      "og_d_proba": 13
+    },
+    "534": {
+      "og_grade": 8,
+      "og_c_proba": 35,
+      "og_d_proba": 12
+    },
+    "535": {
+      "og_grade": 8,
+      "og_c_proba": 0,
+      "og_d_proba": 13
+    },
+    "536": {
+      "og_grade": 9,
+      "og_c_proba": 36,
+      "og_d_proba": 14
+    },
+    "537": {
+      "og_grade": 9,
+      "og_c_proba": 0,
+      "og_d_proba": 15
+    },
+    "538": {
+      "og_grade": 9,
+      "og_c_proba": 36,
+      "og_d_proba": 14
+    },
+    "539": {
+      "og_grade": 9,
+      "og_c_proba": 0,
+      "og_d_proba": 15
+    },
+    "540": {
+      "og_grade": 9,
+      "og_c_proba": 36,
+      "og_d_proba": 14
+    },
+    "541": {
+      "og_grade": 9,
+      "og_c_proba": 0,
+      "og_d_proba": 15
+    },
+    "542": {
+      "og_grade": 6,
+      "og_c_proba": 0,
+      "og_d_proba": 8
+    },
+    "543": {
+      "og_grade": 6,
+      "og_c_proba": 0,
+      "og_d_proba": 8
+    },
+    "544": {
+      "og_grade": 7,
+      "og_c_proba": 0,
+      "og_d_proba": 10
+    },
+    "545": {
+      "og_grade": 7,
+      "og_c_proba": 0,
+      "og_d_proba": 10
+    },
+    "546": {
+      "og_grade": 9,
+      "og_c_proba": 36,
+      "og_d_proba": 14
+    },
+    "547": {
+      "og_grade": 9,
+      "og_c_proba": 0,
+      "og_d_proba": 15
+    },
+    "548": {
+      "og_grade": 9,
+      "og_c_proba": 36,
+      "og_d_proba": 14
+    },
+    "549": {
+      "og_grade": 9,
+      "og_c_proba": 0,
+      "og_d_proba": 15
+    },
+    "550": {
+      "og_grade": 9,
+      "og_c_proba": 36,
+      "og_d_proba": 14
+    },
+    "551": {
+      "og_grade": 9,
+      "og_c_proba": 0,
+      "og_d_proba": 15
+    },
+    "552": {
+      "og_grade": 9,
+      "og_c_proba": 36,
+      "og_d_proba": 14
+    },
+    "553": {
+      "og_grade": 9,
+      "og_c_proba": 0,
+      "og_d_proba": 15
+    },
+    "554": {
+      "og_grade": 9,
+      "og_c_proba": 0,
+      "og_d_proba": 14
+    },
+    "555": {
+      "og_grade": 9,
+      "og_c_proba": 0,
+      "og_d_proba": 15
+    },
+    "556": {
+      "og_grade": 9,
+      "og_c_proba": 0,
+      "og_d_proba": 14
+    },
+    "557": {
+      "og_grade": 9,
+      "og_c_proba": 0,
+      "og_d_proba": 15
+    },
+    "558": {
+      "og_grade": 9,
+      "og_c_proba": 0,
+      "og_d_proba": 14
+    },
+    "559": {
+      "og_grade": 9,
+      "og_c_proba": 0,
+      "og_d_proba": 15
+    },
+    "560": {
+      "og_grade": 9,
+      "og_c_proba": 0,
+      "og_d_proba": 14
+    },
+    "561": {
+      "og_grade": 9,
+      "og_c_proba": 0,
+      "og_d_proba": 15
+    },
+    "562": {
+      "og_grade": 9,
+      "og_c_proba": 0,
+      "og_d_proba": 0
+    },
+    "563": {
+      "og_grade": 9,
+      "og_c_proba": 0,
+      "og_d_proba": 0
+    },
+    "564": {
+      "og_grade": 8,
+      "og_c_proba": 0,
+      "og_d_proba": 0
+    },
+    "565": {
+      "og_grade": 8,
+      "og_c_proba": 0,
+      "og_d_proba": 0
+    },
+    "566": {
+      "og_grade": 9,
+      "og_c_proba": 36,
+      "og_d_proba": 14
+    },
+    "567": {
+      "og_grade": 9,
+      "og_c_proba": 0,
+      "og_d_proba": 15
+    },
+    "568": {
+      "og_grade": 9,
+      "og_c_proba": 36,
+      "og_d_proba": 14
+    },
+    "569": {
+      "og_grade": 9,
+      "og_c_proba": 0,
+      "og_d_proba": 15
+    },
+    "570": {
+      "og_grade": 9,
+      "og_c_proba": 36,
+      "og_d_proba": 14
+    },
+    "571": {
+      "og_grade": 9,
+      "og_c_proba": 0,
+      "og_d_proba": 15
+    },
+    "572": {
+      "og_grade": 9,
+      "og_c_proba": 36,
+      "og_d_proba": 14
+    },
+    "573": {
+      "og_grade": 9,
+      "og_c_proba": 0,
+      "og_d_proba": 15
+    },
+    "574": {
+      "og_grade": 9,
+      "og_c_proba": 36,
+      "og_d_proba": 14
+    },
+    "575": {
+      "og_grade": 9,
+      "og_c_proba": 0,
+      "og_d_proba": 15
+    },
+    "576": {
+      "og_grade": 9,
+      "og_c_proba": 0,
+      "og_d_proba": 14
+    },
+    "577": {
+      "og_grade": 9,
+      "og_c_proba": 0,
+      "og_d_proba": 15
+    },
+    "578": {
+      "og_grade": 9,
+      "og_c_proba": 0,
+      "og_d_proba": 14
+    },
+    "579": {
+      "og_grade": 9,
+      "og_c_proba": 0,
+      "og_d_proba": 15
+    },
+    "580": {
+      "og_grade": 9,
+      "og_c_proba": 0,
+      "og_d_proba": 14
+    },
+    "581": {
+      "og_grade": 9,
+      "og_c_proba": 0,
+      "og_d_proba": 15
+    },
+    "582": {
+      "og_grade": 9,
+      "og_c_proba": 0,
+      "og_d_proba": 14
+    },
+    "583": {
+      "og_grade": 9,
+      "og_c_proba": 0,
+      "og_d_proba": 15
+    },
+    "584": {
+      "og_grade": 9,
+      "og_c_proba": 0,
+      "og_d_proba": 14
+    },
+    "585": {
+      "og_grade": 9,
+      "og_c_proba": 0,
+      "og_d_proba": 15
+    },
+    "586": {
+      "og_grade": 9,
+      "og_c_proba": 0,
+      "og_d_proba": 14
+    },
+    "587": {
+      "og_grade": 9,
+      "og_c_proba": 0,
+      "og_d_proba": 15
+    },
+    "588": {
+      "og_grade": 0,
+      "og_c_proba": 0,
+      "og_d_proba": 0
+    },
+    "589": {
+      "og_grade": 9,
+      "og_c_proba": 36,
+      "og_d_proba": 14
+    },
+    "590": {
+      "og_grade": 9,
+      "og_c_proba": 0,
+      "og_d_proba": 15
+    },
+    "591": {
+      "og_grade": 9,
+      "og_c_proba": 36,
+      "og_d_proba": 14
+    },
+    "592": {
+      "og_grade": 9,
+      "og_c_proba": 0,
+      "og_d_proba": 15
+    },
+    "593": {
+      "og_grade": 10,
+      "og_c_proba": 0,
+      "og_d_proba": 16
+    },
+    "594": {
+      "og_grade": 10,
+      "og_c_proba": 0,
+      "og_d_proba": 17
+    },
+    "595": {
+      "og_grade": 10,
+      "og_c_proba": 0,
+      "og_d_proba": 16
+    },
+    "596": {
+      "og_grade": 10,
+      "og_c_proba": 0,
+      "og_d_proba": 17
+    },
+    "597": {
+      "og_grade": 10,
+      "og_c_proba": 0,
+      "og_d_proba": 16
+    },
+    "598": {
+      "og_grade": 10,
+      "og_c_proba": 0,
+      "og_d_proba": 17
+    },
+    "599": {
+      "og_grade": 10,
+      "og_c_proba": 0,
+      "og_d_proba": 16
+    },
+    "600": {
+      "og_grade": 10,
+      "og_c_proba": 0,
+      "og_d_proba": 17
+    },
+    "601": {
+      "og_grade": 7,
+      "og_c_proba": 0,
+      "og_d_proba": 10
+    },
+    "602": {
+      "og_grade": 8,
+      "og_c_proba": 0,
+      "og_d_proba": 12
+    },
+    "603": {
+      "og_grade": 9,
+      "og_c_proba": 0,
+      "og_d_proba": 14
+    },
+    "604": {
+      "og_grade": 9,
+      "og_c_proba": 0,
+      "og_d_proba": 15
+    },
+    "605": {
+      "og_grade": 1,
+      "og_c_proba": 0,
+      "og_d_proba": 0
+    },
+    "606": {
+      "og_grade": 1,
+      "og_c_proba": 0,
+      "og_d_proba": 0
+    },
+    "607": {
+      "og_grade": 1,
+      "og_c_proba": 0,
+      "og_d_proba": 0
+    },
+    "608": {
+      "og_grade": 1,
+      "og_c_proba": 0,
+      "og_d_proba": 0
+    },
+    "609": {
+      "og_grade": 1,
+      "og_c_proba": 0,
+      "og_d_proba": 0
+    },
+    "610": {
+      "og_grade": 1,
+      "og_c_proba": 0,
+      "og_d_proba": 0
+    },
+    "611": {
+      "og_grade": 1,
+      "og_c_proba": 0,
+      "og_d_proba": 0
+    },
+    "612": {
+      "og_grade": 1,
+      "og_c_proba": 0,
+      "og_d_proba": 0
+    },
+    "613": {
+      "og_grade": 1,
+      "og_c_proba": 0,
+      "og_d_proba": 0
+    },
+    "614": {
+      "og_grade": 1,
+      "og_c_proba": 0,
+      "og_d_proba": 0
+    },
+    "615": {
+      "og_grade": 1,
+      "og_c_proba": 0,
+      "og_d_proba": 0
+    },
+    "616": {
+      "og_grade": 1,
+      "og_c_proba": 0,
+      "og_d_proba": 0
+    },
+    "617": {
+      "og_grade": 0,
+      "og_c_proba": 0,
+      "og_d_proba": 0
+    },
+    "618": {
+      "og_grade": 0,
+      "og_c_proba": 0,
+      "og_d_proba": 0
+    },
+    "619": {
+      "og_grade": 0,
+      "og_c_proba": 0,
+      "og_d_proba": 0
+    },
+    "620": {
+      "og_grade": 0,
+      "og_c_proba": 0,
+      "og_d_proba": 0
+    },
+    "621": {
+      "og_grade": 0,
+      "og_c_proba": 0,
+      "og_d_proba": 0
+    },
+    "622": {
+      "og_grade": 0,
+      "og_c_proba": 0,
+      "og_d_proba": 0
+    },
+    "623": {
+      "og_grade": 0,
+      "og_c_proba": 0,
+      "og_d_proba": 0
+    },
+    "624": {
+      "og_grade": 0,
+      "og_c_proba": 0,
+      "og_d_proba": 0
+    },
+    "625": {
+      "og_grade": 0,
+      "og_c_proba": 0,
+      "og_d_proba": 0
+    },
+    "626": {
+      "og_grade": 0,
+      "og_c_proba": 0,
+      "og_d_proba": 0
+    },
+    "627": {
+      "og_grade": 0,
+      "og_c_proba": 0,
+      "og_d_proba": 0
+    },
+    "628": {
+      "og_grade": 0,
+      "og_c_proba": 0,
+      "og_d_proba": 0
+    },
+    "629": {
+      "og_grade": 10,
+      "og_c_proba": 0,
+      "og_d_proba": 16
+    },
+    "630": {
+      "og_grade": 10,
+      "og_c_proba": 0,
+      "og_d_proba": 17
+    },
+    "631": {
+      "og_grade": 10,
+      "og_c_proba": 0,
+      "og_d_proba": 16
+    },
+    "632": {
+      "og_grade": 10,
+      "og_c_proba": 0,
+      "og_d_proba": 17
+    },
+    "633": {
+      "og_grade": 10,
+      "og_c_proba": 0,
+      "og_d_proba": 16
+    },
+    "634": {
+      "og_grade": 10,
+      "og_c_proba": 0,
+      "og_d_proba": 17
+    },
+    "635": {
+      "og_grade": 10,
+      "og_c_proba": 0,
+      "og_d_proba": 16
+    },
+    "636": {
+      "og_grade": 10,
+      "og_c_proba": 0,
+      "og_d_proba": 17
+    },
+    "637": {
+      "og_grade": 10,
+      "og_c_proba": 0,
+      "og_d_proba": 16
+    },
+    "638": {
+      "og_grade": 10,
+      "og_c_proba": 0,
+      "og_d_proba": 17
+    },
+    "639": {
+      "og_grade": 10,
+      "og_c_proba": 0,
+      "og_d_proba": 16
+    },
+    "640": {
+      "og_grade": 10,
+      "og_c_proba": 0,
+      "og_d_proba": 17
+    },
+    "641": {
+      "og_grade": 10,
+      "og_c_proba": 0,
+      "og_d_proba": 16
+    },
+    "642": {
+      "og_grade": 10,
+      "og_c_proba": 0,
+      "og_d_proba": 17
+    },
+    "643": {
+      "og_grade": 10,
+      "og_c_proba": 0,
+      "og_d_proba": 16
+    },
+    "644": {
+      "og_grade": 10,
+      "og_c_proba": 0,
+      "og_d_proba": 17
+    },
+    "645": {
+      "og_grade": 10,
+      "og_c_proba": 0,
+      "og_d_proba": 16
+    },
+    "646": {
+      "og_grade": 10,
+      "og_c_proba": 0,
+      "og_d_proba": 17
+    },
+    "647": {
+      "og_grade": 10,
+      "og_c_proba": 0,
+      "og_d_proba": 16
+    },
+    "648": {
+      "og_grade": 10,
+      "og_c_proba": 0,
+      "og_d_proba": 17
+    },
+    "649": {
+      "og_grade": 10,
+      "og_c_proba": 0,
+      "og_d_proba": 16
+    },
+    "650": {
+      "og_grade": 10,
+      "og_c_proba": 0,
+      "og_d_proba": 17
+    },
+    "651": {
+      "og_grade": 10,
+      "og_c_proba": 0,
+      "og_d_proba": 16
+    },
+    "652": {
+      "og_grade": 10,
+      "og_c_proba": 0,
+      "og_d_proba": 17
+    },
+    "653": {
+      "og_grade": 9,
+      "og_c_proba": 0,
+      "og_d_proba": 14
+    },
+    "654": {
+      "og_grade": 9,
+      "og_c_proba": 0,
+      "og_d_proba": 15
+    },
+    "655": {
+      "og_grade": 10,
+      "og_c_proba": 0,
+      "og_d_proba": 16
+    },
+    "656": {
+      "og_grade": 10,
+      "og_c_proba": 0,
+      "og_d_proba": 17
+    },
+    "657": {
+      "og_grade": 10,
+      "og_c_proba": 0,
+      "og_d_proba": 16
+    },
+    "658": {
+      "og_grade": 10,
+      "og_c_proba": 0,
+      "og_d_proba": 17
+    },
+    "659": {
+      "og_grade": 9,
+      "og_c_proba": 0,
+      "og_d_proba": 14
+    },
+    "660": {
+      "og_grade": 9,
+      "og_c_proba": 0,
+      "og_d_proba": 15
+    },
+    "661": {
+      "og_grade": 9,
+      "og_c_proba": 0,
+      "og_d_proba": 14
+    },
+    "662": {
+      "og_grade": 9,
+      "og_c_proba": 0,
+      "og_d_proba": 15
+    },
+    "663": {
+      "og_grade": 8,
+      "og_c_proba": 0,
+      "og_d_proba": 12
+    },
+    "664": {
+      "og_grade": 8,
+      "og_c_proba": 0,
+      "og_d_proba": 12
+    },
+    "665": {
+      "og_grade": 9,
+      "og_c_proba": 0,
+      "og_d_proba": 14
+    },
+    "666": {
+      "og_grade": 9,
+      "og_c_proba": 0,
+      "og_d_proba": 15
+    },
+    "667": {
+      "og_grade": 5,
+      "og_c_proba": 0,
+      "og_d_proba": 0
+    },
+    "668": {
+      "og_grade": 6,
+      "og_c_proba": 0,
+      "og_d_proba": 0
+    },
+    "669": {
+      "og_grade": 7,
+      "og_c_proba": 0,
+      "og_d_proba": 0
+    },
+    "670": {
+      "og_grade": 8,
+      "og_c_proba": 0,
+      "og_d_proba": 0
+    },
+    "671": {
+      "og_grade": 9,
+      "og_c_proba": 0,
+      "og_d_proba": 0
+    },
+    "672": {
+      "og_grade": 10,
+      "og_c_proba": 0,
+      "og_d_proba": 0
+    },
+    "673": {
+      "og_grade": 10,
+      "og_c_proba": 0,
+      "og_d_proba": 16
+    },
+    "674": {
+      "og_grade": 10,
+      "og_c_proba": 0,
+      "og_d_proba": 17
+    },
+    "675": {
+      "og_grade": 10,
+      "og_c_proba": 0,
+      "og_d_proba": 16
+    },
+    "676": {
+      "og_grade": 10,
+      "og_c_proba": 0,
+      "og_d_proba": 17
+    },
+    "677": {
+      "og_grade": 10,
+      "og_c_proba": 0,
+      "og_d_proba": 16
+    },
+    "678": {
+      "og_grade": 10,
+      "og_c_proba": 0,
+      "og_d_proba": 17
+    },
+    "679": {
+      "og_grade": 10,
+      "og_c_proba": 0,
+      "og_d_proba": 16
+    },
+    "680": {
+      "og_grade": 10,
+      "og_c_proba": 0,
+      "og_d_proba": 17
+    },
+    "681": {
+      "og_grade": 10,
+      "og_c_proba": 0,
+      "og_d_proba": 16
+    },
+    "682": {
+      "og_grade": 10,
+      "og_c_proba": 0,
+      "og_d_proba": 17
+    },
+    "683": {
+      "og_grade": 10,
+      "og_c_proba": 0,
+      "og_d_proba": 16
+    },
+    "684": {
+      "og_grade": 10,
+      "og_c_proba": 0,
+      "og_d_proba": 17
+    },
+    "685": {
+      "og_grade": 10,
+      "og_c_proba": 0,
+      "og_d_proba": 16
+    },
+    "686": {
+      "og_grade": 10,
+      "og_c_proba": 0,
+      "og_d_proba": 17
+    },
+    "687": {
+      "og_grade": 10,
+      "og_c_proba": 0,
+      "og_d_proba": 16
+    },
+    "688": {
+      "og_grade": 10,
+      "og_c_proba": 0,
+      "og_d_proba": 17
+    },
+    "689": {
+      "og_grade": 8,
+      "og_c_proba": 0,
+      "og_d_proba": 12
+    },
+    "690": {
+      "og_grade": 8,
+      "og_c_proba": 0,
+      "og_d_proba": 13
+    },
+    "691": {
+      "og_grade": 9,
+      "og_c_proba": 0,
+      "og_d_proba": 14
+    },
+    "692": {
+      "og_grade": 9,
+      "og_c_proba": 0,
+      "og_d_proba": 15
+    },
+    "693": {
+      "og_grade": 10,
+      "og_c_proba": 0,
+      "og_d_proba": 16
+    },
+    "694": {
+      "og_grade": 10,
+      "og_c_proba": 0,
+      "og_d_proba": 17
+    },
+    "695": {
+      "og_grade": 9,
+      "og_c_proba": 0,
+      "og_d_proba": 14
+    },
+    "696": {
+      "og_grade": 9,
+      "og_c_proba": 0,
+      "og_d_proba": 15
+    },
+    "697": {
+      "og_grade": 10,
+      "og_c_proba": 0,
+      "og_d_proba": 16
+    },
+    "698": {
+      "og_grade": 10,
+      "og_c_proba": 0,
+      "og_d_proba": 17
+    },
+    "699": {
+      "og_grade": 10,
+      "og_c_proba": 0,
+      "og_d_proba": 16
+    },
+    "700": {
+      "og_grade": 10,
+      "og_c_proba": 0,
+      "og_d_proba": 17
+    },
+    "701": {
+      "og_grade": 9,
+      "og_c_proba": 0,
+      "og_d_proba": 14
+    },
+    "702": {
+      "og_grade": 9,
+      "og_c_proba": 0,
+      "og_d_proba": 15
+    },
+    "703": {
+      "og_grade": 10,
+      "og_c_proba": 0,
+      "og_d_proba": 16
+    },
+    "704": {
+      "og_grade": 10,
+      "og_c_proba": 0,
+      "og_d_proba": 17
+    },
+    "705": {
+      "og_grade": 10,
+      "og_c_proba": 0,
+      "og_d_proba": 16
+    },
+    "706": {
+      "og_grade": 10,
+      "og_c_proba": 0,
+      "og_d_proba": 17
+    },
+    "707": {
+      "og_grade": 10,
+      "og_c_proba": 0,
+      "og_d_proba": 16
+    },
+    "708": {
+      "og_grade": 10,
+      "og_c_proba": 0,
+      "og_d_proba": 17
+    },
+    "709": {
+      "og_grade": 10,
+      "og_c_proba": 0,
+      "og_d_proba": 16
+    },
+    "710": {
+      "og_grade": 10,
+      "og_c_proba": 0,
+      "og_d_proba": 17
+    },
+    "711": {
+      "og_grade": 10,
+      "og_c_proba": 0,
+      "og_d_proba": 16
+    },
+    "712": {
+      "og_grade": 10,
+      "og_c_proba": 0,
+      "og_d_proba": 17
+    },
+    "713": {
+      "og_grade": 10,
+      "og_c_proba": 0,
+      "og_d_proba": 16
+    },
+    "714": {
+      "og_grade": 10,
+      "og_c_proba": 0,
+      "og_d_proba": 17
+    },
+    "715": {
+      "og_grade": 10,
+      "og_c_proba": 0,
+      "og_d_proba": 16
+    },
+    "716": {
+      "og_grade": 10,
+      "og_c_proba": 0,
+      "og_d_proba": 17
+    },
+    "717": {
+      "og_grade": 10,
+      "og_c_proba": 0,
+      "og_d_proba": 16
+    },
+    "718": {
+      "og_grade": 10,
+      "og_c_proba": 0,
+      "og_d_proba": 17
+    },
+    "719": {
+      "og_grade": 10,
+      "og_c_proba": 0,
+      "og_d_proba": 16
+    },
+    "720": {
+      "og_grade": 10,
+      "og_c_proba": 0,
+      "og_d_proba": 17
+    },
+    "721": {
+      "og_grade": 10,
+      "og_c_proba": 0,
+      "og_d_proba": 16
+    },
+    "722": {
+      "og_grade": 10,
+      "og_c_proba": 0,
+      "og_d_proba": 17
+    },
+    "723": {
+      "og_grade": 10,
+      "og_c_proba": 0,
+      "og_d_proba": 16
+    },
+    "724": {
+      "og_grade": 10,
+      "og_c_proba": 0,
+      "og_d_proba": 17
+    }
+  }
+}

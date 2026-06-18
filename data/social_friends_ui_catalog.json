@@ -1,0 +1,462 @@
+{
+  "catalog_version": 1,
+  "source": {
+    "ida_dump": "outputs/libgame_ida_dump_20260512.sqlite",
+    "live_ida_mcp": "not exposed in this session; normalized IDA dump used",
+    "fixture_boundary": "Friend rows, board rows, invite rows, and code reward state are local simulated data until live payload captures exist."
+  },
+  "native_hub": {
+    "scene": "TCG::SceneSocial",
+    "on_enter_addr": "0x31a1e0",
+    "tabs": [
+      {
+        "id": "board",
+        "label": "BOARD",
+        "localization": "SOCIAL/BOARD",
+        "callback": "TCG::SceneSocial::cbTabNews",
+        "callback_addr": "0x3182cc",
+        "native_scene": "TCG::SceneSocial",
+        "default_request": "HttpRequest::Board::getList"
+      },
+      {
+        "id": "friends",
+        "label": "FRIEND",
+        "localization": "SOCIAL/FRIEND",
+        "callback": "TCG::SceneSocial::cbTabFriend",
+        "callback_addr": "0x3180c0",
+        "native_scene": "TCG::SceneSocialFriend",
+        "on_enter_addr": "0x3218dc",
+        "default_request": "HttpRequest::Friends::getList"
+      },
+      {
+        "id": "invite",
+        "label": "INVITE",
+        "localization": "SOCIAL/INVITE",
+        "callback": "TCG::SceneSocial::cbTabInvite",
+        "callback_addr": "0x318070",
+        "native_scene": "TCG::SceneSocialInvite",
+        "on_enter_addr": "0x322684",
+        "default_request": "HttpRequest::Accept::getList + HttpRequest::Invite::getList"
+      },
+      {
+        "id": "code",
+        "label": "CODE",
+        "localization": "SOCIAL/CODE",
+        "callback": "TCG::SceneSocial::cbTabCode",
+        "callback_addr": "0x318020",
+        "native_scene": "TCG::SceneSocialCode",
+        "on_enter_addr": "0x31dcb0",
+        "default_request": "HttpRequest::Friends::getCodeFriendRewardState"
+      }
+    ]
+  },
+  "native_functions": {
+    "board": [
+      {"name": "TCG::SceneSocial::showSocialBoard", "addr": "0x31aec8", "notes": "Renders board list rows."},
+      {"name": "TCG::SceneSocial::addMessage", "addr": "0x31831c", "notes": "Builds a board message row from BoardMessageModel."},
+      {"name": "TCG::SceneSocial::cbGetPresent", "addr": "0x31a118", "notes": "Routes a present/heart board row to mark-read handling."},
+      {"name": "TCG::SceneSocial::GoGift", "addr": "0x319d78", "notes": "Shows SOCIAL/HEART_GET_GIFT with BUTTON/MOVE."}
+    ],
+    "friends": [
+      {"name": "TCG::SceneSocialFriend::onEnter", "addr": "0x3218dc", "notes": "Builds the friend tab shell and requests Friends::getList."},
+      {"name": "TCG::SceneSocialFriend::showFriendList", "addr": "0x320efc", "notes": "Shows CUR_FRIEND, HEART_GET_1_24, SOCIAL_FRIEND_NOTICE, icon_heart.png, per-friend buttons."},
+      {"name": "TCG::SceneSocialFriend::cbLike", "addr": "0x31fa20", "notes": "Sends one heart through Friends::like."},
+      {"name": "TCG::SceneSocialFriend::cbLikeAll", "addr": "0x31f9dc", "notes": "Sends all hearts through Friends::likeAll."},
+      {"name": "TCG::SceneSocialFriend::updateLikeAllCount", "addr": "0x320d14", "notes": "Controls like-all availability/cooldown text."},
+      {"name": "TCG::SceneSocialFriendInfo::onEnter", "addr": "0x31fb10", "notes": "Friend detail/profile surface: profile stats, guild, slots, remove, send heart."},
+      {"name": "TCG::SceneSocialFriendInfo::cbLike", "addr": "0x31f7ec", "notes": "Sends one heart from the detail view."},
+      {"name": "TCG::SceneSocialFriendInfo::cbRemoveFriend", "addr": "0x31f904", "notes": "Opens remove friend confirmation."}
+    ],
+    "invite": [
+      {"name": "TCG::SceneSocialInvite::onEnter", "addr": "0x322684", "notes": "Builds the invite tab shell."},
+      {"name": "TCG::SceneSocialInvite::showInviteList", "addr": "0x322e9c", "notes": "Renders invite/accept request rows."},
+      {"name": "TCG::SceneSocialInvite::cbInvite", "addr": "0x323b54", "notes": "Sends friend invite."},
+      {"name": "TCG::SceneSocialInvite::cbConfirm", "addr": "0x323df0", "notes": "Accepts incoming friend request."},
+      {"name": "TCG::SceneSocialInvite::cbDeny", "addr": "0x323f6c", "notes": "Denies incoming friend request."}
+    ],
+    "code": [
+      {"name": "TCG::SceneSocialCode::onEnter", "addr": "0x31dcb0", "notes": "Builds code share/input UI, code reward rows, tabs, notices."},
+      {"name": "TCG::SceneSocialCode::cbCopyCode", "addr": "0x31d638", "notes": "Copy friend code action."},
+      {"name": "TCG::SceneSocialCode::cbInputCode", "addr": "0x31db70", "notes": "Friend code input action."},
+      {"name": "TCG::SceneSocialCode::requestInviteFriend", "addr": "0x31da78", "notes": "Blocks self invite with SOCIAL/WARN_SELFINVITE then calls Invite::friend_."},
+      {"name": "TCG::SceneSocialCode::cbGetCodeFriendReward", "addr": "0x31dc40", "notes": "Claims one code friend reward."},
+      {"name": "TCG::SceneSocialCode::ncbGetCodeFriendRewardState", "addr": "0x31d778", "notes": "Consumes reward state and codeFriendCount."}
+    ]
+  },
+  "endpoints": {
+    "friends_get_list": {
+      "addr": "0x374e70",
+      "name": "HttpRequest::Friends::getList",
+      "path": "/tmxhswmm11/tmxhsfriends/friends_getlist",
+      "params": ["loginKey"]
+    },
+    "friends_like": {
+      "addr": "0x374c14",
+      "name": "HttpRequest::Friends::like",
+      "path": "/tmxhswmm11/tmxhsfriends/friends_like",
+      "params": ["loginKey", "goanftlfgdj_friendCode"]
+    },
+    "friends_like_all": {
+      "addr": "0x374d50",
+      "name": "HttpRequest::Friends::likeAll",
+      "path": "/tmxhswmm11/tmxhsfriends/friends_likeall",
+      "params": ["loginKey"]
+    },
+    "friends_heart_list": {
+      "addr": "0x3749b8",
+      "name": "HttpRequest::Friends::heartList",
+      "path": "/tmxhswmm11/tmxhsfriends/friends_heartlist",
+      "params": ["loginKey"]
+    },
+    "friends_farewell": {
+      "addr": "0x374ad8",
+      "name": "HttpRequest::Friends::farewell",
+      "path": "/tmxhswmm11/tmxhsfriends/friends_farewell",
+      "params": ["loginKey", "goanftlfgdj_friendCode"]
+    },
+    "friends_quest_help_list": {
+      "addr": "0x374620",
+      "name": "HttpRequest::Friends::questHelpList",
+      "path": "/tmxhswmm11/tmxhsfriends/friends_questHelpList",
+      "params": ["loginKey"]
+    },
+    "friends_add_quest_help": {
+      "addr": "0x37487c",
+      "name": "HttpRequest::Friends::addQuestHelpList",
+      "path": "/tmxhswmm11/tmxhsfriends/friends_addQuestHelpList",
+      "params": ["loginKey", "goanftlfgdj_frCode"]
+    },
+    "friends_hellgate_help_list": {
+      "addr": "0x374500",
+      "name": "HttpRequest::Friends::hellgateHelpList",
+      "path": "/tmxhswmm11/tmxhsfriends/friends_hellgateHelpList",
+      "params": ["loginKey"]
+    },
+    "friends_add_hellgate_help": {
+      "addr": "0x374740",
+      "name": "HttpRequest::Friends::addHellgateHelpList",
+      "path": "/tmxhswmm11/tmxhsfriends/friends_addHellgateHelpList",
+      "params": ["loginKey", "goanftlfgdj_frCode"]
+    },
+    "code_reward_state": {
+      "addr": "0x3743e0",
+      "name": "HttpRequest::Friends::getCodeFriendRewardState",
+      "path": "/tmxhswmm11/tmxhsfriends/friends_getCodeFriendRewardState",
+      "params": ["loginKey"]
+    },
+    "code_reward_claim": {
+      "addr": "0x3742a4",
+      "name": "HttpRequest::Friends::getCodeFriendReward",
+      "path": "/tmxhswmm11/tmxhsfriends/friends_getCodeFriendReward",
+      "params": ["loginKey", "goanftlfgdj_rewardId"]
+    },
+    "invite_friend": {
+      "addr": "0x37404c",
+      "name": "HttpRequest::Invite::friend_",
+      "path": "/tmxhswmm11/tmxhsinvite/invite_friend",
+      "params": ["loginKey", "goanftlfgdj_friendCode", "goanftlfgdj_codeFriend"]
+    },
+    "invite_get_list": {
+      "addr": "0x374184",
+      "name": "HttpRequest::Invite::getList",
+      "path": "/tmxhswmm11/tmxhsinvite/invite_getlist",
+      "params": ["loginKey"]
+    },
+    "accept_friend": {
+      "addr": "0x373cb4",
+      "name": "HttpRequest::Accept::friend_",
+      "path": "/tmxhswmm11/tmxhsaccept/accept_friend",
+      "params": ["loginKey", "goanftlfgdj_friendCode"]
+    },
+    "accept_deny": {
+      "addr": "0x373df0",
+      "name": "HttpRequest::Accept::deny",
+      "path": "/tmxhswmm11/tmxhsaccept/accept_deny",
+      "params": ["loginKey", "goanftlfgdj_friendCode"]
+    },
+    "accept_get_list": {
+      "addr": "0x373f2c",
+      "name": "HttpRequest::Accept::getList",
+      "path": "/tmxhswmm11/tmxhsaccept/accept_getlist",
+      "params": ["loginKey"]
+    },
+    "board_get_list": {
+      "addr": "0x375448",
+      "name": "HttpRequest::Board::getList",
+      "path": "/tmxhswmm11/tmxhsboard/board_getlist",
+      "params": ["loginKey", "page"]
+    },
+    "board_set_read": {
+      "addr": "0x3751d0",
+      "name": "HttpRequest::Board::setRead",
+      "path": "/tmxhswmm11/tmxhsboard/board_setread",
+      "params": ["loginKey", "msgId"]
+    },
+    "board_set_read_all": {
+      "addr": "0x3750b0",
+      "name": "HttpRequest::Board::setReadAll",
+      "path": "/tmxhswmm11/tmxhsboard/board_setreadall",
+      "params": ["loginKey"]
+    },
+    "gift_get_list": {
+      "addr": "0x368fe0",
+      "name": "HttpRequest::Gift::getList",
+      "path": "/tmxhswmm11/tmxhsgift/gift_getlist",
+      "params": ["loginKey"]
+    },
+    "gift_get": {
+      "addr": "0x368ea4",
+      "name": "HttpRequest::Gift::getGift",
+      "path": "/tmxhswmm11/tmxhsgift/gift_getgift",
+      "params": ["loginKey", "giftKey"]
+    },
+    "gift_get_all": {
+      "addr": "0x368d84",
+      "name": "HttpRequest::Gift::getAll",
+      "path": "/tmxhswmm11/tmxhsgift/gift_getall",
+      "params": ["loginKey"]
+    }
+  },
+  "models": {
+    "AccountModel": {
+      "addr": "0x383604",
+      "fields": ["nick", "frCode", "friendPoint", "maxFriend", "level"]
+    },
+    "FriendModel": {
+      "addr": "0x382e54",
+      "fields": ["nick", "key", "frCode", "level", "didUseLike", "battleWin", "battleLose", "battleForce", "didHelpQuest", "loginTime", "slot[]", "guildKey", "guildName"]
+    },
+    "FriendListModel": {
+      "addr": "0x38fecc",
+      "fields": ["friend[]", "count", "likealltime", "codeFriendCount"]
+    },
+    "HeartListModel": {
+      "addr": "0x38fde0",
+      "fields": ["friend[]"]
+    },
+    "FriendRequestModel": {
+      "addr": "0x382cf8",
+      "fields": ["frCode", "level", "nick", "image", "leaderCard", "codeFriend"]
+    },
+    "FriendRequestListModel": {
+      "addr": "0x38ffb8",
+      "fields": ["request[]"]
+    },
+    "CodeFriendRewardInfoModel": {
+      "addr": "0x382be0",
+      "fields": ["cardId", "rewardId", "count", "received", "clear"]
+    },
+    "CodeFriendRewardInfoListModel": {
+      "addr": "0x37f900",
+      "fields": ["state", "codeFriendCount", "reward[]"]
+    },
+    "BoardMessageModel": {
+      "addr": "0x388c54",
+      "fields": ["msgId", "type", "msg", "read", "frCode", "nick", "itemList[]", "date", "title", "leaderCard", "guildKey", "guildName"]
+    },
+    "GiftInfoModel": {
+      "addr": "0x37cbd4",
+      "fields": ["giftType", "giftValue", "msg", "msgType", "key"]
+    },
+    "GiftListModel": {
+      "addr": "0x3955c8",
+      "fields": ["gift[]"]
+    }
+  },
+  "localization_keys": {
+    "tabs": ["SOCIAL/BOARD", "SOCIAL/FRIEND", "SOCIAL/INVITE", "SOCIAL/CODE"],
+    "friend": ["SOCIAL/CUR_FRIEND", "SOCIAL/HEART_GET_1_24", "SOCIAL/SOCIAL_FRIEND_NOTICE", "SOCIAL/SOCIAL_FRIEND_PROFILE", "SOCIAL/REMOVE_FRIEND", "SOCIAL/DELETE_FRIEND"],
+    "code": ["SOCIAL/SOCIAL_FRIEND_CODE_NOTICE", "SOCIAL/SOCIAL_FRIEND_CODE_NOTICE2", "SOCIAL/CODE_SHARE", "SOCIAL/CODE_INPUT", "SOCIAL/CODE_PRESENT_TITLE", "SOCIAL/CODE_PRESENT_SUBJECT", "SOCIAL/CODE_PRESENT_SUBJECT_COUNT", "SOCIAL/WARN_SELFINVITE"],
+    "board": ["SOCIAL/HEART_GET_GIFT", "SOCIAL/BOARD_MSG_TYPE_ADDFRIEND", "SOCIAL/BOARD_MSG_TYPE_HEART", "SOCIAL/BOARD_MSG_TYPE_TRADESUCCESS"],
+    "buttons": ["BUTTON/VIEW", "BUTTON/MOVE", "BUTTON/COPY", "BUTTON/INPUT"]
+  },
+  "assets": {
+    "common": [
+      {"frame": "codebox.png", "texture": "common.png", "rect": [654, 62, 187, 46], "rotated": false, "used_by": "Code input panel"},
+      {"frame": "icon_heart.png", "texture": "common.png", "rect": [732, 925, 43, 42], "rotated": false, "used_by": "Friend heart send and board heart rows"},
+      {"frame": "people_icon.png", "texture": "common.png", "rect": [671, 866, 50, 37], "rotated": false, "used_by": "Code reward count thresholds"}
+    ],
+    "item_icon": [
+      {"frame": "rewardicon_heart.png", "texture": "item_icon.png", "rect": [262, 652, 125, 123], "rotated": false, "used_by": "Gift reward preview"}
+    ],
+    "main": [
+      {"frame": "main_social_icon.png", "texture": "main.png", "rect": [199, 573, 58, 53], "rotated": true, "used_by": "Social shortcut icon"},
+      {"frame": "main_social_icon_down.png", "texture": "main.png", "rect": [199, 513, 58, 53], "rotated": true, "used_by": "Pressed social shortcut icon"}
+    ],
+    "myinfo": [
+      {"frame": "icon_small_friend.png", "texture": "myinfo.png", "rect": [47, 677, 38, 42], "rotated": true, "used_by": "Friend count stat"}
+    ],
+    "puzzle": [
+      {"frame": "friend_pop_1.png", "texture": "puzzle.png", "rect": [2, 551, 640, 483], "rotated": false, "used_by": "Friend popup body"},
+      {"frame": "friend_pop_2.png", "texture": "puzzle.png", "rect": [868, 892, 640, 82], "rotated": true, "used_by": "Friend popup header"}
+    ]
+  },
+  "fixture_state": {
+    "player": {
+      "nick": "Rebuild Tester",
+      "friend_code": "SS-REMAKE-640",
+      "friend_point": 125,
+      "friend_count": 3,
+      "max_friend": 50,
+      "code_friend_count": 11,
+      "like_all_available_at": "Daily reset"
+    },
+    "friends": [
+      {
+        "frCode": "FR-1001",
+        "key": "FR-1001",
+        "nick": "Mina",
+        "level": 38,
+        "didUseLike": false,
+        "battleWin": 147,
+        "battleLose": 22,
+        "battleForce": 9140,
+        "didHelpQuest": true,
+        "loginTime": "12 min ago",
+        "guildKey": "G-09",
+        "guildName": "Sun Gate",
+        "slot": [101, 144, 203, 244],
+        "status": "active"
+      },
+      {
+        "frCode": "FR-1002",
+        "key": "FR-1002",
+        "nick": "Corwin",
+        "level": 44,
+        "didUseLike": true,
+        "battleWin": 221,
+        "battleLose": 35,
+        "battleForce": 11320,
+        "didHelpQuest": false,
+        "loginTime": "3 h ago",
+        "guildKey": "",
+        "guildName": "",
+        "slot": [308, 311, 320, 322],
+        "status": "active"
+      },
+      {
+        "frCode": "FR-1003",
+        "key": "FR-1003",
+        "nick": "Nari",
+        "level": 29,
+        "didUseLike": false,
+        "battleWin": 79,
+        "battleLose": 14,
+        "battleForce": 6420,
+        "didHelpQuest": true,
+        "loginTime": "yesterday",
+        "guildKey": "G-04",
+        "guildName": "Moon Hall",
+        "slot": [81, 82, 177, 190],
+        "status": "active"
+      }
+    ],
+    "board_messages": [
+      {
+        "msgId": 1001,
+        "type": "BOARD_MSG_TYPE_HEART",
+        "title": "Heart received",
+        "msg": "Mina sent you a heart.",
+        "read": false,
+        "frCode": "FR-1001",
+        "nick": "Mina",
+        "itemList": [{"itemType": "friend_point", "itemId": 1, "amount": 1}],
+        "date": "Today",
+        "gift_claimable": true
+      },
+      {
+        "msgId": 1002,
+        "type": "BOARD_MSG_TYPE_ADDFRIEND",
+        "title": "Friend accepted",
+        "msg": "Corwin is now your friend.",
+        "read": true,
+        "frCode": "FR-1002",
+        "nick": "Corwin",
+        "itemList": [],
+        "date": "Yesterday",
+        "gift_claimable": false
+      },
+      {
+        "msgId": 1003,
+        "type": "BOARD_MSG_TYPE_TRADESUCCESS",
+        "title": "Trade notice",
+        "msg": "A friend trade completed in the original board system.",
+        "read": false,
+        "frCode": "FR-9999",
+        "nick": "System",
+        "itemList": [],
+        "date": "Earlier",
+        "gift_claimable": false
+      }
+    ],
+    "incoming_requests": [
+      {
+        "frCode": "FR-2001",
+        "nick": "Lumen",
+        "level": 31,
+        "image": "leaderCard:128",
+        "leaderCard": 128,
+        "codeFriend": false,
+        "status": "incoming"
+      },
+      {
+        "frCode": "FR-2002",
+        "nick": "Ash",
+        "level": 26,
+        "image": "leaderCard:76",
+        "leaderCard": 76,
+        "codeFriend": true,
+        "status": "incoming"
+      }
+    ],
+    "invite_candidates": [
+      {
+        "frCode": "FR-3001",
+        "nick": "Pax",
+        "level": 22,
+        "image": "leaderCard:64",
+        "leaderCard": 64,
+        "codeFriend": false,
+        "status": "ready"
+      },
+      {
+        "frCode": "FR-3002",
+        "nick": "Rin",
+        "level": 47,
+        "image": "leaderCard:401",
+        "leaderCard": 401,
+        "codeFriend": false,
+        "status": "ready"
+      }
+    ],
+    "code_rewards": [
+      {
+        "rewardId": 1,
+        "cardId": 101,
+        "count": 1,
+        "received": true,
+        "clear": true,
+        "label": "1 friend",
+        "reward": "Friend Points x10"
+      },
+      {
+        "rewardId": 2,
+        "cardId": 144,
+        "count": 10,
+        "received": false,
+        "clear": true,
+        "label": "10 friends",
+        "reward": "Rare Card"
+      },
+      {
+        "rewardId": 3,
+        "cardId": 203,
+        "count": 20,
+        "received": false,
+        "clear": false,
+        "label": "20 friends",
+        "reward": "Premium Card"
+      }
+    ]
+  }
+}

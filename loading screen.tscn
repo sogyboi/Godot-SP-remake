@@ -1,0 +1,221 @@
+[gd_scene format=3 uid="uid://bkdcliu40p3de"]
+
+[ext_resource type="Texture2D" uid="uid://bls84agshnoun" path="res://Spritebrokenup/6071a284-3b2c-4b1d-b725-d5b4e8dfe0e6.png" id="1_swpkn"]
+[ext_resource type="Texture2D" uid="uid://bgfldoqqow1or" path="res://Spritebrokenup/Loading chibi screen png.png" id="2_afd7h"]
+[ext_resource type="Script" uid="uid://pjvaa8ebd0nv" path="res://scripts/loading_screen.gd" id="3_0kq5a"]
+[ext_resource type="FontFile" uid="uid://bbhpir0edbixp" path="res://ref/assets/russia.ttf" id="3_xk3gr"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5dply"]
+resource_name = "loading chibi animated frame 1 AtlasTexture"
+atlas = ExtResource("2_afd7h")
+region = Rect2(102, 43, 174, 220)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fcjkl"]
+resource_name = "loading chibi animated frame 1 AtlasTexture"
+atlas = ExtResource("2_afd7h")
+region = Rect2(396, 42, 179, 218)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qhydk"]
+resource_name = "loading chibi animated frame 1 AtlasTexture"
+atlas = ExtResource("2_afd7h")
+region = Rect2(673, 45, 202, 213)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8vg4n"]
+resource_name = "loading chibi animated frame 1 AtlasTexture"
+atlas = ExtResource("2_afd7h")
+region = Rect2(979, 22, 177, 247)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mlmp6"]
+resource_name = "loading chibi animated frame 1 AtlasTexture"
+atlas = ExtResource("2_afd7h")
+region = Rect2(1270, 27, 180, 242)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g27o2"]
+resource_name = "loading chibi animated frame 1 AtlasTexture"
+atlas = ExtResource("2_afd7h")
+region = Rect2(80, 282, 189, 242)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ms5b0"]
+resource_name = "loading chibi animated frame 1 AtlasTexture"
+atlas = ExtResource("2_afd7h")
+region = Rect2(378, 283, 197, 238)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fdni8"]
+resource_name = "loading chibi animated frame 1 AtlasTexture"
+atlas = ExtResource("2_afd7h")
+region = Rect2(961, 280, 200, 217)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vobmy"]
+resource_name = "loading chibi animated frame 1 AtlasTexture"
+atlas = ExtResource("2_afd7h")
+region = Rect2(1265, 288, 174, 230)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ub2ln"]
+resource_name = "loading chibi animated frame 1 AtlasTexture"
+atlas = ExtResource("2_afd7h")
+region = Rect2(83, 539, 180, 222)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_s67t5"]
+resource_name = "loading chibi animated frame 1 AtlasTexture"
+atlas = ExtResource("2_afd7h")
+region = Rect2(384, 542, 182, 199)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tm1ew"]
+resource_name = "loading chibi animated frame 1 AtlasTexture"
+atlas = ExtResource("2_afd7h")
+region = Rect2(675, 540, 172, 195)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8qqdw"]
+resource_name = "loading chibi animated frame 1 AtlasTexture"
+atlas = ExtResource("2_afd7h")
+region = Rect2(956, 547, 178, 187)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4ebof"]
+resource_name = "loading chibi animated frame 1 AtlasTexture"
+atlas = ExtResource("2_afd7h")
+region = Rect2(1239, 553, 232, 181)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a6ils"]
+resource_name = "loading chibi animated frame 1 AtlasTexture"
+atlas = ExtResource("2_afd7h")
+region = Rect2(68, 782, 204, 182)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xt4wb"]
+resource_name = "loading chibi animated frame 1 AtlasTexture"
+atlas = ExtResource("2_afd7h")
+region = Rect2(387, 768, 163, 211)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ko0hv"]
+resource_name = "loading chibi animated frame 1 AtlasTexture"
+atlas = ExtResource("2_afd7h")
+region = Rect2(672, 767, 171, 224)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a6jwx"]
+resource_name = "loading chibi animated frame 1 AtlasTexture"
+atlas = ExtResource("2_afd7h")
+region = Rect2(958, 768, 172, 211)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ta7hf"]
+resource_name = "loading chibi animated frame 1 AtlasTexture"
+atlas = ExtResource("2_afd7h")
+region = Rect2(1269, 763, 168, 214)
+filter_clip = true
+
+[node name="Loading screen" type="Node2D" unique_id=1934410933]
+script = ExtResource("3_0kq5a")
+
+[node name="loadingBG" type="Sprite2D" parent="." unique_id=313411342]
+position = Vector2(320, 568.49994)
+scale = Vector2(0.6801275, 0.6800239)
+texture = ExtResource("1_swpkn")
+
+[node name="loading text ___" type="Label" parent="." unique_id=453257022]
+offset_left = 265.0
+offset_top = 1044.0
+offset_right = 381.0
+offset_bottom = 1080.0
+theme_override_fonts/font = ExtResource("3_xk3gr")
+theme_override_font_sizes/font_size = 30
+text = "LOADING..."
+
+[node name="Label" type="Label" parent="." unique_id=909958104]
+offset_left = 21.0
+offset_top = 600.0
+offset_right = 595.0
+offset_bottom = 780.0
+theme_override_font_sizes/font_size = 127
+horizontal_alignment = 1
+
+[node name="loading chibi animated frame 1" type="Sprite2D" parent="." unique_id=1185693749]
+position = Vector2(323, 571)
+texture = SubResource("AtlasTexture_5dply")
+
+[node name="loading chibi animated frame 2" type="Sprite2D" parent="loading chibi animated frame 1" unique_id=1567822429]
+position = Vector2(-6, 2)
+texture = SubResource("AtlasTexture_fcjkl")
+
+[node name="loading chibi animated frame 3" type="Sprite2D" parent="loading chibi animated frame 1" unique_id=1681630727]
+position = Vector2(0, 3)
+texture = SubResource("AtlasTexture_qhydk")
+
+[node name="loading chibi animated frame 4" type="Sprite2D" parent="loading chibi animated frame 1" unique_id=1340783628]
+position = Vector2(2, -12)
+texture = SubResource("AtlasTexture_8vg4n")
+
+[node name="loading chibi animated frame 5" type="Sprite2D" parent="loading chibi animated frame 1" unique_id=1312991425]
+position = Vector2(1, -30)
+texture = SubResource("AtlasTexture_mlmp6")
+
+[node name="loading chibi animated frame 6" type="Sprite2D" parent="loading chibi animated frame 1" unique_id=1727481990]
+position = Vector2(-1, -32)
+texture = SubResource("AtlasTexture_g27o2")
+
+[node name="loading chibi animated frame 7" type="Sprite2D" parent="loading chibi animated frame 1" unique_id=336759952]
+position = Vector2(1, -42)
+texture = SubResource("AtlasTexture_ms5b0")
+
+[node name="loading chibi animated frame 8" type="Sprite2D" parent="loading chibi animated frame 1" unique_id=665434876]
+position = Vector2(4, -61)
+texture = SubResource("AtlasTexture_fdni8")
+
+[node name="loading chibi animated frame 9" type="Sprite2D" parent="loading chibi animated frame 1" unique_id=1741957772]
+position = Vector2(5, -63)
+texture = SubResource("AtlasTexture_vobmy")
+
+[node name="loading chibi animated frame 10" type="Sprite2D" parent="loading chibi animated frame 1" unique_id=1409443649]
+position = Vector2(5, -59)
+texture = SubResource("AtlasTexture_ub2ln")
+
+[node name="loading chibi animated frame 11" type="Sprite2D" parent="loading chibi animated frame 1" unique_id=451251922]
+position = Vector2(5, -58)
+texture = SubResource("AtlasTexture_s67t5")
+
+[node name="loading chibi animated frame 12" type="Sprite2D" parent="loading chibi animated frame 1" unique_id=1610924104]
+position = Vector2(5, -38)
+texture = SubResource("AtlasTexture_tm1ew")
+
+[node name="loading chibi animated frame 13" type="Sprite2D" parent="loading chibi animated frame 1" unique_id=1588204187]
+position = Vector2(-1, -13)
+texture = SubResource("AtlasTexture_8qqdw")
+
+[node name="loading chibi animated frame 14" type="Sprite2D" parent="loading chibi animated frame 1" unique_id=119655310]
+position = Vector2(3, 9)
+texture = SubResource("AtlasTexture_4ebof")
+
+[node name="loading chibi animated frame 15" type="Sprite2D" parent="loading chibi animated frame 1" unique_id=1538255107]
+position = Vector2(3, 9)
+texture = SubResource("AtlasTexture_a6ils")
+
+[node name="loading chibi animated frame 16" type="Sprite2D" parent="loading chibi animated frame 1" unique_id=665572649]
+position = Vector2(3, 9)
+texture = SubResource("AtlasTexture_xt4wb")
+
+[node name="loading chibi animated frame 17" type="Sprite2D" parent="loading chibi animated frame 1" unique_id=1400004868]
+position = Vector2(3, 9)
+texture = SubResource("AtlasTexture_ko0hv")
+
+[node name="loading chibi animated frame 18" type="Sprite2D" parent="loading chibi animated frame 1" unique_id=1929705789]
+position = Vector2(3, 9)
+texture = SubResource("AtlasTexture_a6jwx")
+
+[node name="loading chibi animated frame 19" type="Sprite2D" parent="loading chibi animated frame 1" unique_id=1743440004]
+position = Vector2(3, 9)
+texture = SubResource("AtlasTexture_ta7hf")

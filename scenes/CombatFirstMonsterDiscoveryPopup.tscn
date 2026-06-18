@@ -1,0 +1,119 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/combat_first_monster_discovery_popup.gd" id="1_script"]
+
+[node name="CombatFirstMonsterDiscoveryPopup" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_script")
+
+[node name="Canvas" type="Control" parent="."]
+layout_mode = 0
+offset_right = 640.0
+offset_bottom = 1136.0
+mouse_filter = 2
+
+[node name="Dim" type="ColorRect" parent="Canvas"]
+layout_mode = 0
+offset_right = 640.0
+offset_bottom = 1136.0
+mouse_filter = 2
+color = Color(0, 0, 0, 0)
+
+[node name="PopupRow" type="Control" parent="Canvas"]
+layout_mode = 0
+offset_left = 25.0
+offset_top = 954.0
+offset_right = 615.0
+offset_bottom = 1071.0
+
+[node name="RowBackground" type="TextureRect" parent="Canvas/PopupRow"]
+layout_mode = 0
+offset_right = 590.0
+offset_bottom = 117.0
+metadata/frame_set = "common"
+metadata/frame_name = "box_glass.png"
+
+[node name="MonsterIcon" type="TextureRect" parent="Canvas/PopupRow"]
+layout_mode = 0
+offset_left = 22.0
+offset_top = 22.0
+offset_right = 98.0
+offset_bottom = 98.0
+stretch_mode = 5
+
+[node name="MonsterFrame" type="TextureRect" parent="Canvas/PopupRow"]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 15.0
+offset_right = 104.0
+offset_bottom = 103.0
+metadata/frame_set = "common"
+metadata/frame_name = "monster_thumb_frame.png"
+
+[node name="TitleLabel" type="Label" parent="Canvas/PopupRow"]
+layout_mode = 0
+offset_left = 132.0
+offset_top = 6.0
+offset_right = 472.0
+offset_bottom = 34.0
+theme_override_font_sizes/font_size = 20
+text = "First time meeting this monster!"
+vertical_alignment = 1
+
+[node name="FoundLabel" type="Label" parent="Canvas/PopupRow"]
+layout_mode = 0
+offset_left = 132.0
+offset_top = 42.0
+offset_right = 472.0
+offset_bottom = 68.0
+theme_override_colors/font_color = Color(0.968627, 0.917647, 0.678431, 1)
+theme_override_font_sizes/font_size = 18
+text = "Found"
+vertical_alignment = 1
+
+[node name="AbilityLabel" type="Label" parent="Canvas/PopupRow"]
+layout_mode = 0
+offset_left = 132.0
+offset_top = 70.0
+offset_right = 462.0
+offset_bottom = 96.0
+theme_override_colors/font_color = Color(0.835294, 0.803922, 0.694118, 1)
+theme_override_font_sizes/font_size = 16
+text = "Monster ability"
+vertical_alignment = 1
+
+[node name="Coin" type="TextureRect" parent="Canvas/PopupRow"]
+layout_mode = 0
+offset_left = 478.0
+offset_top = 13.0
+offset_right = 562.0
+offset_bottom = 104.0
+stretch_mode = 5
+
+[node name="HitButton" type="Button" parent="Canvas/PopupRow"]
+layout_mode = 0
+offset_right = 590.0
+offset_bottom = 117.0
+mouse_default_cursor_shape = 2
+focus_mode = 0
+flat = true
+
+[node name="RewardFlyout" type="Control" parent="Canvas"]
+visible = false
+layout_mode = 0
+offset_left = 451.0
+offset_top = 936.0
+offset_right = 571.0
+offset_bottom = 980.0
+mouse_filter = 2
+
+[node name="NumberStrip" type="Control" parent="Canvas/RewardFlyout"]
+layout_mode = 0
+offset_right = 120.0
+offset_bottom = 44.0
+mouse_filter = 2

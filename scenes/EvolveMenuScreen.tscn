@@ -1,0 +1,889 @@
+[gd_scene format=3 uid="uid://c1xbilu0ieh6e"]
+
+[ext_resource type="Texture2D" uid="uid://b271bcme15njh" path="res://ref/sprites/temple_bg.jpg" id="2_vcgg5"]
+[ext_resource type="Texture2D" uid="uid://bb180pluc3abj" path="res://ref/sprites/card_001.jpg" id="3_pgrpt"]
+[ext_resource type="Texture2D" uid="uid://esng8xwpi2pv" path="res://ref/assets/medium/effect.png" id="6_cnlln"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6dwfm"]
+resource_name = "Effect AtlasTexture"
+atlas = ExtResource("6_cnlln")
+region = Rect2(398, 11, 531, 121)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ipocj"]
+resource_name = "Effect AtlasTexture"
+atlas = ExtResource("6_cnlln")
+region = Rect2(8, 393, 315, 412)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p7rfq"]
+resource_name = "Effect AtlasTexture"
+atlas = ExtResource("6_cnlln")
+region = Rect2(322, 821, 320, 58)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nv1uk"]
+resource_name = "Effect AtlasTexture"
+atlas = ExtResource("6_cnlln")
+region = Rect2(644, 821, 320, 56)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_goo6q"]
+resource_name = "Effect AtlasTexture"
+atlas = ExtResource("6_cnlln")
+region = Rect2(2, 983, 320, 31)
+filter_clip = true
+
+[node name="EvolveMenu" type="Control" unique_id=707450124]
+custom_minimum_size = Vector2(640, 878)
+layout_mode = 3
+anchors_preset = 0
+offset_right = 640.0
+offset_bottom = 878.0
+
+[node name="ShellBg" type="TextureRect" parent="." unique_id=1618368404]
+modulate = Color(0.08, 0.075, 0.07, 0.86)
+custom_minimum_size = Vector2(600, 872)
+layout_mode = 0
+offset_left = 20.0
+offset_right = 620.0
+offset_bottom = 872.0
+metadata/frame_set = "common"
+metadata/frame_name = "box_glass1.png"
+
+[node name="RitualDim" type="ColorRect" parent="." unique_id=1795210228]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 76.0
+offset_right = 620.0
+offset_bottom = 872.0
+color = Color(0.015, 0.017, 0.016, 0.58)
+
+[node name="HeaderGroup" type="Control" parent="." unique_id=1052909004]
+custom_minimum_size = Vector2(640, 76)
+anchors_preset = 0
+offset_right = 640.0
+offset_bottom = 76.0
+
+[node name="HeaderBar" type="TextureRect" parent="HeaderGroup" unique_id=1343606187]
+custom_minimum_size = Vector2(502, 62)
+layout_mode = 0
+offset_left = 20.0
+offset_top = 20.0
+offset_right = 522.0
+offset_bottom = 82.0
+metadata/raw_path = "res://ref/sprites/evolve_header_og.png"
+
+[node name="Title" type="Label" parent="HeaderGroup" unique_id=628669919]
+visible = false
+custom_minimum_size = Vector2(640, 32)
+layout_mode = 0
+offset_top = 24.0
+offset_right = 640.0
+offset_bottom = 56.0
+theme_override_colors/font_color = Color(0.97, 0.96, 0.92, 1)
+theme_override_font_sizes/font_size = 28
+text = "EVOLVE"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="HelpButton" type="TextureButton" parent="HeaderGroup" unique_id=1666431203]
+custom_minimum_size = Vector2(72, 60)
+layout_mode = 0
+offset_left = 526.0
+offset_top = 20.0
+offset_right = 598.0
+offset_bottom = 80.0
+metadata/frame_set_normal = "common"
+metadata/frame_normal = "button_help.png"
+metadata/frame_set_pressed = "common"
+metadata/frame_pressed = "button_help_down.png"
+metadata/action = "show:help"
+metadata/sound_kind = "open"
+
+[node name="LegacyVisualRoot" type="Node2D" parent="." unique_id=990235605]
+visible = false
+z_as_relative = false
+position = Vector2(320, 600)
+metadata/codex_note = "Recovered old MainMenu evolve reference is stored outside the runtime project storage pass."
+metadata/legacy_source_scene = "stored in Spiritstones Master DOC"
+
+[node name="TempleBg" type="Sprite2D" parent="LegacyVisualRoot" unique_id=1258194081]
+visible = false
+position = Vector2(0, -238)
+texture = ExtResource("2_vcgg5")
+
+[node name="Card001 template" type="Sprite2D" parent="LegacyVisualRoot/TempleBg" unique_id=147409393]
+modulate = Color(1, 1, 1, 0)
+position = Vector2(230, 32.999992)
+scale = Vector2(0.6763576, 0.6763577)
+texture = ExtResource("3_pgrpt")
+
+[node name="Card001 template2" type="Sprite2D" parent="LegacyVisualRoot/TempleBg" unique_id=744356356]
+visible = false
+modulate = Color(1, 1, 1, 0)
+position = Vector2(-227.00002, 32.999992)
+scale = Vector2(0.6763576, 0.6763577)
+texture = ExtResource("3_pgrpt")
+
+[node name="card fusing golw effect" type="Sprite2D" parent="LegacyVisualRoot/TempleBg" unique_id=24572915]
+visible = false
+modulate = Color(1, 1, 1, 0)
+position = Vector2(5, 19)
+rotation = 1.5707964
+texture = SubResource("AtlasTexture_6dwfm")
+
+[node name="card size full glow" type="Sprite2D" parent="LegacyVisualRoot/TempleBg" unique_id=1548814599]
+visible = false
+modulate = Color(1, 1, 1, 0)
+position = Vector2(-7.0000305, 33.000015)
+scale = Vector2(1.1039684, 1.110437)
+texture = SubResource("AtlasTexture_ipocj")
+
+[node name="card fusing lighting effect" type="Sprite2D" parent="LegacyVisualRoot/TempleBg" unique_id=1924092883]
+visible = false
+modulate = Color(1, 1, 1, 0)
+position = Vector2(22.000002, -2.0980835e-05)
+rotation = 1.5707964
+scale = Vector2(3.5325644, 5.4767036)
+texture = SubResource("AtlasTexture_p7rfq")
+
+[node name="card fusing lighting effect2" type="Sprite2D" parent="LegacyVisualRoot/TempleBg/card fusing lighting effect" unique_id=150296147]
+visible = false
+scale = Vector2(1, 1.0000001)
+texture = SubResource("AtlasTexture_nv1uk")
+
+[node name="card fusing lighting effect3" type="Sprite2D" parent="LegacyVisualRoot/TempleBg/card fusing lighting effect" unique_id=298189873]
+visible = false
+scale = Vector2(1, 1.0000001)
+texture = SubResource("AtlasTexture_goo6q")
+
+[node name="InfoGroup" type="Control" parent="." unique_id=125788349]
+custom_minimum_size = Vector2(500, 78)
+anchors_preset = 0
+offset_left = 70.0
+offset_top = 426.0
+offset_right = 570.0
+offset_bottom = 504.0
+
+[node name="InfoBoxBg" type="TextureRect" parent="InfoGroup" unique_id=2126612863]
+visible = false
+modulate = Color(1, 1, 1, 0.82)
+custom_minimum_size = Vector2(552, 54)
+layout_mode = 0
+offset_right = 552.0
+offset_bottom = 54.0
+metadata/frame_set = "evolution"
+metadata/frame_name = "ui_evolution_box_bg.png"
+
+[node name="InfoBox" type="TextureRect" parent="InfoGroup" unique_id=588101994]
+visible = false
+custom_minimum_size = Vector2(552, 54)
+layout_mode = 0
+offset_right = 552.0
+offset_bottom = 54.0
+metadata/frame_set = "evolution"
+metadata/frame_name = "ui_evolution_box.png"
+
+[node name="InfoBoxMarking" type="TextureRect" parent="InfoGroup" unique_id=1862471151]
+visible = false
+modulate = Color(1, 1, 1, 0.9)
+custom_minimum_size = Vector2(120, 32)
+layout_mode = 0
+offset_left = 16.0
+offset_top = 10.0
+offset_right = 136.0
+offset_bottom = 42.0
+metadata/frame_set = "evolution"
+metadata/frame_name = "ui_evolution_box_marking.png"
+
+[node name="InfoText" type="Label" parent="InfoGroup" unique_id=1363971356]
+custom_minimum_size = Vector2(500, 56)
+layout_mode = 0
+offset_right = 500.0
+offset_bottom = 56.0
+theme_override_colors/font_color = Color(1, 0.66, 0.19, 1)
+theme_override_font_sizes/font_size = 20
+text = "Combine 2 identical cards or target cards\nto create a powerful card."
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="WarningLabel" type="Label" parent="InfoGroup" unique_id=2057851249]
+visible = false
+custom_minimum_size = Vector2(350, 30)
+layout_mode = 0
+offset_left = 16.0
+offset_top = 58.0
+offset_right = 366.0
+offset_bottom = 88.0
+theme_override_colors/font_color = Color(0.9, 0.89, 0.84, 1)
+theme_override_font_sizes/font_size = 14
+text = "Pick a main card, then a matching material card."
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="CostGroup" type="Control" parent="." unique_id=1623554604]
+custom_minimum_size = Vector2(408, 64)
+anchors_preset = 0
+offset_left = 116.0
+offset_top = 510.0
+offset_right = 524.0
+offset_bottom = 574.0
+
+[node name="CostBox" type="TextureRect" parent="CostGroup" unique_id=1300762957]
+custom_minimum_size = Vector2(184, 58)
+layout_mode = 0
+offset_left = 212.0
+offset_top = 2.0
+offset_right = 396.0
+offset_bottom = 60.0
+metadata/frame_set = "evolution"
+metadata/frame_name = "ui_evolution_goldbox.png"
+
+[node name="CostTitle" type="Label" parent="CostGroup" unique_id=1176877065]
+custom_minimum_size = Vector2(204, 40)
+layout_mode = 0
+offset_top = 10.0
+offset_right = 204.0
+offset_bottom = 50.0
+theme_override_colors/font_color = Color(0.97, 0.96, 0.92, 1)
+theme_override_font_sizes/font_size = 25
+text = "EVOLVE COST"
+horizontal_alignment = 0
+vertical_alignment = 1
+
+[node name="CostValue" type="Label" parent="CostGroup" unique_id=1763167276]
+custom_minimum_size = Vector2(126, 36)
+layout_mode = 0
+offset_left = 256.0
+offset_top = 14.0
+offset_right = 382.0
+offset_bottom = 50.0
+theme_override_colors/font_color = Color(0.12, 0.1, 0.06, 1)
+theme_override_font_sizes/font_size = 28
+text = "0"
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="TempleGroup" type="Control" parent="." unique_id=71244015]
+custom_minimum_size = Vector2(422, 422)
+anchors_preset = 0
+offset_left = 109.0
+offset_top = 88.0
+offset_right = 531.0
+offset_bottom = 510.0
+
+[node name="TempleIdleBack" type="TextureRect" parent="TempleGroup" unique_id=1899749189]
+modulate = Color(0.92, 0.98, 1, 0.58)
+custom_minimum_size = Vector2(422, 422)
+layout_mode = 0
+offset_right = 422.0
+offset_bottom = 422.0
+metadata/frame_set = "effect"
+metadata/frame_name = "effect_circle_0.png"
+metadata/raw_path = "res://ref/sprites/evolve_magic_rune_clean.png"
+
+[node name="TempleIdleFront" type="TextureRect" parent="TempleGroup" unique_id=1385649325]
+modulate = Color(0.86, 0.95, 1, 0.08)
+custom_minimum_size = Vector2(390, 390)
+layout_mode = 0
+offset_left = 16.0
+offset_top = 16.0
+offset_right = 406.0
+offset_bottom = 406.0
+metadata/frame_set = "effect"
+metadata/frame_name = "effect_circle_1.png"
+metadata/raw_path = "res://ref/sprites/evolve_magic_rune_clean.png"
+
+[node name="TempleBurst" type="TextureRect" parent="TempleGroup" unique_id=204946582]
+modulate = Color(1, 1, 1, 0)
+custom_minimum_size = Vector2(304, 240)
+layout_mode = 0
+offset_left = 8.0
+offset_top = 4.0
+offset_right = 312.0
+offset_bottom = 244.0
+metadata/frame_set = "reward"
+metadata/frame_name = "marblelight2.png"
+
+[node name="TempleShine" type="TextureRect" parent="TempleGroup" unique_id=808589241]
+modulate = Color(1, 1, 1, 0)
+custom_minimum_size = Vector2(188, 188)
+layout_mode = 0
+offset_left = 66.0
+offset_top = 24.0
+offset_right = 254.0
+offset_bottom = 212.0
+metadata/frame_set = "effect"
+metadata/frame_name = "skilleffectui_1.png"
+
+[node name="TempleLightningA" type="TextureRect" parent="TempleGroup" unique_id=1081464630]
+modulate = Color(1, 1, 1, 0)
+custom_minimum_size = Vector2(280, 200)
+layout_mode = 0
+offset_left = 20.0
+offset_top = 24.0
+offset_right = 300.0
+offset_bottom = 224.0
+metadata/frame_set = "reward"
+metadata/frame_name = "lightning_a0.png"
+
+[node name="TempleRibbon" type="TextureRect" parent="TempleGroup" unique_id=241148659]
+visible = false
+modulate = Color(1, 1, 1, 0)
+custom_minimum_size = Vector2(168, 40)
+layout_mode = 0
+offset_left = 76.0
+offset_top = 2.0
+offset_right = 244.0
+offset_bottom = 42.0
+metadata/frame_set = "evolution"
+metadata/frame_name = "ui_evolution_event_mini.png"
+
+[node name="PlusIcon" type="TextureRect" parent="TempleGroup" unique_id=1844457348]
+visible = false
+custom_minimum_size = Vector2(52, 48)
+layout_mode = 0
+offset_left = 185.0
+offset_top = 187.0
+offset_right = 237.0
+offset_bottom = 235.0
+metadata/frame_set = "evolution"
+metadata/frame_name = "b_plus.png"
+
+[node name="SourceGroup" type="Control" parent="." unique_id=486583018]
+custom_minimum_size = Vector2(224, 296)
+anchors_preset = 0
+offset_left = 20.0
+offset_top = 116.0
+offset_right = 244.0
+offset_bottom = 412.0
+
+[node name="Panel" type="TextureRect" parent="SourceGroup" unique_id=1484340595]
+visible = false
+custom_minimum_size = Vector2(184, 324)
+layout_mode = 0
+offset_right = 184.0
+offset_bottom = 324.0
+metadata/frame_set = "common"
+metadata/frame_name = "box_common.png"
+
+[node name="AddSlotVisual" type="TextureRect" parent="SourceGroup" unique_id=1766281977]
+custom_minimum_size = Vector2(224, 296)
+layout_mode = 0
+offset_right = 224.0
+offset_bottom = 296.0
+metadata/raw_path = "res://ref/sprites/evolve_add_slot_og.png"
+
+[node name="Title" type="Label" parent="SourceGroup" unique_id=514642165]
+visible = false
+custom_minimum_size = Vector2(184, 24)
+layout_mode = 0
+offset_top = 12.0
+offset_right = 184.0
+offset_bottom = 36.0
+theme_override_colors/font_color = Color(0.96, 0.95, 0.9, 1)
+theme_override_font_sizes/font_size = 16
+text = "MAIN CARD"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="CardBack" type="TextureRect" parent="SourceGroup" unique_id=1823130200]
+custom_minimum_size = Vector2(184, 244)
+layout_mode = 0
+offset_left = 20.0
+offset_top = 22.0
+offset_right = 204.0
+offset_bottom = 266.0
+expand_mode = 1
+stretch_mode = 5
+
+[node name="CardFrame" type="TextureRect" parent="SourceGroup" unique_id=1951571090]
+custom_minimum_size = Vector2(184, 244)
+layout_mode = 0
+offset_left = 20.0
+offset_top = 22.0
+offset_right = 204.0
+offset_bottom = 266.0
+expand_mode = 1
+stretch_mode = 5
+
+[node name="GradeBadge" type="TextureRect" parent="SourceGroup" unique_id=298723738]
+custom_minimum_size = Vector2(28, 28)
+layout_mode = 0
+offset_left = 35.0
+offset_top = 48.0
+offset_right = 63.0
+offset_bottom = 76.0
+expand_mode = 1
+stretch_mode = 5
+
+[node name="EmptyLabel" type="Label" parent="SourceGroup" unique_id=52712307]
+visible = false
+custom_minimum_size = Vector2(112, 40)
+layout_mode = 0
+offset_left = 35.0
+offset_top = 106.0
+offset_right = 149.0
+offset_bottom = 146.0
+theme_override_colors/font_color = Color(0.76, 0.8, 0.86, 1)
+theme_override_font_sizes/font_size = 14
+text = "SELECT CARD"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="NameLabel" type="Label" parent="SourceGroup" unique_id=1100569222]
+visible = false
+custom_minimum_size = Vector2(156, 24)
+layout_mode = 0
+offset_left = 14.0
+offset_top = 214.0
+offset_right = 170.0
+offset_bottom = 238.0
+theme_override_colors/font_color = Color(0.99, 0.97, 0.93, 1)
+theme_override_font_sizes/font_size = 16
+text = "NO CARD"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MetaLabel" type="Label" parent="SourceGroup" unique_id=451615266]
+visible = false
+custom_minimum_size = Vector2(156, 34)
+layout_mode = 0
+offset_left = 14.0
+offset_top = 240.0
+offset_right = 170.0
+offset_bottom = 270.0
+theme_override_colors/font_color = Color(0.86, 0.88, 0.91, 1)
+theme_override_font_sizes/font_size = 13
+text = "Lv 1 / ATK 0 / HP 0"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="ChangeButton" type="TextureButton" parent="SourceGroup" unique_id=1060568794]
+custom_minimum_size = Vector2(224, 296)
+layout_mode = 0
+offset_right = 224.0
+offset_bottom = 296.0
+metadata/frame_set_normal = "common"
+metadata/frame_normal = "button_blue_small.png"
+metadata/frame_set_pressed = "common"
+metadata/frame_pressed = "button_blue_small_down.png"
+
+[node name="Text" type="Label" parent="SourceGroup/ChangeButton" unique_id=191272045]
+visible = false
+custom_minimum_size = Vector2(128, 24)
+layout_mode = 0
+offset_top = 10.0
+offset_right = 128.0
+offset_bottom = 34.0
+theme_override_colors/font_color = Color(0.97, 0.96, 0.92, 1)
+theme_override_font_sizes/font_size = 14
+text = "SELECT"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MaterialGroup" type="Control" parent="." unique_id=874063333]
+custom_minimum_size = Vector2(224, 296)
+anchors_preset = 0
+offset_left = 396.0
+offset_top = 116.0
+offset_right = 620.0
+offset_bottom = 412.0
+
+[node name="Panel" type="TextureRect" parent="MaterialGroup" unique_id=2026594224]
+visible = false
+custom_minimum_size = Vector2(184, 324)
+layout_mode = 0
+offset_right = 184.0
+offset_bottom = 324.0
+metadata/frame_set = "common"
+metadata/frame_name = "box_common.png"
+
+[node name="AddSlotVisual" type="TextureRect" parent="MaterialGroup" unique_id=2012040522]
+custom_minimum_size = Vector2(224, 296)
+layout_mode = 0
+offset_right = 224.0
+offset_bottom = 296.0
+metadata/raw_path = "res://ref/sprites/evolve_add_slot_og.png"
+
+[node name="Title" type="Label" parent="MaterialGroup" unique_id=1955783094]
+visible = false
+custom_minimum_size = Vector2(184, 24)
+layout_mode = 0
+offset_top = 12.0
+offset_right = 184.0
+offset_bottom = 36.0
+theme_override_colors/font_color = Color(0.96, 0.95, 0.9, 1)
+theme_override_font_sizes/font_size = 16
+text = "SUB CARD"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="CardBack" type="TextureRect" parent="MaterialGroup" unique_id=916484593]
+custom_minimum_size = Vector2(184, 244)
+layout_mode = 0
+offset_left = 20.0
+offset_top = 22.0
+offset_right = 204.0
+offset_bottom = 266.0
+expand_mode = 1
+stretch_mode = 5
+
+[node name="CardFrame" type="TextureRect" parent="MaterialGroup" unique_id=1272504272]
+custom_minimum_size = Vector2(184, 244)
+layout_mode = 0
+offset_left = 20.0
+offset_top = 22.0
+offset_right = 204.0
+offset_bottom = 266.0
+expand_mode = 1
+stretch_mode = 5
+
+[node name="GradeBadge" type="TextureRect" parent="MaterialGroup" unique_id=994496170]
+custom_minimum_size = Vector2(28, 28)
+layout_mode = 0
+offset_left = 35.0
+offset_top = 48.0
+offset_right = 63.0
+offset_bottom = 76.0
+expand_mode = 1
+stretch_mode = 5
+
+[node name="EmptyLabel" type="Label" parent="MaterialGroup" unique_id=746209666]
+visible = false
+custom_minimum_size = Vector2(112, 40)
+layout_mode = 0
+offset_left = 35.0
+offset_top = 106.0
+offset_right = 149.0
+offset_bottom = 146.0
+theme_override_colors/font_color = Color(0.76, 0.8, 0.86, 1)
+theme_override_font_sizes/font_size = 14
+text = "SELECT CARD"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="NameLabel" type="Label" parent="MaterialGroup" unique_id=1951900137]
+visible = false
+custom_minimum_size = Vector2(156, 24)
+layout_mode = 0
+offset_left = 14.0
+offset_top = 214.0
+offset_right = 170.0
+offset_bottom = 238.0
+theme_override_colors/font_color = Color(0.99, 0.97, 0.93, 1)
+theme_override_font_sizes/font_size = 16
+text = "NO CARD"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MetaLabel" type="Label" parent="MaterialGroup" unique_id=1029598177]
+visible = false
+custom_minimum_size = Vector2(156, 34)
+layout_mode = 0
+offset_left = 14.0
+offset_top = 240.0
+offset_right = 170.0
+offset_bottom = 270.0
+theme_override_colors/font_color = Color(0.86, 0.88, 0.91, 1)
+theme_override_font_sizes/font_size = 13
+text = "Lv 1 / ATK 0 / HP 0"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="ChangeButton" type="TextureButton" parent="MaterialGroup" unique_id=2138731425]
+custom_minimum_size = Vector2(224, 296)
+layout_mode = 0
+offset_right = 224.0
+offset_bottom = 296.0
+metadata/frame_set_normal = "common"
+metadata/frame_normal = "button_blue_small.png"
+metadata/frame_set_pressed = "common"
+metadata/frame_pressed = "button_blue_small_down.png"
+
+[node name="Text" type="Label" parent="MaterialGroup/ChangeButton" unique_id=1912573467]
+visible = false
+custom_minimum_size = Vector2(128, 24)
+layout_mode = 0
+offset_top = 10.0
+offset_right = 128.0
+offset_bottom = 34.0
+theme_override_colors/font_color = Color(0.97, 0.96, 0.92, 1)
+theme_override_font_sizes/font_size = 14
+text = "SELECT"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ResultGroup" type="Control" parent="." unique_id=71258779]
+visible = false
+custom_minimum_size = Vector2(184, 316)
+anchors_preset = 0
+offset_left = 228.0
+offset_top = 420.0
+offset_right = 412.0
+offset_bottom = 736.0
+
+[node name="Panel" type="TextureRect" parent="ResultGroup" unique_id=1744187397]
+custom_minimum_size = Vector2(184, 316)
+layout_mode = 0
+offset_right = 184.0
+offset_bottom = 316.0
+metadata/frame_set = "common"
+metadata/frame_name = "box_common.png"
+
+[node name="Banner" type="TextureRect" parent="ResultGroup" unique_id=57377297]
+modulate = Color(1, 1, 1, 0.82)
+custom_minimum_size = Vector2(156, 34)
+layout_mode = 0
+offset_left = 14.0
+offset_top = 14.0
+offset_right = 170.0
+offset_bottom = 48.0
+metadata/frame_set = "evolution"
+metadata/frame_name = "ui_evolution_event_mini.png"
+
+[node name="Title" type="Label" parent="ResultGroup" unique_id=475533262]
+custom_minimum_size = Vector2(184, 26)
+layout_mode = 0
+offset_top = 16.0
+offset_right = 184.0
+offset_bottom = 42.0
+theme_override_colors/font_color = Color(0.99, 0.95, 0.83, 1)
+theme_override_font_sizes/font_size = 18
+text = "RESULT CARD"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="CardBack" type="TextureRect" parent="ResultGroup" unique_id=903951587]
+custom_minimum_size = Vector2(126, 164)
+layout_mode = 0
+offset_left = 29.0
+offset_top = 62.0
+offset_right = 155.0
+offset_bottom = 226.0
+expand_mode = 1
+stretch_mode = 5
+
+[node name="CardFrame" type="TextureRect" parent="ResultGroup" unique_id=850920451]
+custom_minimum_size = Vector2(126, 164)
+layout_mode = 0
+offset_left = 29.0
+offset_top = 62.0
+offset_right = 155.0
+offset_bottom = 226.0
+expand_mode = 1
+stretch_mode = 5
+
+[node name="GradeBadge" type="TextureRect" parent="ResultGroup" unique_id=1749080565]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 0
+offset_left = 29.0
+offset_top = 62.0
+offset_right = 61.0
+offset_bottom = 94.0
+expand_mode = 1
+stretch_mode = 5
+
+[node name="NameLabel" type="Label" parent="ResultGroup" unique_id=97599850]
+custom_minimum_size = Vector2(154, 28)
+layout_mode = 0
+offset_left = 15.0
+offset_top = 236.0
+offset_right = 169.0
+offset_bottom = 264.0
+theme_override_colors/font_color = Color(0.99, 0.97, 0.93, 1)
+theme_override_font_sizes/font_size = 17
+text = "RESULT PREVIEW"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MetaLabel" type="Label" parent="ResultGroup" unique_id=1898942256]
+custom_minimum_size = Vector2(154, 42)
+layout_mode = 0
+offset_left = 15.0
+offset_top = 264.0
+offset_right = 169.0
+offset_bottom = 306.0
+theme_override_colors/font_color = Color(0.86, 0.88, 0.91, 1)
+theme_override_font_sizes/font_size = 13
+text = "Select a valid pair to preview the result."
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="FooterGroup" type="Control" parent="." unique_id=676647279]
+custom_minimum_size = Vector2(640, 76)
+anchors_preset = 0
+offset_top = 596.0
+offset_right = 640.0
+offset_bottom = 672.0
+
+[node name="ClearButton" type="TextureButton" parent="FooterGroup" unique_id=1616062251]
+visible = false
+custom_minimum_size = Vector2(150, 44)
+layout_mode = 0
+offset_top = 2.0
+offset_right = 150.0
+offset_bottom = 46.0
+metadata/frame_set_normal = "common"
+metadata/frame_normal = "button_red.png"
+metadata/frame_set_pressed = "common"
+metadata/frame_pressed = "button_red_down.png"
+
+[node name="Text" type="Label" parent="FooterGroup/ClearButton" unique_id=1702170171]
+custom_minimum_size = Vector2(150, 24)
+layout_mode = 0
+offset_top = 8.0
+offset_right = 150.0
+offset_bottom = 32.0
+theme_override_colors/font_color = Color(0.97, 0.96, 0.92, 1)
+theme_override_font_sizes/font_size = 16
+text = "CLEAR"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="EvolveButton" type="TextureButton" parent="FooterGroup" unique_id=356567253]
+custom_minimum_size = Vector2(164, 58)
+layout_mode = 0
+offset_left = 238.0
+offset_top = 6.0
+offset_right = 402.0
+offset_bottom = 64.0
+metadata/frame_set_normal = "common"
+metadata/frame_normal = "button_blue.png"
+metadata/frame_set_pressed = "common"
+metadata/frame_pressed = "button_blue_down.png"
+metadata/frame_set_disabled = "common"
+metadata/frame_disabled = "button_disable.png"
+
+[node name="Text" type="Label" parent="FooterGroup/EvolveButton" unique_id=1806773272]
+custom_minimum_size = Vector2(164, 32)
+layout_mode = 0
+offset_top = 13.0
+offset_right = 164.0
+offset_bottom = 45.0
+theme_override_colors/font_color = Color(0.97, 0.96, 0.92, 1)
+theme_override_font_sizes/font_size = 24
+text = "EVOLVE"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="PickerPanel" type="Control" parent="." unique_id=1625663703]
+visible = false
+custom_minimum_size = Vector2(640, 878)
+anchors_preset = 0
+offset_right = 640.0
+offset_bottom = 878.0
+
+[node name="Dim" type="ColorRect" parent="PickerPanel" unique_id=605661450]
+custom_minimum_size = Vector2(640, 878)
+layout_mode = 0
+offset_right = 640.0
+offset_bottom = 878.0
+color = Color(0.02, 0.03, 0.06, 0.78)
+
+[node name="Window" type="TextureRect" parent="PickerPanel" unique_id=1271698373]
+custom_minimum_size = Vector2(560, 680)
+layout_mode = 0
+offset_left = 40.0
+offset_top = 70.0
+offset_right = 600.0
+offset_bottom = 750.0
+metadata/frame_set = "common"
+metadata/frame_name = "box_glass1.png"
+
+[node name="Title" type="Label" parent="PickerPanel/Window" unique_id=1444704505]
+custom_minimum_size = Vector2(480, 30)
+layout_mode = 0
+offset_left = 40.0
+offset_top = 24.0
+offset_right = 520.0
+offset_bottom = 54.0
+theme_override_colors/font_color = Color(0.98, 0.97, 0.93, 1)
+theme_override_font_sizes/font_size = 24
+text = "SELECT CARD"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Subtitle" type="Label" parent="PickerPanel/Window" unique_id=1020044996]
+custom_minimum_size = Vector2(480, 24)
+layout_mode = 0
+offset_left = 40.0
+offset_top = 58.0
+offset_right = 520.0
+offset_bottom = 82.0
+theme_override_colors/font_color = Color(0.86, 0.88, 0.91, 1)
+theme_override_font_sizes/font_size = 14
+text = "Evolve pairs only"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="CloseButton" type="TextureButton" parent="PickerPanel/Window" unique_id=158080572]
+custom_minimum_size = Vector2(82, 32)
+layout_mode = 0
+offset_left = 438.0
+offset_top = 22.0
+offset_right = 520.0
+offset_bottom = 54.0
+metadata/frame_set_normal = "common"
+metadata/frame_normal = "button_red.png"
+metadata/frame_set_pressed = "common"
+metadata/frame_pressed = "button_red_down.png"
+
+[node name="Text" type="Label" parent="PickerPanel/Window/CloseButton" unique_id=1107175626]
+custom_minimum_size = Vector2(82, 20)
+layout_mode = 0
+offset_top = 6.0
+offset_right = 82.0
+offset_bottom = 26.0
+theme_override_colors/font_color = Color(0.97, 0.96, 0.92, 1)
+theme_override_font_sizes/font_size = 14
+text = "CLOSE"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Scroll" type="ScrollContainer" parent="PickerPanel/Window" unique_id=1302659127]
+custom_minimum_size = Vector2(480, 520)
+layout_mode = 0
+offset_left = 40.0
+offset_top = 102.0
+offset_right = 520.0
+offset_bottom = 622.0
+horizontal_scroll_mode = 0
+
+[node name="Items" type="VBoxContainer" parent="PickerPanel/Window/Scroll" unique_id=144130911]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="EmptyLabel" type="Label" parent="PickerPanel/Window" unique_id=1834576785]
+visible = false
+custom_minimum_size = Vector2(440, 80)
+layout_mode = 0
+offset_left = 60.0
+offset_top = 292.0
+offset_right = 500.0
+offset_bottom = 372.0
+theme_override_colors/font_color = Color(0.83, 0.85, 0.89, 1)
+theme_override_font_sizes/font_size = 18
+text = "No cards available for this slot."
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="GuideLabel" type="Label" parent="PickerPanel/Window" unique_id=1160613391]
+custom_minimum_size = Vector2(480, 34)
+layout_mode = 0
+offset_left = 40.0
+offset_top = 632.0
+offset_right = 520.0
+offset_bottom = 666.0
+theme_override_colors/font_color = Color(0.85, 0.83, 0.78, 1)
+theme_override_font_sizes/font_size = 13
+text = "The client only enables evolve when both cards produce a valid INV_1A / INV_1B result."
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3

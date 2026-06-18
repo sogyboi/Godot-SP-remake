@@ -1,0 +1,105 @@
+[gd_scene format=3]
+
+[node name="CardEquipmentPickerTile" type="TextureButton"]
+custom_minimum_size = Vector2(148, 104)
+layout_mode = 3
+anchors_preset = 0
+offset_right = 148.0
+offset_bottom = 104.0
+mouse_default_cursor_shape = 2
+
+[node name="Panel" type="TextureRect" parent="."]
+custom_minimum_size = Vector2(148, 104)
+layout_mode = 0
+offset_right = 148.0
+offset_bottom = 104.0
+mouse_filter = 2
+metadata/frame_set = "card"
+metadata/frame_name = "cardinfobox.png"
+
+[node name="Icon" type="TextureRect" parent="."]
+custom_minimum_size = Vector2(42, 42)
+layout_mode = 0
+offset_left = 10.0
+offset_top = 12.0
+offset_right = 52.0
+offset_bottom = 54.0
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="NameLabel" type="Label" parent="."]
+custom_minimum_size = Vector2(82, 18)
+layout_mode = 0
+offset_left = 58.0
+offset_top = 10.0
+offset_right = 140.0
+offset_bottom = 28.0
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.99, 0.98, 0.94, 1)
+theme_override_font_sizes/font_size = 12
+text = "ITEM"
+vertical_alignment = 1
+
+[node name="StatLabel" type="Label" parent="."]
+custom_minimum_size = Vector2(82, 16)
+layout_mode = 0
+offset_left = 58.0
+offset_top = 28.0
+offset_right = 140.0
+offset_bottom = 44.0
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.9, 0.89, 0.85, 1)
+theme_override_font_sizes/font_size = 11
+text = "A+0 H+0"
+vertical_alignment = 1
+
+[node name="MetaLabel" type="Label" parent="."]
+custom_minimum_size = Vector2(82, 14)
+layout_mode = 0
+offset_left = 58.0
+offset_top = 44.0
+offset_right = 140.0
+offset_bottom = 58.0
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.76, 0.98, 0.83, 1)
+theme_override_font_sizes/font_size = 10
+text = "MATCH"
+vertical_alignment = 1
+
+[node name="NoteLabel" type="Label" parent="."]
+custom_minimum_size = Vector2(132, 16)
+layout_mode = 0
+offset_left = 8.0
+offset_top = 78.0
+offset_right = 140.0
+offset_bottom = 94.0
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.78, 0.81, 0.86, 1)
+theme_override_font_sizes/font_size = 10
+text = "READY"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="DisabledShade" type="ColorRect" parent="."]
+visible = false
+layout_mode = 0
+offset_right = 148.0
+offset_bottom = 104.0
+mouse_filter = 2
+color = Color(0.06, 0.07, 0.1, 0.5)
+
+[node name="DisabledLabel" type="Label" parent="."]
+visible = false
+custom_minimum_size = Vector2(140, 20)
+layout_mode = 0
+offset_left = 4.0
+offset_top = 58.0
+offset_right = 144.0
+offset_bottom = 78.0
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.94, 0.95, 0.97, 1)
+theme_override_font_sizes/font_size = 12
+text = "EQUIPPED"
+horizontal_alignment = 1
+vertical_alignment = 1

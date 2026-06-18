@@ -1,0 +1,1539 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/mission_menu_prototype.gd" id="1_script"]
+[ext_resource type="Resource" path="res://data/levels/forest_outskirts_01.tres" id="2_level"]
+[ext_resource type="Texture2D" path="res://ref/assets/medium/common.png" id="3_common"]
+[ext_resource type="Texture2D" path="res://ref/assets/medium/questrenewal.png" id="4_questrenewal"]
+[ext_resource type="Texture2D" path="res://ref/assets/medium/quest.png" id="5_quest"]
+[ext_resource type="Texture2D" path="res://ref/assets/medium/locallabel_en.png" id="6_locallabel"]
+[ext_resource type="Texture2D" path="res://ref/assets/medium/card.png" id="8_card"]
+[ext_resource type="FontFile" path="res://ref/assets/russia.ttf" id="8_us8qi"]
+[ext_resource type="PackedScene" path="res://scenes/QuestRewardPopup.tscn" id="9_reward_popup"]
+[ext_resource type="Script" path="res://scripts/quest_reward_popup.gd" id="10_3vqit"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_osld1"]
+atlas = ExtResource("3_common")
+region = Rect2(2, 631, 591, 58)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_h8sor"]
+atlas = ExtResource("3_common")
+region = Rect2(685, 806, 74, 58)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_us8qi"]
+atlas = ExtResource("3_common")
+region = Rect2(762, 815, 74, 58)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_help_up"]
+atlas = ExtResource("3_common")
+region = Rect2(846, 687, 58, 74)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_help_down"]
+atlas = ExtResource("3_common")
+region = Rect2(907, 675, 58, 74)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ocoyv"]
+atlas = ExtResource("5_quest")
+region = Rect2(2, 672, 590, 126)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="4"]
+atlas = ExtResource("6_locallabel")
+region = Rect2(369, 282, 225, 36)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="6"]
+atlas = ExtResource("4_questrenewal")
+region = Rect2(971, 192, 49, 49)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="7"]
+atlas = ExtResource("5_quest")
+region = Rect2(921, 438, 92, 122)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="8"]
+atlas = ExtResource("5_quest")
+region = Rect2(921, 562, 80, 82)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="13"]
+atlas = ExtResource("8_card")
+region = Rect2(250, 673, 25, 33)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="14"]
+atlas = ExtResource("8_card")
+region = Rect2(241, 731, 31, 33)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="15"]
+atlas = ExtResource("8_card")
+region = Rect2(319, 712, 31, 32)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="16"]
+atlas = ExtResource("8_card")
+region = Rect2(250, 542, 27, 33)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="9"]
+atlas = ExtResource("3_common")
+region = Rect2(862, 206, 142, 60)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="10"]
+atlas = ExtResource("3_common")
+region = Rect2(813, 314, 140, 59)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="11"]
+atlas = ExtResource("3_common")
+region = Rect2(813, 375, 140, 44)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="12"]
+atlas = ExtResource("3_common")
+region = Rect2(862, 268, 140, 44)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="3"]
+atlas = ExtResource("4_questrenewal")
+region = Rect2(2, 278, 589, 75)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="5"]
+atlas = ExtResource("6_locallabel")
+region = Rect2(345, 671, 121, 36)
+filter_clip = true
+
+[node name="MissionMenuPrototype" type="Node2D" unique_id=51387544]
+script = ExtResource("1_script")
+mission_data = ExtResource("2_level")
+
+[node name="Screen" type="Control" parent="." unique_id=1108360580]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 640
+offset_bottom = 1136
+scale = Vector2(1, 1)
+
+[node name="Backdrop" type="ColorRect" parent="Screen" unique_id=531085685]
+layout_mode = 0
+offset_right = 640
+offset_bottom = 1136
+color = Color(0.0784314, 0.105882, 0.14902, 1)
+
+[node name="HeaderShadow" type="ColorRect" parent="Screen" unique_id=876865764]
+layout_mode = 0
+offset_left = 92
+offset_top = 56
+offset_right = 548
+offset_bottom = 86
+color = Color(0, 0, 0, 0.35)
+
+[node name="HeaderBar" type="TextureRect" parent="Screen" unique_id=574721591]
+layout_mode = 0
+offset_left = 44
+offset_top = 20
+offset_right = 600
+offset_bottom = 80
+mouse_filter = 2
+texture = SubResource("AtlasTexture_osld1")
+
+[node name="HeaderTitle" type="Label" parent="Screen" unique_id=1408227965]
+layout_mode = 0
+offset_left = 88
+offset_top = 18
+offset_right = 264
+offset_bottom = 68
+theme_override_fonts/font = ExtResource("8_us8qi")
+theme_override_font_sizes/font_size = 30
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+text = "STAGE"
+vertical_alignment = 1
+
+[node name="HeaderDungeonName" type="Label" parent="Screen" unique_id=1306808996]
+layout_mode = 0
+offset_left = 236
+offset_top = 18
+offset_right = 504
+offset_bottom = 68
+theme_override_fonts/font = ExtResource("8_us8qi")
+theme_override_font_sizes/font_size = 20
+theme_override_colors/font_color = Color(0.980392, 0.960784, 0.898039, 1)
+text = "Windy Forest"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ExitBackspaceButton" type="TextureButton" parent="Screen" unique_id=1695725405]
+layout_mode = 0
+offset_left = 520
+offset_top = 18
+offset_right = 576.328826
+offset_bottom = 71.311211
+scale = Vector2(1, 1)
+texture_normal = SubResource("AtlasTexture_h8sor")
+texture_pressed = SubResource("AtlasTexture_us8qi")
+
+[node name="HeaderHelpButton" type="TextureButton" parent="Screen" unique_id=746502111]
+layout_mode = 0
+offset_left = 10
+offset_top = 14
+offset_right = 68
+offset_bottom = 88
+rotation = -1.5707964
+scale = Vector2(1, 1)
+texture_normal = SubResource("AtlasTexture_help_up")
+texture_pressed = SubResource("AtlasTexture_help_down")
+
+[node name="DungeonCard" type="Control" parent="Screen" unique_id=1767380564]
+clip_contents = true
+anchors_preset = 0
+offset_left = 40
+offset_top = 104
+offset_right = 600
+offset_bottom = 300
+
+[node name="Background" type="TextureRect" parent="Screen/DungeonCard" unique_id=912373405]
+layout_mode = 0
+offset_right = 560
+offset_bottom = 196
+mouse_filter = 2
+texture = SubResource("AtlasTexture_ocoyv")
+
+[node name="LocationLabel" type="Label" parent="Screen/DungeonCard" unique_id=330719735]
+layout_mode = 0
+offset_left = 156
+offset_top = 16
+offset_right = 392
+offset_bottom = 48
+theme_override_fonts/font = ExtResource("8_us8qi")
+theme_override_font_sizes/font_size = 16
+theme_override_colors/font_color = Color(0.862745, 0.835294, 0.729412, 1)
+text = "Brikeaz / Normal Forest"
+horizontal_alignment = 1
+
+[node name="DungeonTitleLabel" type="Label" parent="Screen/DungeonCard" unique_id=1075205567]
+layout_mode = 0
+offset_left = 156
+offset_top = 46
+offset_right = 392
+offset_bottom = 92
+theme_override_fonts/font = ExtResource("8_us8qi")
+theme_override_font_sizes/font_size = 26
+theme_override_colors/font_color = Color(0.980392, 0.960784, 0.898039, 1)
+text = "Windy Forest"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="SummaryLabel" type="Label" parent="Screen/DungeonCard" unique_id=1793920902]
+layout_mode = 0
+offset_left = 156
+offset_top = 96
+offset_right = 392
+offset_bottom = 132
+theme_override_fonts/font = ExtResource("8_us8qi")
+theme_override_font_sizes/font_size = 14
+theme_override_colors/font_color = Color(0.917647, 0.898039, 0.839216, 1)
+text = "Select a stage."
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="BossTextBadge" type="TextureRect" parent="Screen/DungeonCard" unique_id=1286301773]
+visible = false
+layout_mode = 0
+offset_left = 27.637692
+offset_top = 155.95548
+offset_right = 477.6377
+offset_bottom = 227.95548
+texture = SubResource("4")
+stretch_mode = 6
+
+[node name="BossStageNumber" type="Label" parent="Screen/DungeonCard" unique_id=1352270209]
+visible = false
+layout_mode = 0
+offset_left = 479.7113
+offset_top = 47.37884
+offset_right = 553.7113
+offset_bottom = 91.378846
+theme_override_font_sizes/font_size = 24
+theme_override_colors/font_color = Color(0.972549, 0.913725, 0.611765, 1)
+text = "4"
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="SummaryStaminaValue" type="Label" parent="Screen/DungeonCard" unique_id=1624168541]
+layout_mode = 0
+offset_left = 400
+offset_top = 92
+offset_right = 544
+offset_bottom = 122
+theme_override_fonts/font = ExtResource("8_us8qi")
+theme_override_font_sizes/font_size = 14
+theme_override_colors/font_color = Color(1, 0.921569, 0.639216, 1)
+text = "-5"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="SummaryChecks" type="Control" parent="Screen/DungeonCard" unique_id=1721938827]
+visible = false
+anchors_preset = 0
+offset_left = 32
+offset_top = 104
+offset_right = 236
+offset_bottom = 156
+
+[node name="Check1" type="TextureRect" parent="Screen/DungeonCard/SummaryChecks" unique_id=1040475391]
+layout_mode = 0
+offset_left = -20.155286
+offset_top = -56.621106
+offset_right = 77.844712
+offset_bottom = 41.378894
+texture = SubResource("6")
+stretch_mode = 6
+
+[node name="Check2" type="TextureRect" parent="Screen/DungeonCard/SummaryChecks" unique_id=463304708]
+layout_mode = 0
+offset_left = 78.55075
+offset_top = -56.621106
+offset_right = 176.55075
+offset_bottom = 41.378894
+texture = SubResource("6")
+stretch_mode = 6
+
+[node name="Check3" type="TextureRect" parent="Screen/DungeonCard/SummaryChecks" unique_id=1089788792]
+layout_mode = 0
+offset_left = 177.25679
+offset_top = -56.621106
+offset_right = 275.2568
+offset_bottom = 41.378894
+texture = SubResource("6")
+stretch_mode = 6
+
+[node name="Check4" type="TextureRect" parent="Screen/DungeonCard/SummaryChecks" unique_id=633205652]
+layout_mode = 0
+offset_left = 264.1181
+offset_top = -56.621106
+offset_right = 362.1181
+offset_bottom = 41.378894
+texture = SubResource("6")
+stretch_mode = 6
+
+[node name="BossPortrait" type="TextureRect" parent="Screen/DungeonCard" unique_id=1989508762]
+layout_mode = 0
+offset_left = 48
+offset_top = 52
+offset_right = 124
+offset_bottom = 156
+expand_mode = 1
+stretch_mode = 5
+
+[node name="RewardPreviewBox" type="TextureRect" parent="Screen/DungeonCard" unique_id=1894703993]
+visible = false
+layout_mode = 0
+offset_left = 440
+offset_top = 80
+offset_right = 504
+offset_bottom = 144
+mouse_filter = 2
+texture = SubResource("7")
+stretch_mode = 6
+
+[node name="RewardPreviewIcon" type="TextureRect" parent="Screen/DungeonCard/RewardPreviewBox" unique_id=156432870]
+layout_mode = 0
+offset_left = 10
+offset_top = 10
+offset_right = 54
+offset_bottom = 54
+texture = SubResource("8")
+stretch_mode = 5
+
+[node name="RewardNameLabel" type="Label" parent="Screen/DungeonCard" unique_id=724734645]
+layout_mode = 0
+offset_left = 156
+offset_top = 156
+offset_right = 392
+offset_bottom = 182
+theme_override_fonts/font = ExtResource("8_us8qi")
+theme_override_font_sizes/font_size = 14
+theme_override_colors/font_color = Color(0.980392, 0.960784, 0.898039, 1)
+text = "GOLD 150"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ClearBonusLabel" type="Label" parent="Screen/DungeonCard" unique_id=1838657116]
+layout_mode = 0
+offset_left = 156
+offset_top = 132
+offset_right = 392
+offset_bottom = 156
+theme_override_fonts/font = ExtResource("8_us8qi")
+theme_override_font_sizes/font_size = 12
+theme_override_colors/font_color = Color(0.945098, 0.917647, 0.768627, 1)
+text = "CLEAR BONUS"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="WeaknessLabel" type="Label" parent="Screen/DungeonCard" unique_id=614310107]
+layout_mode = 0
+offset_left = 400
+offset_top = 44
+offset_right = 544
+offset_bottom = 72
+theme_override_fonts/font = ExtResource("8_us8qi")
+theme_override_font_sizes/font_size = 12
+theme_override_colors/font_color = Color(0.945098, 0.917647, 0.768627, 1)
+text = "WEAKNESS"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="WeaknessBonusLabel" type="Label" parent="Screen/DungeonCard" unique_id=70472969]
+layout_mode = 0
+offset_left = 400
+offset_top = 72
+offset_right = 544
+offset_bottom = 98
+theme_override_fonts/font = ExtResource("8_us8qi")
+theme_override_font_sizes/font_size = 12
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+text = "(+50% DMG)"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="SummaryClassIcons" type="Control" parent="Screen/DungeonCard" unique_id=1395283469]
+visible = false
+anchors_preset = 0
+offset_left = 444
+offset_top = 84
+offset_right = 496.48
+offset_bottom = 139.76
+scale = Vector2(1, 1)
+
+[node name="ClassWarrior" type="TextureRect" parent="Screen/DungeonCard/SummaryClassIcons" unique_id=1694694529]
+layout_mode = 0
+offset_left = -6.155822
+offset_top = 9.618842
+offset_right = 34.844178
+offset_bottom = 63.738841
+texture = SubResource("13")
+stretch_mode = 6
+
+[node name="ClassWizard" type="TextureRect" parent="Screen/DungeonCard/SummaryClassIcons" unique_id=1354647846]
+visible = false
+layout_mode = 0
+offset_right = 50.84
+offset_bottom = 54.12
+texture = SubResource("14")
+stretch_mode = 6
+
+[node name="ClassArcher" type="TextureRect" parent="Screen/DungeonCard/SummaryClassIcons" unique_id=1543156128]
+visible = false
+layout_mode = 0
+offset_right = 50.84
+offset_bottom = 52.48
+texture = SubResource("15")
+stretch_mode = 6
+
+[node name="ClassThief" type="TextureRect" parent="Screen/DungeonCard/SummaryClassIcons" unique_id=2104063314]
+visible = false
+layout_mode = 0
+offset_right = 44.28
+offset_bottom = 54.12
+texture = SubResource("16")
+stretch_mode = 6
+
+[node name="BossClassLabel" type="Label" parent="Screen/DungeonCard" unique_id=1186302527]
+layout_mode = 0
+offset_left = 400
+offset_top = 98
+offset_right = 544
+offset_bottom = 130
+theme_override_fonts/font = ExtResource("8_us8qi")
+theme_override_font_sizes/font_size = 12
+theme_override_colors/font_color = Color(0.980392, 0.960784, 0.898039, 1)
+text = "Warrior"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="RewardFooterLabel" type="Label" parent="Screen/DungeonCard" unique_id=594181254]
+visible = false
+layout_mode = 0
+offset_left = 176
+offset_top = 176
+offset_right = 420
+offset_bottom = 196
+theme_override_fonts/font = ExtResource("8_us8qi")
+theme_override_font_sizes/font_size = 10
+theme_override_colors/font_color = Color(0.721569, 0.737255, 0.792157, 1)
+text = "Tap a row to preview. Attack starts the selected stage."
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="SummaryAttackButton" type="TextureButton" parent="Screen/DungeonCard" unique_id=1891561635]
+layout_mode = 0
+offset_left = 400
+offset_top = 132
+offset_right = 544
+offset_bottom = 184
+texture_normal = SubResource("9")
+texture_pressed = SubResource("10")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Label" type="Label" parent="Screen/DungeonCard/SummaryAttackButton" unique_id=180931809]
+layout_mode = 0
+offset_right = 144
+offset_bottom = 52
+theme_override_fonts/font = ExtResource("8_us8qi")
+theme_override_font_sizes/font_size = 16
+theme_override_colors/font_color = Color(0.968627, 0.94902, 0.882353, 1)
+theme_override_constants/outline_size = 6
+text = "ATTACK"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="RewardButton" type="TextureButton" parent="Screen/DungeonCard" unique_id=1629964578]
+visible = false
+layout_mode = 0
+offset_left = 500
+offset_top = 146
+offset_right = 596
+offset_bottom = 186
+texture_normal = SubResource("11")
+texture_pressed = SubResource("12")
+
+[node name="Label" type="Label" parent="Screen/DungeonCard/RewardButton" unique_id=99577295]
+layout_mode = 0
+offset_right = 96
+offset_bottom = 40
+theme_override_fonts/font = ExtResource("8_us8qi")
+theme_override_font_sizes/font_size = 12
+theme_override_colors/font_color = Color(0.968627, 0.94902, 0.882353, 1)
+text = "REWARD"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="StageRows" type="Control" parent="Screen" unique_id=1057095929]
+clip_contents = true
+anchors_preset = 0
+offset_left = 40
+offset_top = 328
+offset_right = 600
+offset_bottom = 718
+
+[node name="StageRow1" type="Control" parent="Screen/StageRows" unique_id=1630349469]
+clip_contents = true
+anchors_preset = 0
+offset_right = 560
+offset_bottom = 60
+mouse_filter = 1
+
+[node name="Background" type="TextureRect" parent="Screen/StageRows/StageRow1" unique_id=861537811]
+layout_mode = 0
+offset_right = 560
+offset_bottom = 60
+mouse_filter = 2
+texture = SubResource("3")
+
+[node name="SelectedGlow" type="ColorRect" parent="Screen/StageRows/StageRow1" unique_id=484072395]
+visible = false
+layout_mode = 0
+offset_left = 6
+offset_top = 6
+offset_right = 554
+offset_bottom = 54
+mouse_filter = 2
+color = Color(1, 0.721569, 0.188235, 0.085)
+
+[node name="StageBadge" type="TextureRect" parent="Screen/StageRows/StageRow1" unique_id=1286082536]
+visible = false
+layout_mode = 0
+offset_left = 20
+offset_top = 18
+offset_right = 141
+offset_bottom = 54
+texture = SubResource("5")
+stretch_mode = 6
+
+[node name="BossBadge" type="TextureRect" parent="Screen/StageRows/StageRow1" unique_id=2088733049]
+visible = false
+layout_mode = 0
+offset_left = 20
+offset_top = 18
+offset_right = 245
+offset_bottom = 54
+texture = SubResource("4")
+stretch_mode = 6
+
+[node name="StageTitleLabel" type="Label" parent="Screen/StageRows/StageRow1" unique_id=986420311]
+layout_mode = 0
+offset_left = 24
+offset_top = 8
+offset_right = 252
+offset_bottom = 52
+theme_override_fonts/font = ExtResource("8_us8qi")
+theme_override_font_sizes/font_size = 16
+theme_override_colors/font_color = Color(0.992157, 0.917647, 0.709804, 1)
+text = "STAGE 1"
+vertical_alignment = 1
+
+[node name="StageNumberLabel" type="Label" parent="Screen/StageRows/StageRow1" unique_id=998700929]
+layout_mode = 0
+offset_left = 256
+offset_top = 32
+offset_right = 392
+offset_bottom = 56
+theme_override_fonts/font = ExtResource("8_us8qi")
+theme_override_font_sizes/font_size = 10
+theme_override_colors/font_color = Color(0.972549, 0.913725, 0.611765, 1)
+text = "1"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Checks" type="Control" parent="Screen/StageRows/StageRow1" unique_id=1559503284]
+visible = false
+anchors_preset = 0
+offset_left = 216
+offset_top = 12
+offset_right = 340
+offset_bottom = 60
+
+[node name="Check1" type="TextureRect" parent="Screen/StageRows/StageRow1/Checks" unique_id=719403990]
+layout_mode = 0
+offset_left = 167.15812
+offset_top = 6.874769
+offset_right = 265.15814
+offset_bottom = 104.874772
+texture = SubResource("6")
+stretch_mode = 6
+
+[node name="Check2" type="TextureRect" parent="Screen/StageRows/StageRow1/Checks" unique_id=1633237784]
+layout_mode = 0
+offset_left = 272.85694
+offset_top = 6.874769
+offset_right = 370.85694
+offset_bottom = 104.874772
+texture = SubResource("6")
+stretch_mode = 6
+
+[node name="Check3" type="TextureRect" parent="Screen/StageRows/StageRow1/Checks" unique_id=1575429678]
+visible = false
+layout_mode = 0
+offset_left = 96
+offset_right = 145
+offset_bottom = 49
+texture = SubResource("6")
+stretch_mode = 6
+
+[node name="Check4" type="TextureRect" parent="Screen/StageRows/StageRow1/Checks" unique_id=840390747]
+visible = false
+layout_mode = 0
+offset_left = 144
+offset_right = 193
+offset_bottom = 49
+texture = SubResource("6")
+stretch_mode = 6
+
+[node name="StaminaValueLabel" type="Label" parent="Screen/StageRows/StageRow1" unique_id=1547458775]
+layout_mode = 0
+offset_left = 256
+offset_top = 8
+offset_right = 392
+offset_bottom = 32
+theme_override_fonts/font = ExtResource("8_us8qi")
+theme_override_font_sizes/font_size = 12
+theme_override_colors/font_color = Color(0.972549, 0.913725, 0.611765, 1)
+text = "-5"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="AttackButton" type="TextureButton" parent="Screen/StageRows/StageRow1" unique_id=2011759523]
+layout_mode = 0
+offset_left = 400
+offset_top = 6
+offset_right = 548
+offset_bottom = 54
+texture_normal = SubResource("9")
+texture_pressed = SubResource("10")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Label" type="Label" parent="Screen/StageRows/StageRow1/AttackButton" unique_id=46357110]
+layout_mode = 0
+offset_right = 148
+offset_bottom = 48
+theme_override_fonts/font = ExtResource("8_us8qi")
+theme_override_font_sizes/font_size = 16
+theme_override_colors/font_color = Color(0.968627, 0.94902, 0.882353, 1)
+theme_override_constants/outline_size = 4
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label" type="Label" parent="Screen/StageRows/StageRow1/AttackButton/Label" unique_id=974874431]
+visible = false
+layout_mode = 0
+offset_left = 29.698982
+offset_top = 17.611758
+offset_right = 259.69898
+offset_bottom = 105.611756
+theme_override_fonts/font = ExtResource("8_us8qi")
+theme_override_font_sizes/font_size = 62
+theme_override_colors/font_color = Color(0.968627, 0.94902, 0.882353, 1)
+theme_override_constants/outline_size = 12
+text = "ATTACK"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="StageRow2" type="Control" parent="Screen/StageRows" unique_id=1163050938]
+clip_contents = true
+anchors_preset = 0
+offset_top = 64
+offset_right = 560
+offset_bottom = 124
+mouse_filter = 1
+
+[node name="Background" type="TextureRect" parent="Screen/StageRows/StageRow2" unique_id=1006613746]
+layout_mode = 0
+offset_right = 560
+offset_bottom = 60
+mouse_filter = 2
+texture = SubResource("3")
+
+[node name="SelectedGlow" type="ColorRect" parent="Screen/StageRows/StageRow2" unique_id=131467896]
+visible = false
+layout_mode = 0
+offset_left = 6
+offset_top = 6
+offset_right = 554
+offset_bottom = 54
+mouse_filter = 2
+color = Color(1, 0.721569, 0.188235, 0.085)
+
+[node name="StageBadge" type="TextureRect" parent="Screen/StageRows/StageRow2" unique_id=1396832236]
+visible = false
+layout_mode = 0
+offset_left = 20
+offset_top = 18
+offset_right = 141
+offset_bottom = 54
+texture = SubResource("5")
+stretch_mode = 6
+
+[node name="BossBadge" type="TextureRect" parent="Screen/StageRows/StageRow2" unique_id=28963119]
+visible = false
+layout_mode = 0
+offset_left = 20
+offset_top = 18
+offset_right = 245
+offset_bottom = 54
+texture = SubResource("4")
+stretch_mode = 6
+
+[node name="StageTitleLabel" type="Label" parent="Screen/StageRows/StageRow2" unique_id=1551887610]
+layout_mode = 0
+offset_left = 24
+offset_top = 8
+offset_right = 252
+offset_bottom = 52
+theme_override_fonts/font = ExtResource("8_us8qi")
+theme_override_font_sizes/font_size = 16
+theme_override_colors/font_color = Color(0.992157, 0.917647, 0.709804, 1)
+text = "STAGE 2"
+vertical_alignment = 1
+
+[node name="StageNumberLabel" type="Label" parent="Screen/StageRows/StageRow2" unique_id=485551516]
+layout_mode = 0
+offset_left = 256
+offset_top = 32
+offset_right = 392
+offset_bottom = 56
+theme_override_fonts/font = ExtResource("8_us8qi")
+theme_override_font_sizes/font_size = 10
+theme_override_colors/font_color = Color(0.972549, 0.913725, 0.611765, 1)
+text = "2"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Checks" type="Control" parent="Screen/StageRows/StageRow2" unique_id=1828241998]
+visible = false
+anchors_preset = 0
+offset_left = 216
+offset_top = 12
+offset_right = 340
+offset_bottom = 60
+
+[node name="Check1" type="TextureRect" parent="Screen/StageRows/StageRow2/Checks" unique_id=1624166320]
+layout_mode = 0
+offset_left = 167.15812
+offset_top = 6.874827
+offset_right = 265.15814
+offset_bottom = 104.874824
+texture = SubResource("6")
+stretch_mode = 6
+
+[node name="Check2" type="TextureRect" parent="Screen/StageRows/StageRow2/Checks" unique_id=1165115223]
+layout_mode = 0
+offset_left = 265.307
+offset_top = 6.874827
+offset_right = 363.307
+offset_bottom = 104.874824
+texture = SubResource("6")
+stretch_mode = 6
+
+[node name="Check3" type="TextureRect" parent="Screen/StageRows/StageRow2/Checks" unique_id=1918241471]
+visible = false
+layout_mode = 0
+offset_left = 96
+offset_right = 145
+offset_bottom = 49
+texture = SubResource("6")
+stretch_mode = 6
+
+[node name="Check4" type="TextureRect" parent="Screen/StageRows/StageRow2/Checks" unique_id=593988230]
+visible = false
+layout_mode = 0
+offset_left = 144
+offset_right = 193
+offset_bottom = 49
+texture = SubResource("6")
+stretch_mode = 6
+
+[node name="StaminaValueLabel" type="Label" parent="Screen/StageRows/StageRow2" unique_id=1756601518]
+layout_mode = 0
+offset_left = 256
+offset_top = 8
+offset_right = 392
+offset_bottom = 32
+theme_override_fonts/font = ExtResource("8_us8qi")
+theme_override_font_sizes/font_size = 12
+theme_override_colors/font_color = Color(0.972549, 0.913725, 0.611765, 1)
+text = "-5"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="AttackButton" type="TextureButton" parent="Screen/StageRows/StageRow2" unique_id=425757754]
+layout_mode = 0
+offset_left = 400
+offset_top = 6
+offset_right = 548
+offset_bottom = 54
+texture_normal = SubResource("9")
+texture_pressed = SubResource("10")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Label" type="Label" parent="Screen/StageRows/StageRow2/AttackButton" unique_id=116126671]
+layout_mode = 0
+offset_right = 148
+offset_bottom = 48
+theme_override_fonts/font = ExtResource("8_us8qi")
+theme_override_font_sizes/font_size = 16
+theme_override_colors/font_color = Color(0.968627, 0.94902, 0.882353, 1)
+theme_override_constants/outline_size = 4
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label" type="Label" parent="Screen/StageRows/StageRow2/AttackButton/Label" unique_id=1355006632]
+visible = false
+layout_mode = 0
+offset_left = 29.698982
+offset_top = 17.611758
+offset_right = 259.69898
+offset_bottom = 105.611756
+theme_override_fonts/font = ExtResource("8_us8qi")
+theme_override_font_sizes/font_size = 62
+theme_override_colors/font_color = Color(0.968627, 0.94902, 0.882353, 1)
+theme_override_constants/outline_size = 12
+text = "ATTACK"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="StageRow3" type="Control" parent="Screen/StageRows" unique_id=1032591991]
+clip_contents = true
+anchors_preset = 0
+offset_top = 128
+offset_right = 560
+offset_bottom = 188
+mouse_filter = 1
+
+[node name="Background" type="TextureRect" parent="Screen/StageRows/StageRow3" unique_id=521552912]
+layout_mode = 0
+offset_right = 560
+offset_bottom = 60
+mouse_filter = 2
+texture = SubResource("3")
+
+[node name="SelectedGlow" type="ColorRect" parent="Screen/StageRows/StageRow3" unique_id=724614435]
+visible = false
+layout_mode = 0
+offset_left = 6
+offset_top = 6
+offset_right = 554
+offset_bottom = 54
+mouse_filter = 2
+color = Color(1, 0.721569, 0.188235, 0.085)
+
+[node name="StageBadge" type="TextureRect" parent="Screen/StageRows/StageRow3" unique_id=107081120]
+visible = false
+layout_mode = 0
+offset_left = 20
+offset_top = 18
+offset_right = 141
+offset_bottom = 54
+texture = SubResource("5")
+stretch_mode = 6
+
+[node name="BossBadge" type="TextureRect" parent="Screen/StageRows/StageRow3" unique_id=820513411]
+visible = false
+layout_mode = 0
+offset_left = 20
+offset_top = 18
+offset_right = 245
+offset_bottom = 54
+texture = SubResource("4")
+stretch_mode = 6
+
+[node name="StageTitleLabel" type="Label" parent="Screen/StageRows/StageRow3" unique_id=111695439]
+layout_mode = 0
+offset_left = 24
+offset_top = 8
+offset_right = 252
+offset_bottom = 52
+theme_override_fonts/font = ExtResource("8_us8qi")
+theme_override_font_sizes/font_size = 16
+theme_override_colors/font_color = Color(0.992157, 0.917647, 0.709804, 1)
+text = "STAGE 3"
+vertical_alignment = 1
+
+[node name="StageNumberLabel" type="Label" parent="Screen/StageRows/StageRow3" unique_id=98796979]
+layout_mode = 0
+offset_left = 256
+offset_top = 32
+offset_right = 392
+offset_bottom = 56
+theme_override_fonts/font = ExtResource("8_us8qi")
+theme_override_font_sizes/font_size = 10
+theme_override_colors/font_color = Color(0.972549, 0.913725, 0.611765, 1)
+text = "3"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Checks" type="Control" parent="Screen/StageRows/StageRow3" unique_id=1918077165]
+visible = false
+anchors_preset = 0
+offset_left = 216
+offset_top = 12
+offset_right = 340
+offset_bottom = 60
+
+[node name="Check1" type="TextureRect" parent="Screen/StageRows/StageRow3/Checks" unique_id=1629991716]
+layout_mode = 0
+offset_left = 167.15812
+offset_top = -0.675087
+offset_right = 265.15814
+offset_bottom = 97.324914
+texture = SubResource("6")
+stretch_mode = 6
+
+[node name="Check2" type="TextureRect" parent="Screen/StageRows/StageRow3/Checks" unique_id=1330337006]
+layout_mode = 0
+offset_left = 261.53208
+offset_top = -0.675087
+offset_right = 359.53208
+offset_bottom = 97.324914
+texture = SubResource("6")
+stretch_mode = 6
+
+[node name="Check3" type="TextureRect" parent="Screen/StageRows/StageRow3/Checks" unique_id=628290769]
+visible = false
+layout_mode = 0
+offset_left = 96
+offset_right = 145
+offset_bottom = 49
+texture = SubResource("6")
+stretch_mode = 6
+
+[node name="Check4" type="TextureRect" parent="Screen/StageRows/StageRow3/Checks" unique_id=323011219]
+visible = false
+layout_mode = 0
+offset_left = 144
+offset_right = 193
+offset_bottom = 49
+texture = SubResource("6")
+stretch_mode = 6
+
+[node name="StaminaValueLabel" type="Label" parent="Screen/StageRows/StageRow3" unique_id=782454670]
+layout_mode = 0
+offset_left = 256
+offset_top = 8
+offset_right = 392
+offset_bottom = 32
+theme_override_fonts/font = ExtResource("8_us8qi")
+theme_override_font_sizes/font_size = 12
+theme_override_colors/font_color = Color(0.972549, 0.913725, 0.611765, 1)
+text = "-5"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="AttackButton" type="TextureButton" parent="Screen/StageRows/StageRow3" unique_id=1291957502]
+layout_mode = 0
+offset_left = 400
+offset_top = 6
+offset_right = 548
+offset_bottom = 54
+texture_normal = SubResource("9")
+texture_pressed = SubResource("10")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Label" type="Label" parent="Screen/StageRows/StageRow3/AttackButton" unique_id=1266687005]
+layout_mode = 0
+offset_right = 148
+offset_bottom = 48
+theme_override_fonts/font = ExtResource("8_us8qi")
+theme_override_font_sizes/font_size = 16
+theme_override_colors/font_color = Color(0.968627, 0.94902, 0.882353, 1)
+theme_override_constants/outline_size = 4
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label" type="Label" parent="Screen/StageRows/StageRow3/AttackButton/Label" unique_id=1134563828]
+visible = false
+layout_mode = 0
+offset_left = 29.698982
+offset_top = 17.611758
+offset_right = 259.69898
+offset_bottom = 105.611756
+theme_override_fonts/font = ExtResource("8_us8qi")
+theme_override_font_sizes/font_size = 62
+theme_override_colors/font_color = Color(0.968627, 0.94902, 0.882353, 1)
+theme_override_constants/outline_size = 12
+text = "ATTACK"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="StageRow4" type="Control" parent="Screen/StageRows" unique_id=9696678]
+clip_contents = true
+anchors_preset = 0
+offset_top = 192
+offset_right = 560
+offset_bottom = 252
+mouse_filter = 1
+
+[node name="Background" type="TextureRect" parent="Screen/StageRows/StageRow4" unique_id=1168803569]
+layout_mode = 0
+offset_right = 560
+offset_bottom = 60
+mouse_filter = 2
+texture = SubResource("3")
+
+[node name="SelectedGlow" type="ColorRect" parent="Screen/StageRows/StageRow4" unique_id=231546452]
+visible = false
+layout_mode = 0
+offset_left = 6
+offset_top = 6
+offset_right = 554
+offset_bottom = 54
+mouse_filter = 2
+color = Color(1, 0.721569, 0.188235, 0.085)
+
+[node name="StageBadge" type="TextureRect" parent="Screen/StageRows/StageRow4" unique_id=175356674]
+visible = false
+layout_mode = 0
+offset_left = 20
+offset_top = 18
+offset_right = 141
+offset_bottom = 54
+texture = SubResource("5")
+stretch_mode = 6
+
+[node name="BossBadge" type="TextureRect" parent="Screen/StageRows/StageRow4" unique_id=109683442]
+visible = false
+layout_mode = 0
+offset_left = 20
+offset_top = 18
+offset_right = 245
+offset_bottom = 54
+texture = SubResource("4")
+stretch_mode = 6
+
+[node name="StageTitleLabel" type="Label" parent="Screen/StageRows/StageRow4" unique_id=860460821]
+layout_mode = 0
+offset_left = 24
+offset_top = 8
+offset_right = 252
+offset_bottom = 52
+theme_override_fonts/font = ExtResource("8_us8qi")
+theme_override_font_sizes/font_size = 16
+theme_override_colors/font_color = Color(0.992157, 0.917647, 0.709804, 1)
+text = "STAGE 4"
+vertical_alignment = 1
+
+[node name="StageNumberLabel" type="Label" parent="Screen/StageRows/StageRow4" unique_id=1957448304]
+layout_mode = 0
+offset_left = 256
+offset_top = 32
+offset_right = 392
+offset_bottom = 56
+theme_override_fonts/font = ExtResource("8_us8qi")
+theme_override_font_sizes/font_size = 10
+theme_override_colors/font_color = Color(0.972549, 0.913725, 0.611765, 1)
+text = "4"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Checks" type="Control" parent="Screen/StageRows/StageRow4" unique_id=1377840594]
+visible = false
+anchors_preset = 0
+offset_left = 216
+offset_top = 12
+offset_right = 340
+offset_bottom = 60
+
+[node name="Check1" type="TextureRect" parent="Screen/StageRows/StageRow4/Checks" unique_id=188734504]
+layout_mode = 0
+offset_left = 167.15812
+offset_top = 6.874827
+offset_right = 265.15814
+offset_bottom = 104.874824
+texture = SubResource("6")
+stretch_mode = 6
+
+[node name="Check2" type="TextureRect" parent="Screen/StageRows/StageRow4/Checks" unique_id=1955288616]
+layout_mode = 0
+offset_left = 261.53208
+offset_top = 6.874827
+offset_right = 359.53208
+offset_bottom = 104.874824
+texture = SubResource("6")
+stretch_mode = 6
+
+[node name="Check3" type="TextureRect" parent="Screen/StageRows/StageRow4/Checks" unique_id=1461914607]
+visible = false
+layout_mode = 0
+offset_left = 96
+offset_right = 145
+offset_bottom = 49
+texture = SubResource("6")
+stretch_mode = 6
+
+[node name="Check4" type="TextureRect" parent="Screen/StageRows/StageRow4/Checks" unique_id=44836687]
+visible = false
+layout_mode = 0
+offset_left = 144
+offset_right = 193
+offset_bottom = 49
+texture = SubResource("6")
+stretch_mode = 6
+
+[node name="StaminaValueLabel" type="Label" parent="Screen/StageRows/StageRow4" unique_id=62023629]
+layout_mode = 0
+offset_left = 256
+offset_top = 8
+offset_right = 392
+offset_bottom = 32
+theme_override_fonts/font = ExtResource("8_us8qi")
+theme_override_font_sizes/font_size = 12
+theme_override_colors/font_color = Color(0.972549, 0.913725, 0.611765, 1)
+text = "-5"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="AttackButton" type="TextureButton" parent="Screen/StageRows/StageRow4" unique_id=503097526]
+layout_mode = 0
+offset_left = 400
+offset_top = 6
+offset_right = 548
+offset_bottom = 54
+texture_normal = SubResource("9")
+texture_pressed = SubResource("10")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Label" type="Label" parent="Screen/StageRows/StageRow4/AttackButton" unique_id=744519770]
+layout_mode = 0
+offset_right = 148
+offset_bottom = 48
+theme_override_fonts/font = ExtResource("8_us8qi")
+theme_override_font_sizes/font_size = 16
+theme_override_colors/font_color = Color(0.968627, 0.94902, 0.882353, 1)
+theme_override_constants/outline_size = 4
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label" type="Label" parent="Screen/StageRows/StageRow4/AttackButton/Label" unique_id=418118718]
+visible = false
+layout_mode = 0
+offset_left = 29.698982
+offset_top = 17.611758
+offset_right = 259.69898
+offset_bottom = 105.611756
+theme_override_fonts/font = ExtResource("8_us8qi")
+theme_override_font_sizes/font_size = 62
+theme_override_colors/font_color = Color(0.968627, 0.94902, 0.882353, 1)
+theme_override_constants/outline_size = 12
+text = "ATTACK"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="StageRow5" type="Control" parent="Screen/StageRows" unique_id=672563063]
+clip_contents = true
+anchors_preset = 0
+offset_top = 256
+offset_right = 560
+offset_bottom = 316
+mouse_filter = 1
+
+[node name="Background" type="TextureRect" parent="Screen/StageRows/StageRow5" unique_id=118781511]
+layout_mode = 0
+offset_right = 560
+offset_bottom = 60
+mouse_filter = 2
+texture = SubResource("3")
+
+[node name="SelectedGlow" type="ColorRect" parent="Screen/StageRows/StageRow5" unique_id=1603412751]
+visible = false
+layout_mode = 0
+offset_left = 6
+offset_top = 6
+offset_right = 554
+offset_bottom = 54
+mouse_filter = 2
+color = Color(1, 0.721569, 0.188235, 0.085)
+
+[node name="StageBadge" type="TextureRect" parent="Screen/StageRows/StageRow5" unique_id=1796109752]
+visible = false
+layout_mode = 0
+offset_left = 20
+offset_top = 18
+offset_right = 141
+offset_bottom = 54
+texture = SubResource("5")
+stretch_mode = 6
+
+[node name="BossBadge" type="TextureRect" parent="Screen/StageRows/StageRow5" unique_id=896758008]
+visible = false
+layout_mode = 0
+offset_left = 20
+offset_top = 18
+offset_right = 245
+offset_bottom = 54
+texture = SubResource("4")
+stretch_mode = 6
+
+[node name="StageTitleLabel" type="Label" parent="Screen/StageRows/StageRow5" unique_id=940845764]
+layout_mode = 0
+offset_left = 24
+offset_top = 8
+offset_right = 252
+offset_bottom = 52
+theme_override_fonts/font = ExtResource("8_us8qi")
+theme_override_font_sizes/font_size = 16
+theme_override_colors/font_color = Color(0.992157, 0.917647, 0.709804, 1)
+text = "STAGE 5"
+vertical_alignment = 1
+
+[node name="StageNumberLabel" type="Label" parent="Screen/StageRows/StageRow5" unique_id=829149452]
+layout_mode = 0
+offset_left = 256
+offset_top = 32
+offset_right = 392
+offset_bottom = 56
+theme_override_fonts/font = ExtResource("8_us8qi")
+theme_override_font_sizes/font_size = 10
+theme_override_colors/font_color = Color(0.972549, 0.913725, 0.611765, 1)
+text = "5"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Checks" type="Control" parent="Screen/StageRows/StageRow5" unique_id=859896752]
+visible = false
+anchors_preset = 0
+offset_left = 216
+offset_top = 12
+offset_right = 340
+offset_bottom = 60
+
+[node name="Check1" type="TextureRect" parent="Screen/StageRows/StageRow5/Checks" unique_id=439558002]
+layout_mode = 0
+offset_left = 167.15812
+offset_top = 6.874827
+offset_right = 265.15814
+offset_bottom = 104.874824
+texture = SubResource("6")
+stretch_mode = 6
+
+[node name="Check2" type="TextureRect" parent="Screen/StageRows/StageRow5/Checks" unique_id=1677112942]
+layout_mode = 0
+offset_left = 261.53208
+offset_top = 6.874827
+offset_right = 359.53208
+offset_bottom = 104.874824
+texture = SubResource("6")
+stretch_mode = 6
+
+[node name="Check3" type="TextureRect" parent="Screen/StageRows/StageRow5/Checks" unique_id=822807174]
+visible = false
+layout_mode = 0
+offset_left = 96
+offset_right = 145
+offset_bottom = 49
+texture = SubResource("6")
+stretch_mode = 6
+
+[node name="Check4" type="TextureRect" parent="Screen/StageRows/StageRow5/Checks" unique_id=2068680963]
+visible = false
+layout_mode = 0
+offset_left = 144
+offset_right = 193
+offset_bottom = 49
+texture = SubResource("6")
+stretch_mode = 6
+
+[node name="StaminaValueLabel" type="Label" parent="Screen/StageRows/StageRow5" unique_id=2143943763]
+layout_mode = 0
+offset_left = 256
+offset_top = 8
+offset_right = 392
+offset_bottom = 32
+theme_override_fonts/font = ExtResource("8_us8qi")
+theme_override_font_sizes/font_size = 12
+theme_override_colors/font_color = Color(0.972549, 0.913725, 0.611765, 1)
+text = "-5"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="AttackButton" type="TextureButton" parent="Screen/StageRows/StageRow5" unique_id=63118805]
+layout_mode = 0
+offset_left = 400
+offset_top = 6
+offset_right = 548
+offset_bottom = 54
+texture_normal = SubResource("9")
+texture_pressed = SubResource("10")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Label" type="Label" parent="Screen/StageRows/StageRow5/AttackButton" unique_id=651990465]
+layout_mode = 0
+offset_right = 148
+offset_bottom = 48
+theme_override_fonts/font = ExtResource("8_us8qi")
+theme_override_font_sizes/font_size = 16
+theme_override_colors/font_color = Color(0.968627, 0.94902, 0.882353, 1)
+theme_override_constants/outline_size = 4
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label" type="Label" parent="Screen/StageRows/StageRow5/AttackButton/Label" unique_id=615729967]
+visible = false
+layout_mode = 0
+offset_left = 29.698982
+offset_top = 17.611758
+offset_right = 259.69898
+offset_bottom = 105.611756
+theme_override_fonts/font = ExtResource("8_us8qi")
+theme_override_font_sizes/font_size = 62
+theme_override_colors/font_color = Color(0.968627, 0.94902, 0.882353, 1)
+theme_override_constants/outline_size = 12
+text = "ATTACK"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="StageRow6" type="Control" parent="Screen/StageRows" unique_id=906873013]
+clip_contents = true
+anchors_preset = 0
+offset_top = 320
+offset_right = 560
+offset_bottom = 380
+mouse_filter = 1
+
+[node name="Background" type="TextureRect" parent="Screen/StageRows/StageRow6" unique_id=289298615]
+layout_mode = 0
+offset_right = 560
+offset_bottom = 60
+mouse_filter = 2
+texture = SubResource("3")
+
+[node name="SelectedGlow" type="ColorRect" parent="Screen/StageRows/StageRow6" unique_id=950138888]
+visible = false
+layout_mode = 0
+offset_left = 6
+offset_top = 6
+offset_right = 554
+offset_bottom = 54
+mouse_filter = 2
+color = Color(1, 0.721569, 0.188235, 0.085)
+
+[node name="StageBadge" type="TextureRect" parent="Screen/StageRows/StageRow6" unique_id=420831354]
+visible = false
+layout_mode = 0
+offset_left = 20
+offset_top = 18
+offset_right = 141
+offset_bottom = 54
+texture = SubResource("5")
+stretch_mode = 6
+
+[node name="BossBadge" type="TextureRect" parent="Screen/StageRows/StageRow6" unique_id=784340044]
+visible = false
+layout_mode = 0
+offset_left = 20
+offset_top = 18
+offset_right = 245
+offset_bottom = 54
+texture = SubResource("4")
+stretch_mode = 6
+
+[node name="StageTitleLabel" type="Label" parent="Screen/StageRows/StageRow6" unique_id=117463106]
+layout_mode = 0
+offset_left = 24
+offset_top = 8
+offset_right = 252
+offset_bottom = 52
+theme_override_fonts/font = ExtResource("8_us8qi")
+theme_override_font_sizes/font_size = 16
+theme_override_colors/font_color = Color(0.992157, 0.917647, 0.709804, 1)
+text = "STAGE 6"
+vertical_alignment = 1
+
+[node name="StageNumberLabel" type="Label" parent="Screen/StageRows/StageRow6" unique_id=2094812316]
+layout_mode = 0
+offset_left = 256
+offset_top = 32
+offset_right = 392
+offset_bottom = 56
+theme_override_fonts/font = ExtResource("8_us8qi")
+theme_override_font_sizes/font_size = 10
+theme_override_colors/font_color = Color(0.972549, 0.913725, 0.611765, 1)
+text = "6"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Checks" type="Control" parent="Screen/StageRows/StageRow6" unique_id=629874187]
+visible = false
+anchors_preset = 0
+offset_left = 216
+offset_top = 12
+offset_right = 340
+offset_bottom = 60
+
+[node name="Check1" type="TextureRect" parent="Screen/StageRows/StageRow6/Checks" unique_id=7919833]
+layout_mode = 0
+offset_left = 167.15812
+offset_top = 6.874827
+offset_right = 265.15814
+offset_bottom = 104.874824
+texture = SubResource("6")
+stretch_mode = 6
+
+[node name="Check2" type="TextureRect" parent="Screen/StageRows/StageRow6/Checks" unique_id=1889941373]
+layout_mode = 0
+offset_left = 261.53208
+offset_top = 6.874827
+offset_right = 359.53208
+offset_bottom = 104.874824
+texture = SubResource("6")
+stretch_mode = 6
+
+[node name="Check3" type="TextureRect" parent="Screen/StageRows/StageRow6/Checks" unique_id=1304307033]
+visible = false
+layout_mode = 0
+offset_left = 96
+offset_right = 145
+offset_bottom = 49
+texture = SubResource("6")
+stretch_mode = 6
+
+[node name="Check4" type="TextureRect" parent="Screen/StageRows/StageRow6/Checks" unique_id=127857789]
+visible = false
+layout_mode = 0
+offset_left = 144
+offset_right = 193
+offset_bottom = 49
+texture = SubResource("6")
+stretch_mode = 6
+
+[node name="StaminaValueLabel" type="Label" parent="Screen/StageRows/StageRow6" unique_id=533942469]
+layout_mode = 0
+offset_left = 256
+offset_top = 8
+offset_right = 392
+offset_bottom = 32
+theme_override_fonts/font = ExtResource("8_us8qi")
+theme_override_font_sizes/font_size = 12
+theme_override_colors/font_color = Color(0.972549, 0.913725, 0.611765, 1)
+text = "-5"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="AttackButton" type="TextureButton" parent="Screen/StageRows/StageRow6" unique_id=391632731]
+layout_mode = 0
+offset_left = 400
+offset_top = 6
+offset_right = 548
+offset_bottom = 54
+texture_normal = SubResource("9")
+texture_pressed = SubResource("10")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Label" type="Label" parent="Screen/StageRows/StageRow6/AttackButton" unique_id=113851244]
+layout_mode = 0
+offset_right = 148
+offset_bottom = 48
+theme_override_fonts/font = ExtResource("8_us8qi")
+theme_override_font_sizes/font_size = 16
+theme_override_colors/font_color = Color(0.968627, 0.94902, 0.882353, 1)
+theme_override_constants/outline_size = 4
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label" type="Label" parent="Screen/StageRows/StageRow6/AttackButton/Label" unique_id=517371562]
+visible = false
+layout_mode = 0
+offset_left = 29.698982
+offset_top = 17.611758
+offset_right = 259.69898
+offset_bottom = 105.611756
+theme_override_fonts/font = ExtResource("8_us8qi")
+theme_override_font_sizes/font_size = 62
+theme_override_colors/font_color = Color(0.968627, 0.94902, 0.882353, 1)
+theme_override_constants/outline_size = 12
+text = "ATTACK"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="FooterPanel" type="ColorRect" parent="Screen" unique_id=1319984468]
+layout_mode = 0
+offset_left = 40
+offset_top = 744
+offset_right = 600
+offset_bottom = 820
+mouse_filter = 2
+color = Color(0.105882, 0.0705882, 0.0470588, 0.78)
+
+[node name="StageFooterLabel" type="Label" parent="Screen" unique_id=1271019220]
+layout_mode = 0
+offset_left = 56
+offset_top = 752
+offset_right = 584
+offset_bottom = 812
+theme_override_fonts/font = ExtResource("8_us8qi")
+theme_override_font_sizes/font_size = 14
+theme_override_colors/font_color = Color(0.968627, 0.717647, 0.309804, 1)
+text = "Boss Raid opens only after every stage light below has been cleared."
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="QuestRewardPopup" type="Control" parent="Screen" unique_id=1691718091 instance=ExtResource("9_reward_popup")]
+visible = false
+anchors_preset = 0
+offset_right = 640
+offset_bottom = 1136
+script = ExtResource("10_3vqit")

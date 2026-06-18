@@ -1,0 +1,493 @@
+{
+    "metadata": {
+        "source_file": "stone.plist",
+        "source_path": "C:\\Users\\kylep\\Documents\\godot-spirit-stone-remake\\ref\\sprites\\stone.plist",
+        "texture_name": "stone.png",
+        "format": 2,
+        "pixel_format": null,
+        "size": "{512,1024}",
+        "sprite_count": 16
+    },
+    "sprites": [
+        {
+            "sprite_name": "stone_0.png",
+            "source_texture": "stone.png",
+            "texture_name": "stone.png",
+            "x": 2,
+            "y": 572,
+            "w": 144,
+            "h": 144,
+            "rect": {
+                "x": 2,
+                "y": 572,
+                "w": 144,
+                "h": 144
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 144,
+                "h": 144
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 144,
+                "h": 144
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "stone_1.png",
+            "source_texture": "stone.png",
+            "texture_name": "stone.png",
+            "x": 148,
+            "y": 441,
+            "w": 144,
+            "h": 144,
+            "rect": {
+                "x": 148,
+                "y": 441,
+                "w": 144,
+                "h": 144
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 144,
+                "h": 144
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 144,
+                "h": 144
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "stone_10.png",
+            "source_texture": "stone.png",
+            "texture_name": "stone.png",
+            "x": 210,
+            "y": 2,
+            "w": 145,
+            "h": 145,
+            "rect": {
+                "x": 210,
+                "y": 2,
+                "w": 145,
+                "h": 145
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 145,
+                "h": 145
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 145,
+                "h": 145
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "stone_11.png",
+            "source_texture": "stone.png",
+            "texture_name": "stone.png",
+            "x": 294,
+            "y": 440,
+            "w": 144,
+            "h": 144,
+            "rect": {
+                "x": 294,
+                "y": 440,
+                "w": 144,
+                "h": 144
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 144,
+                "h": 144
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 144,
+                "h": 144
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "stone_2.png",
+            "source_texture": "stone.png",
+            "texture_name": "stone.png",
+            "x": 2,
+            "y": 426,
+            "w": 144,
+            "h": 144,
+            "rect": {
+                "x": 2,
+                "y": 426,
+                "w": 144,
+                "h": 144
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 144,
+                "h": 144
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 144,
+                "h": 144
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "stone_3.png",
+            "source_texture": "stone.png",
+            "texture_name": "stone.png",
+            "x": 148,
+            "y": 295,
+            "w": 144,
+            "h": 144,
+            "rect": {
+                "x": 148,
+                "y": 295,
+                "w": 144,
+                "h": 144
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 144,
+                "h": 144
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 144,
+                "h": 144
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "stone_4.png",
+            "source_texture": "stone.png",
+            "texture_name": "stone.png",
+            "x": 294,
+            "y": 294,
+            "w": 144,
+            "h": 144,
+            "rect": {
+                "x": 294,
+                "y": 294,
+                "w": 144,
+                "h": 144
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 144,
+                "h": 144
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 144,
+                "h": 144
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "stone_5.png",
+            "source_texture": "stone.png",
+            "texture_name": "stone.png",
+            "x": 357,
+            "y": 2,
+            "w": 145,
+            "h": 144,
+            "rect": {
+                "x": 357,
+                "y": 2,
+                "w": 145,
+                "h": 144
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 145,
+                "h": 144
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 145,
+                "h": 144
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "stone_6.png",
+            "source_texture": "stone.png",
+            "texture_name": "stone.png",
+            "x": 2,
+            "y": 280,
+            "w": 144,
+            "h": 144,
+            "rect": {
+                "x": 2,
+                "y": 280,
+                "w": 144,
+                "h": 144
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 144,
+                "h": 144
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 144,
+                "h": 144
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "stone_7.png",
+            "source_texture": "stone.png",
+            "texture_name": "stone.png",
+            "x": 148,
+            "y": 149,
+            "w": 144,
+            "h": 144,
+            "rect": {
+                "x": 148,
+                "y": 149,
+                "w": 144,
+                "h": 144
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 144,
+                "h": 144
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 144,
+                "h": 144
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "stone_8.png",
+            "source_texture": "stone.png",
+            "texture_name": "stone.png",
+            "x": 2,
+            "y": 134,
+            "w": 144,
+            "h": 144,
+            "rect": {
+                "x": 2,
+                "y": 134,
+                "w": 144,
+                "h": 144
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 144,
+                "h": 144
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 144,
+                "h": 144
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "stone_9.png",
+            "source_texture": "stone.png",
+            "texture_name": "stone.png",
+            "x": 357,
+            "y": 148,
+            "w": 144,
+            "h": 144,
+            "rect": {
+                "x": 357,
+                "y": 148,
+                "w": 144,
+                "h": 144
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 144,
+                "h": 144
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 144,
+                "h": 144
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "stone_holder.png",
+            "source_texture": "stone.png",
+            "texture_name": "stone.png",
+            "x": 2,
+            "y": 2,
+            "w": 206,
+            "h": 130,
+            "rect": {
+                "x": 2,
+                "y": 2,
+                "w": 206,
+                "h": 130
+            },
+            "offset": {
+                "x": 3,
+                "y": 0
+            },
+            "original_size": {
+                "w": 212,
+                "h": 130
+            },
+            "source_color_rect": {
+                "x": 6,
+                "y": 0,
+                "w": 206,
+                "h": 130
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "stone_main_hole.png",
+            "source_texture": "stone.png",
+            "texture_name": "stone.png",
+            "x": 148,
+            "y": 587,
+            "w": 113,
+            "h": 113,
+            "rect": {
+                "x": 148,
+                "y": 587,
+                "w": 113,
+                "h": 113
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 113,
+                "h": 113
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 113,
+                "h": 113
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "stone_selected.png",
+            "source_texture": "stone.png",
+            "texture_name": "stone.png",
+            "x": 294,
+            "y": 586,
+            "w": 114,
+            "h": 114,
+            "rect": {
+                "x": 294,
+                "y": 586,
+                "w": 114,
+                "h": 114
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 114,
+                "h": 114
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 114,
+                "h": 114
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "stone_sub_hole.png",
+            "source_texture": "stone.png",
+            "texture_name": "stone.png",
+            "x": 410,
+            "y": 586,
+            "w": 90,
+            "h": 92,
+            "rect": {
+                "x": 410,
+                "y": 586,
+                "w": 90,
+                "h": 92
+            },
+            "offset": {
+                "x": 3,
+                "y": -3
+            },
+            "original_size": {
+                "w": 96,
+                "h": 98
+            },
+            "source_color_rect": {
+                "x": 6,
+                "y": 6,
+                "w": 90,
+                "h": 92
+            },
+            "rotated": true
+        }
+    ]
+}

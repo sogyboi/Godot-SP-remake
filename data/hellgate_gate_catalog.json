@@ -1,0 +1,54 @@
+﻿{
+  "catalog_id": "hellgate_gate_balance_v1",
+  "source": "remake_authored_balance",
+  "truth_boundary": "Hellgate UI, timer, and route shape are reconstructed locally; these combat HP/damage rows are balance-authored, not exact OG server tables.",
+  "gates": [
+    {
+      "id": 0,
+      "recommended_force": 5450,
+      "difficulty_label": "NORMAL",
+      "challenge_tier": "GATE I",
+      "balance_role": "quick daily foothold",
+      "battle_rewards": {"exp": 170, "gold": 2600},
+      "battle_enemies": [
+        {"name": "Hell Sentinel", "max_health": 420, "damage": 420, "timer": 2, "texture_path": "res://ref/sprites/hellboss_unit_001.png", "visual_scale": 1.12},
+        {"name": "Infernal Behemoth", "max_health": 980, "damage": 1180, "timer": 2, "texture_path": "res://ref/sprites/hellboss_unit_001.png", "visual_scale": 1.36}
+      ]
+    },
+    {
+      "id": 1,
+      "recommended_force": 12850,
+      "difficulty_label": "HARD",
+      "challenge_tier": "GATE II",
+      "balance_role": "midgame check",
+      "battle_rewards": {"exp": 240, "gold": 4200},
+      "battle_enemies": [
+        {"name": "Flame Warden", "max_health": 900, "damage": 720, "timer": 2, "texture_path": "res://ref/sprites/hellboss_unit_003.png", "visual_scale": 1.12},
+        {"name": "Crimson Chimera", "max_health": 3500, "damage": 2700, "timer": 2, "texture_path": "res://ref/sprites/hellboss_unit_002.png", "visual_scale": 1.38}
+      ]
+    },
+    {
+      "id": 2,
+      "recommended_force": 52550,
+      "difficulty_label": "EXPERT",
+      "challenge_tier": "GATE III",
+      "balance_role": "strong account hard gate",
+      "battle_rewards": {"exp": 340, "gold": 7000},
+      "battle_enemies": [
+        {"name": "Abyss Guard", "max_health": 2600, "damage": 2500, "timer": 2, "texture_path": "res://ref/sprites/hellboss_unit_005.png", "visual_scale": 1.14},
+        {"name": "Abyssal Tyrant", "max_health": 28400, "damage": 10000, "timer": 2, "texture_path": "res://ref/sprites/hellboss_unit_004.png", "visual_scale": 1.42}
+      ]
+    },
+    {
+      "id": 3,
+      "recommended_force": 67000,
+      "difficulty_label": "WORLD BOSS",
+      "challenge_tier": "BOSS",
+      "balance_role": "late aspirational boss",
+      "battle_rewards": {"exp": 430, "gold": 9800},
+      "battle_enemies": [
+        {"name": "World Seraph", "max_health": 46000, "damage": 12200, "timer": 2, "texture_path": "res://ref/sprites/hellboss_unit_006.png", "visual_scale": 1.48}
+      ]
+    }
+  ]
+}

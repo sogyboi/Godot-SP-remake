@@ -1,0 +1,493 @@
+{
+    "metadata": {
+        "source_file": "evolution.plist",
+        "source_path": "C:\\Users\\kylep\\Documents\\godot-spirit-stone-remake\\ref\\assets\\medium\\evolution.plist",
+        "texture_name": "evolution.png",
+        "format": 2,
+        "pixel_format": null,
+        "size": "{1024,512}",
+        "sprite_count": 16
+    },
+    "sprites": [
+        {
+            "sprite_name": "b_minus.png",
+            "source_texture": "evolution.png",
+            "texture_name": "evolution.png",
+            "x": 659,
+            "y": 32,
+            "w": 51,
+            "h": 47,
+            "rect": {
+                "x": 659,
+                "y": 32,
+                "w": 51,
+                "h": 47
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 51,
+                "h": 47
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 51,
+                "h": 47
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "b_minus_disable.png",
+            "source_texture": "evolution.png",
+            "texture_name": "evolution.png",
+            "x": 759,
+            "y": 2,
+            "w": 51,
+            "h": 47,
+            "rect": {
+                "x": 759,
+                "y": 2,
+                "w": 51,
+                "h": 47
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 51,
+                "h": 47
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 51,
+                "h": 47
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "b_minus_ov.png",
+            "source_texture": "evolution.png",
+            "texture_name": "evolution.png",
+            "x": 610,
+            "y": 432,
+            "w": 51,
+            "h": 47,
+            "rect": {
+                "x": 610,
+                "y": 432,
+                "w": 51,
+                "h": 47
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 51,
+                "h": 47
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 51,
+                "h": 47
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "b_plus.png",
+            "source_texture": "evolution.png",
+            "texture_name": "evolution.png",
+            "x": 561,
+            "y": 432,
+            "w": 51,
+            "h": 47,
+            "rect": {
+                "x": 561,
+                "y": 432,
+                "w": 51,
+                "h": 47
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 51,
+                "h": 47
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 51,
+                "h": 47
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "b_plus_disable.png",
+            "source_texture": "evolution.png",
+            "texture_name": "evolution.png",
+            "x": 55,
+            "y": 462,
+            "w": 51,
+            "h": 47,
+            "rect": {
+                "x": 55,
+                "y": 462,
+                "w": 51,
+                "h": 47
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 51,
+                "h": 47
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 51,
+                "h": 47
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "b_plus_ov.png",
+            "source_texture": "evolution.png",
+            "texture_name": "evolution.png",
+            "x": 2,
+            "y": 462,
+            "w": 51,
+            "h": 47,
+            "rect": {
+                "x": 2,
+                "y": 462,
+                "w": 51,
+                "h": 47
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 51,
+                "h": 47
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 51,
+                "h": 47
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "ui_evolution_box.png",
+            "source_texture": "evolution.png",
+            "texture_name": "evolution.png",
+            "x": 2,
+            "y": 2,
+            "w": 458,
+            "h": 47,
+            "rect": {
+                "x": 2,
+                "y": 2,
+                "w": 458,
+                "h": 47
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 458,
+                "h": 47
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 458,
+                "h": 47
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "ui_evolution_box_bg.png",
+            "source_texture": "evolution.png",
+            "texture_name": "evolution.png",
+            "x": 121,
+            "y": 462,
+            "w": 2,
+            "h": 39,
+            "rect": {
+                "x": 121,
+                "y": 462,
+                "w": 2,
+                "h": 39
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 2,
+                "h": 39
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 2,
+                "h": 39
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "ui_evolution_box_marking.png",
+            "source_texture": "evolution.png",
+            "texture_name": "evolution.png",
+            "x": 108,
+            "y": 462,
+            "w": 7,
+            "h": 47,
+            "rect": {
+                "x": 108,
+                "y": 462,
+                "w": 7,
+                "h": 47
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 7,
+                "h": 47
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 7,
+                "h": 47
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "ui_evolution_box_red.png",
+            "source_texture": "evolution.png",
+            "texture_name": "evolution.png",
+            "x": 117,
+            "y": 462,
+            "w": 2,
+            "h": 39,
+            "rect": {
+                "x": 117,
+                "y": 462,
+                "w": 2,
+                "h": 39
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 2,
+                "h": 39
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 2,
+                "h": 39
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "ui_evolution_effect.png",
+            "source_texture": "evolution.png",
+            "texture_name": "evolution.png",
+            "x": 51,
+            "y": 2,
+            "w": 428,
+            "h": 562,
+            "rect": {
+                "x": 51,
+                "y": 2,
+                "w": 428,
+                "h": 562
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 428,
+                "h": 562
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 428,
+                "h": 562
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "ui_evolution_event.png",
+            "source_texture": "evolution.png",
+            "texture_name": "evolution.png",
+            "x": 151,
+            "y": 432,
+            "w": 90,
+            "h": 77,
+            "rect": {
+                "x": 151,
+                "y": 432,
+                "w": 90,
+                "h": 77
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 90,
+                "h": 77
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 90,
+                "h": 77
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "ui_evolution_event_mini.png",
+            "source_texture": "evolution.png",
+            "texture_name": "evolution.png",
+            "x": 659,
+            "y": 2,
+            "w": 98,
+            "h": 28,
+            "rect": {
+                "x": 659,
+                "y": 2,
+                "w": 98,
+                "h": 28
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 98,
+                "h": 28
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 98,
+                "h": 28
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "ui_evolution_gembox.png",
+            "source_texture": "evolution.png",
+            "texture_name": "evolution.png",
+            "x": 243,
+            "y": 432,
+            "w": 144,
+            "h": 61,
+            "rect": {
+                "x": 243,
+                "y": 432,
+                "w": 144,
+                "h": 61
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 144,
+                "h": 61
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 144,
+                "h": 61
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "ui_evolution_goldbox.png",
+            "source_texture": "evolution.png",
+            "texture_name": "evolution.png",
+            "x": 389,
+            "y": 432,
+            "w": 170,
+            "h": 57,
+            "rect": {
+                "x": 389,
+                "y": 432,
+                "w": 170,
+                "h": 57
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 170,
+                "h": 57
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 170,
+                "h": 57
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "ui_evolution_sale.png",
+            "source_texture": "evolution.png",
+            "texture_name": "evolution.png",
+            "x": 51,
+            "y": 432,
+            "w": 98,
+            "h": 28,
+            "rect": {
+                "x": 51,
+                "y": 432,
+                "w": 98,
+                "h": 28
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 98,
+                "h": 28
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 98,
+                "h": 28
+            },
+            "rotated": false
+        }
+    ]
+}

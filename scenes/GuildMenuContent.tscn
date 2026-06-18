@@ -1,0 +1,3847 @@
+[gd_scene format=3 uid="uid://bl405qwkxiqr"]
+
+[ext_resource type="Texture2D" uid="uid://dhr48yqfh4ev1" path="res://Spritebrokenup/newGUILDmenuatlas.png" id="1_atlas"]
+[ext_resource type="Texture2D" uid="uid://c70n5an25bb6x" path="res://Spritebrokenup/Guildemlemsheet.png" id="2_emblems"]
+[ext_resource type="FontFile" uid="uid://bbhpir0edbixp" path="res://ref/assets/russia.ttf" id="3_font"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_o7dnk"]
+content_margin_left = 12.0
+content_margin_top = 12.0
+content_margin_right = 12.0
+content_margin_bottom = 12.0
+bg_color = Color(0.1, 0.07, 0.04, 0.74)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0.76, 0.58, 0.22, 0.9)
+corner_radius_top_left = 18
+corner_radius_top_right = 18
+corner_radius_bottom_right = 18
+corner_radius_bottom_left = 18
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hu4kh"]
+content_margin_left = 12.0
+content_margin_top = 10.0
+content_margin_right = 12.0
+content_margin_bottom = 10.0
+bg_color = Color(0.12, 0.08, 0.05, 0.86)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.79, 0.61, 0.27, 0.95)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qyuyv"]
+atlas = ExtResource("1_atlas")
+region = Rect2(31, 316, 963, 651)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_trrv0"]
+atlas = ExtResource("1_atlas")
+region = Rect2(163, 1302, 259, 107)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kvs3s"]
+atlas = ExtResource("1_atlas")
+region = Rect2(796, 973, 92, 104)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7n8n2"]
+atlas = ExtResource("1_atlas")
+region = Rect2(28, 978, 748, 100)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5nw7l"]
+atlas = ExtResource("1_atlas")
+region = Rect2(515, 797, 446, 126)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4k0vf"]
+atlas = ExtResource("1_atlas")
+region = Rect2(26, 1102, 972, 74)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hm7x7"]
+atlas = ExtResource("1_atlas")
+region = Rect2(66, 797, 444, 126)
+filter_clip = true
+
+[node name="GuildMenuContent" type="Control" unique_id=126232205]
+custom_minimum_size = Vector2(640, 820)
+layout_mode = 3
+anchors_preset = 0
+offset_right = 640.0
+offset_bottom = 820.0
+mouse_filter = 2
+
+[node name="ShellRoot" type="Control" parent="." unique_id=132255498]
+custom_minimum_size = Vector2(1024, 1536)
+anchors_preset = 0
+offset_top = -32.0
+offset_right = 1024.0
+offset_bottom = 1504.0
+scale = Vector2(0.625, 0.625)
+
+[node name="AtlasImage" type="TextureRect" parent="ShellRoot" unique_id=1202335092]
+layout_mode = 0
+offset_right = 1024.0
+offset_bottom = 1536.0
+texture = ExtResource("1_atlas")
+
+[node name="LiveUi" type="Control" parent="ShellRoot" unique_id=53131668]
+custom_minimum_size = Vector2(1024, 1536)
+anchors_preset = 0
+offset_right = 1024.0
+offset_bottom = 1536.0
+
+[node name="HelpButton" type="TextureButton" parent="ShellRoot/LiveUi" unique_id=1137037752]
+custom_minimum_size = Vector2(94, 94)
+layout_mode = 0
+offset_left = 848.0
+offset_top = 24.0
+offset_right = 942.0
+offset_bottom = 118.0
+metadata/action = "ui:guild_info:help"
+metadata/sound_kind = "open"
+
+[node name="TopStatusLabel" type="Label" parent="ShellRoot/LiveUi" unique_id=1242469265]
+custom_minimum_size = Vector2(894, 76)
+layout_mode = 0
+offset_left = 64.0
+offset_top = 188.0
+offset_right = 958.0
+offset_bottom = 264.0
+theme_override_colors/font_color = Color(0.98, 0.94, 0.84, 1)
+theme_override_colors/font_outline_color = Color(0.18, 0.08, 0.02, 1)
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 24
+text = "GUILD WAR / MATCH LIVE / 02:14:28"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="BadgePreviewPlate" type="Panel" parent="ShellRoot/LiveUi" unique_id=1044578962]
+layout_mode = 0
+offset_left = 64.0
+offset_top = 360.0
+offset_right = 228.0
+offset_bottom = 532.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_o7dnk")
+
+[node name="BadgePreview" type="TextureRect" parent="ShellRoot/LiveUi" unique_id=2105088841]
+custom_minimum_size = Vector2(136, 164)
+layout_mode = 0
+offset_left = 78.0
+offset_top = 372.0
+offset_right = 214.0
+offset_bottom = 536.0
+expand_mode = 1
+stretch_mode = 5
+
+[node name="LeadershipPlate" type="Panel" parent="ShellRoot/LiveUi" unique_id=1955951558]
+layout_mode = 0
+offset_left = 244.0
+offset_top = 484.0
+offset_right = 692.0
+offset_bottom = 532.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_o7dnk")
+
+[node name="HeaderFounderLabel" type="Label" parent="ShellRoot/LiveUi/LeadershipPlate" unique_id=163786732]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 8.0
+offset_right = 108.0
+offset_bottom = 24.0
+theme_override_colors/font_color = Color(0.98, 0.89, 0.45, 1)
+theme_override_colors/font_outline_color = Color(0.16, 0.08, 0.02, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 14
+text = "FOUNDER"
+vertical_alignment = 1
+
+[node name="HeaderFounderValue" type="Label" parent="ShellRoot/LiveUi/LeadershipPlate" unique_id=506823087]
+layout_mode = 0
+offset_left = 104.0
+offset_top = 6.0
+offset_right = 218.0
+offset_bottom = 30.0
+theme_override_colors/font_color = Color(0.99, 0.95, 0.86, 1)
+theme_override_colors/font_outline_color = Color(0.14, 0.07, 0.02, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 16
+text = "ELARA"
+vertical_alignment = 1
+
+[node name="HeaderMasterLabel" type="Label" parent="ShellRoot/LiveUi/LeadershipPlate" unique_id=1149423475]
+layout_mode = 0
+offset_left = 246.0
+offset_top = 8.0
+offset_right = 322.0
+offset_bottom = 24.0
+theme_override_colors/font_color = Color(0.98, 0.89, 0.45, 1)
+theme_override_colors/font_outline_color = Color(0.16, 0.08, 0.02, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 14
+text = "MASTER"
+vertical_alignment = 1
+
+[node name="HeaderMasterValue" type="Label" parent="ShellRoot/LiveUi/LeadershipPlate" unique_id=2103060557]
+layout_mode = 0
+offset_left = 334.0
+offset_top = 6.0
+offset_right = 430.0
+offset_bottom = 30.0
+theme_override_colors/font_color = Color(0.95, 0.98, 1, 1)
+theme_override_colors/font_outline_color = Color(0.14, 0.07, 0.02, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 16
+text = "ARIA"
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="GuildBannerPreviewPlate" type="Panel" parent="ShellRoot/LiveUi" unique_id=125478469]
+layout_mode = 0
+offset_left = 712.0
+offset_top = 476.0
+offset_right = 948.0
+offset_bottom = 532.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_o7dnk")
+
+[node name="GuildBannerPreview" type="TextureRect" parent="ShellRoot/LiveUi/GuildBannerPreviewPlate" unique_id=820622629]
+custom_minimum_size = Vector2(212, 22)
+layout_mode = 0
+offset_left = 12.0
+offset_top = 10.0
+offset_right = 224.0
+offset_bottom = 34.0
+expand_mode = 1
+stretch_mode = 5
+
+[node name="GuildBannerPreviewLabel" type="Label" parent="ShellRoot/LiveUi/GuildBannerPreviewPlate" unique_id=218897236]
+layout_mode = 0
+offset_left = 12.0
+offset_top = 34.0
+offset_right = 224.0
+offset_bottom = 50.0
+theme_override_colors/font_color = Color(0.98, 0.89, 0.45, 1)
+theme_override_colors/font_outline_color = Color(0.16, 0.08, 0.02, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 13
+text = "GUILD BANNER"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="GuildName" type="Label" parent="ShellRoot/LiveUi" unique_id=353624200]
+custom_minimum_size = Vector2(430, 42)
+layout_mode = 0
+offset_left = 260.80002
+offset_top = 342.4
+offset_right = 690.80005
+offset_bottom = 398.4
+theme_override_colors/font_color = Color(0.99, 0.95, 0.86, 1)
+theme_override_colors/font_outline_color = Color(0.18, 0.08, 0.02, 1)
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 47
+text = "KNIGHTS OF SPIRIT"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="GuildMeta" type="Label" parent="ShellRoot/LiveUi" unique_id=1267625402]
+custom_minimum_size = Vector2(430, 74)
+layout_mode = 0
+offset_left = 254.0
+offset_top = 408.0
+offset_right = 684.0
+offset_bottom = 482.0
+theme_override_colors/font_color = Color(0.93, 0.88, 0.71, 1)
+theme_override_colors/font_outline_color = Color(0.16, 0.08, 0.02, 1)
+theme_override_constants/outline_size = 7
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 21
+text = "Lv 12 / 28 MEMBERS / MASTER ARIA"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="IntroValue" type="Label" parent="ShellRoot/LiveUi" unique_id=1191088935]
+custom_minimum_size = Vector2(214, 118)
+layout_mode = 0
+offset_left = 724.0
+offset_top = 352.0
+offset_right = 938.0
+offset_bottom = 470.0
+theme_override_colors/font_color = Color(0.97, 0.93, 0.85, 1)
+theme_override_colors/font_outline_color = Color(0.16, 0.08, 0.02, 1)
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 18
+text = "Guild intro / notice"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="TabInfoButton" type="TextureButton" parent="ShellRoot/LiveUi" unique_id=1907186189]
+custom_minimum_size = Vector2(170, 50)
+layout_mode = 0
+offset_left = 86.0
+offset_top = 534.0
+offset_right = 256.0
+offset_bottom = 584.0
+metadata/action = "ui:guild_tab:0"
+metadata/sound_kind = "tab"
+
+[node name="Text" type="Label" parent="ShellRoot/LiveUi/TabInfoButton" unique_id=812102383]
+layout_mode = 0
+offset_right = 170.0
+offset_bottom = 50.0
+theme_override_colors/font_color = Color(0.99, 0.95, 0.84, 1)
+theme_override_colors/font_outline_color = Color(0.16, 0.08, 0.02, 1)
+theme_override_constants/outline_size = 6
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 24
+text = "INFO"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TabMembersButton" type="TextureButton" parent="ShellRoot/LiveUi" unique_id=45554791]
+custom_minimum_size = Vector2(190, 50)
+layout_mode = 0
+offset_left = 268.0
+offset_top = 534.0
+offset_right = 458.0
+offset_bottom = 584.0
+metadata/action = "ui:guild_tab:1"
+metadata/sound_kind = "tab"
+
+[node name="Text" type="Label" parent="ShellRoot/LiveUi/TabMembersButton" unique_id=621375211]
+layout_mode = 0
+offset_right = 190.0
+offset_bottom = 50.0
+theme_override_colors/font_color = Color(0.99, 0.95, 0.84, 1)
+theme_override_colors/font_outline_color = Color(0.16, 0.08, 0.02, 1)
+theme_override_constants/outline_size = 6
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 24
+text = "MEMBERS"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TabWarButton" type="TextureButton" parent="ShellRoot/LiveUi" unique_id=1383165978]
+custom_minimum_size = Vector2(170, 50)
+layout_mode = 0
+offset_left = 482.0
+offset_top = 534.0
+offset_right = 652.0
+offset_bottom = 584.0
+metadata/action = "ui:guild_tab:2"
+metadata/sound_kind = "tab"
+
+[node name="Text" type="Label" parent="ShellRoot/LiveUi/TabWarButton" unique_id=887831749]
+layout_mode = 0
+offset_right = 170.0
+offset_bottom = 50.0
+theme_override_colors/font_color = Color(0.99, 0.95, 0.84, 1)
+theme_override_colors/font_outline_color = Color(0.16, 0.08, 0.02, 1)
+theme_override_constants/outline_size = 6
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 24
+text = "WAR"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TabExplorerButton" type="TextureButton" parent="ShellRoot/LiveUi" unique_id=882853451]
+custom_minimum_size = Vector2(236, 50)
+layout_mode = 0
+offset_left = 690.0
+offset_top = 534.0
+offset_right = 926.0
+offset_bottom = 584.0
+metadata/action = "ui:guild_tab:3"
+metadata/sound_kind = "tab"
+
+[node name="Text" type="Label" parent="ShellRoot/LiveUi/TabExplorerButton" unique_id=1379655162]
+layout_mode = 0
+offset_right = 236.0
+offset_bottom = 50.0
+theme_override_colors/font_color = Color(0.99, 0.95, 0.84, 1)
+theme_override_colors/font_outline_color = Color(0.16, 0.08, 0.02, 1)
+theme_override_constants/outline_size = 6
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 24
+text = "EXPLORER"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="JoinedPanel" type="Control" parent="ShellRoot/LiveUi" unique_id=1883065033]
+custom_minimum_size = Vector2(874, 194)
+anchors_preset = 0
+offset_left = 76.0
+offset_top = 598.0
+offset_right = 950.0
+offset_bottom = 792.0
+
+[node name="InfoPanel" type="Control" parent="ShellRoot/LiveUi/JoinedPanel" unique_id=1382075991]
+custom_minimum_size = Vector2(874, 194)
+anchors_preset = 0
+offset_right = 874.0
+offset_bottom = 194.0
+
+[node name="MasterLabel" type="Label" parent="ShellRoot/LiveUi/JoinedPanel/InfoPanel" unique_id=243667989]
+layout_mode = 0
+offset_left = 24.0
+offset_top = 8.0
+offset_right = 194.0
+offset_bottom = 38.0
+theme_override_colors/font_color = Color(0.98, 0.89, 0.45, 1)
+theme_override_colors/font_outline_color = Color(0.16, 0.08, 0.02, 1)
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 22
+text = "MASTER"
+
+[node name="MasterValue" type="Label" parent="ShellRoot/LiveUi/JoinedPanel/InfoPanel" unique_id=628567080]
+layout_mode = 0
+offset_left = 36.0
+offset_top = 40.0
+offset_right = 398.0
+offset_bottom = 70.0
+theme_override_colors/font_color = Color(0.99, 0.95, 0.86, 1)
+theme_override_colors/font_outline_color = Color(0.14, 0.07, 0.02, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 21
+text = "ARIA / Lv 54"
+
+[node name="MemberLabel" type="Label" parent="ShellRoot/LiveUi/JoinedPanel/InfoPanel" unique_id=1391289785]
+layout_mode = 0
+offset_left = 24.0
+offset_top = 74.0
+offset_right = 214.0
+offset_bottom = 104.0
+theme_override_colors/font_color = Color(0.98, 0.89, 0.45, 1)
+theme_override_colors/font_outline_color = Color(0.16, 0.08, 0.02, 1)
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 22
+text = "MEMBERS"
+
+[node name="MemberValue" type="Label" parent="ShellRoot/LiveUi/JoinedPanel/InfoPanel" unique_id=769707648]
+layout_mode = 0
+offset_left = 36.0
+offset_top = 106.0
+offset_right = 398.0
+offset_bottom = 136.0
+theme_override_colors/font_color = Color(0.95, 0.98, 1, 1)
+theme_override_colors/font_outline_color = Color(0.14, 0.07, 0.02, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 21
+text = "28 / 30"
+
+[node name="LanguageLabel" type="Label" parent="ShellRoot/LiveUi/JoinedPanel/InfoPanel" unique_id=650914835]
+layout_mode = 0
+offset_left = 454.0
+offset_top = 8.0
+offset_right = 644.0
+offset_bottom = 38.0
+theme_override_colors/font_color = Color(0.98, 0.89, 0.45, 1)
+theme_override_colors/font_outline_color = Color(0.16, 0.08, 0.02, 1)
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 22
+text = "LANGUAGE"
+
+[node name="LanguageValue" type="Label" parent="ShellRoot/LiveUi/JoinedPanel/InfoPanel" unique_id=627978861]
+layout_mode = 0
+offset_left = 466.0
+offset_top = 40.0
+offset_right = 830.0
+offset_bottom = 70.0
+theme_override_colors/font_color = Color(0.99, 0.95, 0.86, 1)
+theme_override_colors/font_outline_color = Color(0.14, 0.07, 0.02, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 21
+text = "ENGLISH"
+
+[node name="RankLabel" type="Label" parent="ShellRoot/LiveUi/JoinedPanel/InfoPanel" unique_id=1583102935]
+layout_mode = 0
+offset_left = 454.0
+offset_top = 74.0
+offset_right = 604.0
+offset_bottom = 104.0
+theme_override_colors/font_color = Color(0.98, 0.89, 0.45, 1)
+theme_override_colors/font_outline_color = Color(0.16, 0.08, 0.02, 1)
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 22
+text = "RANK"
+
+[node name="RankValue" type="Label" parent="ShellRoot/LiveUi/JoinedPanel/InfoPanel" unique_id=530617420]
+layout_mode = 0
+offset_left = 466.0
+offset_top = 106.0
+offset_right = 830.0
+offset_bottom = 136.0
+theme_override_colors/font_color = Color(0.95, 0.98, 1, 1)
+theme_override_colors/font_outline_color = Color(0.14, 0.07, 0.02, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 21
+text = "#2 / 42,118"
+
+[node name="InfoNotice" type="Label" parent="ShellRoot/LiveUi/JoinedPanel/InfoPanel" unique_id=1179685541]
+layout_mode = 0
+offset_left = 36.0
+offset_top = 148.0
+offset_right = 836.0
+offset_bottom = 190.0
+theme_override_colors/font_color = Color(0.97, 0.93, 0.84, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.06, 0.02, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 18
+text = "Guild notice and contribution summary."
+autowrap_mode = 3
+
+[node name="MembersPanel" type="Control" parent="ShellRoot/LiveUi/JoinedPanel" unique_id=122400653]
+visible = false
+custom_minimum_size = Vector2(874, 194)
+anchors_preset = 0
+offset_right = 874.0
+offset_bottom = 194.0
+
+[node name="MemberRow0" type="Control" parent="ShellRoot/LiveUi/JoinedPanel/MembersPanel" unique_id=1702903610]
+custom_minimum_size = Vector2(834, 30)
+anchors_preset = 0
+offset_left = 18.0
+offset_top = 4.0
+offset_right = 852.0
+offset_bottom = 34.0
+
+[node name="Role" type="Label" parent="ShellRoot/LiveUi/JoinedPanel/MembersPanel/MemberRow0" unique_id=1021043315]
+layout_mode = 0
+offset_left = 8.0
+offset_right = 130.0
+offset_bottom = 30.0
+theme_override_colors/font_color = Color(0.98, 0.89, 0.45, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.06, 0.02, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 18
+text = "MASTER"
+
+[node name="Name" type="Label" parent="ShellRoot/LiveUi/JoinedPanel/MembersPanel/MemberRow0" unique_id=2113577420]
+layout_mode = 0
+offset_left = 144.0
+offset_right = 420.0
+offset_bottom = 30.0
+theme_override_colors/font_color = Color(0.99, 0.95, 0.86, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.06, 0.02, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 18
+text = "Aria"
+
+[node name="Level" type="Label" parent="ShellRoot/LiveUi/JoinedPanel/MembersPanel/MemberRow0" unique_id=1165277745]
+layout_mode = 0
+offset_left = 472.0
+offset_right = 608.0
+offset_bottom = 30.0
+theme_override_colors/font_color = Color(0.95, 0.98, 1, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.06, 0.02, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 18
+text = "Lv 54"
+horizontal_alignment = 1
+
+[node name="Force" type="Label" parent="ShellRoot/LiveUi/JoinedPanel/MembersPanel/MemberRow0" unique_id=1117136136]
+layout_mode = 0
+offset_left = 656.0
+offset_right = 820.0
+offset_bottom = 30.0
+theme_override_colors/font_color = Color(0.99, 0.95, 0.86, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.06, 0.02, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 18
+text = "18640"
+horizontal_alignment = 2
+
+[node name="MemberRow1" type="Control" parent="ShellRoot/LiveUi/JoinedPanel/MembersPanel" unique_id=1302255882]
+custom_minimum_size = Vector2(834, 30)
+anchors_preset = 0
+offset_left = 18.0
+offset_top = 40.0
+offset_right = 852.0
+offset_bottom = 70.0
+
+[node name="Role" type="Label" parent="ShellRoot/LiveUi/JoinedPanel/MembersPanel/MemberRow1" unique_id=484143578]
+layout_mode = 0
+offset_left = 8.0
+offset_right = 130.0
+offset_bottom = 30.0
+theme_override_colors/font_color = Color(0.98, 0.89, 0.45, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.06, 0.02, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 18
+text = "OFFICER"
+
+[node name="Name" type="Label" parent="ShellRoot/LiveUi/JoinedPanel/MembersPanel/MemberRow1" unique_id=2140497898]
+layout_mode = 0
+offset_left = 144.0
+offset_right = 420.0
+offset_bottom = 30.0
+theme_override_colors/font_color = Color(0.99, 0.95, 0.86, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.06, 0.02, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 18
+text = "Soren"
+
+[node name="Level" type="Label" parent="ShellRoot/LiveUi/JoinedPanel/MembersPanel/MemberRow1" unique_id=1588135742]
+layout_mode = 0
+offset_left = 472.0
+offset_right = 608.0
+offset_bottom = 30.0
+theme_override_colors/font_color = Color(0.95, 0.98, 1, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.06, 0.02, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 18
+text = "Lv 51"
+horizontal_alignment = 1
+
+[node name="Force" type="Label" parent="ShellRoot/LiveUi/JoinedPanel/MembersPanel/MemberRow1" unique_id=994824657]
+layout_mode = 0
+offset_left = 656.0
+offset_right = 820.0
+offset_bottom = 30.0
+theme_override_colors/font_color = Color(0.99, 0.95, 0.86, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.06, 0.02, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 18
+text = "17120"
+horizontal_alignment = 2
+
+[node name="MemberRow2" type="Control" parent="ShellRoot/LiveUi/JoinedPanel/MembersPanel" unique_id=1175284503]
+custom_minimum_size = Vector2(834, 30)
+anchors_preset = 0
+offset_left = 18.0
+offset_top = 76.0
+offset_right = 852.0
+offset_bottom = 106.0
+
+[node name="Role" type="Label" parent="ShellRoot/LiveUi/JoinedPanel/MembersPanel/MemberRow2" unique_id=1566002147]
+layout_mode = 0
+offset_left = 8.0
+offset_right = 130.0
+offset_bottom = 30.0
+theme_override_colors/font_color = Color(0.98, 0.89, 0.45, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.06, 0.02, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 18
+text = "MEMBER"
+
+[node name="Name" type="Label" parent="ShellRoot/LiveUi/JoinedPanel/MembersPanel/MemberRow2" unique_id=416354383]
+layout_mode = 0
+offset_left = 144.0
+offset_right = 420.0
+offset_bottom = 30.0
+theme_override_colors/font_color = Color(0.99, 0.95, 0.86, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.06, 0.02, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 18
+text = "Nell"
+
+[node name="Level" type="Label" parent="ShellRoot/LiveUi/JoinedPanel/MembersPanel/MemberRow2" unique_id=2104189705]
+layout_mode = 0
+offset_left = 472.0
+offset_right = 608.0
+offset_bottom = 30.0
+theme_override_colors/font_color = Color(0.95, 0.98, 1, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.06, 0.02, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 18
+text = "Lv 48"
+horizontal_alignment = 1
+
+[node name="Force" type="Label" parent="ShellRoot/LiveUi/JoinedPanel/MembersPanel/MemberRow2" unique_id=1933632792]
+layout_mode = 0
+offset_left = 656.0
+offset_right = 820.0
+offset_bottom = 30.0
+theme_override_colors/font_color = Color(0.99, 0.95, 0.86, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.06, 0.02, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 18
+text = "15990"
+horizontal_alignment = 2
+
+[node name="MemberRow3" type="Control" parent="ShellRoot/LiveUi/JoinedPanel/MembersPanel" unique_id=29298241]
+custom_minimum_size = Vector2(834, 30)
+anchors_preset = 0
+offset_left = 18.0
+offset_top = 112.0
+offset_right = 852.0
+offset_bottom = 142.0
+
+[node name="Role" type="Label" parent="ShellRoot/LiveUi/JoinedPanel/MembersPanel/MemberRow3" unique_id=574638742]
+layout_mode = 0
+offset_left = 8.0
+offset_right = 130.0
+offset_bottom = 30.0
+theme_override_colors/font_color = Color(0.98, 0.89, 0.45, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.06, 0.02, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 18
+text = "MEMBER"
+
+[node name="Name" type="Label" parent="ShellRoot/LiveUi/JoinedPanel/MembersPanel/MemberRow3" unique_id=719041274]
+layout_mode = 0
+offset_left = 144.0
+offset_right = 420.0
+offset_bottom = 30.0
+theme_override_colors/font_color = Color(0.99, 0.95, 0.86, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.06, 0.02, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 18
+text = "Dane"
+
+[node name="Level" type="Label" parent="ShellRoot/LiveUi/JoinedPanel/MembersPanel/MemberRow3" unique_id=62208838]
+layout_mode = 0
+offset_left = 472.0
+offset_right = 608.0
+offset_bottom = 30.0
+theme_override_colors/font_color = Color(0.95, 0.98, 1, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.06, 0.02, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 18
+text = "Lv 47"
+horizontal_alignment = 1
+
+[node name="Force" type="Label" parent="ShellRoot/LiveUi/JoinedPanel/MembersPanel/MemberRow3" unique_id=64523081]
+layout_mode = 0
+offset_left = 656.0
+offset_right = 820.0
+offset_bottom = 30.0
+theme_override_colors/font_color = Color(0.99, 0.95, 0.86, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.06, 0.02, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 18
+text = "15480"
+horizontal_alignment = 2
+
+[node name="MemberRow4" type="Control" parent="ShellRoot/LiveUi/JoinedPanel/MembersPanel" unique_id=529967696]
+custom_minimum_size = Vector2(834, 30)
+anchors_preset = 0
+offset_left = 18.0
+offset_top = 148.0
+offset_right = 852.0
+offset_bottom = 178.0
+
+[node name="Role" type="Label" parent="ShellRoot/LiveUi/JoinedPanel/MembersPanel/MemberRow4" unique_id=154934095]
+layout_mode = 0
+offset_left = 8.0
+offset_right = 130.0
+offset_bottom = 30.0
+theme_override_colors/font_color = Color(0.98, 0.89, 0.45, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.06, 0.02, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 18
+text = "MEMBER"
+
+[node name="Name" type="Label" parent="ShellRoot/LiveUi/JoinedPanel/MembersPanel/MemberRow4" unique_id=522740935]
+layout_mode = 0
+offset_left = 144.0
+offset_right = 420.0
+offset_bottom = 30.0
+theme_override_colors/font_color = Color(0.99, 0.95, 0.86, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.06, 0.02, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 18
+text = "Mika"
+
+[node name="Level" type="Label" parent="ShellRoot/LiveUi/JoinedPanel/MembersPanel/MemberRow4" unique_id=1003931320]
+layout_mode = 0
+offset_left = 472.0
+offset_right = 608.0
+offset_bottom = 30.0
+theme_override_colors/font_color = Color(0.95, 0.98, 1, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.06, 0.02, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 18
+text = "Lv 46"
+horizontal_alignment = 1
+
+[node name="Force" type="Label" parent="ShellRoot/LiveUi/JoinedPanel/MembersPanel/MemberRow4" unique_id=1060384097]
+layout_mode = 0
+offset_left = 656.0
+offset_right = 820.0
+offset_bottom = 30.0
+theme_override_colors/font_color = Color(0.99, 0.95, 0.86, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.06, 0.02, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 18
+text = "14920"
+horizontal_alignment = 2
+
+[node name="WarPanel" type="Control" parent="ShellRoot/LiveUi/JoinedPanel" unique_id=961468356]
+visible = false
+custom_minimum_size = Vector2(874, 194)
+anchors_preset = 0
+offset_right = 874.0
+offset_bottom = 194.0
+
+[node name="GuildMonsterDisplayPlate" type="Panel" parent="ShellRoot/LiveUi/JoinedPanel/WarPanel" unique_id=802602894]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 36.0
+offset_right = 430.0
+offset_bottom = 122.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_o7dnk")
+
+[node name="GuildMonsterTitlePlate" type="Panel" parent="ShellRoot/LiveUi/JoinedPanel/WarPanel" unique_id=1548330579]
+layout_mode = 0
+offset_left = 24.0
+offset_top = 44.0
+offset_right = 164.0
+offset_bottom = 66.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_hu4kh")
+
+[node name="GuildMonsterTitleLabel" type="Label" parent="ShellRoot/LiveUi/JoinedPanel/WarPanel" unique_id=1592054726]
+layout_mode = 0
+offset_left = 34.0
+offset_top = 46.0
+offset_right = 154.0
+offset_bottom = 62.0
+theme_override_colors/font_color = Color(0.98, 0.89, 0.45, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.06, 0.02, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 13
+text = "RELIC BEAST"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="GuildMonsterPortraitFrame" type="Panel" parent="ShellRoot/LiveUi/JoinedPanel/WarPanel" unique_id=1090528196]
+layout_mode = 0
+offset_left = 332.0
+offset_top = 46.0
+offset_right = 416.0
+offset_bottom = 116.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_hu4kh")
+
+[node name="GuildMonsterPortraitAnchor" type="TextureRect" parent="ShellRoot/LiveUi/JoinedPanel/WarPanel" unique_id=387311919]
+custom_minimum_size = Vector2(62, 50)
+layout_mode = 0
+offset_left = 342.0
+offset_top = 56.0
+offset_right = 404.0
+offset_bottom = 106.0
+expand_mode = 1
+stretch_mode = 5
+
+[node name="WarEffectPlate" type="Panel" parent="ShellRoot/LiveUi/JoinedPanel/WarPanel" unique_id=861739001]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 128.0
+offset_right = 224.0
+offset_bottom = 184.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_hu4kh")
+
+[node name="WarUpgradeBonusLabel" type="Label" parent="ShellRoot/LiveUi/JoinedPanel/WarPanel" unique_id=297213528]
+layout_mode = 0
+offset_left = 28.0
+offset_top = 134.0
+offset_right = 212.0
+offset_bottom = 152.0
+theme_override_colors/font_color = Color(0.98, 0.89, 0.45, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.06, 0.02, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 13
+text = "WAR BONUS / +0%"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="WarEffectTextLabel" type="Label" parent="ShellRoot/LiveUi/JoinedPanel/WarPanel" unique_id=412702530]
+layout_mode = 0
+offset_left = 28.0
+offset_top = 154.0
+offset_right = 212.0
+offset_bottom = 178.0
+theme_override_colors/font_color = Color(0.93, 0.88, 0.71, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.06, 0.02, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 11
+text = "Hall buffs and war effects"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="WarAvailabilityPlate" type="Panel" parent="ShellRoot/LiveUi/JoinedPanel/WarPanel" unique_id=484781882]
+layout_mode = 0
+offset_left = 230.0
+offset_top = 128.0
+offset_right = 430.0
+offset_bottom = 184.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_hu4kh")
+
+[node name="WarStoneAvailabilityLabel" type="Label" parent="ShellRoot/LiveUi/JoinedPanel/WarPanel" unique_id=1620037679]
+layout_mode = 0
+offset_left = 242.0
+offset_top = 134.0
+offset_right = 418.0
+offset_bottom = 152.0
+theme_override_colors/font_color = Color(0.95, 0.98, 1, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.06, 0.02, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 13
+text = "STONE / 0 READY"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="WarAttackAvailabilityLabel" type="Label" parent="ShellRoot/LiveUi/JoinedPanel/WarPanel" unique_id=1951892694]
+layout_mode = 0
+offset_left = 242.0
+offset_top = 154.0
+offset_right = 418.0
+offset_bottom = 178.0
+theme_override_colors/font_color = Color(0.93, 0.88, 0.71, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.06, 0.02, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 11
+text = "ATTACK WINDOW / OPEN"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="WarRosterPlate" type="Panel" parent="ShellRoot/LiveUi/JoinedPanel/WarPanel" unique_id=2004577431]
+layout_mode = 0
+offset_left = 450.0
+offset_top = 46.0
+offset_right = 870.0
+offset_bottom = 182.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_o7dnk")
+
+[node name="WarStateValue" type="Label" parent="ShellRoot/LiveUi/JoinedPanel/WarPanel" unique_id=1824497464]
+layout_mode = 0
+offset_left = 24.0
+offset_top = 6.0
+offset_right = 400.0
+offset_bottom = 34.0
+theme_override_colors/font_color = Color(0.98, 0.89, 0.45, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.06, 0.02, 1)
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 20
+text = "MATCH LIVE"
+
+[node name="WarTimerValue" type="Label" parent="ShellRoot/LiveUi/JoinedPanel/WarPanel" unique_id=1406257174]
+layout_mode = 0
+offset_left = 594.0
+offset_top = 6.0
+offset_right = 850.0
+offset_bottom = 34.0
+theme_override_colors/font_color = Color(0.95, 0.98, 1, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.06, 0.02, 1)
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 20
+text = "02:14:28"
+horizontal_alignment = 2
+
+[node name="EnemyGuildValue" type="Label" parent="ShellRoot/LiveUi/JoinedPanel/WarPanel" unique_id=2070281285]
+layout_mode = 0
+offset_left = 24.0
+offset_top = 40.0
+offset_right = 420.0
+offset_bottom = 66.0
+theme_override_colors/font_color = Color(0.99, 0.95, 0.86, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.06, 0.02, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 18
+text = "Enemy Guild: ASTRAL CHOIR"
+
+[node name="GuildMonValue" type="Label" parent="ShellRoot/LiveUi/JoinedPanel/WarPanel" unique_id=1054679393]
+layout_mode = 0
+offset_left = 24.0
+offset_top = 70.0
+offset_right = 420.0
+offset_bottom = 96.0
+theme_override_colors/font_color = Color(0.99, 0.95, 0.86, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.06, 0.02, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 18
+text = "Guildmon Fenrir Lv 18"
+
+[node name="WarForceValue" type="Label" parent="ShellRoot/LiveUi/JoinedPanel/WarPanel" unique_id=119773474]
+layout_mode = 0
+offset_left = 24.0
+offset_top = 100.0
+offset_right = 420.0
+offset_bottom = 126.0
+theme_override_colors/font_color = Color(0.95, 0.98, 1, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.06, 0.02, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 18
+text = "Force 0 / Stone 0"
+
+[node name="WarPartySlot0" type="TextureButton" parent="ShellRoot/LiveUi/JoinedPanel/WarPanel" unique_id=1960550745]
+custom_minimum_size = Vector2(94, 118)
+layout_mode = 0
+offset_left = 464.0
+offset_top = 48.0
+offset_right = 558.0
+offset_bottom = 166.0
+metadata/action = "ui:guild_party_slot:0"
+metadata/sound_kind = "click"
+
+[node name="CardArt" type="TextureRect" parent="ShellRoot/LiveUi/JoinedPanel/WarPanel/WarPartySlot0" unique_id=1825275941]
+layout_mode = 0
+offset_right = 94.0
+offset_bottom = 118.0
+
+[node name="CardDecor" type="Control" parent="ShellRoot/LiveUi/JoinedPanel/WarPanel/WarPartySlot0" unique_id=2103200357]
+anchors_preset = 0
+offset_right = 94.0
+offset_bottom = 118.0
+mouse_filter = 2
+
+[node name="WarPartySlot1" type="TextureButton" parent="ShellRoot/LiveUi/JoinedPanel/WarPanel" unique_id=1435645470]
+custom_minimum_size = Vector2(94, 118)
+layout_mode = 0
+offset_left = 566.0
+offset_top = 48.0
+offset_right = 660.0
+offset_bottom = 166.0
+metadata/action = "ui:guild_party_slot:1"
+metadata/sound_kind = "click"
+
+[node name="CardArt" type="TextureRect" parent="ShellRoot/LiveUi/JoinedPanel/WarPanel/WarPartySlot1" unique_id=1594506465]
+layout_mode = 0
+offset_right = 94.0
+offset_bottom = 118.0
+
+[node name="CardDecor" type="Control" parent="ShellRoot/LiveUi/JoinedPanel/WarPanel/WarPartySlot1" unique_id=1173764890]
+anchors_preset = 0
+offset_right = 94.0
+offset_bottom = 118.0
+mouse_filter = 2
+
+[node name="WarPartySlot2" type="TextureButton" parent="ShellRoot/LiveUi/JoinedPanel/WarPanel" unique_id=1464015540]
+custom_minimum_size = Vector2(94, 118)
+layout_mode = 0
+offset_left = 668.0
+offset_top = 48.0
+offset_right = 762.0
+offset_bottom = 166.0
+metadata/action = "ui:guild_party_slot:2"
+metadata/sound_kind = "click"
+
+[node name="CardArt" type="TextureRect" parent="ShellRoot/LiveUi/JoinedPanel/WarPanel/WarPartySlot2" unique_id=836200453]
+layout_mode = 0
+offset_right = 94.0
+offset_bottom = 118.0
+
+[node name="CardDecor" type="Control" parent="ShellRoot/LiveUi/JoinedPanel/WarPanel/WarPartySlot2" unique_id=1693400538]
+anchors_preset = 0
+offset_right = 94.0
+offset_bottom = 118.0
+mouse_filter = 2
+
+[node name="WarPartySlot3" type="TextureButton" parent="ShellRoot/LiveUi/JoinedPanel/WarPanel" unique_id=1476229275]
+custom_minimum_size = Vector2(94, 118)
+layout_mode = 0
+offset_left = 770.0
+offset_top = 48.0
+offset_right = 864.0
+offset_bottom = 166.0
+metadata/action = "ui:guild_party_slot:3"
+metadata/sound_kind = "click"
+
+[node name="CardArt" type="TextureRect" parent="ShellRoot/LiveUi/JoinedPanel/WarPanel/WarPartySlot3" unique_id=1908817061]
+layout_mode = 0
+offset_right = 94.0
+offset_bottom = 118.0
+
+[node name="CardDecor" type="Control" parent="ShellRoot/LiveUi/JoinedPanel/WarPanel/WarPartySlot3" unique_id=652470466]
+anchors_preset = 0
+offset_right = 94.0
+offset_bottom = 118.0
+mouse_filter = 2
+
+[node name="ExplorerPanel" type="Control" parent="ShellRoot/LiveUi/JoinedPanel" unique_id=108313424]
+visible = false
+custom_minimum_size = Vector2(874, 194)
+anchors_preset = 0
+offset_right = 874.0
+offset_bottom = 194.0
+
+[node name="MissionPresentationPlate" type="Panel" parent="ShellRoot/LiveUi/JoinedPanel/ExplorerPanel" unique_id=1370929498]
+layout_mode = 0
+offset_left = 14.0
+offset_top = 36.0
+offset_right = 436.0
+offset_bottom = 188.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_o7dnk")
+
+[node name="MissionTagPlate" type="Panel" parent="ShellRoot/LiveUi/JoinedPanel/ExplorerPanel" unique_id=968812453]
+layout_mode = 0
+offset_left = 24.0
+offset_top = 38.0
+offset_right = 148.0
+offset_bottom = 66.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_hu4kh")
+
+[node name="ExplorerMissionTag" type="Label" parent="ShellRoot/LiveUi/JoinedPanel/ExplorerPanel" unique_id=985203074]
+layout_mode = 0
+offset_left = 34.0
+offset_top = 42.0
+offset_right = 138.0
+offset_bottom = 60.0
+theme_override_colors/font_color = Color(0.98, 0.89, 0.45, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.06, 0.02, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 14
+text = "PATROL"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MissionForcePlate" type="Panel" parent="ShellRoot/LiveUi/JoinedPanel/ExplorerPanel" unique_id=1492961205]
+layout_mode = 0
+offset_left = 154.0
+offset_top = 38.0
+offset_right = 430.0
+offset_bottom = 66.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_hu4kh")
+
+[node name="MissionTitlePlate" type="Panel" parent="ShellRoot/LiveUi/JoinedPanel/ExplorerPanel" unique_id=1465358477]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 66.0
+offset_right = 256.0
+offset_bottom = 96.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_hu4kh")
+
+[node name="MissionTierPlate" type="Panel" parent="ShellRoot/LiveUi/JoinedPanel/ExplorerPanel" unique_id=1794069881]
+layout_mode = 0
+offset_left = 264.0
+offset_top = 66.0
+offset_right = 430.0
+offset_bottom = 96.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_hu4kh")
+
+[node name="MissionRotationPlate" type="Panel" parent="ShellRoot/LiveUi/JoinedPanel/ExplorerPanel" unique_id=496402630]
+layout_mode = 0
+offset_left = 292.0
+offset_top = 128.0
+offset_right = 430.0
+offset_bottom = 148.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_hu4kh")
+
+[node name="MissionRotationLabel" type="Label" parent="ShellRoot/LiveUi/JoinedPanel/ExplorerPanel" unique_id=1117356563]
+layout_mode = 0
+offset_left = 302.0
+offset_top = 130.0
+offset_right = 420.0
+offset_bottom = 146.0
+theme_override_colors/font_color = Color(0.93, 0.88, 0.71, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.06, 0.02, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 11
+text = "ROTATION / NEXT DAWN"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BonusHaulPlate" type="Panel" parent="ShellRoot/LiveUi/JoinedPanel/ExplorerPanel" unique_id=534818315]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 126.0
+offset_right = 286.0
+offset_bottom = 148.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_hu4kh")
+
+[node name="RewardPresentationPlate" type="Panel" parent="ShellRoot/LiveUi/JoinedPanel/ExplorerPanel" unique_id=1156188493]
+layout_mode = 0
+offset_left = 24.0
+offset_top = 150.0
+offset_right = 278.0
+offset_bottom = 186.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_hu4kh")
+
+[node name="RewardSlot0" type="Panel" parent="ShellRoot/LiveUi/JoinedPanel/ExplorerPanel/RewardPresentationPlate" unique_id=499315946]
+layout_mode = 0
+offset_left = 10.0
+offset_top = 18.0
+offset_right = 68.0
+offset_bottom = 34.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_hu4kh")
+
+[node name="Icon" type="TextureRect" parent="ShellRoot/LiveUi/JoinedPanel/ExplorerPanel/RewardPresentationPlate/RewardSlot0" unique_id=1326017887]
+layout_mode = 0
+offset_left = 4.0
+offset_top = 2.0
+offset_right = 18.0
+offset_bottom = 14.0
+
+[node name="Label" type="Label" parent="ShellRoot/LiveUi/JoinedPanel/ExplorerPanel/RewardPresentationPlate/RewardSlot0" unique_id=1295029501]
+layout_mode = 0
+offset_left = 20.0
+offset_right = 54.0
+offset_bottom = 16.0
+theme_override_colors/font_color = Color(0.99, 0.95, 0.86, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.06, 0.02, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 11
+text = "COIN"
+vertical_alignment = 1
+
+[node name="RewardSlot1" type="Panel" parent="ShellRoot/LiveUi/JoinedPanel/ExplorerPanel/RewardPresentationPlate" unique_id=1243448177]
+layout_mode = 0
+offset_left = 70.0
+offset_top = 18.0
+offset_right = 128.0
+offset_bottom = 34.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_hu4kh")
+
+[node name="Icon" type="TextureRect" parent="ShellRoot/LiveUi/JoinedPanel/ExplorerPanel/RewardPresentationPlate/RewardSlot1" unique_id=751034945]
+layout_mode = 0
+offset_left = 4.0
+offset_top = 2.0
+offset_right = 18.0
+offset_bottom = 14.0
+
+[node name="Label" type="Label" parent="ShellRoot/LiveUi/JoinedPanel/ExplorerPanel/RewardPresentationPlate/RewardSlot1" unique_id=1457084737]
+layout_mode = 0
+offset_left = 20.0
+offset_right = 54.0
+offset_bottom = 16.0
+theme_override_colors/font_color = Color(0.99, 0.95, 0.86, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.06, 0.02, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 11
+text = "ORE"
+vertical_alignment = 1
+
+[node name="RewardSlot2" type="Panel" parent="ShellRoot/LiveUi/JoinedPanel/ExplorerPanel/RewardPresentationPlate" unique_id=1378075322]
+layout_mode = 0
+offset_left = 130.0
+offset_top = 18.0
+offset_right = 188.0
+offset_bottom = 34.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_hu4kh")
+
+[node name="Icon" type="TextureRect" parent="ShellRoot/LiveUi/JoinedPanel/ExplorerPanel/RewardPresentationPlate/RewardSlot2" unique_id=1749565548]
+layout_mode = 0
+offset_left = 4.0
+offset_top = 2.0
+offset_right = 18.0
+offset_bottom = 14.0
+
+[node name="Label" type="Label" parent="ShellRoot/LiveUi/JoinedPanel/ExplorerPanel/RewardPresentationPlate/RewardSlot2" unique_id=1423044878]
+layout_mode = 0
+offset_left = 20.0
+offset_right = 54.0
+offset_bottom = 16.0
+theme_override_colors/font_color = Color(0.99, 0.95, 0.86, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.06, 0.02, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 11
+text = "MAP"
+vertical_alignment = 1
+
+[node name="RewardSlot3" type="Panel" parent="ShellRoot/LiveUi/JoinedPanel/ExplorerPanel/RewardPresentationPlate" unique_id=1366980873]
+layout_mode = 0
+offset_left = 190.0
+offset_top = 18.0
+offset_right = 248.0
+offset_bottom = 34.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_hu4kh")
+
+[node name="Icon" type="TextureRect" parent="ShellRoot/LiveUi/JoinedPanel/ExplorerPanel/RewardPresentationPlate/RewardSlot3" unique_id=1777916213]
+layout_mode = 0
+offset_left = 4.0
+offset_top = 2.0
+offset_right = 18.0
+offset_bottom = 14.0
+
+[node name="Label" type="Label" parent="ShellRoot/LiveUi/JoinedPanel/ExplorerPanel/RewardPresentationPlate/RewardSlot3" unique_id=1813623896]
+layout_mode = 0
+offset_left = 20.0
+offset_right = 54.0
+offset_bottom = 16.0
+theme_override_colors/font_color = Color(0.99, 0.95, 0.86, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.06, 0.02, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 11
+text = "BONUS"
+vertical_alignment = 1
+
+[node name="ExplorerExpansionSlotPlate" type="Panel" parent="ShellRoot/LiveUi/JoinedPanel/ExplorerPanel" unique_id=137676254]
+layout_mode = 0
+offset_left = 288.0
+offset_top = 150.0
+offset_right = 430.0
+offset_bottom = 186.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_hu4kh")
+
+[node name="ExplorerSlotTwoLabel" type="Label" parent="ShellRoot/LiveUi/JoinedPanel/ExplorerPanel" unique_id=1854453771]
+layout_mode = 0
+offset_left = 298.0
+offset_top = 154.0
+offset_right = 420.0
+offset_bottom = 168.0
+theme_override_colors/font_color = Color(0.98, 0.89, 0.45, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.06, 0.02, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 11
+text = "EXPEDITION BAY II"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ExplorerSlotTwoState" type="Label" parent="ShellRoot/LiveUi/JoinedPanel/ExplorerPanel" unique_id=928087326]
+layout_mode = 0
+offset_left = 298.0
+offset_top = 168.0
+offset_right = 420.0
+offset_bottom = 182.0
+theme_override_colors/font_color = Color(0.93, 0.88, 0.71, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.06, 0.02, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 11
+text = "LOCKED / HALL LV 8"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ExplorerRosterPlate" type="Panel" parent="ShellRoot/LiveUi/JoinedPanel/ExplorerPanel" unique_id=1058484516]
+layout_mode = 0
+offset_left = 450.0
+offset_top = 4.0
+offset_right = 870.0
+offset_bottom = 190.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_o7dnk")
+
+[node name="ExplorerCrewHeaderLabel" type="Label" parent="ShellRoot/LiveUi/JoinedPanel/ExplorerPanel" unique_id=1009669884]
+layout_mode = 0
+offset_left = 460.0
+offset_top = 78.0
+offset_right = 860.0
+offset_bottom = 88.0
+theme_override_colors/font_color = Color(0.98, 0.89, 0.45, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.06, 0.02, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 11
+text = "EXPEDITION CREW"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ExplorerStateValue" type="Label" parent="ShellRoot/LiveUi/JoinedPanel/ExplorerPanel" unique_id=813888105]
+layout_mode = 0
+offset_left = 24.0
+offset_top = 6.0
+offset_right = 430.0
+offset_bottom = 34.0
+theme_override_colors/font_color = Color(0.98, 0.89, 0.45, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.06, 0.02, 1)
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 20
+text = "EXPLORER TEAM READY"
+
+[node name="ExplorerTimerValue" type="Label" parent="ShellRoot/LiveUi/JoinedPanel/ExplorerPanel" unique_id=362441111]
+layout_mode = 0
+offset_left = 300.0
+offset_top = 6.0
+offset_right = 430.0
+offset_bottom = 34.0
+theme_override_colors/font_color = Color(0.95, 0.98, 1, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.06, 0.02, 1)
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 20
+text = "READY NOW"
+horizontal_alignment = 2
+
+[node name="ExplorerForceValue" type="Label" parent="ShellRoot/LiveUi/JoinedPanel/ExplorerPanel" unique_id=882910772]
+layout_mode = 0
+offset_left = 168.0
+offset_top = 40.0
+offset_right = 430.0
+offset_bottom = 66.0
+theme_override_colors/font_color = Color(0.99, 0.95, 0.86, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.06, 0.02, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 18
+text = "Force 0"
+
+[node name="ExplorerRewardValue" type="Label" parent="ShellRoot/LiveUi/JoinedPanel/ExplorerPanel" unique_id=950643628]
+layout_mode = 0
+offset_left = 36.0
+offset_top = 152.0
+offset_right = 266.0
+offset_bottom = 166.0
+theme_override_colors/font_color = Color(0.97, 0.93, 0.84, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.06, 0.02, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 12
+text = "Reward preview"
+autowrap_mode = 3
+
+[node name="ExplorerMissionTitle" type="Label" parent="ShellRoot/LiveUi/JoinedPanel/ExplorerPanel" unique_id=1121547079]
+layout_mode = 0
+offset_left = 24.0
+offset_top = 70.0
+offset_right = 252.0
+offset_bottom = 94.0
+theme_override_colors/font_color = Color(0.98, 0.89, 0.45, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.06, 0.02, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 18
+text = "MOSSWOOD PATROL"
+
+[node name="ExplorerMissionTier" type="Label" parent="ShellRoot/LiveUi/JoinedPanel/ExplorerPanel" unique_id=1103466160]
+layout_mode = 0
+offset_left = 276.0
+offset_top = 70.0
+offset_right = 418.0
+offset_bottom = 94.0
+theme_override_colors/font_color = Color(0.95, 0.98, 1, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.06, 0.02, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 18
+text = "TIER I"
+horizontal_alignment = 1
+
+[node name="ExplorerMissionDesc" type="Label" parent="ShellRoot/LiveUi/JoinedPanel/ExplorerPanel" unique_id=1853290740]
+layout_mode = 0
+offset_left = 24.0
+offset_top = 98.0
+offset_right = 430.0
+offset_bottom = 126.0
+theme_override_colors/font_color = Color(0.99, 0.95, 0.86, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.06, 0.02, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 15
+text = "Scout the trade road, clear prowling shades, and mark the next safe camp."
+autowrap_mode = 3
+
+[node name="ExplorerMissionBonus" type="Label" parent="ShellRoot/LiveUi/JoinedPanel/ExplorerPanel" unique_id=1219492314]
+layout_mode = 0
+offset_left = 24.0
+offset_top = 128.0
+offset_right = 282.0
+offset_bottom = 148.0
+theme_override_colors/font_color = Color(0.74, 0.95, 0.7, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.06, 0.02, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 13
+text = "BONUS: battle coin cache / wine / chance for explorer ticket"
+autowrap_mode = 3
+
+[node name="MissionButton0" type="TextureButton" parent="ShellRoot/LiveUi/JoinedPanel/ExplorerPanel" unique_id=72853564]
+custom_minimum_size = Vector2(98, 68)
+layout_mode = 0
+offset_left = 454.0
+offset_top = 10.0
+offset_right = 552.0
+offset_bottom = 78.0
+metadata/action = "ui:guild_explorer:mission_0"
+metadata/sound_kind = "click"
+
+[node name="Text" type="Label" parent="ShellRoot/LiveUi/JoinedPanel/ExplorerPanel/MissionButton0" unique_id=1288661021]
+layout_mode = 0
+offset_right = 98.0
+offset_bottom = 68.0
+theme_override_colors/font_color = Color(0.99, 0.95, 0.86, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.06, 0.02, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 12
+text = "2H"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="MissionButton1" type="TextureButton" parent="ShellRoot/LiveUi/JoinedPanel/ExplorerPanel" unique_id=1783496106]
+custom_minimum_size = Vector2(98, 68)
+layout_mode = 0
+offset_left = 558.0
+offset_top = 10.0
+offset_right = 656.0
+offset_bottom = 78.0
+metadata/action = "ui:guild_explorer:mission_1"
+metadata/sound_kind = "click"
+
+[node name="Text" type="Label" parent="ShellRoot/LiveUi/JoinedPanel/ExplorerPanel/MissionButton1" unique_id=1380867967]
+layout_mode = 0
+offset_right = 98.0
+offset_bottom = 68.0
+theme_override_colors/font_color = Color(0.99, 0.95, 0.86, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.06, 0.02, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 12
+text = "4H"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="MissionButton2" type="TextureButton" parent="ShellRoot/LiveUi/JoinedPanel/ExplorerPanel" unique_id=1329224230]
+custom_minimum_size = Vector2(98, 68)
+layout_mode = 0
+offset_left = 662.0
+offset_top = 10.0
+offset_right = 760.0
+offset_bottom = 78.0
+metadata/action = "ui:guild_explorer:mission_2"
+metadata/sound_kind = "click"
+
+[node name="Text" type="Label" parent="ShellRoot/LiveUi/JoinedPanel/ExplorerPanel/MissionButton2" unique_id=978711351]
+layout_mode = 0
+offset_right = 98.0
+offset_bottom = 68.0
+theme_override_colors/font_color = Color(0.99, 0.95, 0.86, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.06, 0.02, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 12
+text = "8H"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="MissionButton3" type="TextureButton" parent="ShellRoot/LiveUi/JoinedPanel/ExplorerPanel" unique_id=396396393]
+custom_minimum_size = Vector2(98, 68)
+layout_mode = 0
+offset_left = 766.0
+offset_top = 10.0
+offset_right = 864.0
+offset_bottom = 78.0
+metadata/action = "ui:guild_explorer:mission_3"
+metadata/sound_kind = "click"
+
+[node name="Text" type="Label" parent="ShellRoot/LiveUi/JoinedPanel/ExplorerPanel/MissionButton3" unique_id=611673759]
+layout_mode = 0
+offset_right = 98.0
+offset_bottom = 68.0
+theme_override_colors/font_color = Color(0.99, 0.95, 0.86, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.06, 0.02, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 12
+text = "12H"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="ExplorerPartySlot0" type="TextureButton" parent="ShellRoot/LiveUi/JoinedPanel/ExplorerPanel" unique_id=521345187]
+custom_minimum_size = Vector2(86, 102)
+layout_mode = 0
+offset_left = 462.0
+offset_top = 84.0
+offset_right = 548.0
+offset_bottom = 186.0
+metadata/action = "ui:guild_explorer_party_slot:0"
+metadata/sound_kind = "click"
+
+[node name="CardArt" type="TextureRect" parent="ShellRoot/LiveUi/JoinedPanel/ExplorerPanel/ExplorerPartySlot0" unique_id=1661989004]
+layout_mode = 0
+offset_right = 86.0
+offset_bottom = 102.0
+
+[node name="CardDecor" type="Control" parent="ShellRoot/LiveUi/JoinedPanel/ExplorerPanel/ExplorerPartySlot0" unique_id=800641743]
+anchors_preset = 0
+offset_right = 86.0
+offset_bottom = 102.0
+mouse_filter = 2
+
+[node name="ExplorerPartySlot1" type="TextureButton" parent="ShellRoot/LiveUi/JoinedPanel/ExplorerPanel" unique_id=2007412391]
+custom_minimum_size = Vector2(86, 102)
+layout_mode = 0
+offset_left = 566.0
+offset_top = 84.0
+offset_right = 652.0
+offset_bottom = 186.0
+metadata/action = "ui:guild_explorer_party_slot:1"
+metadata/sound_kind = "click"
+
+[node name="CardArt" type="TextureRect" parent="ShellRoot/LiveUi/JoinedPanel/ExplorerPanel/ExplorerPartySlot1" unique_id=1063757795]
+layout_mode = 0
+offset_right = 86.0
+offset_bottom = 102.0
+
+[node name="CardDecor" type="Control" parent="ShellRoot/LiveUi/JoinedPanel/ExplorerPanel/ExplorerPartySlot1" unique_id=1742696135]
+anchors_preset = 0
+offset_right = 86.0
+offset_bottom = 102.0
+mouse_filter = 2
+
+[node name="ExplorerPartySlot2" type="TextureButton" parent="ShellRoot/LiveUi/JoinedPanel/ExplorerPanel" unique_id=107879089]
+custom_minimum_size = Vector2(86, 102)
+layout_mode = 0
+offset_left = 670.0
+offset_top = 84.0
+offset_right = 756.0
+offset_bottom = 186.0
+metadata/action = "ui:guild_explorer_party_slot:2"
+metadata/sound_kind = "click"
+
+[node name="CardArt" type="TextureRect" parent="ShellRoot/LiveUi/JoinedPanel/ExplorerPanel/ExplorerPartySlot2" unique_id=231936361]
+layout_mode = 0
+offset_right = 86.0
+offset_bottom = 102.0
+
+[node name="CardDecor" type="Control" parent="ShellRoot/LiveUi/JoinedPanel/ExplorerPanel/ExplorerPartySlot2" unique_id=670888309]
+anchors_preset = 0
+offset_right = 86.0
+offset_bottom = 102.0
+mouse_filter = 2
+
+[node name="ExplorerPartySlot3" type="TextureButton" parent="ShellRoot/LiveUi/JoinedPanel/ExplorerPanel" unique_id=1282137401]
+custom_minimum_size = Vector2(86, 102)
+layout_mode = 0
+offset_left = 774.0
+offset_top = 84.0
+offset_right = 860.0
+offset_bottom = 186.0
+metadata/action = "ui:guild_explorer_party_slot:3"
+metadata/sound_kind = "click"
+
+[node name="CardArt" type="TextureRect" parent="ShellRoot/LiveUi/JoinedPanel/ExplorerPanel/ExplorerPartySlot3" unique_id=1478996697]
+layout_mode = 0
+offset_right = 86.0
+offset_bottom = 102.0
+
+[node name="CardDecor" type="Control" parent="ShellRoot/LiveUi/JoinedPanel/ExplorerPanel/ExplorerPartySlot3" unique_id=1045423545]
+anchors_preset = 0
+offset_right = 86.0
+offset_bottom = 102.0
+mouse_filter = 2
+
+[node name="DiscoverPanel" type="Control" parent="ShellRoot/LiveUi" unique_id=1288219297]
+visible = false
+custom_minimum_size = Vector2(874, 194)
+anchors_preset = 0
+offset_left = 76.0
+offset_top = 598.0
+offset_right = 950.0
+offset_bottom = 792.0
+
+[node name="DiscoverHint" type="Label" parent="ShellRoot/LiveUi/DiscoverPanel" unique_id=1152468013]
+layout_mode = 0
+offset_left = 24.0
+offset_top = 4.0
+offset_right = 834.0
+offset_bottom = 34.0
+theme_override_colors/font_color = Color(0.98, 0.89, 0.45, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.06, 0.02, 1)
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 20
+text = "DISCOVER OR CREATE A GUILD"
+horizontal_alignment = 1
+
+[node name="RecommendRow0" type="Control" parent="ShellRoot/LiveUi/DiscoverPanel" unique_id=403659551]
+custom_minimum_size = Vector2(834, 42)
+anchors_preset = 0
+offset_left = 18.0
+offset_top = 38.0
+offset_right = 852.0
+offset_bottom = 80.0
+
+[node name="Name" type="Label" parent="ShellRoot/LiveUi/DiscoverPanel/RecommendRow0" unique_id=1721422057]
+layout_mode = 0
+offset_left = 8.0
+offset_right = 356.0
+offset_bottom = 42.0
+theme_override_colors/font_color = Color(0.99, 0.95, 0.86, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.06, 0.02, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 20
+text = "Shadow Wolves"
+vertical_alignment = 1
+
+[node name="Meta" type="Label" parent="ShellRoot/LiveUi/DiscoverPanel/RecommendRow0" unique_id=767170892]
+layout_mode = 0
+offset_left = 370.0
+offset_right = 642.0
+offset_bottom = 42.0
+theme_override_colors/font_color = Color(0.95, 0.98, 1, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.06, 0.02, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 18
+text = "Lv 11 / 27 of 30"
+vertical_alignment = 1
+
+[node name="JoinButton" type="TextureButton" parent="ShellRoot/LiveUi/DiscoverPanel/RecommendRow0" unique_id=1955828746]
+custom_minimum_size = Vector2(138, 52)
+layout_mode = 0
+offset_left = 680.0
+offset_top = -5.0
+offset_right = 818.0
+offset_bottom = 47.0
+metadata/action = "ui:guild_join:0"
+metadata/sound_kind = "open"
+
+[node name="Text" type="Label" parent="ShellRoot/LiveUi/DiscoverPanel/RecommendRow0/JoinButton" unique_id=2135950881]
+layout_mode = 0
+offset_right = 138.0
+offset_bottom = 52.0
+theme_override_colors/font_color = Color(0.99, 0.95, 0.86, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.06, 0.02, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 18
+text = "JOIN"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="RecommendRow1" type="Control" parent="ShellRoot/LiveUi/DiscoverPanel" unique_id=1929588471]
+custom_minimum_size = Vector2(834, 42)
+anchors_preset = 0
+offset_left = 18.0
+offset_top = 86.0
+offset_right = 852.0
+offset_bottom = 128.0
+
+[node name="Name" type="Label" parent="ShellRoot/LiveUi/DiscoverPanel/RecommendRow1" unique_id=1529161844]
+layout_mode = 0
+offset_left = 8.0
+offset_right = 356.0
+offset_bottom = 42.0
+theme_override_colors/font_color = Color(0.99, 0.95, 0.86, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.06, 0.02, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 20
+text = "Radiant Pact"
+vertical_alignment = 1
+
+[node name="Meta" type="Label" parent="ShellRoot/LiveUi/DiscoverPanel/RecommendRow1" unique_id=1678254277]
+layout_mode = 0
+offset_left = 370.0
+offset_right = 642.0
+offset_bottom = 42.0
+theme_override_colors/font_color = Color(0.95, 0.98, 1, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.06, 0.02, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 18
+text = "Lv 10 / 24 of 30"
+vertical_alignment = 1
+
+[node name="JoinButton" type="TextureButton" parent="ShellRoot/LiveUi/DiscoverPanel/RecommendRow1" unique_id=457590111]
+custom_minimum_size = Vector2(138, 52)
+layout_mode = 0
+offset_left = 680.0
+offset_top = -5.0
+offset_right = 818.0
+offset_bottom = 47.0
+metadata/action = "ui:guild_join:1"
+metadata/sound_kind = "open"
+
+[node name="Text" type="Label" parent="ShellRoot/LiveUi/DiscoverPanel/RecommendRow1/JoinButton" unique_id=542865348]
+layout_mode = 0
+offset_right = 138.0
+offset_bottom = 52.0
+theme_override_colors/font_color = Color(0.99, 0.95, 0.86, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.06, 0.02, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 18
+text = "JOIN"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="RecommendRow2" type="Control" parent="ShellRoot/LiveUi/DiscoverPanel" unique_id=760762430]
+custom_minimum_size = Vector2(834, 42)
+anchors_preset = 0
+offset_left = 18.0
+offset_top = 134.0
+offset_right = 852.0
+offset_bottom = 176.0
+
+[node name="Name" type="Label" parent="ShellRoot/LiveUi/DiscoverPanel/RecommendRow2" unique_id=720353290]
+layout_mode = 0
+offset_left = 8.0
+offset_right = 356.0
+offset_bottom = 42.0
+theme_override_colors/font_color = Color(0.99, 0.95, 0.86, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.06, 0.02, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 20
+text = "Silver Orchard"
+vertical_alignment = 1
+
+[node name="Meta" type="Label" parent="ShellRoot/LiveUi/DiscoverPanel/RecommendRow2" unique_id=574036785]
+layout_mode = 0
+offset_left = 370.0
+offset_right = 642.0
+offset_bottom = 42.0
+theme_override_colors/font_color = Color(0.95, 0.98, 1, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.06, 0.02, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 18
+text = "Lv 9 / 19 of 30"
+vertical_alignment = 1
+
+[node name="JoinButton" type="TextureButton" parent="ShellRoot/LiveUi/DiscoverPanel/RecommendRow2" unique_id=1129481964]
+custom_minimum_size = Vector2(138, 52)
+layout_mode = 0
+offset_left = 680.0
+offset_top = -5.0
+offset_right = 818.0
+offset_bottom = 47.0
+metadata/action = "ui:guild_join:2"
+metadata/sound_kind = "open"
+
+[node name="Text" type="Label" parent="ShellRoot/LiveUi/DiscoverPanel/RecommendRow2/JoinButton" unique_id=2116648612]
+layout_mode = 0
+offset_right = 138.0
+offset_bottom = 52.0
+theme_override_colors/font_color = Color(0.99, 0.95, 0.86, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.06, 0.02, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 18
+text = "JOIN"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="PrimaryLeftButton" type="TextureButton" parent="ShellRoot/LiveUi" unique_id=1461834392]
+custom_minimum_size = Vector2(390, 72)
+layout_mode = 0
+offset_left = 74.0
+offset_top = 858.0
+offset_right = 464.0
+offset_bottom = 930.0
+metadata/action = "ui:guild_primary:left"
+metadata/sound_kind = "click"
+
+[node name="Text" type="Label" parent="ShellRoot/LiveUi/PrimaryLeftButton" unique_id=582741835]
+layout_mode = 0
+offset_right = 390.0
+offset_bottom = 72.0
+theme_override_colors/font_color = Color(0.99, 0.95, 0.86, 1)
+theme_override_colors/font_outline_color = Color(0.16, 0.08, 0.02, 1)
+theme_override_constants/outline_size = 11
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 42
+text = "DONATE"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="PrimaryRightButton" type="TextureButton" parent="ShellRoot/LiveUi" unique_id=1706057869]
+custom_minimum_size = Vector2(390, 72)
+layout_mode = 0
+offset_left = 560.0
+offset_top = 858.0
+offset_right = 950.0
+offset_bottom = 930.0
+metadata/action = "ui:guild_primary:right"
+metadata/sound_kind = "confirm"
+
+[node name="Text" type="Label" parent="ShellRoot/LiveUi/PrimaryRightButton" unique_id=241047300]
+layout_mode = 0
+offset_right = 390.0
+offset_bottom = 72.0
+theme_override_colors/font_color = Color(0.99, 0.98, 0.9, 1)
+theme_override_colors/font_outline_color = Color(0.16, 0.08, 0.02, 1)
+theme_override_constants/outline_size = 11
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 42
+text = "CHECK IN"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ModeStatusLabel" type="Label" parent="ShellRoot/LiveUi" unique_id=9043798]
+custom_minimum_size = Vector2(874, 44)
+layout_mode = 0
+offset_left = 76.0
+offset_top = 936.0
+offset_right = 950.0
+offset_bottom = 980.0
+theme_override_colors/font_color = Color(0.98, 0.94, 0.84, 1)
+theme_override_colors/font_outline_color = Color(0.16, 0.08, 0.02, 1)
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 16
+text = "GUILD MODE / MY GUILD"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="SmallAction0" type="TextureButton" parent="ShellRoot/LiveUi" unique_id=2109793190]
+custom_minimum_size = Vector2(82, 48)
+layout_mode = 0
+offset_left = 754.0
+offset_top = 802.0
+offset_right = 836.0
+offset_bottom = 850.0
+metadata/action = "ui:guild_small:0"
+metadata/sound_kind = "click"
+
+[node name="Text" type="Label" parent="ShellRoot/LiveUi/SmallAction0" unique_id=2081863720]
+layout_mode = 0
+offset_right = 82.0
+offset_bottom = 48.0
+theme_override_colors/font_color = Color(0.99, 0.95, 0.86, 1)
+theme_override_colors/font_outline_color = Color(0.16, 0.08, 0.02, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 16
+text = "INFO"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="SmallAction1" type="TextureButton" parent="ShellRoot/LiveUi" unique_id=1220398663]
+custom_minimum_size = Vector2(82, 48)
+layout_mode = 0
+offset_left = 844.0
+offset_top = 802.0
+offset_right = 926.0
+offset_bottom = 850.0
+metadata/action = "ui:guild_small:1"
+metadata/sound_kind = "click"
+
+[node name="Text" type="Label" parent="ShellRoot/LiveUi/SmallAction1" unique_id=486803801]
+layout_mode = 0
+offset_right = 82.0
+offset_bottom = 48.0
+theme_override_colors/font_color = Color(0.99, 0.95, 0.86, 1)
+theme_override_colors/font_outline_color = Color(0.16, 0.08, 0.02, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 16
+text = "BADGE"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="WarStatusLabel" type="Label" parent="ShellRoot/LiveUi" unique_id=1508683285]
+visible = false
+custom_minimum_size = Vector2(454, 34)
+layout_mode = 0
+offset_left = 46.0
+offset_top = 1198.0
+offset_right = 500.0
+offset_bottom = 1232.0
+theme_override_colors/font_color = Color(0.99, 0.95, 0.86, 1)
+theme_override_colors/font_outline_color = Color(0.16, 0.08, 0.02, 1)
+theme_override_constants/outline_size = 6
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 20
+text = "WAR / MATCH LIVE"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ExplorerStatusLabel" type="Label" parent="ShellRoot/LiveUi" unique_id=973168275]
+visible = false
+custom_minimum_size = Vector2(410, 34)
+layout_mode = 0
+offset_left = 575.0
+offset_top = 1318.0
+offset_right = 985.0
+offset_bottom = 1352.0
+theme_override_colors/font_color = Color(0.99, 0.95, 0.86, 1)
+theme_override_colors/font_outline_color = Color(0.16, 0.08, 0.02, 1)
+theme_override_constants/outline_size = 6
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 20
+text = "EXPLORER READY"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BackButton" type="TextureButton" parent="ShellRoot/LiveUi" unique_id=562490924]
+custom_minimum_size = Vector2(94, 94)
+layout_mode = 0
+offset_left = 36.0
+offset_top = 1288.0
+offset_right = 130.0
+offset_bottom = 1382.0
+metadata/action = "ui:bottom_back"
+metadata/sound_kind = "back"
+
+[node name="BadgePlateButton" type="TextureButton" parent="ShellRoot/LiveUi" unique_id=1486724389]
+visible = false
+custom_minimum_size = Vector2(340, 94)
+layout_mode = 0
+offset_left = 152.0
+offset_top = 1294.0
+offset_right = 492.0
+offset_bottom = 1388.0
+metadata/action = "ui:guild_badge:open"
+metadata/sound_kind = "open"
+
+[node name="Text" type="Label" parent="ShellRoot/LiveUi/BadgePlateButton" unique_id=1523684232]
+layout_mode = 0
+offset_right = 340.0
+offset_bottom = 94.0
+theme_override_colors/font_color = Color(0.46, 0.23, 0.08, 1)
+theme_override_colors/font_outline_color = Color(0.97, 0.92, 0.78, 0)
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 24
+text = "INSIGNIA"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ModeToggleButton" type="TextureButton" parent="ShellRoot/LiveUi" unique_id=853307533]
+custom_minimum_size = Vector2(156, 62)
+layout_mode = 0
+offset_left = 804.0
+offset_top = 274.0
+offset_right = 960.0
+offset_bottom = 336.0
+metadata/action = "ui:guild_mode_toggle"
+metadata/sound_kind = "tab"
+
+[node name="Text" type="Label" parent="ShellRoot/LiveUi/ModeToggleButton" unique_id=1195868274]
+layout_mode = 0
+offset_right = 156.0
+offset_bottom = 62.0
+theme_override_colors/font_color = Color(0.99, 0.95, 0.86, 1)
+theme_override_colors/font_outline_color = Color(0.16, 0.08, 0.02, 1)
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 18
+text = "DISCOVER"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="CreateGuildPopup" type="Control" parent="." unique_id=2091478174]
+visible = false
+custom_minimum_size = Vector2(640, 820)
+anchors_preset = 0
+offset_right = 640.0
+offset_bottom = 820.0
+
+[node name="Dim" type="ColorRect" parent="CreateGuildPopup" unique_id=1592195006]
+layout_mode = 0
+offset_right = 640.0
+offset_bottom = 820.0
+color = Color(0, 0, 0, 0.8)
+
+[node name="Window" type="NinePatchRect" parent="CreateGuildPopup" unique_id=656377596]
+layout_mode = 0
+offset_left = 31.0
+offset_top = 110.0
+offset_right = 609.0
+offset_bottom = 764.0
+texture = SubResource("AtlasTexture_qyuyv")
+patch_margin_left = 42
+patch_margin_top = 42
+patch_margin_right = 42
+patch_margin_bottom = 42
+axis_stretch_horizontal = 2
+axis_stretch_vertical = 2
+
+[node name="TitlePlate" type="TextureRect" parent="CreateGuildPopup" unique_id=1371447072]
+layout_mode = 0
+offset_left = 188.0
+offset_top = 88.0
+offset_right = 452.0
+offset_bottom = 198.0
+mouse_filter = 2
+texture = SubResource("AtlasTexture_trrv0")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Title" type="Label" parent="CreateGuildPopup" unique_id=316567653]
+layout_mode = 0
+offset_left = 144.0
+offset_top = 113.0
+offset_right = 496.0
+offset_bottom = 152.0
+theme_override_colors/font_color = Color(0.99, 0.95, 0.86, 1)
+theme_override_colors/font_outline_color = Color(0.16, 0.08, 0.02, 1)
+theme_override_constants/outline_size = 7
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 28
+text = "CREATE GUILD"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ClosePlate" type="TextureRect" parent="CreateGuildPopup" unique_id=1256497644]
+layout_mode = 0
+offset_left = 534.0
+offset_top = 110.0
+offset_right = 588.0
+offset_bottom = 170.0
+mouse_filter = 2
+texture = SubResource("AtlasTexture_kvs3s")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="CloseButton" type="TextureButton" parent="CreateGuildPopup" unique_id=258586259]
+custom_minimum_size = Vector2(54, 60)
+layout_mode = 0
+offset_left = 534.0
+offset_top = 110.0
+offset_right = 588.0
+offset_bottom = 170.0
+metadata/action = "ui:guild_create:close"
+metadata/sound_kind = "back"
+
+[node name="Text" type="Label" parent="CreateGuildPopup/CloseButton" unique_id=1603035303]
+layout_mode = 0
+offset_right = 54.0
+offset_bottom = 60.0
+theme_override_colors/font_color = Color(0.99, 0.95, 0.86, 1)
+theme_override_colors/font_outline_color = Color(0.16, 0.08, 0.02, 1)
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 24
+text = "X"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="NameTitle" type="Label" parent="CreateGuildPopup" unique_id=1230322319]
+layout_mode = 0
+offset_left = 78.0
+offset_top = 192.0
+offset_right = 302.0
+offset_bottom = 224.0
+theme_override_colors/font_color = Color(0.98, 0.89, 0.45, 1)
+theme_override_colors/font_outline_color = Color(0.16, 0.08, 0.02, 1)
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 22
+text = "GUILD NAME"
+
+[node name="NameCountLabel" type="Label" parent="CreateGuildPopup" unique_id=1319684713]
+layout_mode = 0
+offset_left = 404.0
+offset_top = 194.0
+offset_right = 560.0
+offset_bottom = 224.0
+theme_override_colors/font_color = Color(0.91, 0.84, 0.66, 1)
+theme_override_colors/font_outline_color = Color(0.16, 0.08, 0.02, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 16
+text = "0 / 24"
+horizontal_alignment = 2
+
+[node name="NameFieldPlate" type="NinePatchRect" parent="CreateGuildPopup" unique_id=328042772]
+layout_mode = 0
+offset_left = 70.0
+offset_top = 228.0
+offset_right = 570.0
+offset_bottom = 286.0
+texture = SubResource("AtlasTexture_7n8n2")
+patch_margin_left = 22
+patch_margin_top = 20
+patch_margin_right = 22
+patch_margin_bottom = 20
+axis_stretch_horizontal = 2
+axis_stretch_vertical = 2
+
+[node name="NameInput" type="LineEdit" parent="CreateGuildPopup" unique_id=1365585376]
+layout_mode = 0
+offset_left = 88.0
+offset_top = 238.0
+offset_right = 552.0
+offset_bottom = 276.0
+theme_override_colors/font_color = Color(0.99, 0.95, 0.86, 1)
+theme_override_colors/font_uneditable_color = Color(0.99, 0.95, 0.86, 1)
+theme_override_colors/font_placeholder_color = Color(0.75, 0.69, 0.57, 1)
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 22
+theme_override_styles/normal = SubResource("StyleBoxFlat_hu4kh")
+theme_override_styles/focus = SubResource("StyleBoxFlat_hu4kh")
+placeholder_text = "Player Guild"
+max_length = 24
+
+[node name="IntroTitle" type="Label" parent="CreateGuildPopup" unique_id=789340208]
+layout_mode = 0
+offset_left = 78.0
+offset_top = 312.0
+offset_right = 302.0
+offset_bottom = 344.0
+theme_override_colors/font_color = Color(0.98, 0.89, 0.45, 1)
+theme_override_colors/font_outline_color = Color(0.16, 0.08, 0.02, 1)
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 22
+text = "GUILD INTRO"
+
+[node name="IntroCountLabel" type="Label" parent="CreateGuildPopup" unique_id=42554581]
+layout_mode = 0
+offset_left = 392.0
+offset_top = 314.0
+offset_right = 560.0
+offset_bottom = 344.0
+theme_override_colors/font_color = Color(0.91, 0.84, 0.66, 1)
+theme_override_colors/font_outline_color = Color(0.16, 0.08, 0.02, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 16
+text = "0 / 140"
+horizontal_alignment = 2
+
+[node name="IntroFieldPlate" type="NinePatchRect" parent="CreateGuildPopup" unique_id=681340455]
+layout_mode = 0
+offset_left = 70.0
+offset_top = 348.0
+offset_right = 570.0
+offset_bottom = 488.0
+texture = SubResource("AtlasTexture_7n8n2")
+patch_margin_left = 22
+patch_margin_top = 20
+patch_margin_right = 22
+patch_margin_bottom = 20
+axis_stretch_horizontal = 2
+axis_stretch_vertical = 2
+
+[node name="IntroInput" type="TextEdit" parent="CreateGuildPopup" unique_id=1213325678]
+custom_minimum_size = Vector2(464, 116)
+layout_mode = 0
+offset_left = 88.0
+offset_top = 360.0
+offset_right = 552.0
+offset_bottom = 476.0
+theme_override_colors/font_color = Color(0.99, 0.95, 0.86, 1)
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxFlat_hu4kh")
+theme_override_styles/focus = SubResource("StyleBoxFlat_hu4kh")
+
+[node name="BadgeTitle" type="Label" parent="CreateGuildPopup" unique_id=1047694639]
+layout_mode = 0
+offset_left = 78.0
+offset_top = 522.0
+offset_right = 302.0
+offset_bottom = 554.0
+theme_override_colors/font_color = Color(0.98, 0.89, 0.45, 1)
+theme_override_colors/font_outline_color = Color(0.16, 0.08, 0.02, 1)
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 22
+text = "INSIGNIA"
+
+[node name="BadgeFieldPlate" type="NinePatchRect" parent="CreateGuildPopup" unique_id=1062017671]
+layout_mode = 0
+offset_left = 70.0
+offset_top = 560.0
+offset_right = 570.0
+offset_bottom = 666.0
+texture = SubResource("AtlasTexture_7n8n2")
+patch_margin_left = 22
+patch_margin_top = 20
+patch_margin_right = 22
+patch_margin_bottom = 20
+axis_stretch_horizontal = 2
+axis_stretch_vertical = 2
+
+[node name="BadgeFrame" type="Panel" parent="CreateGuildPopup" unique_id=829717512]
+layout_mode = 0
+offset_left = 92.0
+offset_top = 576.0
+offset_right = 212.0
+offset_bottom = 650.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_o7dnk")
+
+[node name="BadgePreview" type="TextureRect" parent="CreateGuildPopup" unique_id=1710170420]
+custom_minimum_size = Vector2(108, 120)
+layout_mode = 0
+offset_left = 100.0
+offset_top = 581.0
+offset_right = 204.0
+offset_bottom = 646.0
+expand_mode = 1
+stretch_mode = 5
+
+[node name="BadgeInfo" type="Label" parent="CreateGuildPopup" unique_id=1911795703]
+layout_mode = 0
+offset_left = 234.0
+offset_top = 575.0
+offset_right = 546.0
+offset_bottom = 622.0
+theme_override_colors/font_color = Color(0.99, 0.95, 0.86, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.06, 0.02, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 17
+text = "Select the insignia your guild will fly into battle."
+autowrap_mode = 3
+
+[node name="BadgeButtonArt" type="NinePatchRect" parent="CreateGuildPopup" unique_id=738873907]
+layout_mode = 0
+offset_left = 228.0
+offset_top = 621.0
+offset_right = 540.0
+offset_bottom = 675.0
+texture = SubResource("AtlasTexture_5nw7l")
+patch_margin_left = 32
+patch_margin_top = 24
+patch_margin_right = 32
+patch_margin_bottom = 24
+axis_stretch_horizontal = 2
+axis_stretch_vertical = 2
+
+[node name="BadgeButton" type="TextureButton" parent="CreateGuildPopup" unique_id=2056088639]
+custom_minimum_size = Vector2(312, 54)
+layout_mode = 0
+offset_left = 228.0
+offset_top = 621.0
+offset_right = 540.0
+offset_bottom = 675.0
+metadata/action = "ui:guild_create:badge"
+metadata/sound_kind = "open"
+
+[node name="Text" type="Label" parent="CreateGuildPopup/BadgeButton" unique_id=1110004686]
+layout_mode = 0
+offset_right = 312.0
+offset_bottom = 54.0
+theme_override_colors/font_color = Color(0.99, 0.95, 0.86, 1)
+theme_override_colors/font_outline_color = Color(0.16, 0.08, 0.02, 1)
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 20
+text = "CHOOSE INSIGNIA"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ValidationDivider" type="TextureRect" parent="CreateGuildPopup" unique_id=1776512637]
+layout_mode = 0
+offset_left = 84.0
+offset_top = 689.0
+offset_right = 556.0
+offset_bottom = 715.0
+mouse_filter = 2
+texture = SubResource("AtlasTexture_4k0vf")
+expand_mode = 1
+
+[node name="ValidationLabel" type="Label" parent="CreateGuildPopup" unique_id=989633484]
+layout_mode = 0
+offset_left = 84.0
+offset_top = 700.0
+offset_right = 556.0
+offset_bottom = 730.0
+theme_override_colors/font_color = Color(0.93, 0.88, 0.71, 1)
+theme_override_colors/font_outline_color = Color(0.16, 0.08, 0.02, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 16
+text = "Choose a name, write a short intro, and set your insignia."
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="CancelButtonArt" type="NinePatchRect" parent="CreateGuildPopup" unique_id=2048225943]
+layout_mode = 0
+offset_left = 74.0
+offset_top = 726.0
+offset_right = 292.0
+offset_bottom = 786.0
+texture = SubResource("AtlasTexture_hm7x7")
+patch_margin_left = 32
+patch_margin_top = 24
+patch_margin_right = 32
+patch_margin_bottom = 24
+axis_stretch_horizontal = 2
+axis_stretch_vertical = 2
+
+[node name="CancelButton" type="TextureButton" parent="CreateGuildPopup" unique_id=1097249875]
+custom_minimum_size = Vector2(218, 60)
+layout_mode = 0
+offset_left = 74.0
+offset_top = 726.0
+offset_right = 292.0
+offset_bottom = 786.0
+metadata/action = "ui:guild_create:close"
+metadata/sound_kind = "back"
+
+[node name="Text" type="Label" parent="CreateGuildPopup/CancelButton" unique_id=1960801630]
+layout_mode = 0
+offset_right = 218.0
+offset_bottom = 60.0
+theme_override_colors/font_color = Color(0.99, 0.95, 0.86, 1)
+theme_override_colors/font_outline_color = Color(0.16, 0.08, 0.02, 1)
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 22
+text = "CANCEL"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ConfirmButtonArt" type="NinePatchRect" parent="CreateGuildPopup" unique_id=538162340]
+layout_mode = 0
+offset_left = 342.0
+offset_top = 726.0
+offset_right = 566.0
+offset_bottom = 786.0
+texture = SubResource("AtlasTexture_5nw7l")
+patch_margin_left = 32
+patch_margin_top = 24
+patch_margin_right = 32
+patch_margin_bottom = 24
+axis_stretch_horizontal = 2
+axis_stretch_vertical = 2
+
+[node name="ConfirmButton" type="TextureButton" parent="CreateGuildPopup" unique_id=2014697573]
+custom_minimum_size = Vector2(224, 60)
+layout_mode = 0
+offset_left = 342.0
+offset_top = 726.0
+offset_right = 566.0
+offset_bottom = 786.0
+metadata/action = "ui:guild_create:confirm"
+metadata/sound_kind = "confirm"
+
+[node name="Text" type="Label" parent="CreateGuildPopup/ConfirmButton" unique_id=471635286]
+layout_mode = 0
+offset_right = 224.0
+offset_bottom = 60.0
+theme_override_colors/font_color = Color(0.99, 0.95, 0.86, 1)
+theme_override_colors/font_outline_color = Color(0.16, 0.08, 0.02, 1)
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 22
+text = "CREATE"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="GuildManagePopup" type="Control" parent="." unique_id=1572501956]
+visible = false
+custom_minimum_size = Vector2(640, 820)
+anchors_preset = 0
+offset_right = 640.0
+offset_bottom = 820.0
+
+[node name="Dim" type="ColorRect" parent="GuildManagePopup" unique_id=517504657]
+layout_mode = 0
+offset_right = 640.0
+offset_bottom = 820.0
+color = Color(0, 0, 0, 0.8)
+
+[node name="Window" type="NinePatchRect" parent="GuildManagePopup" unique_id=966612262]
+layout_mode = 0
+offset_left = 31.0
+offset_top = 102.0
+offset_right = 609.0
+offset_bottom = 770.0
+texture = SubResource("AtlasTexture_qyuyv")
+patch_margin_left = 42
+patch_margin_top = 42
+patch_margin_right = 42
+patch_margin_bottom = 42
+axis_stretch_horizontal = 2
+axis_stretch_vertical = 2
+
+[node name="TitlePlate" type="TextureRect" parent="GuildManagePopup" unique_id=615665066]
+layout_mode = 0
+offset_left = 170.0
+offset_top = 80.0
+offset_right = 470.0
+offset_bottom = 190.0
+mouse_filter = 2
+texture = SubResource("AtlasTexture_trrv0")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Title" type="Label" parent="GuildManagePopup" unique_id=1690291479]
+layout_mode = 0
+offset_left = 126.0
+offset_top = 105.0
+offset_right = 514.0
+offset_bottom = 146.0
+theme_override_colors/font_color = Color(0.99, 0.95, 0.86, 1)
+theme_override_colors/font_outline_color = Color(0.16, 0.08, 0.02, 1)
+theme_override_constants/outline_size = 7
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 27
+text = "GUILD MANAGEMENT"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ClosePlate" type="TextureRect" parent="GuildManagePopup" unique_id=528054617]
+layout_mode = 0
+offset_left = 534.0
+offset_top = 110.0
+offset_right = 588.0
+offset_bottom = 170.0
+mouse_filter = 2
+texture = SubResource("AtlasTexture_kvs3s")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="CloseButton" type="TextureButton" parent="GuildManagePopup" unique_id=235024282]
+custom_minimum_size = Vector2(54, 60)
+layout_mode = 0
+offset_left = 534.0
+offset_top = 110.0
+offset_right = 588.0
+offset_bottom = 170.0
+metadata/action = "ui:guild_manage:close"
+metadata/sound_kind = "back"
+
+[node name="Text" type="Label" parent="GuildManagePopup/CloseButton" unique_id=649927599]
+layout_mode = 0
+offset_right = 54.0
+offset_bottom = 60.0
+theme_override_colors/font_color = Color(0.99, 0.95, 0.86, 1)
+theme_override_colors/font_outline_color = Color(0.16, 0.08, 0.02, 1)
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 24
+text = "X"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="NameTitle" type="Label" parent="GuildManagePopup" unique_id=990065220]
+layout_mode = 0
+offset_left = 78.0
+offset_top = 184.0
+offset_right = 302.0
+offset_bottom = 216.0
+theme_override_colors/font_color = Color(0.98, 0.89, 0.45, 1)
+theme_override_colors/font_outline_color = Color(0.16, 0.08, 0.02, 1)
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 22
+text = "GUILD NAME"
+
+[node name="NameCountLabel" type="Label" parent="GuildManagePopup" unique_id=1479018119]
+layout_mode = 0
+offset_left = 404.0
+offset_top = 186.0
+offset_right = 560.0
+offset_bottom = 216.0
+theme_override_colors/font_color = Color(0.91, 0.84, 0.66, 1)
+theme_override_colors/font_outline_color = Color(0.16, 0.08, 0.02, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 16
+text = "0 / 24"
+horizontal_alignment = 2
+
+[node name="NameFieldPlate" type="NinePatchRect" parent="GuildManagePopup" unique_id=371287278]
+layout_mode = 0
+offset_left = 70.0
+offset_top = 220.0
+offset_right = 570.0
+offset_bottom = 278.0
+texture = SubResource("AtlasTexture_7n8n2")
+patch_margin_left = 22
+patch_margin_top = 20
+patch_margin_right = 22
+patch_margin_bottom = 20
+axis_stretch_horizontal = 2
+axis_stretch_vertical = 2
+
+[node name="NameInput" type="LineEdit" parent="GuildManagePopup" unique_id=1695735477]
+layout_mode = 0
+offset_left = 88.0
+offset_top = 230.0
+offset_right = 552.0
+offset_bottom = 268.0
+theme_override_colors/font_color = Color(0.99, 0.95, 0.86, 1)
+theme_override_colors/font_uneditable_color = Color(0.99, 0.95, 0.86, 1)
+theme_override_colors/font_placeholder_color = Color(0.75, 0.69, 0.57, 1)
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 22
+theme_override_styles/normal = SubResource("StyleBoxFlat_hu4kh")
+theme_override_styles/focus = SubResource("StyleBoxFlat_hu4kh")
+placeholder_text = "Guild Name"
+max_length = 24
+
+[node name="IntroTitle" type="Label" parent="GuildManagePopup" unique_id=972849455]
+layout_mode = 0
+offset_left = 78.0
+offset_top = 304.0
+offset_right = 302.0
+offset_bottom = 336.0
+theme_override_colors/font_color = Color(0.98, 0.89, 0.45, 1)
+theme_override_colors/font_outline_color = Color(0.16, 0.08, 0.02, 1)
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 22
+text = "GUILD INTRO"
+
+[node name="IntroCountLabel" type="Label" parent="GuildManagePopup" unique_id=2021717120]
+layout_mode = 0
+offset_left = 392.0
+offset_top = 306.0
+offset_right = 560.0
+offset_bottom = 336.0
+theme_override_colors/font_color = Color(0.91, 0.84, 0.66, 1)
+theme_override_colors/font_outline_color = Color(0.16, 0.08, 0.02, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 16
+text = "0 / 140"
+horizontal_alignment = 2
+
+[node name="IntroFieldPlate" type="NinePatchRect" parent="GuildManagePopup" unique_id=1058872748]
+layout_mode = 0
+offset_left = 70.0
+offset_top = 340.0
+offset_right = 570.0
+offset_bottom = 480.0
+texture = SubResource("AtlasTexture_7n8n2")
+patch_margin_left = 22
+patch_margin_top = 20
+patch_margin_right = 22
+patch_margin_bottom = 20
+axis_stretch_horizontal = 2
+axis_stretch_vertical = 2
+
+[node name="IntroInput" type="TextEdit" parent="GuildManagePopup" unique_id=504721439]
+custom_minimum_size = Vector2(464, 116)
+layout_mode = 0
+offset_left = 88.0
+offset_top = 352.0
+offset_right = 552.0
+offset_bottom = 468.0
+theme_override_colors/font_color = Color(0.99, 0.95, 0.86, 1)
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxFlat_hu4kh")
+theme_override_styles/focus = SubResource("StyleBoxFlat_hu4kh")
+
+[node name="BadgeTitle" type="Label" parent="GuildManagePopup" unique_id=1968829076]
+layout_mode = 0
+offset_left = 78.0
+offset_top = 504.0
+offset_right = 302.0
+offset_bottom = 536.0
+theme_override_colors/font_color = Color(0.98, 0.89, 0.45, 1)
+theme_override_colors/font_outline_color = Color(0.16, 0.08, 0.02, 1)
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 22
+text = "INSIGNIA"
+
+[node name="BadgeFieldPlate" type="NinePatchRect" parent="GuildManagePopup" unique_id=1602648335]
+layout_mode = 0
+offset_left = 70.0
+offset_top = 542.0
+offset_right = 570.0
+offset_bottom = 648.0
+texture = SubResource("AtlasTexture_7n8n2")
+patch_margin_left = 22
+patch_margin_top = 20
+patch_margin_right = 22
+patch_margin_bottom = 20
+axis_stretch_horizontal = 2
+axis_stretch_vertical = 2
+
+[node name="BadgeFrame" type="Panel" parent="GuildManagePopup" unique_id=1605954475]
+layout_mode = 0
+offset_left = 92.0
+offset_top = 558.0
+offset_right = 212.0
+offset_bottom = 632.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_o7dnk")
+
+[node name="BadgePreview" type="TextureRect" parent="GuildManagePopup" unique_id=1299683133]
+custom_minimum_size = Vector2(108, 120)
+layout_mode = 0
+offset_left = 100.0
+offset_top = 563.0
+offset_right = 204.0
+offset_bottom = 628.0
+expand_mode = 1
+stretch_mode = 5
+
+[node name="BadgeInfo" type="Label" parent="GuildManagePopup" unique_id=249856050]
+layout_mode = 0
+offset_left = 234.0
+offset_top = 557.0
+offset_right = 546.0
+offset_bottom = 604.0
+theme_override_colors/font_color = Color(0.99, 0.95, 0.86, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.06, 0.02, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 17
+text = "Change the guild standard, refresh your notice, and keep your hall current."
+autowrap_mode = 3
+
+[node name="BadgeButtonArt" type="NinePatchRect" parent="GuildManagePopup" unique_id=95247083]
+layout_mode = 0
+offset_left = 228.0
+offset_top = 603.0
+offset_right = 540.0
+offset_bottom = 657.0
+texture = SubResource("AtlasTexture_5nw7l")
+patch_margin_left = 32
+patch_margin_top = 24
+patch_margin_right = 32
+patch_margin_bottom = 24
+axis_stretch_horizontal = 2
+axis_stretch_vertical = 2
+
+[node name="BadgeButton" type="TextureButton" parent="GuildManagePopup" unique_id=1208069650]
+custom_minimum_size = Vector2(312, 54)
+layout_mode = 0
+offset_left = 228.0
+offset_top = 603.0
+offset_right = 540.0
+offset_bottom = 657.0
+metadata/action = "ui:guild_manage:badge"
+metadata/sound_kind = "open"
+
+[node name="Text" type="Label" parent="GuildManagePopup/BadgeButton" unique_id=1737032939]
+layout_mode = 0
+offset_right = 312.0
+offset_bottom = 54.0
+theme_override_colors/font_color = Color(0.99, 0.95, 0.86, 1)
+theme_override_colors/font_outline_color = Color(0.16, 0.08, 0.02, 1)
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 20
+text = "EDIT INSIGNIA"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ValidationDivider" type="TextureRect" parent="GuildManagePopup" unique_id=1451066063]
+layout_mode = 0
+offset_left = 84.0
+offset_top = 667.0
+offset_right = 556.0
+offset_bottom = 693.0
+mouse_filter = 2
+texture = SubResource("AtlasTexture_4k0vf")
+expand_mode = 1
+
+[node name="ValidationLabel" type="Label" parent="GuildManagePopup" unique_id=1813541924]
+layout_mode = 0
+offset_left = 84.0
+offset_top = 678.0
+offset_right = 556.0
+offset_bottom = 708.0
+theme_override_colors/font_color = Color(0.93, 0.88, 0.71, 1)
+theme_override_colors/font_outline_color = Color(0.16, 0.08, 0.02, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 16
+text = "Adjust your guild hall details and save the new presentation."
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="CancelButtonArt" type="NinePatchRect" parent="GuildManagePopup" unique_id=1409250263]
+layout_mode = 0
+offset_left = 74.0
+offset_top = 718.0
+offset_right = 292.0
+offset_bottom = 778.0
+texture = SubResource("AtlasTexture_hm7x7")
+patch_margin_left = 32
+patch_margin_top = 24
+patch_margin_right = 32
+patch_margin_bottom = 24
+axis_stretch_horizontal = 2
+axis_stretch_vertical = 2
+
+[node name="CancelButton" type="TextureButton" parent="GuildManagePopup" unique_id=1055939887]
+custom_minimum_size = Vector2(218, 60)
+layout_mode = 0
+offset_left = 74.0
+offset_top = 718.0
+offset_right = 292.0
+offset_bottom = 778.0
+metadata/action = "ui:guild_manage:close"
+metadata/sound_kind = "back"
+
+[node name="Text" type="Label" parent="GuildManagePopup/CancelButton" unique_id=1320071576]
+layout_mode = 0
+offset_right = 218.0
+offset_bottom = 60.0
+theme_override_colors/font_color = Color(0.99, 0.95, 0.86, 1)
+theme_override_colors/font_outline_color = Color(0.16, 0.08, 0.02, 1)
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 22
+text = "CANCEL"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="SaveButtonArt" type="NinePatchRect" parent="GuildManagePopup" unique_id=993972553]
+layout_mode = 0
+offset_left = 342.0
+offset_top = 718.0
+offset_right = 566.0
+offset_bottom = 778.0
+texture = SubResource("AtlasTexture_5nw7l")
+patch_margin_left = 32
+patch_margin_top = 24
+patch_margin_right = 32
+patch_margin_bottom = 24
+axis_stretch_horizontal = 2
+axis_stretch_vertical = 2
+
+[node name="SaveButton" type="TextureButton" parent="GuildManagePopup" unique_id=955616458]
+custom_minimum_size = Vector2(224, 60)
+layout_mode = 0
+offset_left = 342.0
+offset_top = 718.0
+offset_right = 566.0
+offset_bottom = 778.0
+metadata/action = "ui:guild_manage:save"
+metadata/sound_kind = "confirm"
+
+[node name="Text" type="Label" parent="GuildManagePopup/SaveButton" unique_id=4462388]
+layout_mode = 0
+offset_right = 224.0
+offset_bottom = 60.0
+theme_override_colors/font_color = Color(0.99, 0.95, 0.86, 1)
+theme_override_colors/font_outline_color = Color(0.16, 0.08, 0.02, 1)
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 22
+text = "SAVE"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="GuildUpgradePopup" type="Control" parent="." unique_id=960040881]
+visible = false
+custom_minimum_size = Vector2(640, 820)
+anchors_preset = 0
+offset_right = 640.0
+offset_bottom = 820.0
+
+[node name="Dim" type="ColorRect" parent="GuildUpgradePopup" unique_id=2072516654]
+layout_mode = 0
+offset_right = 640.0
+offset_bottom = 820.0
+color = Color(0, 0, 0, 0.8)
+
+[node name="Window" type="NinePatchRect" parent="GuildUpgradePopup" unique_id=1354753307]
+layout_mode = 0
+offset_left = 31.0
+offset_top = 78.0
+offset_right = 609.0
+offset_bottom = 786.0
+texture = SubResource("AtlasTexture_qyuyv")
+patch_margin_left = 42
+patch_margin_top = 42
+patch_margin_right = 42
+patch_margin_bottom = 42
+axis_stretch_horizontal = 2
+axis_stretch_vertical = 2
+
+[node name="TitlePlate" type="TextureRect" parent="GuildUpgradePopup" unique_id=824007672]
+layout_mode = 0
+offset_left = 172.0
+offset_top = 58.0
+offset_right = 468.0
+offset_bottom = 168.0
+mouse_filter = 2
+texture = SubResource("AtlasTexture_trrv0")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Title" type="Label" parent="GuildUpgradePopup" unique_id=1489011143]
+layout_mode = 0
+offset_left = 126.0
+offset_top = 84.0
+offset_right = 514.0
+offset_bottom = 124.0
+theme_override_colors/font_color = Color(0.99, 0.95, 0.86, 1)
+theme_override_colors/font_outline_color = Color(0.16, 0.08, 0.02, 1)
+theme_override_constants/outline_size = 7
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 27
+text = "GUILD UPGRADES"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ClosePlate" type="TextureRect" parent="GuildUpgradePopup" unique_id=1454645489]
+layout_mode = 0
+offset_left = 534.0
+offset_top = 84.0
+offset_right = 588.0
+offset_bottom = 144.0
+mouse_filter = 2
+texture = SubResource("AtlasTexture_kvs3s")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="CloseButton" type="TextureButton" parent="GuildUpgradePopup" unique_id=633354421]
+custom_minimum_size = Vector2(54, 60)
+layout_mode = 0
+offset_left = 534.0
+offset_top = 84.0
+offset_right = 588.0
+offset_bottom = 144.0
+metadata/action = "ui:guild_upgrade:close"
+metadata/sound_kind = "back"
+
+[node name="Text" type="Label" parent="GuildUpgradePopup/CloseButton" unique_id=428940975]
+layout_mode = 0
+offset_right = 54.0
+offset_bottom = 60.0
+theme_override_colors/font_color = Color(0.99, 0.95, 0.86, 1)
+theme_override_colors/font_outline_color = Color(0.16, 0.08, 0.02, 1)
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 24
+text = "X"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ContributionBarShell" type="Panel" parent="GuildUpgradePopup" unique_id=549947820]
+layout_mode = 0
+offset_left = 78.0
+offset_top = 214.0
+offset_right = 278.0
+offset_bottom = 230.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_hu4kh")
+
+[node name="ContributionBarFill" type="ColorRect" parent="GuildUpgradePopup/ContributionBarShell" unique_id=1107453736]
+layout_mode = 0
+offset_left = 4.0
+offset_top = 4.0
+offset_right = 122.0
+offset_bottom = 12.0
+mouse_filter = 2
+color = Color(0.8, 0.62, 0.24, 0.92)
+
+[node name="GuildExpBarShell" type="Panel" parent="GuildUpgradePopup" unique_id=825729204]
+layout_mode = 0
+offset_left = 352.0
+offset_top = 214.0
+offset_right = 550.0
+offset_bottom = 230.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_hu4kh")
+
+[node name="GuildExpBarFill" type="ColorRect" parent="GuildUpgradePopup/GuildExpBarShell" unique_id=119916421]
+layout_mode = 0
+offset_left = 4.0
+offset_top = 4.0
+offset_right = 98.0
+offset_bottom = 12.0
+mouse_filter = 2
+color = Color(0.71, 0.86, 0.96, 0.92)
+
+[node name="UpgradeHintPlate" type="Panel" parent="GuildUpgradePopup" unique_id=311696598]
+layout_mode = 0
+offset_left = 74.0
+offset_top = 224.0
+offset_right = 566.0
+offset_bottom = 268.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_o7dnk")
+
+[node name="UpgradeUnlockBannerPlate" type="Panel" parent="GuildUpgradePopup" unique_id=1916325535]
+layout_mode = 0
+offset_left = 74.0
+offset_top = 272.0
+offset_right = 560.0
+offset_bottom = 298.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_hu4kh")
+
+[node name="UpgradeUnlockBannerLabel" type="Label" parent="GuildUpgradePopup" unique_id=783798630]
+layout_mode = 0
+offset_left = 88.0
+offset_top = 276.0
+offset_right = 546.0
+offset_bottom = 294.0
+theme_override_colors/font_color = Color(0.98, 0.89, 0.45, 1)
+theme_override_colors/font_outline_color = Color(0.16, 0.08, 0.02, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 13
+text = "NEXT UNLOCKS / EXPEDITION BAY II / WAR BURST / RELIC AURA"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ContributionTitle" type="Label" parent="GuildUpgradePopup" unique_id=257317854]
+layout_mode = 0
+offset_left = 78.0
+offset_top = 154.0
+offset_right = 280.0
+offset_bottom = 182.0
+theme_override_colors/font_color = Color(0.98, 0.89, 0.45, 1)
+theme_override_colors/font_outline_color = Color(0.16, 0.08, 0.02, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 18
+text = "CONTRIBUTION"
+
+[node name="ContributionValue" type="Label" parent="GuildUpgradePopup" unique_id=1805853882]
+layout_mode = 0
+offset_left = 78.0
+offset_top = 182.0
+offset_right = 278.0
+offset_bottom = 214.0
+theme_override_colors/font_color = Color(0.99, 0.95, 0.86, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.06, 0.02, 1)
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 24
+text = "2,450"
+
+[node name="GuildLevelTitle" type="Label" parent="GuildUpgradePopup" unique_id=229471477]
+layout_mode = 0
+offset_left = 352.0
+offset_top = 154.0
+offset_right = 550.0
+offset_bottom = 182.0
+theme_override_colors/font_color = Color(0.98, 0.89, 0.45, 1)
+theme_override_colors/font_outline_color = Color(0.16, 0.08, 0.02, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 18
+text = "GUILD LEVEL"
+horizontal_alignment = 2
+
+[node name="GuildLevelValue" type="Label" parent="GuildUpgradePopup" unique_id=1178815829]
+layout_mode = 0
+offset_left = 352.0
+offset_top = 182.0
+offset_right = 550.0
+offset_bottom = 214.0
+theme_override_colors/font_color = Color(0.95, 0.98, 1, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.06, 0.02, 1)
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 24
+text = "Lv 6"
+horizontal_alignment = 2
+
+[node name="UpgradeHintLabel" type="Label" parent="GuildUpgradePopup" unique_id=1042624368]
+layout_mode = 0
+offset_left = 78.0
+offset_top = 228.0
+offset_right = 562.0
+offset_bottom = 266.0
+theme_override_colors/font_color = Color(0.93, 0.88, 0.71, 1)
+theme_override_colors/font_outline_color = Color(0.16, 0.08, 0.02, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 16
+text = "Invest contribution to strengthen your hall, improve expeditions, and prepare the war engine."
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="BranchRow0" type="Control" parent="GuildUpgradePopup" unique_id=1677678148]
+custom_minimum_size = Vector2(486, 102)
+anchors_preset = 0
+offset_left = 74.0
+offset_top = 304.0
+offset_right = 560.0
+offset_bottom = 406.0
+
+[node name="RowPlate" type="Panel" parent="GuildUpgradePopup/BranchRow0" unique_id=1075035496]
+layout_mode = 0
+offset_right = 486.0
+offset_bottom = 102.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_o7dnk")
+
+[node name="Title" type="Label" parent="GuildUpgradePopup/BranchRow0" unique_id=248743554]
+layout_mode = 0
+offset_left = 18.0
+offset_top = 14.0
+offset_right = 262.0
+offset_bottom = 42.0
+theme_override_colors/font_color = Color(0.98, 0.89, 0.45, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.06, 0.02, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 20
+text = "EXPEDITION"
+
+[node name="Level" type="Label" parent="GuildUpgradePopup/BranchRow0" unique_id=502194743]
+layout_mode = 0
+offset_left = 284.0
+offset_top = 14.0
+offset_right = 382.0
+offset_bottom = 42.0
+theme_override_colors/font_color = Color(0.95, 0.98, 1, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.06, 0.02, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 18
+text = "Lv 1"
+horizontal_alignment = 1
+
+[node name="UnlockPlate" type="Panel" parent="GuildUpgradePopup/BranchRow0" unique_id=1802469490]
+layout_mode = 0
+offset_left = 392.0
+offset_top = 10.0
+offset_right = 468.0
+offset_bottom = 30.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_hu4kh")
+
+[node name="UnlockLabel" type="Label" parent="GuildUpgradePopup/BranchRow0" unique_id=985604035]
+layout_mode = 0
+offset_left = 398.0
+offset_top = 12.0
+offset_right = 462.0
+offset_bottom = 28.0
+theme_override_colors/font_color = Color(0.98, 0.89, 0.45, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.06, 0.02, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 11
+text = "SLOT II"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Desc" type="Label" parent="GuildUpgradePopup/BranchRow0" unique_id=639977416]
+layout_mode = 0
+offset_left = 18.0
+offset_top = 44.0
+offset_right = 314.0
+offset_bottom = 88.0
+theme_override_colors/font_color = Color(0.99, 0.95, 0.86, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.06, 0.02, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 15
+text = "More explorer capacity, better mission rolls, and stronger return caches."
+autowrap_mode = 3
+
+[node name="UpgradeButtonArt" type="NinePatchRect" parent="GuildUpgradePopup/BranchRow0" unique_id=857043886]
+layout_mode = 0
+offset_left = 330.0
+offset_top = 36.0
+offset_right = 466.0
+offset_bottom = 88.0
+texture = SubResource("AtlasTexture_5nw7l")
+patch_margin_left = 32
+patch_margin_top = 24
+patch_margin_right = 32
+patch_margin_bottom = 24
+axis_stretch_horizontal = 2
+axis_stretch_vertical = 2
+
+[node name="UpgradeButton" type="TextureButton" parent="GuildUpgradePopup/BranchRow0" unique_id=1884940503]
+custom_minimum_size = Vector2(136, 52)
+layout_mode = 0
+offset_left = 330.0
+offset_top = 36.0
+offset_right = 466.0
+offset_bottom = 88.0
+metadata/action = "ui:guild_upgrade:0"
+metadata/sound_kind = "confirm"
+
+[node name="Text" type="Label" parent="GuildUpgradePopup/BranchRow0/UpgradeButton" unique_id=146605101]
+layout_mode = 0
+offset_right = 136.0
+offset_bottom = 52.0
+theme_override_colors/font_color = Color(0.99, 0.95, 0.86, 1)
+theme_override_colors/font_outline_color = Color(0.16, 0.08, 0.02, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 18
+text = "UPGRADE"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BranchRow1" type="Control" parent="GuildUpgradePopup" unique_id=1438551852]
+custom_minimum_size = Vector2(486, 102)
+anchors_preset = 0
+offset_left = 74.0
+offset_top = 416.0
+offset_right = 560.0
+offset_bottom = 518.0
+
+[node name="RowPlate" type="Panel" parent="GuildUpgradePopup/BranchRow1" unique_id=1745196863]
+layout_mode = 0
+offset_right = 486.0
+offset_bottom = 102.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_o7dnk")
+
+[node name="Title" type="Label" parent="GuildUpgradePopup/BranchRow1" unique_id=640406591]
+layout_mode = 0
+offset_left = 18.0
+offset_top = 14.0
+offset_right = 262.0
+offset_bottom = 42.0
+theme_override_colors/font_color = Color(0.98, 0.89, 0.45, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.06, 0.02, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 20
+text = "WAR"
+
+[node name="Level" type="Label" parent="GuildUpgradePopup/BranchRow1" unique_id=1569953764]
+layout_mode = 0
+offset_left = 284.0
+offset_top = 14.0
+offset_right = 382.0
+offset_bottom = 42.0
+theme_override_colors/font_color = Color(0.95, 0.98, 1, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.06, 0.02, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 18
+text = "Lv 2"
+horizontal_alignment = 1
+
+[node name="UnlockPlate" type="Panel" parent="GuildUpgradePopup/BranchRow1" unique_id=1062413593]
+layout_mode = 0
+offset_left = 392.0
+offset_top = 10.0
+offset_right = 468.0
+offset_bottom = 30.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_hu4kh")
+
+[node name="UnlockLabel" type="Label" parent="GuildUpgradePopup/BranchRow1" unique_id=2026306746]
+layout_mode = 0
+offset_left = 398.0
+offset_top = 12.0
+offset_right = 462.0
+offset_bottom = 28.0
+theme_override_colors/font_color = Color(0.98, 0.89, 0.45, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.06, 0.02, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 11
+text = "BURST"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Desc" type="Label" parent="GuildUpgradePopup/BranchRow1" unique_id=829962332]
+layout_mode = 0
+offset_left = 18.0
+offset_top = 44.0
+offset_right = 314.0
+offset_bottom = 88.0
+theme_override_colors/font_color = Color(0.99, 0.95, 0.86, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.06, 0.02, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 15
+text = "Raise war damage rewards and tighten the attack recovery cadence."
+autowrap_mode = 3
+
+[node name="UpgradeButtonArt" type="NinePatchRect" parent="GuildUpgradePopup/BranchRow1" unique_id=581035193]
+layout_mode = 0
+offset_left = 330.0
+offset_top = 36.0
+offset_right = 466.0
+offset_bottom = 88.0
+texture = SubResource("AtlasTexture_5nw7l")
+patch_margin_left = 32
+patch_margin_top = 24
+patch_margin_right = 32
+patch_margin_bottom = 24
+axis_stretch_horizontal = 2
+axis_stretch_vertical = 2
+
+[node name="UpgradeButton" type="TextureButton" parent="GuildUpgradePopup/BranchRow1" unique_id=343006302]
+custom_minimum_size = Vector2(136, 52)
+layout_mode = 0
+offset_left = 330.0
+offset_top = 36.0
+offset_right = 466.0
+offset_bottom = 88.0
+metadata/action = "ui:guild_upgrade:1"
+metadata/sound_kind = "confirm"
+
+[node name="Text" type="Label" parent="GuildUpgradePopup/BranchRow1/UpgradeButton" unique_id=730393422]
+layout_mode = 0
+offset_right = 136.0
+offset_bottom = 52.0
+theme_override_colors/font_color = Color(0.99, 0.95, 0.86, 1)
+theme_override_colors/font_outline_color = Color(0.16, 0.08, 0.02, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 18
+text = "UPGRADE"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BranchRow2" type="Control" parent="GuildUpgradePopup" unique_id=1883562833]
+custom_minimum_size = Vector2(486, 102)
+anchors_preset = 0
+offset_left = 74.0
+offset_top = 528.0
+offset_right = 560.0
+offset_bottom = 630.0
+
+[node name="RowPlate" type="Panel" parent="GuildUpgradePopup/BranchRow2" unique_id=514448361]
+layout_mode = 0
+offset_right = 486.0
+offset_bottom = 102.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_o7dnk")
+
+[node name="Title" type="Label" parent="GuildUpgradePopup/BranchRow2" unique_id=427589287]
+layout_mode = 0
+offset_left = 18.0
+offset_top = 14.0
+offset_right = 262.0
+offset_bottom = 42.0
+theme_override_colors/font_color = Color(0.98, 0.89, 0.45, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.06, 0.02, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 20
+text = "LOGISTICS"
+
+[node name="Level" type="Label" parent="GuildUpgradePopup/BranchRow2" unique_id=1479758180]
+layout_mode = 0
+offset_left = 284.0
+offset_top = 14.0
+offset_right = 382.0
+offset_bottom = 42.0
+theme_override_colors/font_color = Color(0.95, 0.98, 1, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.06, 0.02, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 18
+text = "Lv 0"
+horizontal_alignment = 1
+
+[node name="UnlockPlate" type="Panel" parent="GuildUpgradePopup/BranchRow2" unique_id=695694123]
+layout_mode = 0
+offset_left = 392.0
+offset_top = 10.0
+offset_right = 468.0
+offset_bottom = 30.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_hu4kh")
+
+[node name="UnlockLabel" type="Label" parent="GuildUpgradePopup/BranchRow2" unique_id=333598693]
+layout_mode = 0
+offset_left = 398.0
+offset_top = 12.0
+offset_right = 462.0
+offset_bottom = 28.0
+theme_override_colors/font_color = Color(0.98, 0.89, 0.45, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.06, 0.02, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 11
+text = "CHECK+"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Desc" type="Label" parent="GuildUpgradePopup/BranchRow2" unique_id=31623191]
+layout_mode = 0
+offset_left = 18.0
+offset_top = 44.0
+offset_right = 314.0
+offset_bottom = 88.0
+theme_override_colors/font_color = Color(0.99, 0.95, 0.86, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.06, 0.02, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 15
+text = "Boost check-in support, donation efficiency, and passive resource returns."
+autowrap_mode = 3
+
+[node name="UpgradeButtonArt" type="NinePatchRect" parent="GuildUpgradePopup/BranchRow2" unique_id=885955442]
+layout_mode = 0
+offset_left = 330.0
+offset_top = 36.0
+offset_right = 466.0
+offset_bottom = 88.0
+texture = SubResource("AtlasTexture_5nw7l")
+patch_margin_left = 32
+patch_margin_top = 24
+patch_margin_right = 32
+patch_margin_bottom = 24
+axis_stretch_horizontal = 2
+axis_stretch_vertical = 2
+
+[node name="UpgradeButton" type="TextureButton" parent="GuildUpgradePopup/BranchRow2" unique_id=276352887]
+custom_minimum_size = Vector2(136, 52)
+layout_mode = 0
+offset_left = 330.0
+offset_top = 36.0
+offset_right = 466.0
+offset_bottom = 88.0
+metadata/action = "ui:guild_upgrade:2"
+metadata/sound_kind = "confirm"
+
+[node name="Text" type="Label" parent="GuildUpgradePopup/BranchRow2/UpgradeButton" unique_id=2063321550]
+layout_mode = 0
+offset_right = 136.0
+offset_bottom = 52.0
+theme_override_colors/font_color = Color(0.99, 0.95, 0.86, 1)
+theme_override_colors/font_outline_color = Color(0.16, 0.08, 0.02, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 18
+text = "UPGRADE"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BranchRow3" type="Control" parent="GuildUpgradePopup" unique_id=537906815]
+custom_minimum_size = Vector2(486, 102)
+anchors_preset = 0
+offset_left = 74.0
+offset_top = 640.0
+offset_right = 560.0
+offset_bottom = 742.0
+
+[node name="RowPlate" type="Panel" parent="GuildUpgradePopup/BranchRow3" unique_id=612502727]
+layout_mode = 0
+offset_right = 486.0
+offset_bottom = 102.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_o7dnk")
+
+[node name="Title" type="Label" parent="GuildUpgradePopup/BranchRow3" unique_id=1238101211]
+layout_mode = 0
+offset_left = 18.0
+offset_top = 14.0
+offset_right = 262.0
+offset_bottom = 42.0
+theme_override_colors/font_color = Color(0.98, 0.89, 0.45, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.06, 0.02, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 20
+text = "GUILD MONSTER"
+
+[node name="Level" type="Label" parent="GuildUpgradePopup/BranchRow3" unique_id=178086430]
+layout_mode = 0
+offset_left = 284.0
+offset_top = 14.0
+offset_right = 382.0
+offset_bottom = 42.0
+theme_override_colors/font_color = Color(0.95, 0.98, 1, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.06, 0.02, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 18
+text = "Lv 1"
+horizontal_alignment = 1
+
+[node name="UnlockPlate" type="Panel" parent="GuildUpgradePopup/BranchRow3" unique_id=956382497]
+layout_mode = 0
+offset_left = 392.0
+offset_top = 10.0
+offset_right = 468.0
+offset_bottom = 30.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_hu4kh")
+
+[node name="UnlockLabel" type="Label" parent="GuildUpgradePopup/BranchRow3" unique_id=541709615]
+layout_mode = 0
+offset_left = 398.0
+offset_top = 12.0
+offset_right = 462.0
+offset_bottom = 28.0
+theme_override_colors/font_color = Color(0.98, 0.89, 0.45, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.06, 0.02, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 11
+text = "AURA"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Desc" type="Label" parent="GuildUpgradePopup/BranchRow3" unique_id=843317943]
+layout_mode = 0
+offset_left = 18.0
+offset_top = 44.0
+offset_right = 314.0
+offset_bottom = 88.0
+theme_override_colors/font_color = Color(0.99, 0.95, 0.86, 1)
+theme_override_colors/font_outline_color = Color(0.12, 0.06, 0.02, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 15
+text = "Feed the relic beast to unlock passive boosts for war pressure and expeditions."
+autowrap_mode = 3
+
+[node name="UpgradeButtonArt" type="NinePatchRect" parent="GuildUpgradePopup/BranchRow3" unique_id=16908283]
+layout_mode = 0
+offset_left = 330.0
+offset_top = 36.0
+offset_right = 466.0
+offset_bottom = 88.0
+texture = SubResource("AtlasTexture_5nw7l")
+patch_margin_left = 32
+patch_margin_top = 24
+patch_margin_right = 32
+patch_margin_bottom = 24
+axis_stretch_horizontal = 2
+axis_stretch_vertical = 2
+
+[node name="UpgradeButton" type="TextureButton" parent="GuildUpgradePopup/BranchRow3" unique_id=294268725]
+custom_minimum_size = Vector2(136, 52)
+layout_mode = 0
+offset_left = 330.0
+offset_top = 36.0
+offset_right = 466.0
+offset_bottom = 88.0
+metadata/action = "ui:guild_upgrade:3"
+metadata/sound_kind = "confirm"
+
+[node name="Text" type="Label" parent="GuildUpgradePopup/BranchRow3/UpgradeButton" unique_id=1676776418]
+layout_mode = 0
+offset_right = 136.0
+offset_bottom = 52.0
+theme_override_colors/font_color = Color(0.99, 0.95, 0.86, 1)
+theme_override_colors/font_outline_color = Color(0.16, 0.08, 0.02, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 18
+text = "UPGRADE"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BadgePickerPopup" type="Control" parent="." unique_id=575071876]
+visible = false
+custom_minimum_size = Vector2(640, 820)
+anchors_preset = 0
+offset_right = 640.0
+offset_bottom = 820.0
+
+[node name="Dim" type="ColorRect" parent="BadgePickerPopup" unique_id=1573130708]
+layout_mode = 0
+offset_right = 640.0
+offset_bottom = 820.0
+color = Color(0, 0, 0, 0.72)
+
+[node name="Window" type="ColorRect" parent="BadgePickerPopup" unique_id=65098088]
+layout_mode = 0
+offset_left = 28.0
+offset_top = 34.0
+offset_right = 612.0
+offset_bottom = 786.0
+color = Color(0.18, 0.12, 0.07, 0.97)
+
+[node name="Title" type="Label" parent="BadgePickerPopup" unique_id=944712080]
+layout_mode = 0
+offset_left = 96.0
+offset_top = 50.0
+offset_right = 544.0
+offset_bottom = 90.0
+theme_override_colors/font_color = Color(0.99, 0.95, 0.86, 1)
+theme_override_colors/font_outline_color = Color(0.16, 0.08, 0.02, 1)
+theme_override_constants/outline_size = 6
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 26
+text = "GUILD INSIGNIA"
+horizontal_alignment = 1
+
+[node name="CloseButton" type="TextureButton" parent="BadgePickerPopup" unique_id=1230345343]
+custom_minimum_size = Vector2(108, 52)
+layout_mode = 0
+offset_left = 466.0
+offset_top = 42.0
+offset_right = 574.0
+offset_bottom = 94.0
+metadata/action = "ui:guild_badge:close"
+metadata/sound_kind = "back"
+
+[node name="Text" type="Label" parent="BadgePickerPopup/CloseButton" unique_id=1073210347]
+layout_mode = 0
+offset_right = 108.0
+offset_bottom = 52.0
+theme_override_colors/font_color = Color(0.99, 0.95, 0.86, 1)
+theme_override_colors/font_outline_color = Color(0.16, 0.08, 0.02, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 20
+text = "CLOSE"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="SheetRoot" type="Control" parent="BadgePickerPopup" unique_id=1119115682]
+custom_minimum_size = Vector2(1024, 1536)
+anchors_preset = 0
+offset_left = 145.0
+offset_top = 110.0
+offset_right = 1169.0
+offset_bottom = 1646.0
+scale = Vector2(0.34, 0.34)
+
+[node name="Sheet" type="TextureRect" parent="BadgePickerPopup/SheetRoot" unique_id=1682600307]
+layout_mode = 0
+offset_right = 1024.0
+offset_bottom = 1536.0
+texture = ExtResource("2_emblems")
+
+[node name="OptionButton0" type="TextureButton" parent="BadgePickerPopup/SheetRoot" unique_id=581991640]
+custom_minimum_size = Vector2(201, 227)
+layout_mode = 0
+offset_left = 3.0
+offset_top = 109.0
+offset_right = 204.0
+offset_bottom = 336.0
+metadata/action = "ui:guild_badge:0"
+metadata/sound_kind = "click"
+
+[node name="OptionButton1" type="TextureButton" parent="BadgePickerPopup/SheetRoot" unique_id=1509345737]
+custom_minimum_size = Vector2(205, 232)
+layout_mode = 0
+offset_left = 205.0
+offset_top = 107.0
+offset_right = 410.0
+offset_bottom = 339.0
+metadata/action = "ui:guild_badge:1"
+metadata/sound_kind = "click"
+
+[node name="OptionButton2" type="TextureButton" parent="BadgePickerPopup/SheetRoot" unique_id=1448687074]
+custom_minimum_size = Vector2(204, 230)
+layout_mode = 0
+offset_left = 410.0
+offset_top = 109.0
+offset_right = 614.0
+offset_bottom = 339.0
+metadata/action = "ui:guild_badge:2"
+metadata/sound_kind = "click"
+
+[node name="OptionButton3" type="TextureButton" parent="BadgePickerPopup/SheetRoot" unique_id=447562249]
+custom_minimum_size = Vector2(204, 230)
+layout_mode = 0
+offset_left = 615.0
+offset_top = 109.0
+offset_right = 819.0
+offset_bottom = 339.0
+metadata/action = "ui:guild_badge:3"
+metadata/sound_kind = "click"
+
+[node name="OptionButton4" type="TextureButton" parent="BadgePickerPopup/SheetRoot" unique_id=1090776401]
+custom_minimum_size = Vector2(203, 227)
+layout_mode = 0
+offset_left = 820.0
+offset_top = 109.0
+offset_right = 1023.0
+offset_bottom = 336.0
+metadata/action = "ui:guild_badge:4"
+metadata/sound_kind = "click"
+
+[node name="OptionButton5" type="TextureButton" parent="BadgePickerPopup/SheetRoot" unique_id=651973675]
+custom_minimum_size = Vector2(197, 239)
+layout_mode = 0
+offset_left = 7.0
+offset_top = 345.0
+offset_right = 204.0
+offset_bottom = 584.0
+metadata/action = "ui:guild_badge:5"
+metadata/sound_kind = "click"
+
+[node name="OptionButton6" type="TextureButton" parent="BadgePickerPopup/SheetRoot" unique_id=1573026835]
+custom_minimum_size = Vector2(204, 237)
+layout_mode = 0
+offset_left = 205.0
+offset_top = 347.0
+offset_right = 409.0
+offset_bottom = 584.0
+metadata/action = "ui:guild_badge:6"
+metadata/sound_kind = "click"
+
+[node name="OptionButton7" type="TextureButton" parent="BadgePickerPopup/SheetRoot" unique_id=508825683]
+custom_minimum_size = Vector2(202, 240)
+layout_mode = 0
+offset_left = 412.0
+offset_top = 344.0
+offset_right = 614.0
+offset_bottom = 584.0
+metadata/action = "ui:guild_badge:7"
+metadata/sound_kind = "click"
+
+[node name="OptionButton8" type="TextureButton" parent="BadgePickerPopup/SheetRoot" unique_id=40686276]
+custom_minimum_size = Vector2(204, 244)
+layout_mode = 0
+offset_left = 615.0
+offset_top = 340.0
+offset_right = 819.0
+offset_bottom = 584.0
+metadata/action = "ui:guild_badge:8"
+metadata/sound_kind = "click"
+
+[node name="OptionButton9" type="TextureButton" parent="BadgePickerPopup/SheetRoot" unique_id=1641475572]
+custom_minimum_size = Vector2(184, 231)
+layout_mode = 0
+offset_left = 820.0
+offset_top = 353.0
+offset_right = 1004.0
+offset_bottom = 584.0
+metadata/action = "ui:guild_badge:9"
+metadata/sound_kind = "click"
+
+[node name="OptionButton10" type="TextureButton" parent="BadgePickerPopup/SheetRoot" unique_id=19060853]
+custom_minimum_size = Vector2(196, 220)
+layout_mode = 0
+offset_left = 8.0
+offset_top = 585.0
+offset_right = 204.0
+offset_bottom = 805.0
+metadata/action = "ui:guild_badge:10"
+metadata/sound_kind = "click"
+
+[node name="OptionButton11" type="TextureButton" parent="BadgePickerPopup/SheetRoot" unique_id=300183362]
+custom_minimum_size = Vector2(204, 216)
+layout_mode = 0
+offset_left = 205.0
+offset_top = 585.0
+offset_right = 409.0
+offset_bottom = 801.0
+metadata/action = "ui:guild_badge:11"
+metadata/sound_kind = "click"
+
+[node name="OptionButton12" type="TextureButton" parent="BadgePickerPopup/SheetRoot" unique_id=836194081]
+custom_minimum_size = Vector2(204, 215)
+layout_mode = 0
+offset_left = 410.0
+offset_top = 585.0
+offset_right = 614.0
+offset_bottom = 800.0
+metadata/action = "ui:guild_badge:12"
+metadata/sound_kind = "click"
+
+[node name="OptionButton13" type="TextureButton" parent="BadgePickerPopup/SheetRoot" unique_id=966057552]
+custom_minimum_size = Vector2(203, 217)
+layout_mode = 0
+offset_left = 615.0
+offset_top = 585.0
+offset_right = 818.0
+offset_bottom = 802.0
+metadata/action = "ui:guild_badge:13"
+metadata/sound_kind = "click"
+
+[node name="OptionButton14" type="TextureButton" parent="BadgePickerPopup/SheetRoot" unique_id=640970331]
+custom_minimum_size = Vector2(185, 214)
+layout_mode = 0
+offset_left = 822.0
+offset_top = 585.0
+offset_right = 1007.0
+offset_bottom = 799.0
+metadata/action = "ui:guild_badge:14"
+metadata/sound_kind = "click"
+
+[node name="OptionButton15" type="TextureButton" parent="BadgePickerPopup/SheetRoot" unique_id=2122934131]
+custom_minimum_size = Vector2(204, 221)
+layout_mode = 0
+offset_top = 808.0
+offset_right = 204.0
+offset_bottom = 1029.0
+metadata/action = "ui:guild_badge:15"
+metadata/sound_kind = "click"
+
+[node name="OptionButton16" type="TextureButton" parent="BadgePickerPopup/SheetRoot" unique_id=1680853098]
+custom_minimum_size = Vector2(204, 213)
+layout_mode = 0
+offset_left = 205.0
+offset_top = 808.0
+offset_right = 409.0
+offset_bottom = 1021.0
+metadata/action = "ui:guild_badge:16"
+metadata/sound_kind = "click"
+
+[node name="OptionButton17" type="TextureButton" parent="BadgePickerPopup/SheetRoot" unique_id=324795179]
+custom_minimum_size = Vector2(204, 215)
+layout_mode = 0
+offset_left = 410.0
+offset_top = 808.0
+offset_right = 614.0
+offset_bottom = 1023.0
+metadata/action = "ui:guild_badge:17"
+metadata/sound_kind = "click"
+
+[node name="OptionButton18" type="TextureButton" parent="BadgePickerPopup/SheetRoot" unique_id=575017098]
+custom_minimum_size = Vector2(204, 215)
+layout_mode = 0
+offset_left = 615.0
+offset_top = 808.0
+offset_right = 819.0
+offset_bottom = 1023.0
+metadata/action = "ui:guild_badge:18"
+metadata/sound_kind = "click"
+
+[node name="OptionButton19" type="TextureButton" parent="BadgePickerPopup/SheetRoot" unique_id=668851434]
+custom_minimum_size = Vector2(193, 223)
+layout_mode = 0
+offset_left = 820.0
+offset_top = 808.0
+offset_right = 1013.0
+offset_bottom = 1031.0
+metadata/action = "ui:guild_badge:19"
+metadata/sound_kind = "click"
+
+[node name="SelectionFrame" type="ColorRect" parent="BadgePickerPopup/SheetRoot" unique_id=1566380554]
+layout_mode = 0
+offset_left = 3.0
+offset_top = 109.0
+offset_right = 204.0
+offset_bottom = 336.0
+color = Color(1, 0.92, 0.38, 0.22)

@@ -1,0 +1,1243 @@
+{
+    "metadata": {
+        "source_file": "reward.plist",
+        "source_path": "C:\\Users\\kylep\\Documents\\godot-spirit-stone-remake\\ref\\assets\\medium\\reward.plist",
+        "texture_name": "reward.png",
+        "format": 2,
+        "pixel_format": null,
+        "size": "{1024,1024}",
+        "sprite_count": 41
+    },
+    "sprites": [
+        {
+            "sprite_name": "devil_envelope_mini.png",
+            "source_texture": "reward.png",
+            "texture_name": "reward.png",
+            "x": 481,
+            "y": 560,
+            "w": 63,
+            "h": 61,
+            "rect": {
+                "x": 481,
+                "y": 560,
+                "w": 63,
+                "h": 61
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 63,
+                "h": 61
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 63,
+                "h": 61
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "icon_attendanceticket.png",
+            "source_texture": "reward.png",
+            "texture_name": "reward.png",
+            "x": 457,
+            "y": 673,
+            "w": 129,
+            "h": 126,
+            "rect": {
+                "x": 457,
+                "y": 673,
+                "w": 129,
+                "h": 126
+            },
+            "offset": {
+                "x": -1,
+                "y": 0
+            },
+            "original_size": {
+                "w": 131,
+                "h": 126
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 129,
+                "h": 126
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "icon_attendanceticket_mini.png",
+            "source_texture": "reward.png",
+            "texture_name": "reward.png",
+            "x": 484,
+            "y": 497,
+            "w": 63,
+            "h": 61,
+            "rect": {
+                "x": 484,
+                "y": 497,
+                "w": 63,
+                "h": 61
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 63,
+                "h": 61
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 63,
+                "h": 61
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "icon_equipmentticket.png",
+            "source_texture": "reward.png",
+            "texture_name": "reward.png",
+            "x": 591,
+            "y": 658,
+            "w": 131,
+            "h": 124,
+            "rect": {
+                "x": 591,
+                "y": 658,
+                "w": 131,
+                "h": 124
+            },
+            "offset": {
+                "x": 0,
+                "y": 1
+            },
+            "original_size": {
+                "w": 131,
+                "h": 126
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 131,
+                "h": 124
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "icon_equipmentticket_mini.png",
+            "source_texture": "reward.png",
+            "texture_name": "reward.png",
+            "x": 484,
+            "y": 434,
+            "w": 63,
+            "h": 61,
+            "rect": {
+                "x": 484,
+                "y": 434,
+                "w": 63,
+                "h": 61
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 63,
+                "h": 61
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 63,
+                "h": 61
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "icon_goldticket_mini.png",
+            "source_texture": "reward.png",
+            "texture_name": "reward.png",
+            "x": 484,
+            "y": 371,
+            "w": 63,
+            "h": 61,
+            "rect": {
+                "x": 484,
+                "y": 371,
+                "w": 63,
+                "h": 61
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 63,
+                "h": 61
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 63,
+                "h": 61
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "icon_goldticket_reward.png",
+            "source_texture": "reward.png",
+            "texture_name": "reward.png",
+            "x": 767,
+            "y": 617,
+            "w": 131,
+            "h": 126,
+            "rect": {
+                "x": 767,
+                "y": 617,
+                "w": 131,
+                "h": 126
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 131,
+                "h": 126
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 131,
+                "h": 126
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "icon_king_superrandombox.png",
+            "source_texture": "reward.png",
+            "texture_name": "reward.png",
+            "x": 915,
+            "y": 2,
+            "w": 87,
+            "h": 94,
+            "rect": {
+                "x": 915,
+                "y": 2,
+                "w": 87,
+                "h": 94
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 87,
+                "h": 94
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 87,
+                "h": 94
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "icon_king_ticket.png",
+            "source_texture": "reward.png",
+            "texture_name": "reward.png",
+            "x": 915,
+            "y": 91,
+            "w": 87,
+            "h": 86,
+            "rect": {
+                "x": 915,
+                "y": 91,
+                "w": 87,
+                "h": 86
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 87,
+                "h": 86
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 87,
+                "h": 86
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "icon_kinggem.png",
+            "source_texture": "reward.png",
+            "texture_name": "reward.png",
+            "x": 324,
+            "y": 510,
+            "w": 133,
+            "h": 155,
+            "rect": {
+                "x": 324,
+                "y": 510,
+                "w": 133,
+                "h": 155
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 133,
+                "h": 155
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 133,
+                "h": 155
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "icon_platinumticket.png",
+            "source_texture": "reward.png",
+            "texture_name": "reward.png",
+            "x": 324,
+            "y": 645,
+            "w": 131,
+            "h": 126,
+            "rect": {
+                "x": 324,
+                "y": 645,
+                "w": 131,
+                "h": 126
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 131,
+                "h": 126
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 131,
+                "h": 126
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "icon_platinumticket_mini.png",
+            "source_texture": "reward.png",
+            "texture_name": "reward.png",
+            "x": 484,
+            "y": 308,
+            "w": 63,
+            "h": 61,
+            "rect": {
+                "x": 484,
+                "y": 308,
+                "w": 63,
+                "h": 61
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 63,
+                "h": 61
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 63,
+                "h": 61
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "icon_reward_mixstone.png",
+            "source_texture": "reward.png",
+            "texture_name": "reward.png",
+            "x": 902,
+            "y": 517,
+            "w": 58,
+            "h": 51,
+            "rect": {
+                "x": 902,
+                "y": 517,
+                "w": 58,
+                "h": 51
+            },
+            "offset": {
+                "x": 0,
+                "y": 1
+            },
+            "original_size": {
+                "w": 58,
+                "h": 53
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 58,
+                "h": 51
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "icon_silverticket.png",
+            "source_texture": "reward.png",
+            "texture_name": "reward.png",
+            "x": 767,
+            "y": 484,
+            "w": 133,
+            "h": 131,
+            "rect": {
+                "x": 767,
+                "y": 484,
+                "w": 133,
+                "h": 131
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 133,
+                "h": 131
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 133,
+                "h": 131
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "icon_silverticket_mini.png",
+            "source_texture": "reward.png",
+            "texture_name": "reward.png",
+            "x": 484,
+            "y": 243,
+            "w": 64,
+            "h": 63,
+            "rect": {
+                "x": 484,
+                "y": 243,
+                "w": 64,
+                "h": 63
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 64,
+                "h": 63
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 64,
+                "h": 63
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "lightning_a0.png",
+            "source_texture": "reward.png",
+            "texture_name": "reward.png",
+            "x": 2,
+            "y": 188,
+            "w": 320,
+            "h": 480,
+            "rect": {
+                "x": 2,
+                "y": 188,
+                "w": 320,
+                "h": 480
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 320,
+                "h": 480
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 320,
+                "h": 480
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "lightning_a1.png",
+            "source_texture": "reward.png",
+            "texture_name": "reward.png",
+            "x": 2,
+            "y": 517,
+            "w": 320,
+            "h": 480,
+            "rect": {
+                "x": 2,
+                "y": 517,
+                "w": 320,
+                "h": 480
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 320,
+                "h": 480
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 320,
+                "h": 480
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "lightning_a2.png",
+            "source_texture": "reward.png",
+            "texture_name": "reward.png",
+            "x": 593,
+            "y": 2,
+            "w": 320,
+            "h": 480,
+            "rect": {
+                "x": 593,
+                "y": 2,
+                "w": 320,
+                "h": 480
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 320,
+                "h": 480
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 320,
+                "h": 480
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "mail_box.png",
+            "source_texture": "reward.png",
+            "texture_name": "reward.png",
+            "x": 2,
+            "y": 2,
+            "w": 589,
+            "h": 184,
+            "rect": {
+                "x": 2,
+                "y": 2,
+                "w": 589,
+                "h": 184
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 591,
+                "h": 186
+            },
+            "source_color_rect": {
+                "x": 1,
+                "y": 1,
+                "w": 589,
+                "h": 184
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "marble0.png",
+            "source_texture": "reward.png",
+            "texture_name": "reward.png",
+            "x": 844,
+            "y": 875,
+            "w": 128,
+            "h": 128,
+            "rect": {
+                "x": 844,
+                "y": 875,
+                "w": 128,
+                "h": 128
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 128,
+                "h": 128
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 128,
+                "h": 128
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "marble1.png",
+            "source_texture": "reward.png",
+            "texture_name": "reward.png",
+            "x": 844,
+            "y": 745,
+            "w": 128,
+            "h": 128,
+            "rect": {
+                "x": 844,
+                "y": 745,
+                "w": 128,
+                "h": 128
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 128,
+                "h": 128
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 128,
+                "h": 128
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "marble2.png",
+            "source_texture": "reward.png",
+            "texture_name": "reward.png",
+            "x": 714,
+            "y": 784,
+            "w": 128,
+            "h": 128,
+            "rect": {
+                "x": 714,
+                "y": 784,
+                "w": 128,
+                "h": 128
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 128,
+                "h": 128
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 128,
+                "h": 128
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "marble3.png",
+            "source_texture": "reward.png",
+            "texture_name": "reward.png",
+            "x": 584,
+            "y": 801,
+            "w": 128,
+            "h": 128,
+            "rect": {
+                "x": 584,
+                "y": 801,
+                "w": 128,
+                "h": 128
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 128,
+                "h": 128
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 128,
+                "h": 128
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "marble4.png",
+            "source_texture": "reward.png",
+            "texture_name": "reward.png",
+            "x": 454,
+            "y": 801,
+            "w": 128,
+            "h": 128,
+            "rect": {
+                "x": 454,
+                "y": 801,
+                "w": 128,
+                "h": 128
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 128,
+                "h": 128
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 128,
+                "h": 128
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "marblelight.png",
+            "source_texture": "reward.png",
+            "texture_name": "reward.png",
+            "x": 324,
+            "y": 773,
+            "w": 128,
+            "h": 128,
+            "rect": {
+                "x": 324,
+                "y": 773,
+                "w": 128,
+                "h": 128
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 128,
+                "h": 128
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 128,
+                "h": 128
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "marblelight1.png",
+            "source_texture": "reward.png",
+            "texture_name": "reward.png",
+            "x": 593,
+            "y": 484,
+            "w": 172,
+            "h": 172,
+            "rect": {
+                "x": 593,
+                "y": 484,
+                "w": 172,
+                "h": 172
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 172,
+                "h": 172
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 172,
+                "h": 172
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "marblelight2.png",
+            "source_texture": "reward.png",
+            "texture_name": "reward.png",
+            "x": 915,
+            "y": 179,
+            "w": 71,
+            "h": 279,
+            "rect": {
+                "x": 915,
+                "y": 179,
+                "w": 71,
+                "h": 279
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 71,
+                "h": 279
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 71,
+                "h": 279
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "marblelight3.png",
+            "source_texture": "reward.png",
+            "texture_name": "reward.png",
+            "x": 549,
+            "y": 338,
+            "w": 42,
+            "h": 270,
+            "rect": {
+                "x": 549,
+                "y": 338,
+                "w": 42,
+                "h": 270
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 42,
+                "h": 270
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 42,
+                "h": 270
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "marblelight4.png",
+            "source_texture": "reward.png",
+            "texture_name": "reward.png",
+            "x": 988,
+            "y": 360,
+            "w": 21,
+            "h": 276,
+            "rect": {
+                "x": 988,
+                "y": 360,
+                "w": 21,
+                "h": 276
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 21,
+                "h": 276
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 21,
+                "h": 276
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "marblelight5.png",
+            "source_texture": "reward.png",
+            "texture_name": "reward.png",
+            "x": 1004,
+            "y": 91,
+            "w": 14,
+            "h": 267,
+            "rect": {
+                "x": 1004,
+                "y": 91,
+                "w": 14,
+                "h": 267
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 14,
+                "h": 267
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 14,
+                "h": 267
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "marblepiece0.png",
+            "source_texture": "reward.png",
+            "texture_name": "reward.png",
+            "x": 552,
+            "y": 241,
+            "w": 39,
+            "h": 36,
+            "rect": {
+                "x": 552,
+                "y": 241,
+                "w": 39,
+                "h": 36
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 39,
+                "h": 36
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 39,
+                "h": 36
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "marblepiece1.png",
+            "source_texture": "reward.png",
+            "texture_name": "reward.png",
+            "x": 552,
+            "y": 188,
+            "w": 39,
+            "h": 51,
+            "rect": {
+                "x": 552,
+                "y": 188,
+                "w": 39,
+                "h": 51
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 39,
+                "h": 51
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 39,
+                "h": 51
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "marblepiece10.png",
+            "source_texture": "reward.png",
+            "texture_name": "reward.png",
+            "x": 546,
+            "y": 610,
+            "w": 49,
+            "h": 43,
+            "rect": {
+                "x": 546,
+                "y": 610,
+                "w": 49,
+                "h": 43
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 49,
+                "h": 43
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 49,
+                "h": 43
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "marblepiece2.png",
+            "source_texture": "reward.png",
+            "texture_name": "reward.png",
+            "x": 550,
+            "y": 279,
+            "w": 41,
+            "h": 57,
+            "rect": {
+                "x": 550,
+                "y": 279,
+                "w": 41,
+                "h": 57
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 41,
+                "h": 57
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 41,
+                "h": 57
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "marblepiece3.png",
+            "source_texture": "reward.png",
+            "texture_name": "reward.png",
+            "x": 900,
+            "y": 662,
+            "w": 37,
+            "h": 35,
+            "rect": {
+                "x": 900,
+                "y": 662,
+                "w": 37,
+                "h": 35
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 37,
+                "h": 35
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 37,
+                "h": 35
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "marblepiece4.png",
+            "source_texture": "reward.png",
+            "texture_name": "reward.png",
+            "x": 902,
+            "y": 612,
+            "w": 48,
+            "h": 52,
+            "rect": {
+                "x": 902,
+                "y": 612,
+                "w": 48,
+                "h": 52
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 48,
+                "h": 52
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 48,
+                "h": 52
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "marblepiece5.png",
+            "source_texture": "reward.png",
+            "texture_name": "reward.png",
+            "x": 902,
+            "y": 570,
+            "w": 53,
+            "h": 40,
+            "rect": {
+                "x": 902,
+                "y": 570,
+                "w": 53,
+                "h": 40
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 53,
+                "h": 40
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 53,
+                "h": 40
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "marblepiece6.png",
+            "source_texture": "reward.png",
+            "texture_name": "reward.png",
+            "x": 481,
+            "y": 623,
+            "w": 61,
+            "h": 48,
+            "rect": {
+                "x": 481,
+                "y": 623,
+                "w": 61,
+                "h": 48
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 61,
+                "h": 48
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 61,
+                "h": 48
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "marblepiece7.png",
+            "source_texture": "reward.png",
+            "texture_name": "reward.png",
+            "x": 915,
+            "y": 460,
+            "w": 70,
+            "h": 55,
+            "rect": {
+                "x": 915,
+                "y": 460,
+                "w": 70,
+                "h": 55
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 70,
+                "h": 55
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 70,
+                "h": 55
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "marblepiece8.png",
+            "source_texture": "reward.png",
+            "texture_name": "reward.png",
+            "x": 956,
+            "y": 638,
+            "w": 41,
+            "h": 38,
+            "rect": {
+                "x": 956,
+                "y": 638,
+                "w": 41,
+                "h": 38
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 41,
+                "h": 38
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 41,
+                "h": 38
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "marblepiece9.png",
+            "source_texture": "reward.png",
+            "texture_name": "reward.png",
+            "x": 484,
+            "y": 188,
+            "w": 53,
+            "h": 66,
+            "rect": {
+                "x": 484,
+                "y": 188,
+                "w": 53,
+                "h": 66
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 53,
+                "h": 66
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 53,
+                "h": 66
+            },
+            "rotated": true
+        }
+    ]
+}

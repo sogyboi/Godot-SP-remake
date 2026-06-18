@@ -1,0 +1,673 @@
+{
+    "metadata": {
+        "source_file": "effect.plist",
+        "source_path": "C:\\Users\\kylep\\Documents\\godot-spirit-stone-remake\\ref\\assets\\medium\\effect.plist",
+        "texture_name": "effect.png",
+        "format": 2,
+        "pixel_format": null,
+        "size": "{1024,1024}",
+        "sprite_count": 22
+    },
+    "sprites": [
+        {
+            "sprite_name": "effect_circle_0.png",
+            "source_texture": "effect.png",
+            "texture_name": "effect.png",
+            "x": 2,
+            "y": 2,
+            "w": 383,
+            "h": 383,
+            "rect": {
+                "x": 2,
+                "y": 2,
+                "w": 383,
+                "h": 383
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 383,
+                "h": 383
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 383,
+                "h": 383
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "effect_circle_1.png",
+            "source_texture": "effect.png",
+            "texture_name": "effect.png",
+            "x": 387,
+            "y": 2,
+            "w": 139,
+            "h": 553,
+            "rect": {
+                "x": 387,
+                "y": 2,
+                "w": 139,
+                "h": 553
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 139,
+                "h": 553
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 139,
+                "h": 553
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "effectimg_1.png",
+            "source_texture": "effect.png",
+            "texture_name": "effect.png",
+            "x": 331,
+            "y": 414,
+            "w": 640,
+            "h": 124,
+            "rect": {
+                "x": 331,
+                "y": 414,
+                "w": 640,
+                "h": 124
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 640,
+                "h": 124
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 640,
+                "h": 124
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "effectimg_2.png",
+            "source_texture": "effect.png",
+            "texture_name": "effect.png",
+            "x": 331,
+            "y": 762,
+            "w": 633,
+            "h": 56,
+            "rect": {
+                "x": 331,
+                "y": 762,
+                "w": 633,
+                "h": 56
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 633,
+                "h": 56
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 633,
+                "h": 56
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "effectimg_3.png",
+            "source_texture": "effect.png",
+            "texture_name": "effect.png",
+            "x": 331,
+            "y": 704,
+            "w": 640,
+            "h": 56,
+            "rect": {
+                "x": 331,
+                "y": 704,
+                "w": 640,
+                "h": 56
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 640,
+                "h": 56
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 640,
+                "h": 56
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "effectimg_4.png",
+            "source_texture": "effect.png",
+            "texture_name": "effect.png",
+            "x": 331,
+            "y": 646,
+            "w": 640,
+            "h": 56,
+            "rect": {
+                "x": 331,
+                "y": 646,
+                "w": 640,
+                "h": 56
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 640,
+                "h": 56
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 640,
+                "h": 56
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "effectimg_5.png",
+            "source_texture": "effect.png",
+            "texture_name": "effect.png",
+            "x": 331,
+            "y": 540,
+            "w": 640,
+            "h": 104,
+            "rect": {
+                "x": 331,
+                "y": 540,
+                "w": 640,
+                "h": 104
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 640,
+                "h": 104
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 640,
+                "h": 104
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "enhance_star.png",
+            "source_texture": "effect.png",
+            "texture_name": "effect.png",
+            "x": 780,
+            "y": 143,
+            "w": 171,
+            "h": 175,
+            "rect": {
+                "x": 780,
+                "y": 143,
+                "w": 171,
+                "h": 175
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 171,
+                "h": 175
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 171,
+                "h": 175
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "gauge_enhance.png",
+            "source_texture": "effect.png",
+            "texture_name": "effect.png",
+            "x": 646,
+            "y": 950,
+            "w": 230,
+            "h": 12,
+            "rect": {
+                "x": 646,
+                "y": 950,
+                "w": 230,
+                "h": 12
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 230,
+                "h": 12
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 230,
+                "h": 12
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "gauge_enhance_bg.png",
+            "source_texture": "effect.png",
+            "texture_name": "effect.png",
+            "x": 646,
+            "y": 930,
+            "w": 238,
+            "h": 18,
+            "rect": {
+                "x": 646,
+                "y": 930,
+                "w": 238,
+                "h": 18
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 238,
+                "h": 18
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 238,
+                "h": 18
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "lightning_b0.png",
+            "source_texture": "effect.png",
+            "texture_name": "effect.png",
+            "x": 646,
+            "y": 880,
+            "w": 320,
+            "h": 48,
+            "rect": {
+                "x": 646,
+                "y": 880,
+                "w": 320,
+                "h": 48
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 320,
+                "h": 48
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 320,
+                "h": 48
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "lightning_b1.png",
+            "source_texture": "effect.png",
+            "texture_name": "effect.png",
+            "x": 322,
+            "y": 820,
+            "w": 320,
+            "h": 60,
+            "rect": {
+                "x": 322,
+                "y": 820,
+                "w": 320,
+                "h": 60
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 320,
+                "h": 60
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 320,
+                "h": 60
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "lightning_b2.png",
+            "source_texture": "effect.png",
+            "texture_name": "effect.png",
+            "x": 2,
+            "y": 913,
+            "w": 320,
+            "h": 66,
+            "rect": {
+                "x": 2,
+                "y": 913,
+                "w": 320,
+                "h": 66
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 320,
+                "h": 66
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 320,
+                "h": 66
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "lightning_b3.png",
+            "source_texture": "effect.png",
+            "texture_name": "effect.png",
+            "x": 644,
+            "y": 820,
+            "w": 320,
+            "h": 58,
+            "rect": {
+                "x": 644,
+                "y": 820,
+                "w": 320,
+                "h": 58
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 320,
+                "h": 58
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 320,
+                "h": 58
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "lightning_b4.png",
+            "source_texture": "effect.png",
+            "texture_name": "effect.png",
+            "x": 324,
+            "y": 967,
+            "w": 320,
+            "h": 48,
+            "rect": {
+                "x": 324,
+                "y": 967,
+                "w": 320,
+                "h": 48
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 320,
+                "h": 48
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 320,
+                "h": 48
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "lightning_b5.png",
+            "source_texture": "effect.png",
+            "texture_name": "effect.png",
+            "x": 324,
+            "y": 913,
+            "w": 320,
+            "h": 52,
+            "rect": {
+                "x": 324,
+                "y": 913,
+                "w": 320,
+                "h": 52
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 320,
+                "h": 52
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 320,
+                "h": 52
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "lightning_b6.png",
+            "source_texture": "effect.png",
+            "texture_name": "effect.png",
+            "x": 2,
+            "y": 981,
+            "w": 320,
+            "h": 34,
+            "rect": {
+                "x": 2,
+                "y": 981,
+                "w": 320,
+                "h": 34
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 320,
+                "h": 34
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 320,
+                "h": 34
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "lightning_b7.png",
+            "source_texture": "effect.png",
+            "texture_name": "effect.png",
+            "x": 322,
+            "y": 882,
+            "w": 320,
+            "h": 29,
+            "rect": {
+                "x": 322,
+                "y": 882,
+                "w": 320,
+                "h": 29
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 320,
+                "h": 29
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 320,
+                "h": 29
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "right.png",
+            "source_texture": "effect.png",
+            "texture_name": "effect.png",
+            "x": 942,
+            "y": 2,
+            "w": 27,
+            "h": 29,
+            "rect": {
+                "x": 942,
+                "y": 2,
+                "w": 27,
+                "h": 29
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 27,
+                "h": 29
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 27,
+                "h": 29
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "shine_card.png",
+            "source_texture": "effect.png",
+            "texture_name": "effect.png",
+            "x": 2,
+            "y": 813,
+            "w": 318,
+            "h": 98,
+            "rect": {
+                "x": 2,
+                "y": 813,
+                "w": 318,
+                "h": 98
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 318,
+                "h": 98
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 318,
+                "h": 98
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "skilleffectui_0.png",
+            "source_texture": "effect.png",
+            "texture_name": "effect.png",
+            "x": 387,
+            "y": 143,
+            "w": 269,
+            "h": 391,
+            "rect": {
+                "x": 387,
+                "y": 143,
+                "w": 269,
+                "h": 391
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 269,
+                "h": 391
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 269,
+                "h": 391
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "skilleffectui_1.png",
+            "source_texture": "effect.png",
+            "texture_name": "effect.png",
+            "x": 2,
+            "y": 387,
+            "w": 327,
+            "h": 424,
+            "rect": {
+                "x": 2,
+                "y": 387,
+                "w": 327,
+                "h": 424
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 331,
+                "h": 430
+            },
+            "source_color_rect": {
+                "x": 2,
+                "y": 3,
+                "w": 327,
+                "h": 424
+            },
+            "rotated": false
+        }
+    ]
+}

@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://cjkgf1kg61owi"]
+
+[ext_resource type="Texture2D" uid="uid://clm4ad76tol43" path="res://ref/assets/mainmenuicons.png" id="1_gjk0p"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_846de"]
+resource_name = "Mainmenuicons AtlasTexture"
+atlas = ExtResource("1_gjk0p")
+region = Rect2(31, 245, 1592, 184)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y4045"]
+resource_name = "Mainmenuicons AtlasTexture"
+atlas = ExtResource("1_gjk0p")
+region = Rect2(38, 503, 1584, 179)
+filter_clip = true
+
+[node name="test button scene" type="Node2D" unique_id=1818782696]
+
+[node name="Mainmenuicons" type="Sprite2D" parent="." unique_id=568352081]
+position = Vector2(321.05316, 1001.4835)
+scale = Vector2(0.35308185, 0.3530818)
+texture = SubResource("AtlasTexture_846de")
+
+[node name="Mainmenuiconspressed" type="Sprite2D" parent="." unique_id=282112391]
+position = Vector2(321.05316, 1001.48346)
+scale = Vector2(0.35308185, 0.3530818)
+texture = SubResource("AtlasTexture_y4045")

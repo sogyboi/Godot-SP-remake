@@ -1,0 +1,273 @@
+[gd_scene format=3 uid="uid://birkckqlcu3i6"]
+
+[ext_resource type="Texture2D" uid="uid://b37crktnmtn7o" path="res://ref/assets/medium/main.png" id="1_main"]
+[ext_resource type="Texture2D" uid="uid://br2j2uovktgqj" path="res://ref/assets/medium/locallabel_en.png" id="2_labels"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bar_bg"]
+atlas = ExtResource("1_main")
+region = Rect2(2, 2, 112, 640)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_back_glow"]
+atlas = ExtResource("1_main")
+region = Rect2(2, 647, 105, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_back_normal"]
+atlas = ExtResource("1_main")
+region = Rect2(200, 130, 52, 63)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_back_pressed"]
+atlas = ExtResource("1_main")
+region = Rect2(200, 61, 52, 63)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_main_normal"]
+atlas = ExtResource("1_main")
+region = Rect2(2, 917, 80, 75)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_main_selected"]
+atlas = ExtResource("1_main")
+region = Rect2(3, 836, 80, 76)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_main_label"]
+atlas = ExtResource("2_labels")
+region = Rect2(60, 889, 51, 22)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cards_normal"]
+atlas = ExtResource("1_main")
+region = Rect2(111, 647, 82, 77)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cards_selected"]
+atlas = ExtResource("1_main")
+region = Rect2(3, 752, 82, 78)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cards_label"]
+atlas = ExtResource("2_labels")
+region = Rect2(171, 852, 58, 22)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_summon_normal"]
+atlas = ExtResource("1_main")
+region = Rect2(112, 730, 72, 54)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_summon_selected"]
+atlas = ExtResource("1_main")
+region = Rect2(92, 790, 73, 55)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_summon_label"]
+atlas = ExtResource("2_labels")
+region = Rect2(2, 861, 62, 23)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_shop_normal"]
+atlas = ExtResource("1_main")
+region = Rect2(169, 789, 70, 69)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_shop_selected"]
+atlas = ExtResource("1_main")
+region = Rect2(88, 925, 71, 70)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_shop_label"]
+atlas = ExtResource("2_labels")
+region = Rect2(676, 645, 53, 27)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_more_normal"]
+atlas = ExtResource("1_main")
+region = Rect2(166, 864, 70, 68)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_more_selected"]
+atlas = ExtResource("1_main")
+region = Rect2(90, 850, 71, 68)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_more_label"]
+atlas = ExtResource("2_labels")
+region = Rect2(174, 829, 58, 21)
+filter_clip = true
+
+[node name="BottomBar" type="Control" unique_id=1227724692]
+custom_minimum_size = Vector2(640, 120)
+layout_mode = 3
+anchors_preset = 0
+offset_right = 640.0
+offset_bottom = 120.0
+mouse_filter = 2
+
+[node name="BarArt" type="Sprite2D" parent="." unique_id=1959738478]
+position = Vector2(320, 60)
+rotation = -1.5707964
+texture = SubResource("AtlasTexture_bar_bg")
+
+[node name="BackGlow" type="Sprite2D" parent="." unique_id=1829715936]
+position = Vector2(53.000004, 67)
+scale = Vector2(0.98571426, 0.98)
+texture = SubResource("AtlasTexture_back_glow")
+
+[node name="BackButton" type="TextureButton" parent="." unique_id=178391559]
+custom_minimum_size = Vector2(72, 88)
+layout_mode = 0
+offset_left = 6.0
+offset_top = 21.0
+offset_right = 105.0
+offset_bottom = 109.0
+texture_normal = SubResource("AtlasTexture_back_normal")
+texture_pressed = SubResource("AtlasTexture_back_pressed")
+texture_disabled = SubResource("AtlasTexture_back_normal")
+stretch_mode = 3
+metadata/action = "show:main"
+metadata/sound = "back"
+
+[node name="MainTab" type="TextureButton" parent="." unique_id=484607642]
+custom_minimum_size = Vector2(92, 92)
+layout_mode = 0
+offset_left = 114.0
+offset_top = 19.0
+offset_right = 206.0
+offset_bottom = 111.0
+texture_normal = SubResource("AtlasTexture_main_normal")
+texture_pressed = SubResource("AtlasTexture_main_selected")
+stretch_mode = 3
+metadata/action = "show:main"
+metadata/tab_id = "main"
+metadata/sound = "tab"
+
+[node name="Selection" type="TextureRect" parent="MainTab" unique_id=404565916]
+visible = false
+layout_mode = 0
+offset_left = -3.0
+offset_top = -1.0
+offset_right = 97.0
+offset_bottom = 91.0
+texture = SubResource("AtlasTexture_main_selected")
+
+[node name="LabelArt" type="TextureRect" parent="MainTab" unique_id=99803095]
+layout_mode = 0
+offset_left = 14.0
+offset_top = 64.0
+offset_right = 77.0
+offset_bottom = 86.0
+texture = SubResource("AtlasTexture_main_label")
+
+[node name="CardsTab" type="TextureButton" parent="." unique_id=969132728]
+custom_minimum_size = Vector2(96, 92)
+layout_mode = 0
+offset_left = 218.0
+offset_top = 20.0
+offset_right = 314.0
+offset_bottom = 112.0
+texture_normal = SubResource("AtlasTexture_cards_normal")
+texture_pressed = SubResource("AtlasTexture_cards_selected")
+stretch_mode = 3
+metadata/action = "show:cards"
+metadata/tab_id = "cards"
+metadata/sound = "tab"
+
+[node name="Selection" type="TextureRect" parent="CardsTab" unique_id=358193981]
+visible = false
+layout_mode = 0
+offset_left = 3.0000076
+offset_top = 1.0
+offset_right = 92.35898
+offset_bottom = 86.0
+texture = SubResource("AtlasTexture_cards_selected")
+
+[node name="LabelArt" type="TextureRect" parent="CardsTab" unique_id=1669647576]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 63.0
+offset_right = 74.0
+offset_bottom = 85.0
+texture = SubResource("AtlasTexture_cards_label")
+
+[node name="SummonTab" type="TextureButton" parent="." unique_id=1255375014]
+custom_minimum_size = Vector2(92, 92)
+layout_mode = 0
+offset_left = 329.0
+offset_top = 111.0
+offset_right = 421.0
+offset_bottom = 203.0
+rotation = -1.5707964
+texture_normal = SubResource("AtlasTexture_summon_normal")
+texture_pressed = SubResource("AtlasTexture_summon_selected")
+stretch_mode = 3
+metadata/action = "show:summon"
+metadata/tab_id = "summon"
+metadata/sound = "tab"
+
+[node name="Selection" type="TextureRect" parent="SummonTab" unique_id=1082229569]
+visible = false
+layout_mode = 0
+offset_left = 2.0
+offset_top = 13.0
+offset_right = 89.74303
+offset_bottom = 79.10776
+texture = SubResource("AtlasTexture_summon_selected")
+
+[node name="LabelArt" type="TextureRect" parent="SummonTab" unique_id=1783859032]
+layout_mode = 0
+offset_left = 28.000002
+offset_top = 13.000001
+offset_right = 90.0
+offset_bottom = 36.0
+rotation = 1.5707964
+texture = SubResource("AtlasTexture_summon_label")
+metadata/frame_set = "locallabel_en"
+metadata/frame_name = "bottom_summon.png"
+
+[node name="ShopTab" type="TextureButton" parent="." unique_id=1467215216]
+custom_minimum_size = Vector2(108, 92)
+layout_mode = 0
+offset_left = 427.0
+offset_top = 20.0
+offset_right = 535.0
+offset_bottom = 112.0
+texture_normal = SubResource("AtlasTexture_shop_normal")
+texture_pressed = SubResource("AtlasTexture_shop_selected")
+stretch_mode = 3
+metadata/action = "show:shop"
+metadata/tab_id = "shop"
+metadata/sound = "tab"
+
+[node name="Selection" type="TextureRect" parent="ShopTab" unique_id=853180050]
+visible = false
+layout_mode = 0
+offset_left = 5.0
+offset_right = 101.35714
+offset_bottom = 95.0
+texture = SubResource("AtlasTexture_shop_selected")
+
+[node name="LabelArt" type="TextureRect" parent="ShopTab" unique_id=984193317]
+layout_mode = 0
+offset_left = 25.0
+offset_top = 63.0
+offset_right = 78.0
+offset_bottom = 90.0
+texture = SubResource("AtlasTexture_shop_label")
+
+[node name="MoreTab" type="TextureButton" parent="." unique_id=750558877]
+custom_minimum_size = Vector2(96, 92)
+layout_mode = 0
+offset_left = 537.0
+offset_top = 19.0
+offset_right = 633.0
+offset_bottom = 111.0
+texture_normal = SubResource("AtlasTexture_more_normal")
+texture_pressed = SubResource("AtlasTexture_more_selected")
+stretch_mode = 3
+metadata/action = "show:more"
+metadata/tab_id = "more"
+metadata/sound = "tab"
+
+[node name="Selection" type="TextureRect" parent="MoreTab" unique_id=146769100]
+layout_mode = 0
+offset_left = -2.0
+offset_right = 96.14706
+offset_bottom = 94.0
+texture = SubResource("AtlasTexture_more_selected")
+
+[node name="LabelArt" type="TextureRect" parent="MoreTab" unique_id=274601953]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 64.0
+offset_right = 78.0
+offset_bottom = 85.0
+texture = SubResource("AtlasTexture_more_label")

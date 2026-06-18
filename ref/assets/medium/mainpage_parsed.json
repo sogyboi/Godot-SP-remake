@@ -1,0 +1,1003 @@
+{
+    "metadata": {
+        "source_file": "mainpage.plist",
+        "source_path": "C:\\Users\\kylep\\Documents\\godot-spirit-stone-remake\\ref\\assets\\medium\\mainpage.plist",
+        "texture_name": "mainpage.png",
+        "format": 2,
+        "pixel_format": null,
+        "size": "{512,1024}",
+        "sprite_count": 33
+    },
+    "sprites": [
+        {
+            "sprite_name": "card_icon_enhance.png",
+            "source_texture": "mainpage.png",
+            "texture_name": "mainpage.png",
+            "x": 437,
+            "y": 494,
+            "w": 41,
+            "h": 46,
+            "rect": {
+                "x": 437,
+                "y": 494,
+                "w": 41,
+                "h": 46
+            },
+            "offset": {
+                "x": 0,
+                "y": 1
+            },
+            "original_size": {
+                "w": 59,
+                "h": 50
+            },
+            "source_color_rect": {
+                "x": 9,
+                "y": 1,
+                "w": 41,
+                "h": 46
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "card_icon_evolve.png",
+            "source_texture": "mainpage.png",
+            "texture_name": "mainpage.png",
+            "x": 437,
+            "y": 307,
+            "w": 59,
+            "h": 44,
+            "rect": {
+                "x": 437,
+                "y": 307,
+                "w": 59,
+                "h": 44
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 59,
+                "h": 50
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 3,
+                "w": 59,
+                "h": 44
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "card_icon_fuse.png",
+            "source_texture": "mainpage.png",
+            "texture_name": "mainpage.png",
+            "x": 333,
+            "y": 62,
+            "w": 59,
+            "h": 44,
+            "rect": {
+                "x": 333,
+                "y": 62,
+                "w": 59,
+                "h": 44
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 59,
+                "h": 50
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 3,
+                "w": 59,
+                "h": 44
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "card_icon_fuseinfo.png",
+            "source_texture": "mainpage.png",
+            "texture_name": "mainpage.png",
+            "x": 394,
+            "y": 63,
+            "w": 43,
+            "h": 50,
+            "rect": {
+                "x": 394,
+                "y": 63,
+                "w": 43,
+                "h": 50
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 59,
+                "h": 50
+            },
+            "source_color_rect": {
+                "x": 8,
+                "y": 0,
+                "w": 43,
+                "h": 50
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "card_icon_mycard.png",
+            "source_texture": "mainpage.png",
+            "texture_name": "mainpage.png",
+            "x": 446,
+            "y": 63,
+            "w": 51,
+            "h": 42,
+            "rect": {
+                "x": 446,
+                "y": 63,
+                "w": 51,
+                "h": 42
+            },
+            "offset": {
+                "x": -1,
+                "y": 1
+            },
+            "original_size": {
+                "w": 59,
+                "h": 50
+            },
+            "source_color_rect": {
+                "x": 3,
+                "y": 3,
+                "w": 51,
+                "h": 42
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "card_icon_party.png",
+            "source_texture": "mainpage.png",
+            "texture_name": "mainpage.png",
+            "x": 173,
+            "y": 255,
+            "w": 41,
+            "h": 36,
+            "rect": {
+                "x": 173,
+                "y": 255,
+                "w": 41,
+                "h": 36
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 59,
+                "h": 50
+            },
+            "source_color_rect": {
+                "x": 9,
+                "y": 7,
+                "w": 41,
+                "h": 36
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "card_icon_set.png",
+            "source_texture": "mainpage.png",
+            "texture_name": "mainpage.png",
+            "x": 437,
+            "y": 445,
+            "w": 47,
+            "h": 48,
+            "rect": {
+                "x": 437,
+                "y": 445,
+                "w": 47,
+                "h": 48
+            },
+            "offset": {
+                "x": 3,
+                "y": 0
+            },
+            "original_size": {
+                "w": 59,
+                "h": 50
+            },
+            "source_color_rect": {
+                "x": 9,
+                "y": 1,
+                "w": 47,
+                "h": 48
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "card_icon_weapon.png",
+            "source_texture": "mainpage.png",
+            "texture_name": "mainpage.png",
+            "x": 126,
+            "y": 255,
+            "w": 45,
+            "h": 44,
+            "rect": {
+                "x": 126,
+                "y": 255,
+                "w": 45,
+                "h": 44
+            },
+            "offset": {
+                "x": -1,
+                "y": 1
+            },
+            "original_size": {
+                "w": 59,
+                "h": 50
+            },
+            "source_color_rect": {
+                "x": 6,
+                "y": 2,
+                "w": 45,
+                "h": 44
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "game_center_icon.png",
+            "source_texture": "mainpage.png",
+            "texture_name": "mainpage.png",
+            "x": 398,
+            "y": 2,
+            "w": 80,
+            "h": 59,
+            "rect": {
+                "x": 398,
+                "y": 2,
+                "w": 80,
+                "h": 59
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 80,
+                "h": 59
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 80,
+                "h": 59
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "main_btn_battle.png",
+            "source_texture": "mainpage.png",
+            "texture_name": "mainpage.png",
+            "x": 2,
+            "y": 751,
+            "w": 122,
+            "h": 122,
+            "rect": {
+                "x": 2,
+                "y": 751,
+                "w": 122,
+                "h": 122
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 140,
+                "h": 140
+            },
+            "source_color_rect": {
+                "x": 9,
+                "y": 9,
+                "w": 122,
+                "h": 122
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "main_btn_battle_down.png",
+            "source_texture": "mainpage.png",
+            "texture_name": "mainpage.png",
+            "x": 126,
+            "y": 674,
+            "w": 122,
+            "h": 122,
+            "rect": {
+                "x": 126,
+                "y": 674,
+                "w": 122,
+                "h": 122
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 140,
+                "h": 140
+            },
+            "source_color_rect": {
+                "x": 9,
+                "y": 9,
+                "w": 122,
+                "h": 122
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "main_btn_card.png",
+            "source_texture": "mainpage.png",
+            "texture_name": "mainpage.png",
+            "x": 437,
+            "y": 353,
+            "w": 58,
+            "h": 48,
+            "rect": {
+                "x": 437,
+                "y": 353,
+                "w": 58,
+                "h": 48
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 58,
+                "h": 48
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 58,
+                "h": 48
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "main_btn_devil.png",
+            "source_texture": "mainpage.png",
+            "texture_name": "mainpage.png",
+            "x": 250,
+            "y": 645,
+            "w": 122,
+            "h": 122,
+            "rect": {
+                "x": 250,
+                "y": 645,
+                "w": 122,
+                "h": 122
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 140,
+                "h": 140
+            },
+            "source_color_rect": {
+                "x": 9,
+                "y": 9,
+                "w": 122,
+                "h": 122
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "main_btn_devil_down.png",
+            "source_texture": "mainpage.png",
+            "texture_name": "mainpage.png",
+            "x": 374,
+            "y": 537,
+            "w": 122,
+            "h": 122,
+            "rect": {
+                "x": 374,
+                "y": 537,
+                "w": 122,
+                "h": 122
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 140,
+                "h": 140
+            },
+            "source_color_rect": {
+                "x": 9,
+                "y": 9,
+                "w": 122,
+                "h": 122
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "main_btn_equip.png",
+            "source_texture": "mainpage.png",
+            "texture_name": "mainpage.png",
+            "x": 457,
+            "y": 205,
+            "w": 54,
+            "h": 50,
+            "rect": {
+                "x": 457,
+                "y": 205,
+                "w": 54,
+                "h": 50
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 54,
+                "h": 50
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 54,
+                "h": 50
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "main_btn_guild.png",
+            "source_texture": "mainpage.png",
+            "texture_name": "mainpage.png",
+            "x": 2,
+            "y": 627,
+            "w": 122,
+            "h": 122,
+            "rect": {
+                "x": 2,
+                "y": 627,
+                "w": 122,
+                "h": 122
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 140,
+                "h": 140
+            },
+            "source_color_rect": {
+                "x": 9,
+                "y": 9,
+                "w": 122,
+                "h": 122
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "main_btn_guild_down.png",
+            "source_texture": "mainpage.png",
+            "texture_name": "mainpage.png",
+            "x": 126,
+            "y": 550,
+            "w": 122,
+            "h": 122,
+            "rect": {
+                "x": 126,
+                "y": 550,
+                "w": 122,
+                "h": 122
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 140,
+                "h": 140
+            },
+            "source_color_rect": {
+                "x": 9,
+                "y": 9,
+                "w": 122,
+                "h": 122
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "main_btn_guild_war.png",
+            "source_texture": "mainpage.png",
+            "texture_name": "mainpage.png",
+            "x": 250,
+            "y": 521,
+            "w": 122,
+            "h": 122,
+            "rect": {
+                "x": 250,
+                "y": 521,
+                "w": 122,
+                "h": 122
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 140,
+                "h": 140
+            },
+            "source_color_rect": {
+                "x": 9,
+                "y": 9,
+                "w": 122,
+                "h": 122
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "main_btn_guild_war_down.png",
+            "source_texture": "mainpage.png",
+            "texture_name": "mainpage.png",
+            "x": 2,
+            "y": 503,
+            "w": 122,
+            "h": 122,
+            "rect": {
+                "x": 2,
+                "y": 503,
+                "w": 122,
+                "h": 122
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 140,
+                "h": 140
+            },
+            "source_color_rect": {
+                "x": 9,
+                "y": 9,
+                "w": 122,
+                "h": 122
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "main_btn_hell.png",
+            "source_texture": "mainpage.png",
+            "texture_name": "mainpage.png",
+            "x": 126,
+            "y": 426,
+            "w": 122,
+            "h": 122,
+            "rect": {
+                "x": 126,
+                "y": 426,
+                "w": 122,
+                "h": 122
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 140,
+                "h": 140
+            },
+            "source_color_rect": {
+                "x": 9,
+                "y": 9,
+                "w": 122,
+                "h": 122
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "main_btn_hell_down.png",
+            "source_texture": "mainpage.png",
+            "texture_name": "mainpage.png",
+            "x": 2,
+            "y": 379,
+            "w": 122,
+            "h": 122,
+            "rect": {
+                "x": 2,
+                "y": 379,
+                "w": 122,
+                "h": 122
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 140,
+                "h": 140
+            },
+            "source_color_rect": {
+                "x": 9,
+                "y": 9,
+                "w": 122,
+                "h": 122
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "main_btn_hell_open.png",
+            "source_texture": "mainpage.png",
+            "texture_name": "mainpage.png",
+            "x": 2,
+            "y": 255,
+            "w": 122,
+            "h": 122,
+            "rect": {
+                "x": 2,
+                "y": 255,
+                "w": 122,
+                "h": 122
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 140,
+                "h": 140
+            },
+            "source_color_rect": {
+                "x": 9,
+                "y": 9,
+                "w": 122,
+                "h": 122
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "main_btn_hell_open_down.png",
+            "source_texture": "mainpage.png",
+            "texture_name": "mainpage.png",
+            "x": 313,
+            "y": 397,
+            "w": 122,
+            "h": 122,
+            "rect": {
+                "x": 313,
+                "y": 397,
+                "w": 122,
+                "h": 122
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 140,
+                "h": 140
+            },
+            "source_color_rect": {
+                "x": 9,
+                "y": 9,
+                "w": 122,
+                "h": 122
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "main_btn_party.png",
+            "source_texture": "mainpage.png",
+            "texture_name": "mainpage.png",
+            "x": 457,
+            "y": 261,
+            "w": 50,
+            "h": 44,
+            "rect": {
+                "x": 457,
+                "y": 261,
+                "w": 50,
+                "h": 44
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 50,
+                "h": 44
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 50,
+                "h": 44
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "main_btn_quest.png",
+            "source_texture": "mainpage.png",
+            "texture_name": "mainpage.png",
+            "x": 313,
+            "y": 273,
+            "w": 122,
+            "h": 122,
+            "rect": {
+                "x": 313,
+                "y": 273,
+                "w": 122,
+                "h": 122
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 140,
+                "h": 140
+            },
+            "source_color_rect": {
+                "x": 9,
+                "y": 9,
+                "w": 122,
+                "h": 122
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "main_btn_quest_down.png",
+            "source_texture": "mainpage.png",
+            "texture_name": "mainpage.png",
+            "x": 333,
+            "y": 149,
+            "w": 122,
+            "h": 122,
+            "rect": {
+                "x": 333,
+                "y": 149,
+                "w": 122,
+                "h": 122
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 140,
+                "h": 140
+            },
+            "source_color_rect": {
+                "x": 9,
+                "y": 9,
+                "w": 122,
+                "h": 122
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "main_gg.png",
+            "source_texture": "mainpage.png",
+            "texture_name": "mainpage.png",
+            "x": 457,
+            "y": 149,
+            "w": 52,
+            "h": 54,
+            "rect": {
+                "x": 457,
+                "y": 149,
+                "w": 52,
+                "h": 54
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 52,
+                "h": 54
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 52,
+                "h": 54
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "main_news_bar.png",
+            "source_texture": "mainpage.png",
+            "texture_name": "mainpage.png",
+            "x": 437,
+            "y": 403,
+            "w": 40,
+            "h": 58,
+            "rect": {
+                "x": 437,
+                "y": 403,
+                "w": 40,
+                "h": 58
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 40,
+                "h": 58
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 40,
+                "h": 58
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "main_notice_bar.png",
+            "source_texture": "mainpage.png",
+            "texture_name": "mainpage.png",
+            "x": 2,
+            "y": 2,
+            "w": 394,
+            "h": 58,
+            "rect": {
+                "x": 2,
+                "y": 2,
+                "w": 394,
+                "h": 58
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 394,
+                "h": 58
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 394,
+                "h": 58
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "main_pp.png",
+            "source_texture": "mainpage.png",
+            "texture_name": "mainpage.png",
+            "x": 2,
+            "y": 62,
+            "w": 329,
+            "h": 121,
+            "rect": {
+                "x": 2,
+                "y": 62,
+                "w": 329,
+                "h": 121
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 329,
+                "h": 121
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 329,
+                "h": 121
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "main_side_btn_bg.png",
+            "source_texture": "mainpage.png",
+            "texture_name": "mainpage.png",
+            "x": 243,
+            "y": 185,
+            "w": 239,
+            "h": 68,
+            "rect": {
+                "x": 243,
+                "y": 185,
+                "w": 239,
+                "h": 68
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 239,
+                "h": 68
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 239,
+                "h": 68
+            },
+            "rotated": true
+        },
+        {
+            "sprite_name": "main_side_btn_bg_down.png",
+            "source_texture": "mainpage.png",
+            "texture_name": "mainpage.png",
+            "x": 2,
+            "y": 185,
+            "w": 239,
+            "h": 68,
+            "rect": {
+                "x": 2,
+                "y": 185,
+                "w": 239,
+                "h": 68
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 239,
+                "h": 68
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 239,
+                "h": 68
+            },
+            "rotated": false
+        },
+        {
+            "sprite_name": "main_side_btn_bg_mini.png",
+            "source_texture": "mainpage.png",
+            "texture_name": "mainpage.png",
+            "x": 333,
+            "y": 108,
+            "w": 173,
+            "h": 39,
+            "rect": {
+                "x": 333,
+                "y": 108,
+                "w": 173,
+                "h": 39
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "original_size": {
+                "w": 173,
+                "h": 39
+            },
+            "source_color_rect": {
+                "x": 0,
+                "y": 0,
+                "w": 173,
+                "h": 39
+            },
+            "rotated": false
+        }
+    ]
+}
