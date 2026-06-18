@@ -14,18 +14,8 @@ This repository is intended for source control, collaboration, build automation,
 - System probe: `tools/system_integrity_probe.gd`
 - Update config: `data/update/update_config.json`
 
-## Repository Safety
 
-Keep this repository private unless/until we do a licensing and asset review. The workspace contains recovered/reference material and game assets that may not be safe to publish publicly.
 
-Do not commit:
-
-- `.godot/` import cache
-- `android/` generated export project
-- `build/` output artifacts
-- `.env*` or signing keys
-- APK/EXE/ZIP/PCK release artifacts
-- large recovered analysis outputs in `outputs/`
 
 ## Local Validation
 
