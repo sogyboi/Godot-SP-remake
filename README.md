@@ -1,6 +1,6 @@
 # Spirit Stone Remake
 
-Godot 4.6 project for the Spirit Stones remake/reconstruction effort.
+Spirit Stones Godot project source. Requires Godot 4.6.2.
 
 This repository is intended for source control, collaboration, build automation, and release packaging. Build outputs such as APKs, EXEs, ZIPs, and generated Android folders should be uploaded to GitHub Releases, not committed into normal git history.
 
